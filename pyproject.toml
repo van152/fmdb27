@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fm27-db-tools"
+version = "0.1.0"
+description = "Offline, metadata-focused FM27 database inspection and codec tools"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "CC0-1.0"
+dependencies = [
+  "zstandard",
+  "lxml",
+  "numpy",
+  "pycryptodome",
+]
+
+[project.optional-dependencies]
+emulation = ["unicorn", "capstone", "pefile"]
+
+[tool.setuptools]
+py-modules = []

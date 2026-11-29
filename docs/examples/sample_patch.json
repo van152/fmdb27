@@ -1,0 +1,38 @@
+{
+  "name": "fm27_demo_patch",
+  "description": "Declarative patch shape for localization, summary, numbered tables and history. All record identifiers are placeholders.",
+  "patches": [
+    {
+      "target": "lang_db",
+      "archive": "lang_db.dat",
+      "lang_id": 1000002,
+      "table_id": 3,
+      "dbid": 1,
+      "slot": 0,
+      "new_value": "Example Club (patch demo)"
+    },
+    {
+      "target": "summary",
+      "section": "nations",
+      "uid": 1,
+      "field": "field_at_148",
+      "new_value": 999
+    },
+    {
+      "target": "table",
+      "side": "server",
+      "table_id": 3,
+      "uid": 1,
+      "path": "6",
+      "new_value": "Example Club (Patched)"
+    },
+    {
+      "target": "history",
+      "family": "pl_hist",
+      "person_uid": 1,
+      "row_index": 0,
+      "field": "goals",
+      "new_value": 99
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+# FM27 Database Toolkit
+
+A pure-Python interoperability toolkit for Football Manager 27 database formats: DAT readers and writers, FMF/XML league tooling, field dictionaries, rule-group metadata, and league-warehouse queries.
+
+This repository contains original tooling and sanitized interoperability metadata only. It contains no game assets, executable code, proprietary databases, localization dumps, or decompiler output. See [DISCLAIMER.md](DISCLAIMER.md).
+
+## Features
+
+- Python readers, validators, and round-trip helpers for the 13 FM27 DAT files.
+- SDK and CLI for querying people, competitions, clubs, history, and language tables.
+- FMF archive codecs and XML league-editing utilities.
+- Rule-group and `db_changes` dictionaries with 4CC and field-type metadata.
+- Sanitized, split JSON schemas with a deterministic local rebuild command.
+- Offline synthetic-byte tests and a fail-closed release cleanliness audit.
+
+## Requirements
+
+- Python 3.12 or newer.
+- Your own legally obtained FM27 installation and, for live editor workflows, the matching pre-game editor.
+- Windows is recommended for editor integration; parsers and offline tests are cross-platform.
+
+```bash
+python -m pip install -e .
+```
+
+Optional emulation dependencies are available as `pip install -e '.[emulation]'`.
+
+## Bring Your Own Game
+
+Copy `.env.example` to `.env` or set the environment variables directly:
+
+```bash
+export FM27_GAME_DIR="/path/to/Football Manager 27"
+export FM27_EDITOR_DIR="/path/to/FM27 Pre-Game Editor"
+export FM27_DB_DIR="$FM27_GAME_DIR/shared/data/database/db/2700/2700_fm"
+export FM27_WORK_DIR="$PWD/.work"
+```
+
+`FM27_FM24_DB_DIR` is only needed for FM24 migration. `FM27_LEAGUE_DB_DIR` is only needed when supplying a league warehouse. Missing game paths should produce a clear Bring Your Own FM27 Installation message when a game-dependent command runs; `--help` and offline codecs do not require an installation.
+
+Never commit game files, generated databases, logs, credentials, or local paths.
+
+## Quick start
+
+```bash
+python scripts/fm27_sdk.py --help
+python scripts/w3_06_fm27_cli.py --help
+python scripts/w4_01_league_builder.py --help
+python scripts/w4_07_xml_rename.py --help
+python scripts/w5_02_rule_group_dict.py --help
+```
+
+The scripts use flat sibling imports and can be run directly from any working directory. Generated data defaults to `.work/` unless `FM27_WORK_DIR` is set.
+
+## Schemas and dictionaries
+
+Machine-readable metadata lives in [`schemas/`](schemas/). Large source dictionaries are split into modules rather than committed as multi-megabyte monoliths. Rebuild a complete local copy for offline analysis with:
+
+```bash
+python scripts/rebuild_schemas.py --output-dir .work/rebuilt
+```
+
+Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas.
+
+## Validation
+
+```bash
+python -m unittest discover -s tests -v
+python scripts/audit_oss_cleanliness.py
+python -m compileall -q scripts
+```
+
+The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 10 MiB, and a payload of 30 MiB or more.
+
+## Runtime safety
+
+Live editor integration is optional and platform-specific. Use isolated profiles, least-privilege tokens, kill-on-close jobs, and pre/post file hashes. Never attach to or terminate an editor process you did not launch for the test. If a write-protection probe fails, stop rather than bypassing it.
+
+## License
+
+Original contributions are released under [CC0-1.0](LICENSE). CC0 does not apply to third-party game assets, trademarks, patents, or other rights.

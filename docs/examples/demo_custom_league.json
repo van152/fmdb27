@@ -1,0 +1,12 @@
+{
+  "name": "demo_custom_league",
+  "author": "FM27 offline demo",
+  "description": "Change the round count in a caller-supplied basic template. Static preview only; identifiers are placeholders.",
+  "db_version": "2700",
+  "rule_type": "nation_rules",
+  "template": "example.xml",
+  "nation_uid": 1,
+  "leagues": [
+    {"comp_uid": 1, "number_rounds": 3}
+  ]
+}
