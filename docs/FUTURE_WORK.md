@@ -1,18 +1,31 @@
 # Future interoperability work
 
-These areas are intentionally on-demand. Do not expand scope until a concrete league-editing workflow needs the missing data.
+These areas are intentionally on-demand. Do not expand scope until a concrete FMF league-authoring workflow needs the missing data.
+
+## Priority and acceptance criterion
+
+Prioritize semantic coverage of fields actually required to create, validate, import, and test FMF leagues. Full-database field coverage is not a goal: a field does not need to be reverse-engineered unless an FMF workflow depends on its meaning, type, valid values, or write behavior.
+
+For each FMF milestone, track:
+
+1. The concrete authoring workflow and required field set.
+2. Semantic coverage: understood and documented fields divided by required fields.
+3. Native validation evidence for fields used by that workflow.
+4. Remaining blockers that prevent a league from being built or tested.
+
+Do not use total database field counts or a 100% decoding target as the acceptance metric.
 
 ## B1 — Competition and club detail
 
-- `COMP (25)`: complete remaining competition format, history, and prize-list fields. Current coverage is 69/188 named fields, with 119 held for targeted analysis.
-- `CLUB (3)`: complete finance and facility details. Current coverage is 30/131 named fields, with 101 held.
+- `COMP (25)`: investigate only competition format, history, or prize fields required by the active FMF workflow. Current named coverage is 69/188, with 119 fields intentionally left unanalyzed.
+- `CLUB (3)`: investigate only finance and facility fields required by the active FMF workflow. Current named coverage is 30/131, with 101 fields intentionally left unanalyzed.
 - `CLUB_FINANCE_BASE` entry point `0x14115fe40` is known.
 - Trigger: bulk reads of exact transfer budgets, wage budgets, academy facility levels, or historical championship lists.
 
 ## B2 — Future regeneration and team routing
 
 - `NTC (9)`: investigate `FUTURE_REGEN`; constructor `0x140f30640` and reader `0x140f31610` are known.
-- `TEAM (24)`: complete tactical and pointer routing; 26/91 fields are currently named.
+- `TEAM (24)`: investigate tactical and pointer routing only when an FMF workflow requires it; 26/91 fields are currently named.
 - Trigger: analysis or editing of national youth regeneration distributions, formations, or tactical presets.
 
 ## B3 — League XML builder warehouse integration
