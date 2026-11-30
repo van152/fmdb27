@@ -71,7 +71,7 @@ Machine-readable metadata lives in [`schemas/`](schemas/). Large source dictiona
 python scripts/rebuild_schemas.py --output .work/rebuilt
 ```
 
-Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas.
+Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas. The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
 
 ## Validation
 
@@ -81,7 +81,7 @@ python scripts/audit_oss_cleanliness.py
 python -m compileall -q scripts
 ```
 
-The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 10 MiB, and a payload of 30 MiB or more.
+The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 10 MiB, and a payload of 30 MiB or more. Personal mod names are intentionally allowed.
 
 ## Runtime safety
 
