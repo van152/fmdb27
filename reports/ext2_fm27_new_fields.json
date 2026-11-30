@@ -1,0 +1,4698 @@
+{
+ "status": "complete",
+ "schema_version": 1,
+ "summary": {
+  "added": 354,
+  "type_changed": 2,
+  "removed": 56,
+  "verdicts": {
+   "computed_or_ui": 11,
+   "not_in_editor": 137,
+   "people_db": 1,
+   "people_db_computed": 13,
+   "persisted": 25,
+   "removed_verified": 56,
+   "rule_or_format_only": 169
+  },
+  "type_changed_rows": [
+   {
+    "code": "Nfrp",
+    "verdict": "persisted",
+    "class": "NATION",
+    "table_type": -1,
+    "mem_off": "0x274",
+    "width": 4,
+    "c_type": "float",
+    "access_kind": "direct_field",
+    "offset_space": "this",
+    "cite": "0x140adcea0:3326",
+    "fm27_name": null,
+    "fm27_types": null,
+    "other_hits": [
+     {
+      "class": "NATIONAL_TEAM_CONTAINER",
+      "access_kind": "direct_field",
+      "mem_off": "0x274"
+     }
+    ],
+    "section": "type_changed"
+   },
+   {
+    "code": "lpnd",
+    "verdict": "not_in_editor",
+    "note": "absent from all 424 editor property handlers",
+    "sources": [],
+    "section": "type_changed"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "code": "AWrg",
+   "verdict": "persisted",
+   "class": "AWARD",
+   "table_type": -1,
+   "mem_off": "0x68",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140f896c0:163",
+   "fm27_name": [
+    "Local Region"
+   ],
+   "fm27_types": [
+    "database_record_unique_id"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "AtPM",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml",
+    "format/rule group/advanced/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "AttP",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml",
+    "format/rule group/advanced/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "AttV",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml",
+    "format/rule group/advanced/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "C2lt",
+   "verdict": "computed_or_ui",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x1408ed8b0:6741",
+   "fm27_name": [
+    "League Table Name"
+   ],
+   "fm27_types": [
+    "string"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "C3lt",
+   "verdict": "computed_or_ui",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "confirmed_computed_or_ui",
+   "offset_space": null,
+   "cite": "0x1408ed8b0:7113",
+   "fm27_name": [
+    "League Table Name"
+   ],
+   "fm27_types": [
+    "string"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "confirmed_computed_or_ui",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "confirmed_computed_or_ui",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "C4lt",
+   "verdict": "computed_or_ui",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x1408ed8b0:7529",
+   "fm27_name": [
+    "League Table Name"
+   ],
+   "fm27_types": [
+    "string"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CAFT",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CAVC",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CLTn",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0x100",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x1408ed8b0:8373",
+   "fm27_name": [
+    "League Table Name"
+   ],
+   "fm27_types": [
+    "string"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "direct_field",
+     "mem_off": "0x100"
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "direct_field",
+     "mem_off": "0x100"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CNPN",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/national team container.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CPdl",
+   "verdict": "persisted",
+   "class": "COMP",
+   "table_type": -1,
+   "mem_off": "0x110",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x14080b800:1407",
+   "fm27_name": [
+    "Points Deductions"
+   ],
+   "fm27_types": [
+    "list"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "CRMS",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CRTM",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CSbR",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0x18",
+   "width": null,
+   "c_type": null,
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x1408ed8b0:10619",
+   "fm27_name": [
+    "Scouting Budget"
+   ],
+   "fm27_types": [
+    "cash"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "direct_field",
+     "mem_off": "0x18"
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "direct_field",
+     "mem_off": "0x18"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "CSuA",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ccfa",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0x150",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "subobj_deref",
+   "offset_space": "this",
+   "cite": "0x1408ed8b0:8616",
+   "fm27_name": [
+    "Corporate Facilities"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x150"
+    },
+    {
+     "class": "STARTING_CLUB_DEBT",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x60"
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x150"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Cffy",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0xd8",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "subobj_deref",
+   "offset_space": "this",
+   "cite": "0x1408ed8b0:2815",
+   "fm27_name": [
+    "Five Year Total"
+   ],
+   "fm27_types": [
+    "real"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "subobj_deref",
+     "mem_off": "0xd8"
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "subobj_deref",
+     "mem_off": "0xd8"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Cfln",
+   "verdict": "computed_or_ui",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x1408ed8b0:6334",
+   "fm27_name": [
+    "Debt and Loans"
+   ],
+   "fm27_types": [
+    "list"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Cfty",
+   "verdict": "computed_or_ui",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x1408ed8b0:6336",
+   "fm27_name": [
+    "Ten Year Total"
+   ],
+   "fm27_types": [
+    "real"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ChCf",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ChLf",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "resolved_via_helper",
+   "offset_space": "child_table",
+   "cite": "0x1408ed8b0:7726",
+   "fm27_name": null,
+   "fm27_types": [
+    "button"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "resolved_via_helper",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "resolved_via_helper",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Cipp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Cipr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Copp",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "resolved_via_helper",
+   "offset_space": "child_table",
+   "cite": "0x140a8ab50:648",
+   "fm27_name": [
+    "Position (Out of Possession)"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [
+    {
+     "class": "COMP",
+     "access_kind": "resolved_via_helper",
+     "mem_off": null
+    },
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "resolved_via_helper",
+     "mem_off": null
+    },
+    {
+     "class": "NATION",
+     "access_kind": "resolved_via_helper",
+     "mem_off": null
+    },
+    {
+     "class": "NATIONAL_TEAM_CONTAINER",
+     "access_kind": "resolved_via_helper",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Copr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ctfc",
+   "verdict": "persisted",
+   "class": "CONTINENT",
+   "table_type": -1,
+   "mem_off": "0x48",
+   "width": 4,
+   "c_type": "_DWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140affe40:49",
+   "fm27_name": [
+    "Transfer Budget"
+   ],
+   "fm27_types": [
+    "cash"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Cwwb",
+   "verdict": "computed_or_ui",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x1408ed8b0:2933",
+   "fm27_name": [
+    "Wage Budget"
+   ],
+   "fm27_types": [
+    "cash"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "DBDS",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/database changes.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "EDCY",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "EDNC",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "EDTC",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "EDds",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/club test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "EDfm",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ET6y",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ET7y",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ET8y",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ETNT",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "EThs",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ETlp",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/conditional situational tests.xml",
+    "format/rule group/advanced/conditional situational tests.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ETpt",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ecnc",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ewfs",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/stadium test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "FNcn",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "FNid",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "FNin",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "FTal",
+   "verdict": "persisted",
+   "class": "PLAYER",
+   "table_type": -1,
+   "mem_off": "0x48",
+   "width": null,
+   "c_type": null,
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140fbe860:279",
+   "fm27_name": null,
+   "fm27_types": [
+    "list"
+   ],
+   "other_hits": [
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "direct_field",
+     "mem_off": "0x48"
+    },
+    {
+     "class": "CLIENT_PERSON",
+     "access_kind": "direct_field",
+     "mem_off": "0x48"
+    },
+    {
+     "class": "PERSON",
+     "access_kind": "direct_field",
+     "mem_off": "0x48"
+    },
+    {
+     "class": "RETIRED_PERSON_NAME_POINTERS",
+     "access_kind": "direct_field",
+     "mem_off": "0x48"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmaf",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmba",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmbl",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmfp",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmft",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmpl",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmpo",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmps",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmtm",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Fmwa",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "JXml",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "JXmv",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "LCTW",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Lctd",
+   "verdict": "persisted",
+   "class": "LOCAL_REGION",
+   "table_type": -1,
+   "mem_off": "0x5c",
+   "width": 2,
+   "c_type": "_WORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140fb6fc0:114",
+   "fm27_name": null,
+   "fm27_types": [
+    "multiple_enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "N100",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x140cb4f70:932",
+   "fm27_name": [
+    "Have experienced leaders in squad"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "NT97",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NT98",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NT99",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NTCn",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/national team container.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NaST",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NcrI",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x140cb4f70:2083",
+   "fm27_name": [
+    "Current Reputation"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Nftc",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NhmI",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x140cb4f70:2326",
+   "fm27_name": [
+    "Home Reputation"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Nmtc",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Nnat",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cd02d0:1634",
+   "fm27_name": [
+    "Nation"
+   ],
+   "fm27_types": [
+    "database_record_unique_id"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "NpCw",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/non player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "NpGw",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cb4f70:2173",
+   "fm27_name": [
+    "Side of Game Willing to Work"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "NwrI",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "confirmed_computed_or_ui",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1629",
+   "fm27_name": [
+    "World Reputation"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "ORLS",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Opaf",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1684",
+   "fm27_name": [
+    "Attacking Formation (Out of Possession)"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Opdf",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1694",
+   "fm27_name": [
+    "Defensive Formation (Out of Possession)"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "PCON",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PCRI",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PHRI",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PINC",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PMdf",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PMdp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PRae",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PRjm",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PSFN",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PWRI",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Paab",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pabl",
+   "verdict": "computed_or_ui",
+   "class": "PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140bf7af0:1820",
+   "fm27_name": null,
+   "fm27_types": [
+    "list"
+   ],
+   "other_hits": [
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    },
+    {
+     "class": "CLIENT_PERSON",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    },
+    {
+     "class": "PERSON",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    },
+    {
+     "class": "RETIRED_PERSON_NAME_POINTERS",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pacc",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pagg",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pagi",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pant",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Parr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbal",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbdt",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "confirmed_computed_or_ui",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1706",
+   "fm27_name": [
+    "Body Type"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Pbnd",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbng",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbra",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PbsT",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbsc",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbsd",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbsn",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pbst",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PcRf",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcmp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcnt",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcoa",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcom",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcon",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcor",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcre",
+   "verdict": "people_db",
+   "class": "STARTING_LOAN",
+   "table_type": -1,
+   "mem_off": "0x38",
+   "width": 4,
+   "c_type": "_DWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140f76530:66",
+   "fm27_name": [
+    "Vision"
+   ],
+   "fm27_types": [
+    "attribute"
+   ],
+   "other_hits": [
+    {
+     "class": "STARTING_PAST_TRANSFER",
+     "access_kind": "direct_field",
+     "mem_off": "0x38"
+    },
+    {
+     "class": "PLAYER",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "BASIC_PERSON",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcro",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pcst",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pdec",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pdet",
+   "verdict": "computed_or_ui",
+   "class": "ACTUAL_PLAYER_AND_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "confirmed_computed_or_ui",
+   "offset_space": null,
+   "cite": "0x141506bc0:8",
+   "fm27_name": [
+    "Determination"
+   ],
+   "fm27_types": [
+    "attribute"
+   ],
+   "other_hits": [
+    {
+     "class": "HUMAN_NON_PLAYER",
+     "access_kind": "helper_computed",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pdir",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pdri",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "PeBi",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pecc",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pfin",
+   "verdict": "computed_or_ui",
+   "class": "PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x140fbe860:999",
+   "fm27_name": [
+    "Finishing"
+   ],
+   "fm27_types": [
+    "attribute"
+   ],
+   "other_hits": [
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "CLIENT_PERSON",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "PERSON",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "RETIRED_PERSON_NAME_POINTERS",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pfit",
+   "verdict": "computed_or_ui",
+   "class": "PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "delegated_or_empty",
+   "offset_space": null,
+   "cite": "0x140fbe860:976",
+   "fm27_name": [
+    "Match Sharpness"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "CLIENT_PERSON",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "PERSON",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    },
+    {
+     "class": "RETIRED_PERSON_NAME_POINTERS",
+     "access_kind": "delegated_or_empty",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pfla",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pfrk",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pfrs",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Phan",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Phea",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Phei",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pibl",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pimp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pinf",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pipr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pjad",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pjum",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pkic",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Plft",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Plsh",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Plth",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pmar",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pnat",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pnft",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pnpa",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pooo",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Potb",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ppac",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ppas",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ppen",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ppsn",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pref",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Preg",
+   "verdict": "persisted",
+   "class": "PLAYER",
+   "table_type": -1,
+   "mem_off": "0x18",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140bf7af0:1225",
+   "fm27_name": [
+    "Regenerated"
+   ],
+   "fm27_types": [
+    "boolean"
+   ],
+   "other_hits": [
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "direct_field",
+     "mem_off": "0x18"
+    },
+    {
+     "class": "CLIENT_PERSON",
+     "access_kind": "direct_field",
+     "mem_off": "0x18"
+    },
+    {
+     "class": "PERSON",
+     "access_kind": "direct_field",
+     "mem_off": "0x18"
+    },
+    {
+     "class": "RETIRED_PERSON_NAME_POINTERS",
+     "access_kind": "direct_field",
+     "mem_off": "0x18"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Prft",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Prou",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Psta",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pstr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ptac",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ptec",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pthr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pttp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Ptwr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Puop",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Putp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pver",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pwhj",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Pwkr",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/player.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "SGRF",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "SNcn",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "SNid",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "SNin",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/person.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "SUCC",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/database changes.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Scnm",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0x48",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "subobj_deref",
+   "offset_space": "this",
+   "cite": "0x140ec95f0:190",
+   "fm27_name": [
+    "Continental Name"
+   ],
+   "fm27_types": [
+    "string"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x48"
+    },
+    {
+     "class": "NATION",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x48"
+    },
+    {
+     "class": "NATIONAL_TEAM_CONTAINER",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x48"
+    },
+    {
+     "class": "STADIUM",
+     "access_kind": "subobj_deref",
+     "mem_off": "0x48"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "SfSR",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Spdl",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1492",
+   "fm27_name": [
+    "Preferred Set Piece Defending Free Kicks"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "SsfT",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0xad",
+   "width": 1,
+   "c_type": "_BYTE",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140ec95f0:650",
+   "fm27_name": [
+    "Pitch Type"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "direct_field",
+     "mem_off": "0xad"
+    },
+    {
+     "class": "NATION",
+     "access_kind": "direct_field",
+     "mem_off": "0xad"
+    },
+    {
+     "class": "NATIONAL_TEAM_CONTAINER",
+     "access_kind": "direct_field",
+     "mem_off": "0xad"
+    },
+    {
+     "class": "STADIUM",
+     "access_kind": "direct_field",
+     "mem_off": "0xad"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "TCct",
+   "verdict": "persisted",
+   "class": "CLUB",
+   "table_type": -1,
+   "mem_off": "0xb0",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140a8ab50:1509",
+   "fm27_name": null,
+   "fm27_types": [
+    "multiple_enum"
+   ],
+   "other_hits": [
+    {
+     "class": "LEAGUE_BODY_CLUB",
+     "access_kind": "direct_field",
+     "mem_off": "0xb0"
+    },
+    {
+     "class": "NATION",
+     "access_kind": "direct_field",
+     "mem_off": "0xb0"
+    },
+    {
+     "class": "NATIONAL_TEAM_CONTAINER",
+     "access_kind": "direct_field",
+     "mem_off": "0xb0"
+    },
+    {
+     "class": "TEAM_BASE",
+     "access_kind": "direct_field",
+     "mem_off": "0xb0"
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "VARf",
+   "verdict": "persisted",
+   "class": "COMP",
+   "table_type": -1,
+   "mem_off": "0x16",
+   "width": 1,
+   "c_type": "_BYTE",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x1407ed1d0:79",
+   "fm27_name": [
+    "Enable VAR Database Settings"
+   ],
+   "fm27_types": [
+    "boolean"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Wexd",
+   "verdict": "persisted",
+   "class": "INJURY",
+   "table_type": -1,
+   "mem_off": "0x4e",
+   "width": 2,
+   "c_type": "_WORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140fe44d0:97",
+   "fm27_name": [
+    "Extra Days (Women)"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "Wmnd",
+   "verdict": "persisted",
+   "class": "INJURY",
+   "table_type": -1,
+   "mem_off": "0x4c",
+   "width": 2,
+   "c_type": "_WORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140fe44d0:77",
+   "fm27_name": [
+    "Minimum Days (Women)"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "XTvm",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "XTvv",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "abaw",
+   "verdict": "persisted",
+   "class": "AWARD_BONUS_INFO",
+   "table_type": -1,
+   "mem_off": "0x10",
+   "width": 8,
+   "c_type": "_QWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x14101ea10:26",
+   "fm27_name": [
+    "Award"
+   ],
+   "fm27_types": [
+    "database_record_unique_id"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "abch",
+   "verdict": "persisted",
+   "class": "AWARD_BONUS_INFO",
+   "table_type": -1,
+   "mem_off": "0x18",
+   "width": 4,
+   "c_type": "_DWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x14101ea10:23",
+   "fm27_name": [
+    "Cash"
+   ],
+   "fm27_types": [
+    "cash"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "add_extra_place_if_league_team_already_qualified",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "additional_filter",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "against_lower_division_team",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/squad selection rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "agls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "alternative_contract_end_month_end_year",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "amot",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "assert_date",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "assert_if_team_found",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "assert_if_used_after_date",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "attendance_tv_money",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "average_league_finish_earnings",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "awls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "bbed",
+   "verdict": "persisted",
+   "class": "PLAYER_BUY_BACK_INFO",
+   "table_type": -1,
+   "mem_off": "0xc",
+   "width": 4,
+   "c_type": "_DWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x14101db90:22",
+   "fm27_name": null,
+   "fm27_types": [
+    "date"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "bbsd",
+   "verdict": "persisted",
+   "class": "PLAYER_BUY_BACK_INFO",
+   "table_type": -1,
+   "mem_off": "0x8",
+   "width": 4,
+   "c_type": "_DWORD",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x14101db90:69",
+   "fm27_name": [
+    "Start Date"
+   ],
+   "fm27_types": [
+    "date"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "best_record_draw_rule_start_round",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/cup round.xml",
+    "format/rule group/advanced/default cup round.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "bpla",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "breach_allowance_percentage",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "cannot_select_previous_club_match_player",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ccrt",
+   "verdict": "persisted",
+   "class": "COMP",
+   "table_type": -1,
+   "mem_off": "0x160",
+   "width": 2,
+   "c_type": "unsigned __int16",
+   "access_kind": "subobj_deref",
+   "offset_space": "this",
+   "cite": "0x14080b800:2295",
+   "fm27_name": null,
+   "fm27_types": [
+    "multiple_enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "cgps",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp rules.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "clls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "cmls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "cnls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "cnre",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "coefficient_weighting_list",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "coefficient_weighting_value",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "condition_group",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "condition_kind",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "condition_param",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "condition_polarity",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "condition_threshold",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "cosr",
+   "verdict": "persisted",
+   "class": "COMP",
+   "table_type": -1,
+   "mem_off": "0xfd",
+   "width": 1,
+   "c_type": "char",
+   "access_kind": "subobj_deref",
+   "offset_space": "this",
+   "cite": "0x14080b800:3287",
+   "fm27_name": [
+    "Overriden Subs Rules"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "crls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ctem",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/national team container.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ctmi",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/imported team rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "cyls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "database_record",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record.xml",
+    "editor/format/database ui/db record.xml",
+    "editor/format/database ui/db record.xml",
+    "editor/format/database ui/db record.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dbch",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/database changes.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "derby_team_pairings",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dont_pass_reserved_place_to_top_division",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dont_reimport_helpers",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dont_use_later_rounds_minimum_overall",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dpla",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "drls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dsls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dssf",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "dyof",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "earliest_game_start_date",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "effect_kind",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "expansion_teams",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/squad selection rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "fbss",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "finals_comp_year_offset",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "foreign_per_player_check",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ftww",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "games_banned",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/discipline rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "games_banned_2",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/discipline rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "games_banned_3",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/discipline rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "glpn",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "grou",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "group_team_seed_to_cup_team",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/group.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "grouped_nations_list",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "gwpn",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "iffp",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "info_3",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/group.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "inls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "invalid_years_list",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "iopy",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "islk",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "isps",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "keep_null_teams",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "latest_game_start_date",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "lcrg",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/club test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "league_points_tv_money",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "lnls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "loan_conditions",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "loan_effects",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "loan_players_cannot_play_against_parent_club_in_cup",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "look_at_previous_fixtures_when_changing_venues",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "lrls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "lssd",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "mMQp",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "main_contract_end_month_start_year",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "main_stage_index",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/conditional situational tests.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "max_foreign_players",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "max_home_matches_per_team",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league schedule.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "max_matches_per_team",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league schedule.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "max_matches_per_team_for_rule",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league schedule.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "maximum_host_teams_in_finals",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "maximum_qualified_teams_in_finals",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "min_b_teams",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "min_foreign_players",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "min_years_between_hosting",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "minimum_host_teams_in_finals",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "minimum_number_teams_overall",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/cup fate actions.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "minimum_qualified_teams_in_finals",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "mire",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "mrep",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cd02d0:1523",
+   "fm27_name": [
+    "Monthly Repayment"
+   ],
+   "fm27_types": [
+    "cash"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "multiple_foreign_player_signings_transfer_fees",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "national_player_minutes_age_limit",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "national_player_minutes_over_age_weight",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "national_player_minutes_tv_money",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "national_player_minutes_under_age_weight",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "nfxd",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "no_relegation_teams_unless_B_team_promoted",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "non_competetive_comps_list",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "ntls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "number_extra_lower_teams_to_be_promoted",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "number_extra_teams_in_child_comp",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "number_national_players",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "number_of_expected_first_year_seedings",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "only_use_if_not_using_reserve_teams_for_all_clubs",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/competitions.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "oopF",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1572",
+   "fm27_name": [
+    "Preferred Formation (Out of Possession)"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "oopS",
+   "verdict": "people_db_computed",
+   "class": "HUMAN_NON_PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "helper_computed",
+   "offset_space": null,
+   "cite": "0x140cb4f70:1580",
+   "fm27_name": [
+    "Second Preferred Formation (Out of Possession)"
+   ],
+   "fm27_types": [
+    "enum"
+   ],
+   "other_hits": [],
+   "section": "added"
+  },
+  {
+   "code": "original_extraction_version_end",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/squad selection rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "original_extraction_version_start",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/squad selection rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "other_requirements",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "parent_competition_two",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "parent_competition_two_year_offset",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "parent_competition_year_offset",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "pnts",
+   "verdict": "computed_or_ui",
+   "class": "PLAYER",
+   "table_type": -1,
+   "mem_off": null,
+   "width": null,
+   "c_type": null,
+   "access_kind": "confirmed_computed_or_ui",
+   "offset_space": null,
+   "cite": "0x140bf7af0:1098",
+   "fm27_name": [
+    "Points"
+   ],
+   "fm27_types": [
+    "integer"
+   ],
+   "other_hits": [
+    {
+     "class": "VIRTUAL_PLAYER",
+     "access_kind": "confirmed_computed_or_ui",
+     "mem_off": null
+    },
+    {
+     "class": "CLIENT_PERSON",
+     "access_kind": "confirmed_computed_or_ui",
+     "mem_off": null
+    },
+    {
+     "class": "PERSON",
+     "access_kind": "confirmed_computed_or_ui",
+     "mem_off": null
+    },
+    {
+     "class": "RETIRED_PERSON_NAME_POINTERS",
+     "access_kind": "confirmed_computed_or_ui",
+     "mem_off": null
+    }
+   ],
+   "section": "added"
+  },
+  {
+   "code": "point_prize_money",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "preU",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/stadium test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "prize_money_total",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/nation.xml",
+    "format/rule group/advanced/nation.xml",
+    "format/rule group/advanced/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "prls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "process_imported_teams_for_stage",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "prty",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/database changes.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "qualification_places_can_change",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "qualification_unique_id",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "rbfd",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "reas",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "region_filter_id",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "region_group_id",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sSCw",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "scww",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/comp.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sdfr",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "seeding_to_match",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/cup fate actions.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "serious_offence_rules",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/discipline rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "snls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sort_at_end_of_comp",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sort_first_year",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sort_stage_teams",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/group.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "spread_teams_across_regional_divisions",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage teams.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sqmd",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "squad_selection_eligibility_scoped",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml",
+    "format/rule group/advanced/nation.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sssi",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "staff_rule_type",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "staff_rule_value",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "staff_selection_rules",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "stage_names",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "start_count_from_num_teams",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/ranking level info.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "stls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "strt",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database/club.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "sub_stage_index",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/conditional situational tests.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "target_number_teams_next_year",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "tcls",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "tea2",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/transfer rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "team_rules",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/group.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "temU",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/stadium test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "tosp",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "total_fate_places",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/group.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "unlk",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/national team container test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "use_for_get_group_for_team",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/group.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "use_next_space_if_stage_exists",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "use_seeded_team_for_draw_rules",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/stage.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "wels",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [
+    "editor/format/database ui/db record lists.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "winU",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/stadium test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "win_prize_money_away_team",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/league.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "window_end",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "window_start",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/loan rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "wpla",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/database test/comp test.xml",
+    "format/rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "year_of_nation_qualification_to_continental_cup",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/qualification system.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "yearly_threshold_increase_percentage",
+   "verdict": "rule_or_format_only",
+   "note": "only format.fmf rule-group sources",
+   "sources": [
+    "format/rule group/advanced/fixture rules.xml"
+   ],
+   "section": "added"
+  },
+  {
+   "code": "Nfrp",
+   "verdict": "persisted",
+   "class": "NATION",
+   "table_type": -1,
+   "mem_off": "0x274",
+   "width": 4,
+   "c_type": "float",
+   "access_kind": "direct_field",
+   "offset_space": "this",
+   "cite": "0x140adcea0:3326",
+   "fm27_name": null,
+   "fm27_types": null,
+   "other_hits": [
+    {
+     "class": "NATIONAL_TEAM_CONTAINER",
+     "access_kind": "direct_field",
+     "mem_off": "0x274"
+    }
+   ],
+   "section": "type_changed"
+  },
+  {
+   "code": "lpnd",
+   "verdict": "not_in_editor",
+   "note": "absent from all 424 editor property handlers",
+   "sources": [],
+   "section": "type_changed"
+  },
+  {
+   "code": "2icp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club b team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "2ics",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club b team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "2lgp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club b team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "2lgs",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club b team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "3icp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club c team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "3ics",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club c team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "3lgp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club c team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "3lgs",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club c team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "4icp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club d team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "4ics",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club d team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "4lgp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club d team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "4lgs",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club d team.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Dfg1",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/derby.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Dfg2",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/derby.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Dfma",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/derby.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Dfmc",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/derby.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Dfmd",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/derby.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Dfms",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/derby.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "EDap",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/person.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "ETft",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "ETmf",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "ETmp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml",
+    "rule group/advanced/database test/comp test.xml",
+    "rule group/advanced/database test/comp test.xml",
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Mhtg",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/media source.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Murl",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/media source.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "NDfm",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/non player.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "NDgd",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/non player.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "NDgh",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/non player.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "ORCA",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/player.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "PRDp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/non player.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "PRDr",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/non player.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Phsp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/person.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Ptgs",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/person.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Ptyb",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/person.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "Pwes",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/person.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "apRP",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "apRS",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "awmn",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "badg",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "condition",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/loan rules.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "curl",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/media source.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "dyow",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "hmmn",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "hpRP",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "hpRS",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "icnp",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "ipRP",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "ipRS",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "lcsh",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "lpRP",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "lpRS",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "new_date",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "port",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/person.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "team_order",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/comp.xml",
+    "rule group/advanced/cup round.xml",
+    "rule group/advanced/stage.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "tim2",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "rule group/advanced/database test/comp test.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "tpRP",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  },
+  {
+   "code": "tpRS",
+   "verdict": "removed_verified",
+   "note": "absent from every FM27 property handler (FM27 removed)",
+   "fm24_sources": [
+    "database/club.xml"
+   ],
+   "section": "removed"
+  }
+ ],
+ "generated_by": "ext2_fm27_new_fields",
+ "elapsed_sec": 0.6
+}

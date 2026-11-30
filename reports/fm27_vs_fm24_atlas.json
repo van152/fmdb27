@@ -1,0 +1,1176 @@
+{
+  "schema_id": "fm27.w3_09.fm27_vs_fm24_atlas",
+  "schema_version": 1,
+  "generated_by": "scripts/w3_09_fm27_vs_fm24_atlas.py",
+  "evidence": "L1 byte closure + L2 cross-version + L3 static disassembly; L4=0; 外部目录只读",
+  "l4": 0,
+  "inputs": [
+    {
+      "key": "fm27_vs_fm24_fields",
+      "path": "D:\\tmp2b\\fm27\\fm27main\\data\\fm27_vs_fm24_fields.json"
+    },
+    {
+      "key": "fm27_enum_diff",
+      "path": "D:\\tmp2b\\fm27\\fm27main\\data\\fm27_enum_diff.json"
+    },
+    {
+      "key": "fm27_schema_index",
+      "path": "D:\\tmp2b\\fm27\\fm27main\\reports\\fm27_schema_index.json"
+    },
+    {
+      "key": "w1_06_census",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w1_06_census\\out\\fm27_archive_census.json"
+    },
+    {
+      "key": "w1_05_lang",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w1_05_lang\\out\\lang_db_closure.json"
+    },
+    {
+      "key": "w1_04_history",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w1_04_history\\out\\history_closure.json"
+    },
+    {
+      "key": "w3_03_summary_l3",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w3_03_summary_named\\out\\summary_l3_full.json"
+    },
+    {
+      "key": "w3_03_summary_crosscheck",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w3_03_summary_named\\out\\summary_crosscheck.json"
+    },
+    {
+      "key": "w3_03_named_79",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w3_03_summary_named\\out\\fm27_named_columns_79of79.json"
+    },
+    {
+      "key": "w3_03_showcase",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w3_03_summary_named\\out\\showcase_entities.json"
+    },
+    {
+      "key": "ext1_basic_people",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\ext1_people\\basic\\out\\basic_people_summary.json"
+    },
+    {
+      "key": "w1_01_rtti_factory",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w1_01_unicorn\\out\\fm27_rtti_factory.json"
+    },
+    {
+      "key": "w2_05_game_equiv",
+      "path": "D:\\tmp2b\\fm27-db\\scratch\\w2_05_summary_equiv\\out\\game_vs_editor_equiv.json"
+    },
+    {
+      "key": "ext2_new_fields",
+      "path": "D:\\tmp2b\\fm27-db\\reports\\ext2_fm27_new_fields.json"
+    },
+    {
+      "key": "ext3_master_v2",
+      "path": "D:\\tmp2b\\fm27-db\\reports\\ext3_master_l3_schema_v2.json"
+    },
+    {
+      "key": "ext3_hard_enums",
+      "path": "D:\\tmp2b\\fm27-db\\reports\\ext3_hard_enums_l3.json"
+    },
+    {
+      "key": "fm24_t130_inventory",
+      "path": "D:\\tmp2b\\fm24-db\\scratch\\t130\\out\\archive_inventory.json"
+    },
+    {
+      "key": "fm24_t160_lang",
+      "path": "D:\\tmp2b\\fm24-db\\scratch\\t160\\out\\lang_roundtrip_report.json"
+    },
+    {
+      "key": "fm24_t155_history",
+      "path": "D:\\tmp2b\\fm24-db\\scratch\\t155\\out\\history_roundtrip_report.json"
+    },
+    {
+      "key": "fm24_t151_people",
+      "path": "D:\\tmp2b\\fm24-db\\scratch\\t151\\out\\people_roundtrip_report.json"
+    },
+    {
+      "key": "fm24_baseline",
+      "path": "D:\\tmp2b\\fm24-db\\docs\\BASELINE.md"
+    }
+  ],
+  "schema_index_summary": {
+    "xml_files": 106,
+    "xml_parse_errors": 0,
+    "decoded_xml_bytes": 2123639,
+    "field_definition_instances": 3099,
+    "distinct_field_codes": 2229,
+    "dependency_field_references": 1569,
+    "db_field_attributes": 3916,
+    "db_field_reference_tokens_textscan": 3962,
+    "distinct_db_field_values": 2088,
+    "enum_value_lists": 179,
+    "enum_tables": 179,
+    "distinct_enum_table_ids": 131,
+    "enum_value_instances": 1770,
+    "enum_value_distinct_per_table": 1765,
+    "recon_comparison": {
+      "recon_xml_files": 106,
+      "recon_field_references": 3962,
+      "recon_enum_values": 1766,
+      "field_reference_metric": "db_field token occurrences inside XML tags, including comments",
+      "enum_metric": "all <record enum=...> elements under <list id=enum_values>; the reconnaissance figure is 4 lower and may have used a deduplicating or narrower count"
+    }
+  },
+  "container": {
+    "fm27": {
+      "db_version": 4000,
+      "tad_header_hex": "03017461642ea00fa90e0900",
+      "tad_header_length": 12,
+      "version_u16": 4000,
+      "extra_u32_hex": "a90e0900",
+      "fmf_magic_hex": "0201666d662e080000",
+      "zstd_magic_hex": "28b52ffd",
+      "fmf_members": {
+        "server_db.dat": 77,
+        "client_db.dat": 31,
+        "lang_db.dat": 400,
+        "lang_db_general.dat": 400
+      },
+      "game_editor_byte_identical": {
+        "server_db.dat": true,
+        "client_db.dat": true,
+        "people_db.dat": true,
+        "basic_people_db.dat": true,
+        "lang_db.dat": true,
+        "lang_db_general.dat": true,
+        "summary.dat": true,
+        "pl_hist_dt.dat": true,
+        "pl_hist_id.dat": true,
+        "pl_hist_index.dat": true,
+        "non_pl_hist_dt.dat": true,
+        "non_pl_hist_id.dat": true,
+        "non_pl_hist_index.dat": true
+      },
+      "lang_member_version": "0xea9",
+      "lang_compression": {
+        "level": 16,
+        "frame": "streaming zstd + checksum/content_size",
+        "source": "w1_05_lang REPORT.md"
+      },
+      "hist_id_containers": {
+        "pl_hist_id.dat": {
+          "container": "seekable_zstd",
+          "head16": "030174616463010028b52ffd00108c46"
+        },
+        "non_pl_hist_id.dat": {
+          "container": "seekable_zstd",
+          "head16": "030174616463010028b52ffd00107410"
+        }
+      }
+    },
+    "fm24": {
+      "db_version_u16": 3569,
+      "tad_header_length": 8,
+      "fmf_members": {
+        "server_db": 77,
+        "client_db": 31,
+        "lang_update_db": 352,
+        "lang_db_2400": 352
+      },
+      "lang_member_version": {
+        "lang_db_2400": "0xdef",
+        "lang_update_db": "0xdf1"
+      },
+      "hist_id_containers": {
+        "pl_hist_id": {
+          "container": "custom/xml (uncompressed tad.)",
+          "head16": "03017461642e010000000000ec020000"
+        },
+        "non_pl_hist_id": {
+          "container": "custom/xml (uncompressed tad.)",
+          "head16": "03017461642e01000000000000000000"
+        }
+      }
+    },
+    "total_bytes_fm27": 389257858,
+    "total_bytes_fm24": 328388522,
+    "total_delta_bytes": 60869336,
+    "total_delta_pct": 0.18535768433465527,
+    "archives": [
+      {
+        "fm27_archive": "server_db.dat",
+        "fm27_bytes": 68764863,
+        "fm27_container": "fmf",
+        "fm27_member_count": 77,
+        "fm24_archive": "server_db",
+        "fm24_bytes": 57508270,
+        "delta_bytes": 11256593,
+        "delta_pct": 0.19573868245384535,
+        "note": ""
+      },
+      {
+        "fm27_archive": "client_db.dat",
+        "fm27_bytes": 15995917,
+        "fm27_container": "fmf",
+        "fm27_member_count": 31,
+        "fm24_archive": "client_db",
+        "fm24_bytes": 13113803,
+        "delta_bytes": 2882114,
+        "delta_pct": 0.21977713101226243,
+        "note": ""
+      },
+      {
+        "fm27_archive": "people_db.dat",
+        "fm27_bytes": 76492617,
+        "fm27_container": "zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "people_db",
+        "fm24_bytes": 67502767,
+        "delta_bytes": 8989850,
+        "delta_pct": 0.13317750367181244,
+        "note": ""
+      },
+      {
+        "fm27_archive": "basic_people_db.dat",
+        "fm27_bytes": 12541437,
+        "fm27_container": "zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "basic_people_db",
+        "fm24_bytes": 12934775,
+        "delta_bytes": -393338,
+        "delta_pct": -0.030409342257596287,
+        "note": ""
+      },
+      {
+        "fm27_archive": "lang_db.dat",
+        "fm27_bytes": 90962133,
+        "fm27_container": "fmf",
+        "fm27_member_count": 400,
+        "fm24_archive": "lang_update_db + lang_db_2400",
+        "fm24_bytes": 73744622,
+        "delta_bytes": 17217511,
+        "delta_pct": 0.2334748017285925,
+        "note": "FM24 双档 lang_update_db + lang_db_2400 合并对照；FM27 拆为 lang_db + lang_db_general"
+      },
+      {
+        "fm27_archive": "lang_db_general.dat",
+        "fm27_bytes": 268919,
+        "fm27_container": "fmf",
+        "fm27_member_count": 400,
+        "fm24_archive": "（含于上项）",
+        "fm24_bytes": null,
+        "delta_bytes": null,
+        "delta_pct": null,
+        "note": "FM24 无独立 general 档，已并入 lang_db 对照行"
+      },
+      {
+        "fm27_archive": "summary.dat",
+        "fm27_bytes": 5717172,
+        "fm27_container": "custom",
+        "fm27_member_count": null,
+        "fm24_archive": "summary",
+        "fm24_bytes": 1648018,
+        "delta_bytes": 4069154,
+        "delta_pct": 2.469119876117858,
+        "note": ""
+      },
+      {
+        "fm27_archive": "pl_hist_dt.dat",
+        "fm27_bytes": 74658725,
+        "fm27_container": "seekable_zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "pl_hist_dt",
+        "fm24_bytes": 56996116,
+        "delta_bytes": 17662609,
+        "delta_pct": 0.3098914494454324,
+        "note": ""
+      },
+      {
+        "fm27_archive": "pl_hist_id.dat",
+        "fm27_bytes": 2573767,
+        "fm27_container": "seekable_zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "pl_hist_id",
+        "fm24_bytes": 4124656,
+        "delta_bytes": -1550889,
+        "delta_pct": -0.3760044474011893,
+        "note": ""
+      },
+      {
+        "fm27_archive": "pl_hist_index.dat",
+        "fm27_bytes": 3840647,
+        "fm27_container": "zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "pl_hist_index",
+        "fm24_bytes": 3081975,
+        "delta_bytes": 758672,
+        "delta_pct": 0.24616422910633604,
+        "note": ""
+      },
+      {
+        "fm27_archive": "non_pl_hist_dt.dat",
+        "fm27_bytes": 31398008,
+        "fm27_container": "seekable_zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "non_pl_hist_dt",
+        "fm24_bytes": 27607915,
+        "delta_bytes": 3790093,
+        "delta_pct": 0.13728284080851452,
+        "note": ""
+      },
+      {
+        "fm27_archive": "non_pl_hist_id.dat",
+        "fm27_bytes": 1870301,
+        "fm27_container": "seekable_zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "non_pl_hist_id",
+        "fm24_bytes": 5972352,
+        "delta_bytes": -4102051,
+        "delta_pct": -0.6868401259671232,
+        "note": ""
+      },
+      {
+        "fm27_archive": "non_pl_hist_index.dat",
+        "fm27_bytes": 4173352,
+        "fm27_container": "zstd",
+        "fm27_member_count": null,
+        "fm24_archive": "non_pl_hist_index",
+        "fm24_bytes": 4153253,
+        "delta_bytes": 20099,
+        "delta_pct": 0.004839339187860696,
+        "note": ""
+      }
+    ]
+  },
+  "editor_architecture": {
+    "binary": "editor.exe",
+    "binary_sha256": "20b00d9a52281ef4eeb28af70450d00043578d516280b28a4f4c1a2c1f239002",
+    "image_base": 5368709120,
+    "factory_va": 5376035504,
+    "jump_table_va": 5399060272,
+    "factory_cases": 74,
+    "dedicated_factory_classes": 61,
+    "mapped_cases": 63,
+    "default_cases": 11,
+    "rtti_classes": 266,
+    "classes_with_vtables": 244,
+    "vtable_count": 276,
+    "archive_reader_slot": 17,
+    "archive_reader_callsite_va": 5375939444,
+    "slot_shift_vs_fm24": -2,
+    "slot2_merged_get_set": true,
+    "game_plugin": {
+      "database_table_editor": 61,
+      "database_table_plugin": 61,
+      "identical_tables": 61,
+      "editor_only_tables": 0,
+      "plugin_only_tables": 0,
+      "database_summary_singleton_both": true,
+      "judgment": "L3 部分同源：DATABASE_TABLE RTTI 表集合完全一致; DATABASE_SUMMARY 单例 RTTI 两侧均存在。",
+      "slot17_equivalent": "held（未在 game_plugin.dll 定位同名符号；vtable 调用习语计数见上文，精确等价需进一步机器码比对）"
+    },
+    "ext2_static": {
+      "db_rtti_classes": 422,
+      "vtable_entries_with_rgb": 425,
+      "decompiled_functions": 1308,
+      "distinct_fourcc": 2074,
+      "resolved_fourcc_entries": 2895,
+      "evidence": "reports/ext2_l3_report.md"
+    },
+    "l4": 0
+  },
+  "tables79": {
+    "counts": {
+      "total": 79,
+      "server": 59,
+      "client": 20,
+      "by_classification": {
+        "fixed_exact": 47,
+        "variable": 28,
+        "empty": 4
+      },
+      "changed": 65,
+      "row_count_changed": 63,
+      "stride_changed": 4
+    },
+    "stride_changed_tables": [
+      {
+        "archive": "client",
+        "table_id": 19,
+        "class": "REGION",
+        "fm24_stride": 45,
+        "fm27_stride": 77,
+        "delta": 32,
+        "fm24_rows": 28,
+        "fm27_rows": 28,
+        "fm27_classification": "fixed_exact"
+      },
+      {
+        "archive": "server",
+        "table_id": 6,
+        "class": "INJURY",
+        "fm24_stride": 40,
+        "fm27_stride": 48,
+        "delta": 8,
+        "fm24_rows": 115,
+        "fm27_rows": 136,
+        "fm27_classification": "fixed_exact"
+      },
+      {
+        "archive": "server",
+        "table_id": 19,
+        "class": "REGION",
+        "fm24_stride": 46,
+        "fm27_stride": 79,
+        "delta": 33,
+        "fm24_rows": 28,
+        "fm27_rows": 28,
+        "fm27_classification": "fixed_exact"
+      },
+      {
+        "archive": "server",
+        "table_id": 29,
+        "class": "STARTING_LOAN",
+        "fm24_stride": 51,
+        "fm27_stride": 79,
+        "delta": 28,
+        "fm24_rows": 13278,
+        "fm27_rows": 11796,
+        "fm27_classification": "fixed_exact"
+      }
+    ],
+    "top15_growth": [
+      {
+        "archive": "server",
+        "table_id": 49,
+        "class": "STARTING_PERSON_HISTORY",
+        "fm24_rows": 792149,
+        "fm27_rows": 1038650,
+        "delta": 246501,
+        "pct": 0.3111800936439988
+      },
+      {
+        "archive": "server",
+        "table_id": 37,
+        "class": "STARTING_TEAM_LEAGUE_HISTORY",
+        "fm24_rows": 465712,
+        "fm27_rows": 558864,
+        "delta": 93152,
+        "pct": 0.20002061359810355
+      },
+      {
+        "archive": "server",
+        "table_id": 30,
+        "class": "STARTING_INJURY",
+        "fm24_rows": 72473,
+        "fm27_rows": 104712,
+        "delta": 32239,
+        "pct": 0.4448415271894361
+      },
+      {
+        "archive": "server",
+        "table_id": 26,
+        "class": "COMP_HISTORY_RECORD",
+        "fm24_rows": 90128,
+        "fm27_rows": 111809,
+        "delta": 21681,
+        "pct": 0.2405578732469377
+      },
+      {
+        "archive": "server",
+        "table_id": 24,
+        "class": "NATIONAL_TEAM",
+        "fm24_rows": 84507,
+        "fm27_rows": 100930,
+        "delta": 16423,
+        "pct": 0.19433893050279857
+      },
+      {
+        "archive": "client",
+        "table_id": 3,
+        "class": "CLUB",
+        "fm24_rows": 84259,
+        "fm27_rows": 100432,
+        "delta": 16173,
+        "pct": 0.19194388729987302
+      },
+      {
+        "archive": "server",
+        "table_id": 3,
+        "class": "CLUB",
+        "fm24_rows": 84259,
+        "fm27_rows": 100432,
+        "delta": 16173,
+        "pct": 0.19194388729987302
+      },
+      {
+        "archive": "server",
+        "table_id": 45,
+        "class": "STARTING_RECORD",
+        "fm24_rows": 84477,
+        "fm27_rows": 99066,
+        "delta": 14589,
+        "pct": 0.17269789410135303
+      },
+      {
+        "archive": "server",
+        "table_id": 12,
+        "class": "STARTING_AWARD_HISTORY",
+        "fm24_rows": 28597,
+        "fm27_rows": 33608,
+        "delta": 5011,
+        "pct": 0.1752281707871455
+      },
+      {
+        "archive": "server",
+        "table_id": 62,
+        "class": "STARTING_RESERVE_TEAM",
+        "fm24_rows": 37214,
+        "fm27_rows": 41414,
+        "delta": 4200,
+        "pct": 0.11286075133014457
+      },
+      {
+        "archive": "client",
+        "table_id": 21,
+        "class": "STADIUM",
+        "fm24_rows": 48413,
+        "fm27_rows": 52406,
+        "delta": 3993,
+        "pct": 0.08247784685931464
+      },
+      {
+        "archive": "server",
+        "table_id": 21,
+        "class": "STADIUM",
+        "fm24_rows": 48413,
+        "fm27_rows": 52406,
+        "delta": 3993,
+        "pct": 0.08247784685931464
+      },
+      {
+        "archive": "server",
+        "table_id": 70,
+        "class": "STARTING_VISION_OBJECTIVE",
+        "fm24_rows": 10075,
+        "fm27_rows": 13408,
+        "delta": 3333,
+        "pct": 0.33081885856079407
+      },
+      {
+        "archive": "server",
+        "table_id": 33,
+        "class": "STARTING_CLUB_DEBT",
+        "fm24_rows": 32409,
+        "fm27_rows": 35522,
+        "delta": 3113,
+        "pct": 0.09605356536764478
+      },
+      {
+        "archive": "client",
+        "table_id": 2,
+        "class": "CITY",
+        "fm24_rows": 56293,
+        "fm27_rows": 58475,
+        "delta": 2182,
+        "pct": 0.0387614801129803
+      }
+    ],
+    "top10_shrink": [
+      {
+        "archive": "server",
+        "table_id": 71,
+        "class": "STARTING_PAST_TRANSFER",
+        "fm24_rows": 616665,
+        "fm27_rows": 581205,
+        "delta": -35460,
+        "pct": -0.05750285811583274
+      },
+      {
+        "archive": "server",
+        "table_id": 31,
+        "class": "STARTING_CONFIDENCE",
+        "fm24_rows": 37283,
+        "fm27_rows": 27632,
+        "delta": -9651,
+        "pct": -0.25885792452324113
+      },
+      {
+        "archive": "server",
+        "table_id": 38,
+        "class": "STARTING_BAN",
+        "fm24_rows": 5241,
+        "fm27_rows": 3577,
+        "delta": -1664,
+        "pct": -0.31749666094256823
+      },
+      {
+        "archive": "server",
+        "table_id": 29,
+        "class": "STARTING_LOAN",
+        "fm24_rows": 13278,
+        "fm27_rows": 11796,
+        "delta": -1482,
+        "pct": -0.11161319475824673
+      },
+      {
+        "archive": "server",
+        "table_id": 32,
+        "class": "STARTING_FUTURE_TRANSFER",
+        "fm24_rows": 315,
+        "fm27_rows": 144,
+        "delta": -171,
+        "pct": -0.5428571428571428
+      },
+      {
+        "archive": "server",
+        "table_id": 67,
+        "class": "STARTING_NEWGEN_PARAMETER",
+        "fm24_rows": 6826,
+        "fm27_rows": 6767,
+        "delta": -59,
+        "pct": -0.008643422209200117
+      },
+      {
+        "archive": "client",
+        "table_id": 7,
+        "class": "MEDIA_SOURCE",
+        "fm24_rows": 208,
+        "fm27_rows": 180,
+        "delta": -28,
+        "pct": -0.1346153846153846
+      },
+      {
+        "archive": "server",
+        "table_id": 7,
+        "class": "MEDIA_SOURCE",
+        "fm24_rows": 208,
+        "fm27_rows": 180,
+        "delta": -28,
+        "pct": -0.1346153846153846
+      },
+      {
+        "archive": "server",
+        "table_id": 51,
+        "class": "STARTING_MLS_GENERAL_ALLOCATION_MONEY",
+        "fm24_rows": 59,
+        "fm27_rows": 31,
+        "delta": -28,
+        "pct": -0.4745762711864407
+      },
+      {
+        "archive": "server",
+        "table_id": 61,
+        "class": "STARTING_ITALIAN_SERIE_A_CLUB_THAT_FREED_UP_NON_EU_SLOT",
+        "fm24_rows": 16,
+        "fm27_rows": 0,
+        "delta": -16,
+        "pct": -1.0
+      }
+    ],
+    "table9_ntc": [
+      {
+        "archive": "client",
+        "fm24_rows": 251,
+        "fm27_rows": 502,
+        "delta": 251,
+        "fm24_stride": 58,
+        "fm27_stride": null,
+        "fm27_classification": "variable"
+      },
+      {
+        "archive": "server",
+        "fm24_rows": 251,
+        "fm27_rows": 502,
+        "delta": 251,
+        "fm24_stride": 383,
+        "fm27_stride": null,
+        "fm27_classification": "variable"
+      }
+    ],
+    "total_rows_fm27": 3301147,
+    "by_archive": {
+      "server": {
+        "tables": 59,
+        "rows": 3069925,
+        "changed": 50
+      },
+      "client": {
+        "tables": 20,
+        "rows": 231222,
+        "changed": 15
+      }
+    },
+    "named_wire_baseline": {
+      "tables": 79,
+      "syntax_paths": 2043,
+      "named_bindings": 579,
+      "ambiguous": 389,
+      "held": 1075,
+      "foreign_key_edges": 44,
+      "byte_closure": "w3_03 79/79 表 3,301,147 行 diff=0"
+    }
+  },
+  "womens_football": {
+    "schema": {
+      "fm27_entity_files": 33,
+      "fm24_entity_files": 32,
+      "fm27_only": [
+        "national team container.xml"
+      ],
+      "nation_xml_fields": 63,
+      "national_team_container_fields": 377,
+      "entity_move_nation_to_ntc_fields": 353,
+      "note": "nation.xml 63 + NTC 377 是 FM27 拆分后两文件口径；353 是字段跨 XML 移动统计口径，两者不可互换。"
+    },
+    "ntc_containers": {
+      "server_9_rows": 502,
+      "client_9_rows": 502,
+      "men": 251,
+      "women": 251,
+      "women_dbid_rule": "dbid >= 2,000,000,000",
+      "summary_nation_links": 251,
+      "summary_ntc_pair_links": 251,
+      "summary_nation_gender_records": 497
+    },
+    "lang_table3": {
+      "fm24_layout": "SBSBSSSBSVH",
+      "fm27_layout": "SBSBSSSBSVBHS",
+      "fm24_layout_fails": 25,
+      "fm24_layout_sample_members": 25,
+      "slot10_flag": {
+        "english_rows_one": 8212,
+        "english_rows_one_with_women_dbid": 8013,
+        "general_rows": 394,
+        "general_rows_one": 184,
+        "cross_zh_contains_women_b1": 524,
+        "cross_zh_contains_women_b0": 36,
+        "cross_zh_b0_rows": 92220,
+        "evidence": "L2 statistical correlation; held (not an L3 accessor proof)"
+      },
+      "slot11_nation_ordinal": {
+        "non_ffff_count": 2464675,
+        "non_ffff_range": [
+          0,
+          249
+        ],
+        "ffff_count": 46125,
+        "english_nonempty": 98587,
+        "english_rows": 100432
+      },
+      "slot12_short_display_name": {
+        "nonempty_all_25_languages": 2418,
+        "share_of_table3_rows": 0.00048151983431575594
+      }
+    },
+    "showcase_clubs": [
+      {
+        "name": "Arsenal",
+        "uid": 2000104296,
+        "ordinal": 76699,
+        "nation": "England",
+        "division": "Barclays Women's Super League",
+        "division_uid": 2000101095,
+        "home_stadium": "Emirates Stadium"
+      },
+      {
+        "name": "Manchester United",
+        "uid": 2000104574,
+        "ordinal": 76708,
+        "nation": "England",
+        "division": "Barclays Women's Super League",
+        "division_uid": 2000101095,
+        "home_stadium": "Progress With Unity Stadium"
+      },
+      {
+        "name": "Barcelona",
+        "uid": 2000167899,
+        "ordinal": 79358,
+        "nation": "Spain",
+        "division": "Spanish Women's First Division",
+        "division_uid": 2000167898,
+        "home_stadium": "Estadi Johan Cruyff"
+      }
+    ],
+    "showcase_nations": [
+      {
+        "nation": "England",
+        "nation_uid": 765,
+        "men_ntc_uid": 765,
+        "women_ntc_uid": 2000169621
+      },
+      {
+        "nation": "France",
+        "nation_uid": 769,
+        "men_ntc_uid": 769,
+        "women_ntc_uid": 2000169625
+      },
+      {
+        "nation": "Germany",
+        "nation_uid": 771,
+        "men_ntc_uid": 771,
+        "women_ntc_uid": 2000169627
+      },
+      {
+        "nation": "Italy",
+        "nation_uid": 776,
+        "men_ntc_uid": 776,
+        "women_ntc_uid": 2000169632
+      },
+      {
+        "nation": "Spain",
+        "nation_uid": 796,
+        "men_ntc_uid": 796,
+        "women_ntc_uid": 2000169652
+      }
+    ],
+    "fm24": "N/A（FM24 无 NTC/女足双容器架构）"
+  },
+  "fourcc_enums": {
+    "field_summary": {
+      "same_code_same_type": 2951,
+      "same_code_type_changed": 2,
+      "renamed": 0,
+      "added": 354,
+      "removed": 56,
+      "rename_candidates_low_confidence": 5,
+      "unresolved_type_pairs": 0
+    },
+    "ext2_verdicts": {
+      "persisted": 25,
+      "rule_or_format_only": 169,
+      "computed_or_ui": 11,
+      "not_in_editor": 137,
+      "people_db_computed": 13,
+      "people_db": 1,
+      "removed_verified": 56
+    },
+    "added_by_class": {
+      "CLUB": 15,
+      "HUMAN_NON_PLAYER": 13,
+      "PLAYER": 6,
+      "COMP": 4,
+      "INJURY": 2,
+      "AWARD_BONUS_INFO": 2,
+      "PLAYER_BUY_BACK_INFO": 2,
+      "AWARD": 1,
+      "CONTINENT": 1,
+      "LOCAL_REGION": 1,
+      "STARTING_LOAN": 1,
+      "ACTUAL_PLAYER_AND_NON_PLAYER": 1
+    },
+    "type_changed": [
+      {
+        "code": "Nfrp",
+        "class": "NATION",
+        "old_new": "integer -> real",
+        "mem_off": "0x274",
+        "cite": "0x140adcea0:3326"
+      },
+      {
+        "code": "lpnd",
+        "class": null,
+        "old_new": "string -> date (not in editor)",
+        "mem_off": null,
+        "cite": null
+      }
+    ],
+    "enum": {
+      "common_tables": 284,
+      "fm27_only_tables": 40,
+      "fm24_only_tables": 20,
+      "ambiguous_table_ids": 61,
+      "hard_enums_total": 15,
+      "hard_enums_by_verdict": {
+        "l3_int_mapping_extracted": 5,
+        "registered_runtime_loaded": 10
+      },
+      "hard_l3_int_mapping": [
+        {
+          "code": "afms",
+          "int_value": 2
+        },
+        {
+          "code": "dfms",
+          "int_value": 3
+        },
+        {
+          "code": "foms",
+          "int_value": 0
+        },
+        {
+          "code": "pfms",
+          "int_value": 0
+        },
+        {
+          "code": "sfms",
+          "int_value": 1
+        }
+      ]
+    },
+    "wire_join": {
+      "tables": 79,
+      "wire_fields_ext2": 12930,
+      "matched_ext2": 12498,
+      "ext2_ratio": 0.9666,
+      "unmatched_closed": 432,
+      "distinct_table_offset_clusters": 36,
+      "distinct_caller_vas": 31,
+      "resolved_final": 12930,
+      "resolved_ratio": 1.0,
+      "fourcc_literal_match_ratio_after": 0.966589
+    },
+    "big3_soft_final": {
+      "soft_total": 279,
+      "buckets": {
+        "closed_mem_off": 28,
+        "closed_subobj": 4,
+        "confirmed_computed_or_ui": 43,
+        "delegated_or_empty": 204
+      },
+      "ambiguous": 0,
+      "coverage_upgrade": {
+        "club": {
+          "db_codes": 453,
+          "ext2_closed": 196,
+          "ext3_promoted_from_soft": 20,
+          "ext2_soft": 162,
+          "ext3_soft_remaining": 142,
+          "ext3_closed_total": 216,
+          "net_coverage_v2": 0.4768,
+          "soft_final_buckets": {
+            "closed_mem_off": 17,
+            "closed_subobj": 3,
+            "confirmed_computed_or_ui": 29,
+            "delegated_or_empty": 113
+          }
+        },
+        "nation": {
+          "db_codes": 36,
+          "ext2_closed": 16,
+          "ext3_promoted_from_soft": 0,
+          "ext2_soft": 5,
+          "ext3_soft_remaining": 5,
+          "ext3_closed_total": 16,
+          "net_coverage_v2": 0.4444,
+          "soft_final_buckets": {
+            "confirmed_computed_or_ui": 3,
+            "delegated_or_empty": 2
+          }
+        },
+        "national_team_container": {
+          "db_codes": 205,
+          "ext2_closed": 132,
+          "ext3_promoted_from_soft": 5,
+          "ext2_soft": 25,
+          "ext3_soft_remaining": 20,
+          "ext3_closed_total": 137,
+          "net_coverage_v2": 0.6683,
+          "soft_final_buckets": {
+            "closed_mem_off": 4,
+            "closed_subobj": 1,
+            "confirmed_computed_or_ui": 2,
+            "delegated_or_empty": 18
+          }
+        },
+        "comp": {
+          "db_codes": 266,
+          "ext2_closed": 114,
+          "ext3_promoted_from_soft": 7,
+          "ext2_soft": 87,
+          "ext3_soft_remaining": 80,
+          "ext3_closed_total": 121,
+          "net_coverage_v2": 0.4549,
+          "soft_final_buckets": {
+            "closed_mem_off": 7,
+            "confirmed_computed_or_ui": 9,
+            "delegated_or_empty": 71
+          }
+        }
+      }
+    }
+  },
+  "scale": {
+    "language": {
+      "fm27_languages": 25,
+      "fm24_languages": 22,
+      "fm27_members": 800,
+      "fm24_members": 704,
+      "fm27_records": 6411068,
+      "fm27_strings": 12577229,
+      "fm27_empty_strings": 13084095,
+      "fm27_variant_strings": 115738,
+      "fm27_diff_zero": 800,
+      "fm27_byte_exact": 800,
+      "fm27_container_rebuild_exact": true,
+      "fm24_diff_zero": 704,
+      "fm24_byte_exact": true,
+      "new_or_split_language_ids": [
+        "58",
+        "78",
+        "1000002",
+        "1000003",
+        "1000004"
+      ],
+      "largest_languages": [
+        {
+          "id": "1000002",
+          "label": "Chinese Simple",
+          "records": 827414,
+          "strings": 1758539
+        },
+        {
+          "id": "1000003",
+          "label": "Chinese Traditional",
+          "records": 260758,
+          "strings": 511248
+        },
+        {
+          "id": "12",
+          "label": "Greek",
+          "records": 253739,
+          "strings": 531987
+        },
+        {
+          "id": "17",
+          "label": "Korean",
+          "records": 232545,
+          "strings": 445854
+        },
+        {
+          "id": "7",
+          "label": "Dutch",
+          "records": 229787,
+          "strings": 431932
+        }
+      ]
+    },
+    "history": {
+      "fm27_rows": 9245944,
+      "fm24_rows": 7728246,
+      "delta_rows": 1517698,
+      "delta_pct": 0.19638324142373315,
+      "fm27_pl_rows": 5718899,
+      "fm27_non_pl_rows": 3527045,
+      "fm24_pl_rows": 4515803,
+      "fm24_non_pl_rows": 3212443,
+      "fm27_closure_diff": [
+        0,
+        0
+      ],
+      "fm27_chain_closed": [
+        true,
+        true
+      ],
+      "fm27_file_exact": true,
+      "fm27_block_lossless": true,
+      "fm24_file_exact": false,
+      "fm24_block_lossless": true,
+      "closure_detail": [
+        {
+          "archive": "pl_hist",
+          "index_records": 646036,
+          "id_pairs": 646036,
+          "dt_rows": 5718899,
+          "closure_diff": 0,
+          "rows_per_mean": 8.852,
+          "chain_closed": true
+        },
+        {
+          "archive": "non_pl_hist",
+          "index_records": 746641,
+          "id_pairs": 739120,
+          "dt_rows": 3527045,
+          "closure_diff": 0,
+          "rows_per_mean": 4.772,
+          "chain_closed": true
+        }
+      ]
+    },
+    "people": {
+      "fm27_rows": 701095,
+      "fm24_rows": 658011,
+      "delta_rows": 43084,
+      "delta_pct": 0.06547610906200656,
+      "fm27_type_histogram": {
+        "1": 171034,
+        "2": 517459,
+        "3": 4041,
+        "4": 6917,
+        "5": 1644,
+        "6": 0
+      },
+      "fm27_width_histogram": {
+        "84": 692534,
+        "34": 6917,
+        "22": 1644
+      },
+      "fm24_type_histogram": null,
+      "fm24_width_histogram": null,
+      "fm27_width_histogram_sorted": [
+        {
+          "width": "84",
+          "rows": 692534
+        },
+        {
+          "width": "34",
+          "rows": 6917
+        },
+        {
+          "width": "22",
+          "rows": 1644
+        }
+      ],
+      "fm27_payload_sha256": "67595fb9c254cb75aa50d9ca72929a64129613ddbd87fcaea7e4c8fb4c04c13c",
+      "fm27_rebuilt_diff_zero": true,
+      "fm24_reencode_sha_match": true,
+      "note": "701,095/658,011 为 basic_people_db 行数；people_db.dat 仅容器级体量，不做行级推断。"
+    },
+    "summary": {
+      "fm27_size": 5717172,
+      "fm27_sha256": "b58640737e781146e8f104acb6472522b66a2310838ce38aaa13b5b7c2d6a841",
+      "fm27_diff": 0,
+      "fm27_version": 3,
+      "fm27_field_level": "L3 字段级可读（field_schema 13 类 + 22 种记录计数）",
+      "fm27_field_parse_ratio": 1.0,
+      "fm24_size": 1648018,
+      "fm24_field_parse_ratio": 0.0,
+      "fm24_basis": "docs/BASELINE.md: summary.dat 字段 0%（b51 逐槽穷尽负结果）",
+      "record_counts": {
+        "city": 55180,
+        "city.version.1": 55180,
+        "club": 96170,
+        "club.version.9": 96170,
+        "club_data": 8041,
+        "club_data.version.9": 8041,
+        "comp_data_record": 52719,
+        "comp_data_record.version.2": 52719,
+        "continent": 6,
+        "continent.version.2": 6,
+        "db_record": 2956,
+        "file": 1,
+        "nation": 251,
+        "nation.version.8": 251,
+        "nation_entry": 1201,
+        "nation_entry.version.7": 1201,
+        "nation_entry_small": 641,
+        "nation_gender": 497,
+        "nation_gender.version.8": 497,
+        "stage": 309,
+        "stage.version.7": 309,
+        "stage_name": 7
+      },
+      "crosscheck": {
+        "club_uid": {
+          "present": 96170,
+          "total": 96170,
+          "distinct": 96170
+        },
+        "city_uid": {
+          "present": 55180,
+          "total": 55180,
+          "distinct": 55180
+        },
+        "player_summary_uid": {
+          "present": 40985,
+          "total": 52719,
+          "distinct": 30837
+        },
+        "nation_field_156_agreement": 248,
+        "nation_field_156_semantics": "population-like; exact accessor/meaning held"
+      }
+    }
+  }
+}

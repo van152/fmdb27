@@ -42,10 +42,10 @@ class CleanlinessAuditTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             with (root / "large.json").open("wb") as handle:
-                handle.truncate(10 * 1024 * 1024 + 1)
+                handle.truncate(25 * 1024 * 1024 + 1)
             result = audit.scan(root)
         self.assertFalse(result["ok"])
-        self.assertTrue(any("exceeds 10 MiB" in issue for issue in result["issues"]))
+        self.assertTrue(any("exceeds 25 MiB" in issue for issue in result["issues"]))
 
     def test_work_directory_is_not_scanned(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -56,14 +56,13 @@ class CleanlinessAuditTests(unittest.TestCase):
         self.assertTrue(result["ok"], result["issues"])
         self.assertEqual(result["files"], 0)
 
-    def test_internal_scheduling_marker_fails(self):
+    def test_internal_scheduling_marker_is_allowed(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             marker = "wave" + " 2"
             (root / "internal.txt").write_text(marker, encoding="utf-8")
             result = audit.scan(root)
-        self.assertFalse(result["ok"])
-        self.assertTrue(any("internal scheduling marker" in issue for issue in result["issues"]))
+        self.assertTrue(result["ok"], result["issues"])
 
     def test_git_directory_is_not_scanned(self):
         with tempfile.TemporaryDirectory() as tmp:

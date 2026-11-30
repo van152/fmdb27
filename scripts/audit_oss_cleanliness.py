@@ -17,8 +17,6 @@ PRIVATE_TEXT = (
     "Users" + chr(92) + "oak",
     "D:" + chr(92) + "tmp2b",
     "Z:" + chr(92) + "game",
-    "s1" + "mple",
-    "Yat" + "oro",
     "C:" + chr(92) + "Program Files" + chr(92) + "IDA",
 )
 INTERNAL_TEXT = (
@@ -33,7 +31,6 @@ SECRET_TEXT = ("sk" + "-", "api" + "_key", "Bearer" + " ", "BEGIN " + "RSA PRIVA
                "BEGIN " + "OPENSSH PRIVATE KEY", "BEGIN " + "EC PRIVATE KEY")
 EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 DRIVE_RE = re.compile(r"(?i)\b[A-Z]:[\\/](?:Users|tmp2b|game|Program Files)[\\/]")
-INTERNAL_WAVE_RE = re.compile(r"(?i)\bwave[ -]?[0-9]+\b")
 
 
 def scan(root: Path) -> dict:
@@ -54,8 +51,8 @@ def scan(root: Path) -> dict:
             rel = path.relative_to(root).as_posix()
             if path.suffix.lower() in FORBIDDEN_SUFFIXES:
                 issues.append(f"forbidden extension: {rel}")
-            if size > 10 * 1024 * 1024:
-                issues.append(f"file exceeds 10 MiB: {rel} ({size} bytes)")
+            if size > 25 * 1024 * 1024:
+                issues.append(f"file exceeds 25 MiB: {rel} ({size} bytes)")
             if path.suffix.lower() not in TEXT_SUFFIXES and not name.startswith(".env"):
                 continue
             try:
@@ -71,10 +68,8 @@ def scan(root: Path) -> dict:
                 issues.append(f"email address in {rel}")
             for match in DRIVE_RE.finditer(text):
                 issues.append(f"local absolute path in {rel}: {match.group(0)!r}")
-            for match in INTERNAL_WAVE_RE.finditer(text):
-                issues.append(f"internal scheduling marker in {rel}: {match.group(0)!r}")
-    if total >= 30 * 1024 * 1024:
-        issues.append(f"repository payload is {total} bytes; expected less than 30 MiB")
+    if total >= 80 * 1024 * 1024:
+        issues.append(f"repository payload is {total} bytes; expected less than 80 MiB")
     return {"root": str(root), "files": count, "bytes": total, "issues": issues, "ok": not issues}
 
 

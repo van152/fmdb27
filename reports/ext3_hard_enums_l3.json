@@ -1,0 +1,929 @@
+{
+ "schema_version": 1,
+ "generated_by": "ext3_hard_enums_l3",
+ "evidence_level": "L3 (editor.exe static capstone-verified immediates + Hex-Rays registrar/mapping extraction)",
+ "enums_total": 15,
+ "verdicts": {
+  "l3_int_mapping_extracted": 5,
+  "registered_runtime_loaded": 10
+ },
+ "rows": [
+  {
+   "code": "Posi",
+   "code_int": 1349481321,
+   "immediate_sites": [
+    "0x1401bf8e0"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 15,
+   "owners": [
+    {
+     "site": "0x1401bf8e0",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      1201
+     ],
+     "registrar_call": {
+      "registrar": "0x1405f6e00",
+      "registered_code_int": 1349481321,
+      "registered_code": "Posi",
+      "line_text": "sub_1405F6E00(v240, 1349481321, v258);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f5f60",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F5F60(&v263, 1701738092, v258);"
+      },
+      {
+       "registrar": "0x1401c2520",
+       "registered_code_int": 1937072755,
+       "registered_code": "subs",
+       "line_text": "sub_1401C2520(v240, 1937072755);"
+      },
+      {
+       "registrar": "0x1401c2520",
+       "registered_code_int": 1936876652,
+       "registered_code": "srdl",
+       "line_text": "sub_1401C2520(v240, 1936876652);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "afms",
+   "code_int": 1634102643,
+   "immediate_sites": [
+    "0x1401bd537",
+    "0x1401bd5a6"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 38,
+   "owners": [
+    {
+     "site": "0x1401bd537",
+     "owner": "0x1401bd500",
+     "available": true,
+     "site_lines": [
+      9
+     ],
+     "registrar_call": {
+      "registrar": "0x1401bd560",
+      "registered_code_int": 1634102643,
+      "registered_code": "afms",
+      "line_text": "sub_1401BD560(v1, 1634102643);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1718578547,
+       "registered_code": "foms",
+       "line_text": "sub_1401BD560(a1 + 72, 1718578547);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1885760883,
+       "registered_code": "pfms",
+       "line_text": "sub_1401BD560(v1, 1885760883);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1936092531,
+       "registered_code": "sfms",
+       "line_text": "sub_1401BD560(v1, 1936092531);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1684434291,
+       "registered_code": "dfms",
+       "line_text": "return sub_1401BD560(v1, 1684434291);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401bd5a6",
+     "owner": "0x1401bd560",
+     "available": true,
+     "site_lines": [
+      38
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    }
+   ],
+   "int_mapping": {
+    "int_value": 2,
+    "case_line": 38,
+    "excerpt": "v5 = 2;\n      break;\n    default:\n      v5 = 0;\n      break;\n  }\n  v6 = (",
+    "source_owner": "0x1401bd560"
+   },
+   "verdict": "l3_int_mapping_extracted"
+  },
+  {
+   "code": "crrp",
+   "code_int": 1668444784,
+   "immediate_sites": [
+    "0x1401bfcdf"
+   ],
+   "xml_state": "empty_placeholder",
+   "xml_placeholder_line": 316,
+   "fm24_status": "has_values",
+   "fm24_value_count": 20,
+   "owners": [
+    {
+     "site": "0x1401bfcdf",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      1325
+     ],
+     "registrar_call": {
+      "registrar": "0x1405f6e00",
+      "registered_code_int": 1668444784,
+      "registered_code": "crrp",
+      "line_text": "sub_1405F6E00(v240, 1668444784, v258);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f5f60",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F5F60(&v263, 1701738092, v258);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "dfms",
+   "code_int": 1684434291,
+   "immediate_sites": [
+    "0x1401bd544",
+    "0x1401bd59e"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 19,
+   "owners": [
+    {
+     "site": "0x1401bd544",
+     "owner": "0x1401bd500",
+     "available": true,
+     "site_lines": [
+      10
+     ],
+     "registrar_call": {
+      "registrar": "0x1401bd560",
+      "registered_code_int": 1684434291,
+      "registered_code": "dfms",
+      "line_text": "return sub_1401BD560(v1, 1684434291);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1718578547,
+       "registered_code": "foms",
+       "line_text": "sub_1401BD560(a1 + 72, 1718578547);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1885760883,
+       "registered_code": "pfms",
+       "line_text": "sub_1401BD560(v1, 1885760883);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1936092531,
+       "registered_code": "sfms",
+       "line_text": "sub_1401BD560(v1, 1936092531);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1634102643,
+       "registered_code": "afms",
+       "line_text": "sub_1401BD560(v1, 1634102643);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401bd59e",
+     "owner": "0x1401bd560",
+     "available": true,
+     "site_lines": [
+      35
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    }
+   ],
+   "int_mapping": {
+    "int_value": 3,
+    "case_line": 35,
+    "excerpt": "v5 = 3;\n      break;\n    case 0x61666D73u:\n      v5 = 2;\n      break;",
+    "source_owner": "0x1401bd560"
+   },
+   "verdict": "l3_int_mapping_extracted"
+  },
+  {
+   "code": "foms",
+   "code_int": 1718578547,
+   "immediate_sites": [
+    "0x1401bd510"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 32,
+   "owners": [
+    {
+     "site": "0x1401bd510",
+     "owner": "0x1401bd500",
+     "available": true,
+     "site_lines": [
+      6
+     ],
+     "registrar_call": {
+      "registrar": "0x1401bd560",
+      "registered_code_int": 1718578547,
+      "registered_code": "foms",
+      "line_text": "sub_1401BD560(a1 + 72, 1718578547);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1885760883,
+       "registered_code": "pfms",
+       "line_text": "sub_1401BD560(v1, 1885760883);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1936092531,
+       "registered_code": "sfms",
+       "line_text": "sub_1401BD560(v1, 1936092531);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1634102643,
+       "registered_code": "afms",
+       "line_text": "sub_1401BD560(v1, 1634102643);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1684434291,
+       "registered_code": "dfms",
+       "line_text": "return sub_1401BD560(v1, 1684434291);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": {
+    "int_value": 0,
+    "case_line": 30,
+    "excerpt": "default branch of registrar switch -> 0 (code registered by this registrar)",
+    "source_owner": "0x1401bd560"
+   },
+   "verdict": "l3_int_mapping_extracted"
+  },
+  {
+   "code": "mdbj",
+   "code_int": 1835295338,
+   "immediate_sites": [
+    "0x1401be145"
+   ],
+   "xml_state": "empty_placeholder",
+   "xml_placeholder_line": 304,
+   "fm24_status": "has_values",
+   "fm24_value_count": 177,
+   "owners": [
+    {
+     "site": "0x1401be145",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      472
+     ],
+     "registrar_call": {
+      "registrar": "0x1401c1a50",
+      "registered_code_int": 1835295338,
+      "registered_code": "mdbj",
+      "line_text": "sub_1401C1A50(v240, 1835295338);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401c1a50",
+       "registered_code_int": 1835297402,
+       "registered_code": "mdjz",
+       "line_text": "sub_1401C1A50(v240, 1835297402);"
+      },
+      {
+       "registrar": "0x1401c1a50",
+       "registered_code_int": 1835674467,
+       "registered_code": "mj+c",
+       "line_text": "sub_1401C1A50(v240, 1835674467);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "mdjc",
+   "code_int": 1835297379,
+   "immediate_sites": [
+    "0x1401be7d1"
+   ],
+   "xml_state": "empty_placeholder",
+   "xml_placeholder_line": 310,
+   "fm24_status": "has_values",
+   "fm24_value_count": 87,
+   "owners": [
+    {
+     "site": "0x1401be7d1",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      739
+     ],
+     "registrar_call": {
+      "registrar": "0x1405f6e00",
+      "registered_code_int": 1835297379,
+      "registered_code": "mdjc",
+      "line_text": "sub_1405F6E00(v40, 1835297379, v258);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1835298410,
+       "registered_code": "mdnj",
+       "line_text": "sub_1405F6E00(v40, 1835298410, v258);"
+      },
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F6E00(&v267, 1701738092, v258);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "mdjz",
+   "code_int": 1835297402,
+   "immediate_sites": [
+    "0x1401be152",
+    "0x1401c1bf4"
+   ],
+   "xml_state": "empty_placeholder",
+   "xml_placeholder_line": 301,
+   "fm24_status": "has_values",
+   "fm24_value_count": 178,
+   "owners": [
+    {
+     "site": "0x1401be152",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      473
+     ],
+     "registrar_call": {
+      "registrar": "0x1401c1a50",
+      "registered_code_int": 1835297402,
+      "registered_code": "mdjz",
+      "line_text": "sub_1401C1A50(v240, 1835297402);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401c1a50",
+       "registered_code_int": 1835295338,
+       "registered_code": "mdbj",
+       "line_text": "sub_1401C1A50(v240, 1835295338);"
+      },
+      {
+       "registrar": "0x1401c1a50",
+       "registered_code_int": 1835674467,
+       "registered_code": "mj+c",
+       "line_text": "sub_1401C1A50(v240, 1835674467);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401c1bf4",
+     "owner": "0x1401c1a50",
+     "available": true,
+     "site_lines": [
+      280
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "mdnj",
+   "code_int": 1835298410,
+   "immediate_sites": [
+    "0x1401be763"
+   ],
+   "xml_state": "empty_placeholder",
+   "xml_placeholder_line": 307,
+   "fm24_status": "has_values",
+   "fm24_value_count": 85,
+   "owners": [
+    {
+     "site": "0x1401be763",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      729
+     ],
+     "registrar_call": {
+      "registrar": "0x1405f6e00",
+      "registered_code_int": 1835298410,
+      "registered_code": "mdnj",
+      "line_text": "sub_1405F6E00(v40, 1835298410, v258);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F6E00(&v267, 1701738092, v258);"
+      },
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F6E00(&v267, 1701738092, v258);"
+      },
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1835297379,
+       "registered_code": "mdjc",
+       "line_text": "sub_1405F6E00(v40, 1835297379, v258);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "mj+c",
+   "code_int": 1835674467,
+   "immediate_sites": [
+    "0x1401be15f",
+    "0x1401c2459"
+   ],
+   "xml_state": "empty_placeholder",
+   "xml_placeholder_line": 313,
+   "fm24_status": "has_values",
+   "fm24_value_count": 179,
+   "owners": [
+    {
+     "site": "0x1401be15f",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      474
+     ],
+     "registrar_call": {
+      "registrar": "0x1401c1a50",
+      "registered_code_int": 1835674467,
+      "registered_code": "mj+c",
+      "line_text": "sub_1401C1A50(v240, 1835674467);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401c1a50",
+       "registered_code_int": 1835295338,
+       "registered_code": "mdbj",
+       "line_text": "sub_1401C1A50(v240, 1835295338);"
+      },
+      {
+       "registrar": "0x1401c1a50",
+       "registered_code_int": 1835297402,
+       "registered_code": "mdjz",
+       "line_text": "sub_1401C1A50(v240, 1835297402);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401c2459",
+     "owner": "0x1401c1a50",
+     "available": true,
+     "site_lines": [
+      636
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F6E00(v198, 1701738092, v197);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "nprl",
+   "code_int": 1852863084,
+   "immediate_sites": [
+    "0x1401bf021"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 44,
+   "owners": [
+    {
+     "site": "0x1401bf021",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      981
+     ],
+     "registrar_call": {
+      "registrar": "0x1405f6e00",
+      "registered_code_int": 1852863084,
+      "registered_code": "nprl",
+      "line_text": "sub_1405F6E00(v40, 1852863084, v258);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f5f60",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F5F60(&v263, 1701738092, v258);"
+      },
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1701737837,
+       "registered_code": "enum",
+       "line_text": "sub_1405F6E00(v258, 1701737837, v257);"
+      },
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1701734756,
+       "registered_code": "enid",
+       "line_text": "sub_1405F6E00(v258, 1701734756, v257);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "ovrl",
+   "code_int": 1870033516,
+   "immediate_sites": [
+    "0x1401becee"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 45,
+   "owners": [
+    {
+     "site": "0x1401becee",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      884
+     ],
+     "registrar_call": {
+      "registrar": "0x1405f6e00",
+      "registered_code_int": 1870033516,
+      "registered_code": "ovrl",
+      "line_text": "sub_1405F6E00(v40, 1870033516, v258);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f5f60",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F5F60(&v263, 1701738092, v258);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  },
+  {
+   "code": "pfms",
+   "code_int": 1885760883,
+   "immediate_sites": [
+    "0x1401bd51d"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 32,
+   "owners": [
+    {
+     "site": "0x1401bd51d",
+     "owner": "0x1401bd500",
+     "available": true,
+     "site_lines": [
+      7
+     ],
+     "registrar_call": {
+      "registrar": "0x1401bd560",
+      "registered_code_int": 1885760883,
+      "registered_code": "pfms",
+      "line_text": "sub_1401BD560(v1, 1885760883);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1718578547,
+       "registered_code": "foms",
+       "line_text": "sub_1401BD560(a1 + 72, 1718578547);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1936092531,
+       "registered_code": "sfms",
+       "line_text": "sub_1401BD560(v1, 1936092531);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1634102643,
+       "registered_code": "afms",
+       "line_text": "sub_1401BD560(v1, 1634102643);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1684434291,
+       "registered_code": "dfms",
+       "line_text": "return sub_1401BD560(v1, 1684434291);"
+      }
+     ]
+    }
+   ],
+   "int_mapping": {
+    "int_value": 0,
+    "case_line": 30,
+    "excerpt": "default branch of registrar switch -> 0 (code registered by this registrar)",
+    "source_owner": "0x1401bd560"
+   },
+   "verdict": "l3_int_mapping_extracted"
+  },
+  {
+   "code": "sfms",
+   "code_int": 1936092531,
+   "immediate_sites": [
+    "0x1401bd52a",
+    "0x1401bd596"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 32,
+   "owners": [
+    {
+     "site": "0x1401bd52a",
+     "owner": "0x1401bd500",
+     "available": true,
+     "site_lines": [
+      8
+     ],
+     "registrar_call": {
+      "registrar": "0x1401bd560",
+      "registered_code_int": 1936092531,
+      "registered_code": "sfms",
+      "line_text": "sub_1401BD560(v1, 1936092531);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1718578547,
+       "registered_code": "foms",
+       "line_text": "sub_1401BD560(a1 + 72, 1718578547);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1885760883,
+       "registered_code": "pfms",
+       "line_text": "sub_1401BD560(v1, 1885760883);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1634102643,
+       "registered_code": "afms",
+       "line_text": "sub_1401BD560(v1, 1634102643);"
+      },
+      {
+       "registrar": "0x1401bd560",
+       "registered_code_int": 1684434291,
+       "registered_code": "dfms",
+       "line_text": "return sub_1401BD560(v1, 1684434291);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401bd596",
+     "owner": "0x1401bd560",
+     "available": true,
+     "site_lines": [
+      32
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    }
+   ],
+   "int_mapping": {
+    "int_value": 1,
+    "case_line": 32,
+    "excerpt": "v5 = 1;\n      break;\n    case 0x64666D73u:\n      v5 = 3;\n      break;",
+    "source_owner": "0x1401bd560"
+   },
+   "verdict": "l3_int_mapping_extracted"
+  },
+  {
+   "code": "subs",
+   "code_int": 1937072755,
+   "immediate_sites": [
+    "0x14000eeef",
+    "0x14007e03e",
+    "0x1401bf908",
+    "0x1401c2859",
+    "0x1407f9154",
+    "0x140a8479a",
+    "0x140be9057",
+    "0x140c0d31d",
+    "0x1415639c2"
+   ],
+   "xml_state": "missing",
+   "xml_placeholder_line": null,
+   "fm24_status": "has_values",
+   "fm24_value_count": 82,
+   "owners": [
+    {
+     "site": "0x14000eeef",
+     "owner": "0x14000ee00",
+     "available": true,
+     "site_lines": [
+      56
+     ],
+     "registrar_call": {
+      "registrar": "0x140003440",
+      "registered_code_int": 1937072755,
+      "registered_code": "subs",
+      "line_text": "sub_140003440(v12, 1937072755, (__int64)&v19);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x140003440",
+       "registered_code_int": 1702392946,
+       "registered_code": "extr",
+       "line_text": "sub_140003440(v12, 1702392946, (__int64)&v19);"
+      }
+     ]
+    },
+    {
+     "site": "0x14007e03e",
+     "owner": "0x14007df90",
+     "available": true,
+     "site_lines": [],
+     "registrar_call": null,
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1400c7bf0",
+       "registered_code_int": 1701078390,
+       "registered_code": "edev",
+       "line_text": "sub_1400C7BF0(a1 + 368, 1701078390, 1952999795);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401bf908",
+     "owner": "0x1401bdbc0",
+     "available": true,
+     "site_lines": [
+      1205
+     ],
+     "registrar_call": {
+      "registrar": "0x1401c2520",
+      "registered_code_int": 1937072755,
+      "registered_code": "subs",
+      "line_text": "sub_1401C2520(v240, 1937072755);"
+     },
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f5f60",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F5F60(&v263, 1701738092, v258);"
+      },
+      {
+       "registrar": "0x1405f6e00",
+       "registered_code_int": 1349481321,
+       "registered_code": "Posi",
+       "line_text": "sub_1405F6E00(v240, 1349481321, v258);"
+      },
+      {
+       "registrar": "0x1401c2520",
+       "registered_code_int": 1936876652,
+       "registered_code": "srdl",
+       "line_text": "sub_1401C2520(v240, 1936876652);"
+      }
+     ]
+    },
+    {
+     "site": "0x1401c2859",
+     "owner": "0x1401c2520",
+     "available": true,
+     "site_lines": [
+      142
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": [
+      {
+       "registrar": "0x1405f5f60",
+       "registered_code_int": 1701738092,
+       "registered_code": "envl",
+       "line_text": "sub_1405F5F60(v25, 1701738092, v24);"
+      }
+     ]
+    },
+    {
+     "site": "0x1407f9154",
+     "owner": "0x1407f8380",
+     "available": true,
+     "site_lines": [
+      8222
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    },
+    {
+     "site": "0x140a8479a",
+     "owner": "0x140a83df0",
+     "available": true,
+     "site_lines": [
+      2041
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    },
+    {
+     "site": "0x140be9057",
+     "owner": "0x140be8d80",
+     "available": true,
+     "site_lines": [
+      156
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    },
+    {
+     "site": "0x140c0d31d",
+     "owner": "0x140c0b550",
+     "available": true,
+     "site_lines": [
+      9233
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    },
+    {
+     "site": "0x1415639c2",
+     "owner": "0x141563980",
+     "available": true,
+     "site_lines": [
+      23
+     ],
+     "registrar_call": null,
+     "siblings_registered_nearby": []
+    }
+   ],
+   "int_mapping": null,
+   "verdict": "registered_runtime_loaded"
+  }
+ ],
+ "elapsed_sec": 0.5
+}
