@@ -71,7 +71,7 @@ Machine-readable metadata lives in [`schemas/`](schemas/). Large source dictiona
 python scripts/rebuild_schemas.py --output .work/rebuilt
 ```
 
-Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas. Step-by-step league authoring notes are in [`docs/league-workflows/`](docs/league-workflows). The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
+Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas. The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
 
 ## Validation
 
