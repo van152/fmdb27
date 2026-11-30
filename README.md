@@ -12,6 +12,10 @@ This repository contains original tooling and sanitized interoperability metadat
 - Official-style XML instance-path validation with required-field coverage reporting.
 - Rule-group and `db_changes` dictionaries with 4CC and field-type metadata.
 - Sanitized, split JSON schemas with a deterministic local rebuild command.
+- Cross-version FM23-FM27 DAT container inventory and transition reports.
+- Offline LTF/LTC localization parsing, byte-exact uncompressed round trips, and indexed Zstd member compression.
+- FM27 2700 record-level structural checks for ordinal tables, UID/name joins, and history offset grids.
+- Localization token analysis for entity, brace, and angle forms with conservative structural classification.
 - Offline synthetic-byte tests and a fail-closed release cleanliness audit.
 
 ## Requirements
@@ -59,6 +63,10 @@ The JSON league builder is an optional preset compiler for a checked subset of b
 python scripts/fm27_sdk.py --help
 python scripts/w3_06_fm27_cli.py --help
 python scripts/w4_07_xml_rename.py --help
+python scripts/w6_01_db_evolution.py --help
+python scripts/w6_02_ltc_codec.py --help
+python scripts/w6_03_localization_tokens.py --help
+python scripts/w7_01_db2700_reader.py --help
 ```
 
 The scripts use flat sibling imports and can be run directly from any working directory. Generated data defaults to `.work/` unless `FM27_WORK_DIR` is set.
@@ -71,7 +79,7 @@ Machine-readable metadata lives in [`schemas/`](schemas/). Large source dictiona
 python scripts/rebuild_schemas.py --output .work/rebuilt
 ```
 
-Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas. The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
+Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, FM27/FM24 atlas, and the [database evolution and localization format research](docs/FM27_FORMAT_RESEARCH.md). The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
 
 ## Validation
 

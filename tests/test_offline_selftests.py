@@ -75,6 +75,10 @@ class OfflineCliTests(unittest.TestCase):
         "w5_02_rule_group_dict.py",
         "w5_03_league_changes_dict.py",
         "w5_04_rebuild_league_hub.py",
+        "w6_01_db_evolution.py",
+        "w6_02_ltc_codec.py",
+        "w6_03_localization_tokens.py",
+        "w7_01_db2700_reader.py",
     )
 
     def clean_env(self, work: Path) -> dict[str, str]:
