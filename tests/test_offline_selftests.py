@@ -71,6 +71,7 @@ class OfflineBehaviorTests(unittest.TestCase):
 class OfflineCliTests(unittest.TestCase):
     SCRIPTS = (
         "ext5_server_extra_l3.py",
+        "w4_06_xml_validator.py",
         "w5_02_rule_group_dict.py",
         "w5_03_league_changes_dict.py",
         "w5_04_rebuild_league_hub.py",

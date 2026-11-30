@@ -1,0 +1,2199 @@
+{
+  "schema_version": 1,
+  "binary": "editor.exe",
+  "binary_sha256": "20b00d9a52281ef4eeb28af70450d00043578d516280b28a4f4c1a2c1f239002",
+  "image_base": "0x140000000",
+  "l4": 0,
+  "writer_evidence": [
+    {
+      "va": "0x140257d10",
+      "function_va": "0x140257b30",
+      "instruction": "call    sub_140355DB0",
+      "decompilation": "sub_140355DB0(a2 + 56, &v12)",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140257b30.c",
+        "../../w6_04_rules_aom/out/ida/140257b30.asm"
+      ],
+      "instruction_bytes": "e89be00f00"
+    },
+    {
+      "va": "0x140355e82",
+      "function_va": "0x140355db0",
+      "instruction": "call    sub_140229D00",
+      "decompilation": "v11 = sub_140229D00(v9, *v7);",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "e8793eedff"
+    },
+    {
+      "va": "0x140229d00",
+      "function_va": "0x140229d00",
+      "instruction": "mov     r8, [rcx+10h]",
+      "decompilation": "return *(_QWORD *)(v4 + 40);",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140229d00.c",
+        "../../w6_04_rules_aom/out/ida/140229d00.asm"
+      ],
+      "instruction_bytes": "4c8b4110"
+    },
+    {
+      "va": "0x140355e92",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [rdx+0F0h]",
+      "decompilation": "*(_QWORD *)v11 + 240LL",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "ff92f0000000"
+    },
+    {
+      "va": "0x140355ea2",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [r8+40h]",
+      "decompilation": "*(_QWORD *)v12 + 64LL",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "41ff5040"
+    },
+    {
+      "va": "0x140355eb0",
+      "function_va": "0x140355db0",
+      "instruction": "mov     rax, [rdi+8]",
+      "decompilation": "v13 = *((_QWORD *)v7 + 1);",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "488b4708"
+    },
+    {
+      "va": "0x140355ecb",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "(*a2, &v16, 8)",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "ff5028"
+    }
+  ],
+  "manager_evidence": [
+    {
+      "va": "0x14022ab28",
+      "function_va": "0x14022ab20",
+      "instruction": "lea     rax, ??_7DISTRIBUTION_MANAGER@sidistribution@@6B@; const sidistribution::DISTRIBUTION_MANAGER::`vftable'",
+      "decompilation": "DISTRIBUTION_MANAGER::`vftable'",
+      "artifacts": [
+        "ida/14022ab20.c",
+        "ida/14022ab20.asm"
+      ],
+      "instruction_bytes": "488d0591aa9201"
+    },
+    {
+      "va": "0x14022a410",
+      "function_va": "0x14022a410",
+      "instruction": "lea     rax, [rcx+20h]",
+      "decompilation": "return a1 + 32;",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/14022a410.c",
+        "../../w6_04_rules_aom/out/ida/14022a410.asm"
+      ],
+      "instruction_bytes": "488d4120"
+    },
+    {
+      "va": "0x140217b18",
+      "function_va": "0x140217900",
+      "instruction": "call    sub_14022A410",
+      "decompilation": "sub_14022A410(qword_142035F08)",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140217900.c",
+        "../../w6_04_rules_aom/out/ida/140217900.asm"
+      ],
+      "instruction_bytes": "e8f3280100"
+    },
+    {
+      "va": "0x14022ce4a",
+      "function_va": "0x14022cd80",
+      "instruction": "mov     [rsi+70h], r15",
+      "decompilation": "*(_QWORD *)(a1 + 112) = a4;",
+      "artifacts": [
+        "ida/14022cd80.c",
+        "ida/14022cd80.asm"
+      ],
+      "instruction_bytes": "4c897e70"
+    }
+  ],
+  "reader": {
+    "evidence": [
+      {
+        "va": "0x140258dc7",
+        "function_va": "0x140258af0",
+        "instruction": "call    sub_140355F10",
+        "decompilation": "sub_140355F10",
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/140258af0.c",
+          "../../w6_04_rules_aom/out/ida/140258af0.asm"
+        ],
+        "instruction_bytes": "e844d10f00"
+      },
+      {
+        "va": "0x140355f10",
+        "function_va": "0x140355f10",
+        "instruction": "jmp     sub_14231C960",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/140355f10.c",
+          "../../w6_04_rules_aom/out/ida/140355f10.asm"
+        ],
+        "instruction_bytes": "e94b6afc01"
+      },
+      {
+        "va": "0x14231c960",
+        "function_va": "0x14231c960",
+        "instruction": "jmp     sub_14234710C",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14231c960.c",
+          "../../w6_04_rules_aom/out/ida/14231c960.asm"
+        ],
+        "instruction_bytes": "e9a7a70200"
+      },
+      {
+        "va": "0x142347163",
+        "function_va": "0x14234710c",
+        "instruction": "jns     loc_142A98761",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14234710c.c",
+          "../../w6_04_rules_aom/out/ida/14234710c.asm"
+        ],
+        "instruction_bytes": "0f89f8157500"
+      },
+      {
+        "va": "0x142a9877a",
+        "function_va": "0x14234710c",
+        "instruction": "sub     [rsp+30h+var_30], 20AA01Bh",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14234710c.c",
+          "../../w6_04_rules_aom/out/ida/14234710c.asm"
+        ],
+        "instruction_bytes": "48812c241ba00a02"
+      },
+      {
+        "va": "0x14234713e",
+        "function_va": "0x14234710c",
+        "instruction": "and     [rdx+3C5DF009h], r10",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14234710c.c",
+          "../../w6_04_rules_aom/out/ida/14234710c.asm"
+        ],
+        "instruction_bytes": "4c219209f05d3c"
+      },
+      {
+        "va": "0x1423471a8",
+        "function_va": "0x14234710c",
+        "instruction": "cmovnp  r10, rdx",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14234710c.c",
+          "../../w6_04_rules_aom/out/ida/14234710c.asm"
+        ],
+        "instruction_bytes": "4c0f4bd2"
+      },
+      {
+        "va": "0x1423471b3",
+        "function_va": "0x14234710c",
+        "instruction": "jmp     r10",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14234710c.c",
+          "../../w6_04_rules_aom/out/ida/14234710c.asm"
+        ],
+        "instruction_bytes": "41ffe2"
+      }
+    ],
+    "old_stop_va": "0x1423471b3",
+    "first_trampoline_target": "0x1426c8065",
+    "path": [
+      "0x1426c8065",
+      "0x1426c808e",
+      "0x142b56355",
+      "0x142347182",
+      "0x142871bdb",
+      "0x142880f59",
+      "0x14299d85e",
+      "0x1423471bb"
+    ],
+    "blocks": [
+      [
+        {
+          "va": "0x1426c8065",
+          "bytes": "56",
+          "instruction": "push rsi"
+        },
+        {
+          "va": "0x1426c8066",
+          "bytes": "488d35daf1edff",
+          "instruction": "lea rsi, [rip - 0x120e26]"
+        },
+        {
+          "va": "0x1426c806d",
+          "bytes": "4181c2c7474f9c",
+          "instruction": "add r10d, 0x9c4f47c7"
+        },
+        {
+          "va": "0x1426c8074",
+          "bytes": "4131d2",
+          "instruction": "xor r10d, edx"
+        },
+        {
+          "va": "0x1426c8077",
+          "bytes": "488d0510000000",
+          "instruction": "lea rax, [rip + 0x10]"
+        },
+        {
+          "va": "0x1426c807e",
+          "bytes": "440fa4d20d",
+          "instruction": "shld edx, r10d, 0xd"
+        },
+        {
+          "va": "0x1426c8083",
+          "bytes": "480f47c6",
+          "instruction": "cmova rax, rsi"
+        },
+        {
+          "va": "0x1426c8087",
+          "bytes": "5e",
+          "instruction": "pop rsi"
+        },
+        {
+          "va": "0x1426c8088",
+          "bytes": "48870424",
+          "instruction": "xchg qword ptr [rsp], rax"
+        },
+        {
+          "va": "0x1426c808c",
+          "bytes": "c3",
+          "instruction": "ret"
+        }
+      ],
+      [
+        {
+          "va": "0x1426c808e",
+          "bytes": "56",
+          "instruction": "push rsi"
+        },
+        {
+          "va": "0x1426c808f",
+          "bytes": "4151",
+          "instruction": "push r9"
+        },
+        {
+          "va": "0x1426c8091",
+          "bytes": "41b918651769",
+          "instruction": "mov r9d, 0x69176518"
+        },
+        {
+          "va": "0x1426c8097",
+          "bytes": "41c1fa1f",
+          "instruction": "sar r10d, 0x1f"
+        },
+        {
+          "va": "0x1426c809b",
+          "bytes": "4181e92ae7ff78",
+          "instruction": "sub r9d, 0x78ffe72a"
+        },
+        {
+          "va": "0x1426c80a2",
+          "bytes": "41c1c11f",
+          "instruction": "rol r9d, 0x1f"
+        },
+        {
+          "va": "0x1426c80a6",
+          "bytes": "0f84197ed4ff",
+          "instruction": "je 0x14240fec5"
+        },
+        {
+          "va": "0x1426c80ac",
+          "bytes": "be19ded83e",
+          "instruction": "mov esi, 0x3ed8de19"
+        },
+        {
+          "va": "0x1426c80b1",
+          "bytes": "410fa4f110",
+          "instruction": "shld r9d, esi, 0x10"
+        },
+        {
+          "va": "0x1426c80b6",
+          "bytes": "41c1e111",
+          "instruction": "shl r9d, 0x11"
+        },
+        {
+          "va": "0x1426c80ba",
+          "bytes": "488d350f000000",
+          "instruction": "lea rsi, [rip + 0xf]"
+        },
+        {
+          "va": "0x1426c80c1",
+          "bytes": "4c8d0d8de24800",
+          "instruction": "lea r9, [rip + 0x48e28d]"
+        },
+        {
+          "va": "0x1426c80c8",
+          "bytes": "4c0f46ce",
+          "instruction": "cmovbe r9, rsi"
+        },
+        {
+          "va": "0x1426c80cc",
+          "bytes": "41ffe1",
+          "instruction": "jmp r9"
+        }
+      ],
+      [
+        {
+          "va": "0x142b56355",
+          "bytes": "4c8b0c24",
+          "instruction": "mov r9, qword ptr [rsp]"
+        },
+        {
+          "va": "0x142b56359",
+          "bytes": "48893424",
+          "instruction": "mov qword ptr [rsp], rsi"
+        },
+        {
+          "va": "0x142b5635d",
+          "bytes": "488d357df73c05",
+          "instruction": "lea rsi, [rip + 0x53cf77d]"
+        },
+        {
+          "va": "0x142b56364",
+          "bytes": "48873424",
+          "instruction": "xchg qword ptr [rsp], rsi"
+        },
+        {
+          "va": "0x142b56368",
+          "bytes": "48812c245fe9bd05",
+          "instruction": "sub qword ptr [rsp], 0x5bde95f"
+        },
+        {
+          "va": "0x142b56370",
+          "bytes": "c3",
+          "instruction": "ret"
+        }
+      ],
+      [
+        {
+          "va": "0x142871bdb",
+          "bytes": "4c8b1424",
+          "instruction": "mov r10, qword ptr [rsp]"
+        },
+        {
+          "va": "0x142871bdf",
+          "bytes": "4883ecf8",
+          "instruction": "sub rsp, -8"
+        },
+        {
+          "va": "0x142871be3",
+          "bytes": "488b1424",
+          "instruction": "mov rdx, qword ptr [rsp]"
+        },
+        {
+          "va": "0x142871be7",
+          "bytes": "4883c408",
+          "instruction": "add rsp, 8"
+        },
+        {
+          "va": "0x142871beb",
+          "bytes": "9d",
+          "instruction": "popfq"
+        },
+        {
+          "va": "0x142871bec",
+          "bytes": "53",
+          "instruction": "push rbx"
+        },
+        {
+          "va": "0x142871bed",
+          "bytes": "9c",
+          "instruction": "pushfq"
+        },
+        {
+          "va": "0x142871bee",
+          "bytes": "50",
+          "instruction": "push rax"
+        },
+        {
+          "va": "0x142871bef",
+          "bytes": "488d1dddeb87fd",
+          "instruction": "lea rbx, [rip - 0x2781423]"
+        },
+        {
+          "va": "0x142871bf6",
+          "bytes": "488d832d23f9ef",
+          "instruction": "lea rax, [rbx - 0x1006dcd3]"
+        },
+        {
+          "va": "0x142871bfd",
+          "bytes": "482d574504cd",
+          "instruction": "sub rax, -0x32fbbaa9"
+        },
+        {
+          "va": "0x142871c03",
+          "bytes": "482d50d67b20",
+          "instruction": "sub rax, 0x207bd650"
+        },
+        {
+          "va": "0x142871c09",
+          "bytes": "4889c3",
+          "instruction": "mov rbx, rax"
+        },
+        {
+          "va": "0x142871c0c",
+          "bytes": "58",
+          "instruction": "pop rax"
+        },
+        {
+          "va": "0x142871c0d",
+          "bytes": "9d",
+          "instruction": "popfq"
+        },
+        {
+          "va": "0x142871c0e",
+          "bytes": "48871c24",
+          "instruction": "xchg qword ptr [rsp], rbx"
+        },
+        {
+          "va": "0x142871c12",
+          "bytes": "c3",
+          "instruction": "ret"
+        }
+      ],
+      [
+        {
+          "va": "0x142880f59",
+          "bytes": "488da424f8ffffff",
+          "instruction": "lea rsp, [rsp - 8]"
+        },
+        {
+          "va": "0x142880f61",
+          "bytes": "4c890424",
+          "instruction": "mov qword ptr [rsp], r8"
+        },
+        {
+          "va": "0x142880f65",
+          "bytes": "4c8d05d77b4103",
+          "instruction": "lea r8, [rip + 0x3417bd7]"
+        },
+        {
+          "va": "0x142880f6c",
+          "bytes": "50",
+          "instruction": "push rax"
+        },
+        {
+          "va": "0x142880f6d",
+          "bytes": "498d80569d0fa2",
+          "instruction": "lea rax, [r8 - 0x5df062aa]"
+        },
+        {
+          "va": "0x142880f74",
+          "bytes": "4c8d803ad3635a",
+          "instruction": "lea r8, [rax + 0x5a63d33a]"
+        },
+        {
+          "va": "0x142880f7b",
+          "bytes": "58",
+          "instruction": "pop rax"
+        },
+        {
+          "va": "0x142880f7c",
+          "bytes": "9c",
+          "instruction": "pushfq"
+        },
+        {
+          "va": "0x142880f7d",
+          "bytes": "4883ec08",
+          "instruction": "sub rsp, 8"
+        },
+        {
+          "va": "0x142880f81",
+          "bytes": "48891c24",
+          "instruction": "mov qword ptr [rsp], rbx"
+        },
+        {
+          "va": "0x142880f85",
+          "bytes": "488da424f8ffffff",
+          "instruction": "lea rsp, [rsp - 8]"
+        },
+        {
+          "va": "0x142880f8d",
+          "bytes": "bba79ecc47",
+          "instruction": "mov ebx, 0x47cc9ea7"
+        },
+        {
+          "va": "0x142880f92",
+          "bytes": "4c893424",
+          "instruction": "mov qword ptr [rsp], r14"
+        },
+        {
+          "va": "0x142880f96",
+          "bytes": "41beb4908120",
+          "instruction": "mov r14d, 0x208190b4"
+        },
+        {
+          "va": "0x142880f9c",
+          "bytes": "4181c6277daa33",
+          "instruction": "add r14d, 0x33aa7d27"
+        },
+        {
+          "va": "0x142880fa3",
+          "bytes": "4429f3",
+          "instruction": "sub ebx, r14d"
+        },
+        {
+          "va": "0x142880fa6",
+          "bytes": "4c8d35d11e0402",
+          "instruction": "lea r14, [rip + 0x2041ed1]"
+        },
+        {
+          "va": "0x142880fad",
+          "bytes": "c1d31a",
+          "instruction": "rcl ebx, 0x1a"
+        },
+        {
+          "va": "0x142880fb0",
+          "bytes": "488d1d2f56f201",
+          "instruction": "lea rbx, [rip + 0x1f2562f]"
+        },
+        {
+          "va": "0x142880fb7",
+          "bytes": "4c0f44f3",
+          "instruction": "cmove r14, rbx"
+        },
+        {
+          "va": "0x142880fbb",
+          "bytes": "4981ee2056f201",
+          "instruction": "sub r14, 0x1f25620"
+        },
+        {
+          "va": "0x142880fc2",
+          "bytes": "41ffe6",
+          "instruction": "jmp r14"
+        }
+      ],
+      [
+        {
+          "va": "0x14299d85e",
+          "bytes": "4c8b3424",
+          "instruction": "mov r14, qword ptr [rsp]"
+        },
+        {
+          "va": "0x14299d862",
+          "bytes": "48890424",
+          "instruction": "mov qword ptr [rsp], rax"
+        },
+        {
+          "va": "0x14299d866",
+          "bytes": "488b842408000000",
+          "instruction": "mov rax, qword ptr [rsp + 8]"
+        },
+        {
+          "va": "0x14299d86e",
+          "bytes": "4889c3",
+          "instruction": "mov rbx, rax"
+        },
+        {
+          "va": "0x14299d871",
+          "bytes": "58",
+          "instruction": "pop rax"
+        },
+        {
+          "va": "0x14299d872",
+          "bytes": "4883c408",
+          "instruction": "add rsp, 8"
+        },
+        {
+          "va": "0x14299d876",
+          "bytes": "9d",
+          "instruction": "popfq"
+        },
+        {
+          "va": "0x14299d877",
+          "bytes": "50",
+          "instruction": "push rax"
+        },
+        {
+          "va": "0x14299d878",
+          "bytes": "9c",
+          "instruction": "pushfq"
+        },
+        {
+          "va": "0x14299d879",
+          "bytes": "488d052dce1c01",
+          "instruction": "lea rax, [rip + 0x11cce2d]"
+        },
+        {
+          "va": "0x14299d880",
+          "bytes": "488d80635fb600",
+          "instruction": "lea rax, [rax + 0xb65f63]"
+        },
+        {
+          "va": "0x14299d887",
+          "bytes": "488d00",
+          "instruction": "lea rax, [rax]"
+        },
+        {
+          "va": "0x14299d88a",
+          "bytes": "48054ff80fa2",
+          "instruction": "add rax, -0x5df007b1"
+        },
+        {
+          "va": "0x14299d890",
+          "bytes": "482da48c48a4",
+          "instruction": "sub rax, -0x5bb7735c"
+        },
+        {
+          "va": "0x14299d896",
+          "bytes": "9d",
+          "instruction": "popfq"
+        },
+        {
+          "va": "0x14299d897",
+          "bytes": "48870424",
+          "instruction": "xchg qword ptr [rsp], rax"
+        },
+        {
+          "va": "0x14299d89b",
+          "bytes": "c3",
+          "instruction": "ret"
+        }
+      ],
+      [
+        {
+          "va": "0x1423471bb",
+          "bytes": "4c870424",
+          "instruction": "xchg qword ptr [rsp], r8"
+        },
+        {
+          "va": "0x1423471bf",
+          "bytes": "c3",
+          "instruction": "ret"
+        }
+      ]
+    ],
+    "image_pointer": {
+      "va": "0x1422a0308",
+      "value": "0x14a41467f"
+    },
+    "candidate_next_va": "0x1423cfbd3",
+    "stop_va": "0x1423471bf",
+    "reasoning": "SHR r9d by 22 forces JNS to 0x142a98761. Its RET target is 0x144772080−0x20aa01b. At 0x1426c807e SHLD sets CF=1, so CMOVA is not taken. Later JZ and CMOVBE are not taken (nonzero SUB and SHL with CF=0). The RET from 0x142b56370 returns to 0x142347182. Since the low byte of EDX after XOR is 0xa4 (odd parity), CMOVNP selects the PE qword-derived target; next RET enters 0x142880f59. CMOVE keeps R14 (SUB gave ZF=0 and RCL preserves ZF). The block at 0x14299d85e returns to the stack exchange at 0x1423471bb. The R8-derived continuation is recorded as a candidate; the actual parser has not been located; do not infer the read-side converter from writer slots."
+  },
+  "branches": [
+    {
+      "kind": 0,
+      "status": "partial",
+      "handler": null,
+      "payload": "v3 单个 qword 的内存标签；不是 v4 handler 注册的证据。",
+      "evidence": [
+        {
+          "va": "0x140258db4",
+          "function_va": "0x140258af0",
+          "instruction": "call    sub_140355960",
+          "decompilation": "sub_140355960",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140258af0.c",
+            "../../w6_04_rules_aom/out/ida/140258af0.asm"
+          ],
+          "instruction_bytes": "e8a7cb0f00"
+        }
+      ]
+    },
+    {
+      "kind": 1,
+      "handler": "None",
+      "status": "partial",
+      "payload": "default 分支创建的无平台账号处理器；未见 kind 1 的非空 payload 生产点，不能断言恒为零。",
+      "condition": "default config branch; map key is 1, not input kind",
+      "slots": [
+        {
+          "table_name": "0x141b775c8",
+          "table_va": "0x141b775c8",
+          "offset": 240,
+          "slot_va": "0x141b776b8",
+          "target_va": "0x14022d6c0",
+          "name": "sub_14022D6C0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_NONE@sidistribution@@6B@",
+          "table_va": "0x141b77768",
+          "offset": 64,
+          "slot_va": "0x141b777a8",
+          "target_va": "0x14035c5b0",
+          "name": "sub_14035C5B0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_NONE@sidistribution@@6B@",
+          "table_va": "0x141b77768",
+          "offset": 72,
+          "slot_va": "0x141b777b0",
+          "target_va": "0x14035c5c0",
+          "name": "sub_14035C5C0",
+          "is_function": true
+        }
+      ],
+      "evidence": [
+        {
+          "va": "0x140229930",
+          "function_va": "0x1402295e0",
+          "instruction": "mov     byte ptr [rax+20h], 1",
+          "decompilation": "*(_BYTE *)(v38 + 32) = 1;",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "c6402001"
+        },
+        {
+          "va": "0x1402298b3",
+          "function_va": "0x1402295e0",
+          "instruction": "call    sub_14035C230",
+          "decompilation": "sub_14035C230(v31, v4);",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "e878291300"
+        },
+        {
+          "va": "0x14035c2c1",
+          "function_va": "0x14035c230",
+          "instruction": "lea     rax, ??_7USER_ACCOUNT_NONE@sidistribution@@6B@; const sidistribution::USER_ACCOUNT_NONE::`vftable'",
+          "decompilation": "USER_ACCOUNT_NONE::`vftable'",
+          "artifacts": [
+            "ida/14035c230.c",
+            "ida/14035c230.asm"
+          ],
+          "instruction_bytes": "488d05a0b48101"
+        },
+        {
+          "va": "0x14022d6c0",
+          "function_va": "0x14022d6c0",
+          "instruction": "mov     rax, [rcx+70h]",
+          "decompilation": "return *(_QWORD *)(a1 + 112);",
+          "artifacts": [
+            "ida/14022d6c0.c",
+            "ida/14022d6c0.asm"
+          ],
+          "instruction_bytes": "488b4170"
+        },
+        {
+          "va": "0x14035c5b0",
+          "function_va": "0x14035c5b0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5b0.c",
+            "ida/14035c5b0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x14035c5c0",
+          "function_va": "0x14035c5c0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5c0.c",
+            "ida/14035c5c0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        }
+      ]
+    },
+    {
+      "kind": 2,
+      "handler": "Steamworks",
+      "status": "static_use_verified",
+      "payload": "Steam 用户的 64 位 ID；登录从 SteamUser 接口取值，空接口时传 0。不是 Steam Workshop 文件 ID。",
+      "condition": "selected platform 2",
+      "slots": [
+        {
+          "table_name": "??_7DISTRIBUTION_STEAMWORKS@sidistribution@@6B@",
+          "table_va": "0x141b76018",
+          "offset": 240,
+          "slot_va": "0x141b76108",
+          "target_va": "0x1403599c0",
+          "name": "sub_1403599C0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_STEAMWORKS@sidistribution@@6B@",
+          "table_va": "0x141b8cf98",
+          "offset": 64,
+          "slot_va": "0x141b8cfd8",
+          "target_va": "0x14035c5b0",
+          "name": "sub_14035C5B0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_STEAMWORKS@sidistribution@@6B@",
+          "table_va": "0x141b8cf98",
+          "offset": 72,
+          "slot_va": "0x141b8cfe0",
+          "target_va": "0x14035c5c0",
+          "name": "sub_14035C5C0",
+          "is_function": true
+        }
+      ],
+      "evidence": [
+        {
+          "va": "0x140229aa2",
+          "function_va": "0x1402295e0",
+          "instruction": "mov     byte ptr [rax+20h], 2",
+          "decompilation": "*(_BYTE *)(v44 + 32) = 2;",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "c6402002"
+        },
+        {
+          "va": "0x140229671",
+          "function_va": "0x1402295e0",
+          "instruction": "call    sub_140357E00",
+          "decompilation": "sub_140357E00(v8, v4);",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "e88ae71200"
+        },
+        {
+          "va": "0x1403f31a9",
+          "function_va": "0x1403f3130",
+          "instruction": "lea     rax, ??_7USER_ACCOUNT_STEAMWORKS@sidistribution@@6B@; const sidistribution::USER_ACCOUNT_STEAMWORKS::`vftable'",
+          "decompilation": "USER_ACCOUNT_STEAMWORKS::`vftable'",
+          "artifacts": [
+            "ida/1403f3130.c",
+            "ida/1403f3130.asm"
+          ],
+          "instruction_bytes": "488d05e89d7901"
+        },
+        {
+          "va": "0x1403599c0",
+          "function_va": "0x1403599c0",
+          "instruction": "mov     rax, [rcx+70h]",
+          "decompilation": "return *(_QWORD *)(a1 + 112);",
+          "artifacts": [
+            "ida/1403599c0.c",
+            "ida/1403599c0.asm"
+          ],
+          "instruction_bytes": "488b4170"
+        },
+        {
+          "va": "0x14035c5b0",
+          "function_va": "0x14035c5b0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5b0.c",
+            "ida/14035c5b0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x14035c5c0",
+          "function_va": "0x14035c5c0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5c0.c",
+            "ida/14035c5c0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x1403f337d",
+          "function_va": "0x1403f31d0",
+          "instruction": "call    qword ptr [rax+10h]",
+          "decompilation": "v14 = v25[0];",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/1403f31d0.c",
+            "../../w6_04_rules_aom/out/ida/1403f31d0.asm"
+          ],
+          "instruction_bytes": "ff5010"
+        },
+        {
+          "va": "0x1403f338f",
+          "function_va": "0x1403f31d0",
+          "instruction": "call    sub_140355960",
+          "decompilation": "sub_140355960(v11, v12, v14);",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/1403f31d0.c",
+            "../../w6_04_rules_aom/out/ida/1403f31d0.asm"
+          ],
+          "instruction_bytes": "e8cc25f6ff"
+        }
+      ]
+    },
+    {
+      "kind": 3,
+      "handler": "Epic",
+      "status": "static_use_verified",
+      "payload": "EOS Product User ID 转为字符串后的 64 位哈希；并非 EOS 句柄指针。",
+      "condition": "selected platform 3",
+      "slots": [
+        {
+          "table_name": "??_7DISTRIBUTION_EPIC@sidistribution@@6B@",
+          "table_va": "0x141b771b8",
+          "offset": 240,
+          "slot_va": "0x141b772a8",
+          "target_va": "0x14035b580",
+          "name": "sub_14035B580",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_EPIC@sidistribution@@6B@",
+          "table_va": "0x141b8e888",
+          "offset": 64,
+          "slot_va": "0x141b8e8c8",
+          "target_va": "0x14035c5b0",
+          "name": "sub_14035C5B0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_EPIC@sidistribution@@6B@",
+          "table_va": "0x141b8e888",
+          "offset": 72,
+          "slot_va": "0x141b8e8d0",
+          "target_va": "0x14035c5c0",
+          "name": "sub_14035C5C0",
+          "is_function": true
+        }
+      ],
+      "evidence": [
+        {
+          "va": "0x1402299f2",
+          "function_va": "0x1402295e0",
+          "instruction": "mov     byte ptr [rax+20h], 3",
+          "decompilation": "*(_BYTE *)(v41 + 32) = 3;",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "c6402003"
+        },
+        {
+          "va": "0x1402296ba",
+          "function_va": "0x1402295e0",
+          "instruction": "call    sub_14035A2E0",
+          "decompilation": "sub_14035A2E0(v14, v4);",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "e8210c1300"
+        },
+        {
+          "va": "0x1403fb98d",
+          "function_va": "0x1403fb910",
+          "instruction": "lea     rax, ??_7USER_ACCOUNT_EPIC@sidistribution@@6B@; const sidistribution::USER_ACCOUNT_EPIC::`vftable'",
+          "decompilation": "USER_ACCOUNT_EPIC::`vftable'",
+          "artifacts": [
+            "ida/1403fb910.c",
+            "ida/1403fb910.asm"
+          ],
+          "instruction_bytes": "488d05f42e7901"
+        },
+        {
+          "va": "0x14035b580",
+          "function_va": "0x14035b580",
+          "instruction": "mov     rax, [rcx+70h]",
+          "decompilation": "return *(_QWORD *)(a1 + 112);",
+          "artifacts": [
+            "ida/14035b580.c",
+            "ida/14035b580.asm"
+          ],
+          "instruction_bytes": "488b4170"
+        },
+        {
+          "va": "0x14035c5b0",
+          "function_va": "0x14035c5b0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5b0.c",
+            "ida/14035c5b0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x14035c5c0",
+          "function_va": "0x14035c5c0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5c0.c",
+            "ida/14035c5c0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x1403fd186",
+          "function_va": "0x1403fd160",
+          "instruction": "call    sub_140489F10",
+          "decompilation": "v3 = sub_140489F10(a2);",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/1403fd160.c",
+            "../../w6_04_rules_aom/out/ida/1403fd160.asm"
+          ],
+          "instruction_bytes": "e885cd0800"
+        },
+        {
+          "va": "0x140489f3a",
+          "function_va": "0x140489f10",
+          "instruction": "call    cs:EOS_ProductUserId_ToString; EOSSDK-Win64-Shipping",
+          "decompilation": "EOS_ProductUserId_ToString",
+          "artifacts": [
+            "ida/140489f10.c",
+            "ida/140489f10.asm"
+          ],
+          "instruction_bytes": "ff15809b9401"
+        },
+        {
+          "va": "0x1403fd1b0",
+          "function_va": "0x1403fd160",
+          "instruction": "call    sub_140355960",
+          "decompilation": "sub_140355960(v5, v6, *(_QWORD *)(*(_QWORD *)(a1 + 72) + 32LL));",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/1403fd160.c",
+            "../../w6_04_rules_aom/out/ida/1403fd160.asm"
+          ],
+          "instruction_bytes": "e8ab87f5ff"
+        },
+        {
+          "va": "0x1405f57f6",
+          "function_va": "0x1405f57c0",
+          "instruction": "jmp     sub_1403F0C50",
+          "decompilation": "return sub_1403F0C50(v3, v2);",
+          "artifacts": [
+            "ida/1405f57c0.c",
+            "ida/1405f57c0.asm"
+          ],
+          "instruction_bytes": "e955b4dfff"
+        },
+        {
+          "va": "0x1403f0c57",
+          "function_va": "0x1403f0c50",
+          "instruction": "jb      sub_1403F01F0",
+          "decompilation": "return sub_1403F01F0(",
+          "artifacts": [
+            "ida/1403f0c50.c",
+            "ida/1403f0c50.asm"
+          ],
+          "instruction_bytes": "0f8293f5ffff"
+        },
+        {
+          "va": "0x1403f0280",
+          "function_va": "0x1403f01f0",
+          "instruction": "imul    rsi, r9",
+          "decompilation": "v28 = 0xB492B66FBE98F273uLL * *a1;",
+          "artifacts": [
+            "ida/1403f01f0.c",
+            "ida/1403f01f0.asm"
+          ],
+          "instruction_bytes": "490faff1"
+        }
+      ]
+    },
+    {
+      "kind": 4,
+      "status": "partial",
+      "handler": null,
+      "payload": "迁移函数尝试查找 kind 4；只有查到 handler 才把 kind 5 经 vslot +72 转为 kind 4。尚未发现该版注册/ID 域。",
+      "evidence": [
+        {
+          "va": "0x140356175",
+          "function_va": "0x140356100",
+          "instruction": "call    sub_140229D00",
+          "decompilation": "v9 = sub_140229D00(",
+          "artifacts": [
+            "ida/140356100.c",
+            "ida/140356100.asm"
+          ],
+          "instruction_bytes": "e8863bedff"
+        },
+        {
+          "va": "0x140356198",
+          "function_va": "0x140356100",
+          "instruction": "call    qword ptr [r8+48h]",
+          "decompilation": "*(_QWORD *)v10 + 72LL",
+          "artifacts": [
+            "ida/140356100.c",
+            "ida/140356100.asm"
+          ],
+          "instruction_bytes": "41ff5048"
+        },
+        {
+          "va": "0x1403561a4",
+          "function_va": "0x140356100",
+          "instruction": "call    sub_140355960",
+          "decompilation": "sub_140355960(a1, v12, v11);",
+          "artifacts": [
+            "ida/140356100.c",
+            "ida/140356100.asm"
+          ],
+          "instruction_bytes": "e8b7f7ffff"
+        }
+      ]
+    },
+    {
+      "kind": 5,
+      "status": "partial",
+      "handler": null,
+      "payload": "迁移 5→4 的旧值；无 kind 4 handler 时不执行这条转换。字段具体平台未证实。",
+      "evidence": [
+        {
+          "va": "0x14035615f",
+          "function_va": "0x140356100",
+          "instruction": "cmp     byte ptr [rdx], 5",
+          "decompilation": "if ( v3 != v5 && *(_BYTE *)v5 <= 5u )",
+          "artifacts": [
+            "ida/140356100.c",
+            "ida/140356100.asm"
+          ],
+          "instruction_bytes": "803a05"
+        }
+      ]
+    },
+    {
+      "kind": 9,
+      "status": "partial",
+      "handler": null,
+      "payload": "迁移调用将 kind 11 的 qword 原样转存到 9 并移除 11；不是 kind 9 自身注册的证据。",
+      "evidence": [
+        {
+          "va": "0x140356291",
+          "function_va": "0x140356100",
+          "instruction": "call    sub_140355960",
+          "decompilation": "sub_140355960(a1, v5, *(_QWORD *)(result + 8));",
+          "artifacts": [
+            "ida/140356100.c",
+            "ida/140356100.asm"
+          ],
+          "instruction_bytes": "e8caf6ffff"
+        }
+      ]
+    },
+    {
+      "kind": 11,
+      "handler": "PlayFab",
+      "status": "static_use_verified",
+      "payload": "登录响应的 Entity.Id 字符串的 64 位哈希；不是 Token 或另一个 PlayFab 字段。",
+      "condition": "if config supplies 11",
+      "slots": [
+        {
+          "table_name": "??_7DISTRIBUTION_PLAYFAB@sidistribution@@6B@",
+          "table_va": "0x141b77428",
+          "offset": 240,
+          "slot_va": "0x141b77518",
+          "target_va": "0x14035c170",
+          "name": "sub_14035C170",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_PLAYFAB@sidistribution@@6B@",
+          "table_va": "0x141b90068",
+          "offset": 64,
+          "slot_va": "0x141b900a8",
+          "target_va": "0x14035c5b0",
+          "name": "sub_14035C5B0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7USER_ACCOUNT_PLAYFAB@sidistribution@@6B@",
+          "table_va": "0x141b90068",
+          "offset": 72,
+          "slot_va": "0x141b900b0",
+          "target_va": "0x14035c5c0",
+          "name": "sub_14035C5C0",
+          "is_function": true
+        }
+      ],
+      "evidence": [
+        {
+          "va": "0x1402297e2",
+          "function_va": "0x1402295e0",
+          "instruction": "mov     byte ptr [rax+20h], 0Bh",
+          "decompilation": "*(_BYTE *)(v28 + 32) = 11;",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "c640200b"
+        },
+        {
+          "va": "0x140229703",
+          "function_va": "0x1402295e0",
+          "instruction": "call    sub_14035BF00",
+          "decompilation": "sub_14035BF00(v20, v4);",
+          "artifacts": [
+            "ida/1402295e0.c",
+            "ida/1402295e0.asm"
+          ],
+          "instruction_bytes": "e8f8271300"
+        },
+        {
+          "va": "0x1404061b6",
+          "function_va": "0x140406130",
+          "instruction": "lea     rax, ??_7USER_ACCOUNT_PLAYFAB@sidistribution@@6B@; const sidistribution::USER_ACCOUNT_PLAYFAB::`vftable'",
+          "decompilation": "USER_ACCOUNT_PLAYFAB::`vftable'",
+          "artifacts": [
+            "ida/140406130.c",
+            "ida/140406130.asm"
+          ],
+          "instruction_bytes": "488d05ab9e7801"
+        },
+        {
+          "va": "0x14035c170",
+          "function_va": "0x14035c170",
+          "instruction": "mov     rax, [rcx+70h]",
+          "decompilation": "return *(_QWORD *)(a1 + 112);",
+          "artifacts": [
+            "ida/14035c170.c",
+            "ida/14035c170.asm"
+          ],
+          "instruction_bytes": "488b4170"
+        },
+        {
+          "va": "0x14035c5b0",
+          "function_va": "0x14035c5b0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5b0.c",
+            "ida/14035c5b0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x14035c5c0",
+          "function_va": "0x14035c5c0",
+          "instruction": "mov     rax, rdx",
+          "decompilation": "return a2;",
+          "artifacts": [
+            "ida/14035c5c0.c",
+            "ida/14035c5c0.asm"
+          ],
+          "instruction_bytes": "4889d0"
+        },
+        {
+          "va": "0x14040664e",
+          "function_va": "0x140406490",
+          "instruction": "lea     rcx, aId_1; \"Id\"",
+          "decompilation": "v18 = sub_1410CB9A0(\"Id\");",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140406490.c",
+            "../../w6_04_rules_aom/out/ida/140406490.asm"
+          ],
+          "instruction_bytes": "488d0d759e7801"
+        },
+        {
+          "va": "0x1404069f4",
+          "function_va": "0x140406490",
+          "instruction": "call    sub_1405F57C0",
+          "decompilation": "v45 = sub_1405F57C0(v70);",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140406490.c",
+            "../../w6_04_rules_aom/out/ida/140406490.asm"
+          ],
+          "instruction_bytes": "e8c7ed1e00"
+        },
+        {
+          "va": "0x140406a01",
+          "function_va": "0x140406490",
+          "instruction": "call    sub_140355960",
+          "decompilation": "sub_140355960(v44, v46, v45);",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140406490.c",
+            "../../w6_04_rules_aom/out/ida/140406490.asm"
+          ],
+          "instruction_bytes": "e85aeff4ff"
+        },
+        {
+          "va": "0x1405f57f6",
+          "function_va": "0x1405f57c0",
+          "instruction": "jmp     sub_1403F0C50",
+          "decompilation": "return sub_1403F0C50(v3, v2);",
+          "artifacts": [
+            "ida/1405f57c0.c",
+            "ida/1405f57c0.asm"
+          ],
+          "instruction_bytes": "e955b4dfff"
+        },
+        {
+          "va": "0x1403f0c57",
+          "function_va": "0x1403f0c50",
+          "instruction": "jb      sub_1403F01F0",
+          "decompilation": "return sub_1403F01F0(",
+          "artifacts": [
+            "ida/1403f0c50.c",
+            "ida/1403f0c50.asm"
+          ],
+          "instruction_bytes": "0f8293f5ffff"
+        },
+        {
+          "va": "0x1403f0280",
+          "function_va": "0x1403f01f0",
+          "instruction": "imul    rsi, r9",
+          "decompilation": "v28 = 0xB492B66FBE98F273uLL * *a1;",
+          "artifacts": [
+            "ida/1403f01f0.c",
+            "ida/1403f01f0.asm"
+          ],
+          "instruction_bytes": "490faff1"
+        }
+      ]
+    }
+  ],
+  "writer_constructed_keys": [
+    1,
+    2,
+    3,
+    11
+  ],
+  "other_u8_values": {
+    "status": "unknown",
+    "known_writer_behavior": "若查表无对象，原样写 u64；不意味着读端接受任意 kind。",
+    "values": [
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255
+    ],
+    "stop_va": "0x140355eb0"
+  },
+  "count": 22,
+  "format": "moa. v4",
+  "tail": {
+    "structure": "u16le count, u16le revision=1, count*(u8 kind + u64le payload)",
+    "count": {
+      "va": "0x140355df3",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "v17 = (unsigned int)(a1[2] - *a1) >> 4",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "ff5028"
+    },
+    "revision": {
+      "va": "0x140355e12",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "&unk_141B75840, 2",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "ff5028"
+    },
+    "kind": {
+      "va": "0x140355e72",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "(*(_QWORD *)*a2 + 40LL))(*a2, v7, 1)",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "ff5028"
+    },
+    "payload": {
+      "va": "0x140355ecb",
+      "function_va": "0x140355db0",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "(*(_QWORD *)*a2 + 40LL))(*a2, &v16, 8)",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "ff5028"
+    },
+    "kind_dispatch": {
+      "va": "0x140355db0",
+      "function_va": "0x140355db0",
+      "instruction": "push    r15",
+      "decompilation": "sub_140229D00(v9, *v7)",
+      "artifacts": [
+        "../../w6_04_rules_aom/out/ida/140355db0.c",
+        "../../w6_04_rules_aom/out/ida/140355db0.asm"
+      ],
+      "instruction_bytes": "4157"
+    },
+    "revision_data_va": "0x141b75840",
+    "semantic_boundary": "Vector is copied from current type-handler context (0x140217900). Registered kind selects handler; payload may be transformed by the handler before write or passed through. Object domain and full kind map unknown.",
+    "reader_stop_va": "0x1423471b3",
+    "reader_evidence": [
+      {
+        "va": "0x140258dc7",
+        "function_va": "0x140258af0",
+        "instruction": "call    sub_140355F10",
+        "decompilation": "sub_140355F10",
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/140258af0.c",
+          "../../w6_04_rules_aom/out/ida/140258af0.asm"
+        ],
+        "instruction_bytes": "e844d10f00"
+      },
+      {
+        "va": "0x1423471b3",
+        "function_va": "0x14234710c",
+        "instruction": "jmp     r10",
+        "decompilation": null,
+        "artifacts": [
+          "../../w6_04_rules_aom/out/ida/14234710c.c",
+          "../../w6_04_rules_aom/out/ida/14234710c.asm"
+        ],
+        "instruction_bytes": "41ffe2"
+      }
+    ]
+  },
+  "counts_by_source": [
+    {
+      "source": "Editor 27",
+      "items_per_file": 0,
+      "files": 1
+    },
+    {
+      "source": "Football Manager 2024",
+      "items_per_file": 1,
+      "files": 21
+    }
+  ],
+  "kind_distribution": [
+    {
+      "kind": 2,
+      "entries": 21,
+      "payload_histogram": {
+        "0x01100001344ea3af": 1,
+        "0x0110000134eb2875": 20
+      }
+    }
+  ],
+  "samples": [
+    {
+      "source_family": "Editor 27",
+      "archive": "fm27.fmf",
+      "archive_sha256": "ca9cdc7836f24090a996de0564df5c63b18ef4834fd751bc3cdac034a24a04b2",
+      "member": "fm27/_data/details.aom",
+      "member_sha256": "b1d2d5fd61e7b918deb5697f5c6dfd7e552f5683220078b4f04d472212781f1b",
+      "member_size": 100,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 96,
+        "hex": "00000100",
+        "count": 0,
+        "revision": 1,
+        "entries": []
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_01",
+      "archive_sha256": "e796aa015a1254477a9f5f64089cea49d0d91012650e86f39d15052a7175c18f",
+      "member": "redacted_sample_02",
+      "member_sha256": "7fce92eb258a7726768c6679afd6f8c9089a2634d945da4e27d751c76551f088",
+      "member_size": 106,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 93,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_03",
+      "archive_sha256": "8c64bbfea357c3a65d12c240962d4c4af4311006cb4ba86ce49a6c74104e5e53",
+      "member": "redacted_sample_04",
+      "member_sha256": "45e422a634273e8a09aea14dafc6e2938d005b4f4893c2b8b679ee9ea25631f4",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_05",
+      "archive_sha256": "a988283b06ba36c46059f80341888b17fdba43619d49659f24479b1b02da584f",
+      "member": "redacted_sample_06",
+      "member_sha256": "db76141af81dac1e1d51f022f24a6f5db77e108e336b58c3b56f1300381436d9",
+      "member_size": 108,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 95,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_07",
+      "archive_sha256": "dd7932e072101a2ef44a6b1492137139bce5681bfd543b89789bd1b95f494fbb",
+      "member": "redacted_sample_08",
+      "member_sha256": "dbaa56d8bd9ceefce7650862e74dd8a45d803e8acd87b0ef9a102e4443c0a875",
+      "member_size": 113,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 100,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_09",
+      "archive_sha256": "082c4216e418235febf2e2055ed62561bec648760db8746e8c3bf4c4e983af91",
+      "member": "redacted_sample_10",
+      "member_sha256": "4603a6dc0305bade30dc2334a76f0e3b4d43aa6e2dcbcfa3b1662207e81261a4",
+      "member_size": 108,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 95,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_11",
+      "archive_sha256": "55ab5b31fa5ef937d9ead6552b8d217ffa397372078acf7833fac684685b2b1e",
+      "member": "redacted_sample_12",
+      "member_sha256": "58c919f9eea76acc4f83a7882d2c8cf08cfdef1b644d9a2abfc4fe5b8ea3ed77",
+      "member_size": 106,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 93,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_13",
+      "archive_sha256": "0021c9f03e26291517e0b7b6c21309ea95912020f740833837a00936a28bc229",
+      "member": "redacted_sample_14",
+      "member_sha256": "faf1ea9c0da390cf839c31d274b849a9ec545072e8956cf646603199f21f0de9",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_15",
+      "archive_sha256": "32b4efd2570d58b53c3d83dbe8adc3805ad587b6fb754e1321e83d809c834d82",
+      "member": "redacted_sample_16",
+      "member_sha256": "52e06c7143b0fc0cb44c01584939d0d22979761c6a533e39f63bca2e3d8c1654",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_17",
+      "archive_sha256": "3c649fe3ade548c5afc891b48e66c265e86245ae158d3254bfb31a366a5a3b6f",
+      "member": "redacted_sample_18",
+      "member_sha256": "c004e6046b776e2020f5721c2001f3aaf25b11a0d10e547eb13356245183246c",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_19",
+      "archive_sha256": "fe718764fc8a18f1004c240f328fb9ef95333ae344913730e441442db145a3e2",
+      "member": "redacted_sample_20",
+      "member_sha256": "271d7ff4a6699b12865d84770e60fd245a59880b4d2d07b36703c5fd779b5645",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_21",
+      "archive_sha256": "56ed01352d568bab9cc6f59f28f80e0f39889d58e4d3501e2b8b4123e328923d",
+      "member": "redacted_sample_22",
+      "member_sha256": "2b412573dd5843895738e4ac37d2725d3732384f45e935e88bdb10ec5a8225bd",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_23",
+      "archive_sha256": "4c8a260ee9b47fcd93540a99d895340ed2fb72742c3bf95fdec010b82fbfd991",
+      "member": "redacted_sample_24",
+      "member_sha256": "826ad4968a004c2a973464f3cb05077eca11fc2f170e846120e8e3dbdf990ecb",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_25",
+      "archive_sha256": "3ff04cd8d6e649302c2723129ea1ca7935c5cb455b9f302dde85181bf35f79a9",
+      "member": "redacted_sample_26",
+      "member_sha256": "0b7bcef6ebad2b37f401119be9fa541371cf37d57cde7632613f1e21c25c96e5",
+      "member_size": 108,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 95,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_27",
+      "archive_sha256": "604e16ab7748e66b478e631384c613be65dd908c9ea7f7faa5a5349c3317147e",
+      "member": "redacted_sample_28",
+      "member_sha256": "6ec7988693cb16289596ac3ea911b232ac0d9a12204a2bc5f6145b927d925292",
+      "member_size": 113,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 100,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_29",
+      "archive_sha256": "b0f63d8996dc60d5fc2bc9d23fbc733eec4fc7dc99e7725548f2a59b4fe4af3d",
+      "member": "redacted_sample_30",
+      "member_sha256": "9d1bfc40f3036ed7e4b96f01df77051b7e6936ec5252191e3bb1a7006cd641df",
+      "member_size": 112,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 99,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_31",
+      "archive_sha256": "55fa6a357d72f0663192a7d4b100aa35b8cd1eb92f9d05adc2b38f52b5f760e2",
+      "member": "redacted_sample_32",
+      "member_sha256": "93e7f4259f8d6b7f2ce2c1f39b626e56c956a0b2b979f1636fe945ed0591a0b4",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_33",
+      "archive_sha256": "9c6e4b39e0d9b57cf2437d5c09746e159001b4ecc6cb61909315fedaad780081",
+      "member": "redacted_sample_34",
+      "member_sha256": "ddcb9fa78dcf0ff10e8a5ebff1d42c0e9d87bbfaf56fccf396a3ca00d957d24d",
+      "member_size": 107,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 94,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "redacted_sample_35",
+      "archive_sha256": "d673e926c23d5099e06b1be6da10a8945b4e9254efa986022f378ed8bbb83288",
+      "member": "redacted_sample_36",
+      "member_sha256": "2cde6c6dd7896ea486f724f097b943c2692a149e01e54b03f48ed6c549a1363f",
+      "member_size": 105,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 92,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "中国入欧洲.fmf",
+      "archive_sha256": "e803a41a8fe9a37927b50be8e834c2adbb621bda3e1b22f2ce2a0e371c4838ed",
+      "member": "中国入欧洲/_data/details.aom",
+      "member_sha256": "2c235834111af6244a3fe45527012a7f0d824948d0982795478a46f41d2de4dd",
+      "member_size": 111,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 98,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "工农杯.fmf",
+      "archive_sha256": "21fcd84aebb5b0c68e92a8f5e8acf7977a06f76a15ee1942f7cc11e07c19ae56",
+      "member": "工农杯/_data/details.aom",
+      "member_sha256": "ca09b3a201e749f28eb27eaca57a8dd45a6b632889f7d415aad5518f0d6f0bb6",
+      "member_size": 105,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 92,
+        "hex": "01000100027528eb3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x0110000134eb2875"
+          }
+        ]
+      }
+    },
+    {
+      "source_family": "Football Manager 2024",
+      "archive": "英格兰入欧 无劳工证 12-5.fmf",
+      "archive_sha256": "4766f2d896d4477600429103a623cff4c0297cde5dae7029b20d00944a049db0",
+      "member": "英格兰入欧+无劳工证+12-5/_data/details.aom",
+      "member_sha256": "d5fda3b29c2223d24703eab51d659e5dc2295eca6bbd5b86c7e4a0109184b536",
+      "member_size": 128,
+      "diff_bytes": 0,
+      "tail": {
+        "offset": 115,
+        "hex": "0100010002afa34e3401001001",
+        "count": 1,
+        "revision": 1,
+        "entries": [
+          {
+            "kind": 2,
+            "payload_u64": "0x01100001344ea3af"
+          }
+        ]
+      }
+    }
+  ],
+  "sampling_limit": "21 FM24 samples are not 21 independent kinds; FM27 sample is empty. Runtime evidence remains L4=0."
+}

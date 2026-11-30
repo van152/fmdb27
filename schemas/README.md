@@ -14,6 +14,9 @@ executable code, decompiler output, reader excerpts, or long game text**.
 - `w5_02_rule_group_dictionary/` contains structural rule declarations, field
   labels, enum identifiers and integer mappings. Observed competition samples,
   usage samples and editor hints are omitted.
+- `fmf_basic_instance_schema.json` contains only observed parent paths, field IDs
+  and XML tags from a user-supplied official `basic comps.fmf`. It powers the
+  XML-first validator and contains no XML content or game text.
 - `w5_03_league_db_changes_dictionary.json`, `ext3_hard_enums_l3.json` and
   `ext2_fm27_new_fields.json` are smaller standalone metadata modules.
 - JSON modules use UTF-8, sorted keys and compact deterministic serialization.

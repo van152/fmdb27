@@ -1,0 +1,1123 @@
+{
+  "schema_version": 1,
+  "binary": "editor.exe",
+  "binary_sha256": "20b00d9a52281ef4eeb28af70450d00043578d516280b28a4f4c1a2c1f239002",
+  "image_base": "0x140000000",
+  "l4": 0,
+  "record_bytes": 25,
+  "members": 68,
+  "records": 16724,
+  "diff_bytes": 0,
+  "layout": [
+    {
+      "name": "context_override",
+      "offset": 19,
+      "wire_type": "i8",
+      "status": "partial",
+      "confirmed": "0xff/-1 用调用者补值；0x140a3f410 取所选 stage 配置 +479，取不到时回退 0。其他输入原样写入 FIXTURE / FIXTURE_RESULT +63。通用初始化路径也从配置 +479 复制到该槽；完整业务枚举未证实。",
+      "stop_va": "0x140bb0ce1",
+      "evidence": [
+        {
+          "va": "0x140a3fd21",
+          "function_va": "0x140a3fca0",
+          "instruction": "cmp     r12b, 0FFh",
+          "decompilation": "if ( v14 == -1 )",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3fca0.c",
+            "../../w6_04_rules_aom/out/ida/140a3fca0.asm"
+          ],
+          "instruction_bytes": "4180fcff"
+        },
+        {
+          "va": "0x140a3fd27",
+          "function_va": "0x140a3fca0",
+          "instruction": "mov     r12d, dword ptr [rsp+198h+arg_20]",
+          "decompilation": "if ( v14 == -1 )",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3fca0.c",
+            "../../w6_04_rules_aom/out/ida/140a3fca0.asm"
+          ],
+          "instruction_bytes": "448ba424c0010000"
+        },
+        {
+          "va": "0x140a3f410",
+          "function_va": "0x140a3f1b0",
+          "instruction": "movzx   r13d, byte ptr [rax+1DFh]",
+          "decompilation": "(*(_QWORD *)v24 + 1000LL))(v24) + 479)",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3f1b0.c",
+            "../../w6_04_rules_aom/out/ida/140a3f1b0.asm"
+          ],
+          "instruction_bytes": "440fb6a8df010000"
+        },
+        {
+          "va": "0x140a3f41a",
+          "function_va": "0x140a3f1b0",
+          "instruction": "xor     r13d, r13d",
+          "decompilation": "v25 = 0;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3f1b0.c",
+            "../../w6_04_rules_aom/out/ida/140a3f1b0.asm"
+          ],
+          "instruction_bytes": "4531ed"
+        },
+        {
+          "va": "0x140a3f979",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    sub_140A3FCA0",
+          "decompilation": "LOBYTE(v70) = v25;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3f1b0.c",
+            "../../w6_04_rules_aom/out/ida/140a3f1b0.asm"
+          ],
+          "instruction_bytes": "e822030000"
+        },
+        {
+          "va": "0x140a40bb5",
+          "function_va": "0x140a3fca0",
+          "instruction": "call    sub_140BB1400",
+          "decompilation": "sub_140BB1400(",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3fca0.c",
+            "../../w6_04_rules_aom/out/ida/140a3fca0.asm"
+          ],
+          "instruction_bytes": "e846081700"
+        },
+        {
+          "va": "0x140bb1798",
+          "function_va": "0x140bb1400",
+          "instruction": "mov     [rdi+3Fh], r14b",
+          "decompilation": "*(_BYTE *)(v25 + 63) = a10;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb1400.c",
+            "../../w6_04_rules_aom/out/ida/140bb1400.asm"
+          ],
+          "instruction_bytes": "4488773f"
+        },
+        {
+          "va": "0x140bb0ce1",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+3Fh], al",
+          "decompilation": "*(_BYTE *)(v83 + 63) = a12;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb0220.c",
+            "../../w6_04_rules_aom/out/ida/140bb0220.asm"
+          ],
+          "instruction_bytes": "4188473f"
+        },
+        {
+          "va": "0x140b2d5e1",
+          "function_va": "0x140b2d440",
+          "instruction": "mov     [rsi+3Fh], al",
+          "decompilation": "*(_BYTE *)(a2 + 63) = *(_BYTE *)(*(_QWORD *)(a1 + 240) + 479LL);",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140b2d440.c",
+            "../../w6_04_rules_aom/out/ida/140b2d440.asm"
+          ],
+          "instruction_bytes": "88463f"
+        }
+      ],
+      "histogram": [
+        {
+          "value": -1,
+          "records": 16724
+        }
+      ]
+    },
+    {
+      "name": "fixture_flag_byte",
+      "offset": 20,
+      "wire_type": "u8",
+      "status": "static_use_verified",
+      "confirmed": "非零门控后 DL 仍携带完整字节，经两类对象的 vslot +0xc8 写入 +0x3d，并将缓存优先级 +0x55 置 0xff。优先级计算直接将此字节加到基础优先级并写回缓存：这是优先级加值，不是逐位判定。",
+      "limitation": "0 不触发覆盖，保留由通用初始化从配置 +324 设置的加值；非零字节参与 8 位加法。不扩展为所有 0..255 均为有效业务值。其他生成路径不一定应用该字段。",
+      "stop_va": "0x140bb0d0c",
+      "slots": [
+        {
+          "table_name": "??_7FIXTURE@sicomps@@6B@",
+          "table_va": "0x141d60cd8",
+          "offset": 200,
+          "slot_va": "0x141d60da0",
+          "target_va": "0x1410c24c0",
+          "name": "sub_1410C24C0",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7FIXTURE_RESULT@sicomps@@6B@",
+          "table_va": "0x141b49bd8",
+          "offset": 200,
+          "slot_va": "0x141b49ca0",
+          "target_va": "0x1410c24c0",
+          "name": "sub_1410C24C0",
+          "is_function": true
+        }
+      ],
+      "evidence": [
+        {
+          "va": "0x140a413ca",
+          "function_va": "0x140a3fca0",
+          "instruction": "movzx   eax, byte ptr [rdi+16h]",
+          "decompilation": "*((_BYTE *)a2 + 22));",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3fca0.c",
+            "../../w6_04_rules_aom/out/ida/140a3fca0.asm"
+          ],
+          "instruction_bytes": "0fb64716"
+        },
+        {
+          "va": "0x140a41425",
+          "function_va": "0x140a3fca0",
+          "instruction": "call    sub_140BB0220",
+          "decompilation": "sub_140BB0220(",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3fca0.c",
+            "../../w6_04_rules_aom/out/ida/140a3fca0.asm"
+          ],
+          "instruction_bytes": "e8f6ed1600"
+        },
+        {
+          "va": "0x140b2d5c3",
+          "function_va": "0x140b2d440",
+          "instruction": "call    qword ptr [rax+0C8h]",
+          "decompilation": "*(unsigned __int8 *)(v16 + 324)",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140b2d440.c",
+            "../../w6_04_rules_aom/out/ida/140b2d440.asm"
+          ],
+          "instruction_bytes": "ff90c8000000"
+        },
+        {
+          "va": "0x140bb0cec",
+          "function_va": "0x140bb0220",
+          "instruction": "test    dl, dl",
+          "decompilation": "if ( a13 != 0 )",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb0220.c",
+            "../../w6_04_rules_aom/out/ida/140bb0220.asm"
+          ],
+          "instruction_bytes": "84d2"
+        },
+        {
+          "va": "0x140bb0cf6",
+          "function_va": "0x140bb0220",
+          "instruction": "call    qword ptr [rax+0C8h]",
+          "decompilation": "*(_QWORD *)v83 + 200LL",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb0220.c",
+            "../../w6_04_rules_aom/out/ida/140bb0220.asm"
+          ],
+          "instruction_bytes": "ff90c8000000"
+        },
+        {
+          "va": "0x1410c24c0",
+          "function_va": "0x1410c24c0",
+          "instruction": "mov     [rcx+3Dh], dl",
+          "decompilation": "*(_BYTE *)(a1 + 61) = a2;",
+          "artifacts": [
+            "ida/1410c24c0.c",
+            "ida/1410c24c0.asm"
+          ],
+          "instruction_bytes": "88513d"
+        },
+        {
+          "va": "0x1410c24c3",
+          "function_va": "0x1410c24c0",
+          "instruction": "mov     byte ptr [rcx+55h], 0FFh",
+          "decompilation": "*(_BYTE *)(a1 + 85) = -1;",
+          "artifacts": [
+            "ida/1410c24c0.c",
+            "ida/1410c24c0.asm"
+          ],
+          "instruction_bytes": "c64155ff"
+        },
+        {
+          "va": "0x1410bf45b",
+          "function_va": "0x1410bf060",
+          "instruction": "add     bpl, [rdi+3Dh]",
+          "decompilation": "*a2 = *(_BYTE *)(a1 + 61) + v16;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/1410bf060.c",
+            "../../w6_04_rules_aom/out/ida/1410bf060.asm"
+          ],
+          "instruction_bytes": "40026f3d"
+        },
+        {
+          "va": "0x140bb0d0c",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+55h], al",
+          "decompilation": "*(_BYTE *)(v83 + 85) = v110;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb0220.c",
+            "../../w6_04_rules_aom/out/ida/140bb0220.asm"
+          ],
+          "instruction_bytes": "41884755"
+        }
+      ],
+      "histogram": [
+        {
+          "value": 0,
+          "records": 16723
+        },
+        {
+          "value": 6,
+          "records": 1
+        }
+      ]
+    },
+    {
+      "name": "sequence_byte",
+      "offset": 21,
+      "wire_type": "u8",
+      "status": "partial",
+      "confirmed": "三条 fixture 生成路径把完整字节存入 +0x3b。vslot +0xc0 在当前 +0x3a 为 0xff、指定赛事/阶段检查通过时用 +0x3b 填入 +0x3a；返回该字节。仅证实缓存槽的 0xff 缺省，不把输入 0xff 强行定义为无序号或推断完整枚举。",
+      "stop_va": "0x1410c819b",
+      "gated_competition_ids": [
+        102430,
+        2000179924,
+        2000317037
+      ],
+      "slots": [
+        {
+          "table_name": "??_7FIXTURE@sicomps@@6B@",
+          "table_va": "0x141d60cd8",
+          "offset": 192,
+          "slot_va": "0x141d60d98",
+          "target_va": "0x1410c8190",
+          "name": "sub_1410C8190",
+          "is_function": true
+        },
+        {
+          "table_name": "??_7FIXTURE_RESULT@sicomps@@6B@",
+          "table_va": "0x141b49bd8",
+          "offset": 192,
+          "slot_va": "0x141b49c98",
+          "target_va": "0x1410c8190",
+          "name": "sub_1410C8190",
+          "is_function": true
+        }
+      ],
+      "evidence": [
+        {
+          "va": "0x140bb0cce",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+3Bh], al",
+          "decompilation": "*(_BYTE *)(v83 + 59) = v111;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb0220.c",
+            "../../w6_04_rules_aom/out/ida/140bb0220.asm"
+          ],
+          "instruction_bytes": "4188473b"
+        },
+        {
+          "va": "0x140bb178d",
+          "function_va": "0x140bb1400",
+          "instruction": "mov     [rdi+3Bh], al",
+          "decompilation": "*(_BYTE *)(v25 + 59) = a2;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb1400.c",
+            "../../w6_04_rules_aom/out/ida/140bb1400.asm"
+          ],
+          "instruction_bytes": "88473b"
+        },
+        {
+          "va": "0x140a40102",
+          "function_va": "0x140a3fca0",
+          "instruction": "call    sub_140BB18E0",
+          "decompilation": "sub_140BB18E0(",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140a3fca0.c",
+            "../../w6_04_rules_aom/out/ida/140a3fca0.asm"
+          ],
+          "instruction_bytes": "e8d9171700"
+        },
+        {
+          "va": "0x140bb1ac9",
+          "function_va": "0x140bb18e0",
+          "instruction": "mov     [r14+3Bh], bl",
+          "decompilation": "*(_BYTE *)(v20 + 59) = a2;",
+          "artifacts": [
+            "../../w6_04_rules_aom/out/ida/140bb18e0.c",
+            "../../w6_04_rules_aom/out/ida/140bb18e0.asm"
+          ],
+          "instruction_bytes": "41885e3b"
+        },
+        {
+          "va": "0x1410c8195",
+          "function_va": "0x1410c8190",
+          "instruction": "cmp     byte ptr [rcx+3Ah], 0FFh",
+          "decompilation": "if ( *(_BYTE *)(a1 + 58) == 0xFF )",
+          "artifacts": [
+            "ida/1410c8190.c",
+            "ida/1410c8190.asm"
+          ],
+          "instruction_bytes": "80793aff"
+        },
+        {
+          "va": "0x1410c81ba",
+          "function_va": "0x1410c8190",
+          "instruction": "cmp     edx, 1901Eh",
+          "decompilation": "if ( v4 == 102430 || v4 == 2000317037 || v4 == 2000179924 )",
+          "artifacts": [
+            "ida/1410c8190.c",
+            "ida/1410c8190.asm"
+          ],
+          "instruction_bytes": "81fa1e900100"
+        },
+        {
+          "va": "0x1410c81f3",
+          "function_va": "0x1410c8190",
+          "instruction": "call    sub_140958490",
+          "decompilation": "v7 = sub_140958490(v5, *(unsigned __int8 *)(a1 + 56), -1, 0, 1);",
+          "artifacts": [
+            "ida/1410c8190.c",
+            "ida/1410c8190.asm"
+          ],
+          "instruction_bytes": "e8980289ff"
+        },
+        {
+          "va": "0x1410c8217",
+          "function_va": "0x1410c8190",
+          "instruction": "mov     [rcx+3Ah], al",
+          "decompilation": "*(_BYTE *)(v6 + 58) = *(_BYTE *)(v6 + 59);",
+          "artifacts": [
+            "ida/1410c8190.c",
+            "ida/1410c8190.asm"
+          ],
+          "instruction_bytes": "88413a"
+        },
+        {
+          "va": "0x1410c819b",
+          "function_va": "0x1410c8190",
+          "instruction": "movzx   eax, byte ptr [rcx+3Ah]",
+          "decompilation": "return *(unsigned __int8 *)(a1 + 58);",
+          "artifacts": [
+            "ida/1410c8190.c",
+            "ida/1410c8190.asm"
+          ],
+          "instruction_bytes": "0fb6413a"
+        }
+      ],
+      "histogram": [
+        {
+          "value": 0,
+          "records": 493
+        },
+        {
+          "value": 1,
+          "records": 493
+        },
+        {
+          "value": 2,
+          "records": 493
+        },
+        {
+          "value": 3,
+          "records": 491
+        },
+        {
+          "value": 4,
+          "records": 491
+        },
+        {
+          "value": 5,
+          "records": 491
+        },
+        {
+          "value": 6,
+          "records": 491
+        },
+        {
+          "value": 7,
+          "records": 491
+        },
+        {
+          "value": 8,
+          "records": 491
+        },
+        {
+          "value": 9,
+          "records": 491
+        },
+        {
+          "value": 10,
+          "records": 491
+        },
+        {
+          "value": 11,
+          "records": 485
+        },
+        {
+          "value": 12,
+          "records": 485
+        },
+        {
+          "value": 13,
+          "records": 485
+        },
+        {
+          "value": 14,
+          "records": 481
+        },
+        {
+          "value": 15,
+          "records": 481
+        },
+        {
+          "value": 16,
+          "records": 481
+        },
+        {
+          "value": 17,
+          "records": 481
+        },
+        {
+          "value": 18,
+          "records": 476
+        },
+        {
+          "value": 19,
+          "records": 476
+        },
+        {
+          "value": 20,
+          "records": 476
+        },
+        {
+          "value": 21,
+          "records": 476
+        },
+        {
+          "value": 22,
+          "records": 411
+        },
+        {
+          "value": 23,
+          "records": 405
+        },
+        {
+          "value": 24,
+          "records": 405
+        },
+        {
+          "value": 25,
+          "records": 405
+        },
+        {
+          "value": 26,
+          "records": 365
+        },
+        {
+          "value": 27,
+          "records": 365
+        },
+        {
+          "value": 28,
+          "records": 361
+        },
+        {
+          "value": 29,
+          "records": 361
+        },
+        {
+          "value": 30,
+          "records": 299
+        },
+        {
+          "value": 31,
+          "records": 299
+        },
+        {
+          "value": 32,
+          "records": 299
+        },
+        {
+          "value": 33,
+          "records": 269
+        },
+        {
+          "value": 34,
+          "records": 189
+        },
+        {
+          "value": 35,
+          "records": 189
+        },
+        {
+          "value": 36,
+          "records": 156
+        },
+        {
+          "value": 37,
+          "records": 156
+        },
+        {
+          "value": 38,
+          "records": 86
+        },
+        {
+          "value": 39,
+          "records": 72
+        },
+        {
+          "value": 40,
+          "records": 72
+        },
+        {
+          "value": 41,
+          "records": 72
+        },
+        {
+          "value": 42,
+          "records": 72
+        },
+        {
+          "value": 43,
+          "records": 72
+        },
+        {
+          "value": 44,
+          "records": 72
+        },
+        {
+          "value": 45,
+          "records": 72
+        },
+        {
+          "value": 255,
+          "records": 510
+        }
+      ],
+      "l2_names": {
+        "source": "W2-03 warehouse comps.uid → lang_en[table_type=25,slot=s0]",
+        "matches": [
+          {
+            "uid": 102430,
+            "name": "Japanese League Cup"
+          },
+          {
+            "uid": 2000179924,
+            "name": "UEFA Women's Champions League"
+          },
+          {
+            "uid": 2000317037,
+            "name": "FIFA Women’s World Cup Playoff Tournament"
+          }
+        ]
+      }
+    }
+  ],
+  "common_reader": {
+    "va": "0x140a3f8ce",
+    "function_va": "0x140a3f1b0",
+    "instruction": "call    qword ptr [rax+28h]",
+    "decompilation": null,
+    "artifacts": [
+      "../../w6_04_rules_aom/out/ida/140a3f1b0.c",
+      "../../w6_04_rules_aom/out/ida/140a3f1b0.asm"
+    ],
+    "instruction_bytes": "ff5028"
+  },
+  "nonzero_priority_sample": [
+    {
+      "member": "comps/fixtures_28.dbc",
+      "index": 9,
+      "offset": 242,
+      "raw_hex": "8e02000076020000ea07d007001808ffffffffff060001ffff",
+      "fields": {
+        "team_a_id": 654,
+        "team_b_id": 630,
+        "calendar_year": 2026,
+        "kickoff_hhmm": 2000,
+        "weekday_override": 0,
+        "day_of_month": 24,
+        "month": 8,
+        "venue_ref": -1,
+        "context_override": -1,
+        "fixture_flag_byte": 6,
+        "sequence_byte": 0,
+        "use_explicit_pair": 1,
+        "team_a_goals": -1,
+        "team_b_goals": -1
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "member": "comps/fixtures_0.dbc",
+      "fixture_id": 0,
+      "count": 156,
+      "sha256": "d09f4cb84fa416890c20d9ccbd516db61638bbad2e7519dcb94e4d6fba6ab923",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_1.dbc",
+      "fixture_id": 1,
+      "count": 156,
+      "sha256": "6d857a7272a7e44682732e530c9dd3b495af1af1c6a13d36f43bfb1caad12ece",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_2.dbc",
+      "fixture_id": 2,
+      "count": 110,
+      "sha256": "016d24c6826fea3d71b5a9e46fde7a2518d3e19068e2d6e601c54981bcd5340e",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_3.dbc",
+      "fixture_id": 3,
+      "count": 138,
+      "sha256": "1a8d4545ad8df69708d63a4a71b3154aded06bdbef42d91cfccfcc38ff2173a4",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_4.dbc",
+      "fixture_id": 4,
+      "count": 66,
+      "sha256": "73f745db38cea5e919696b990751dec2cf2a39f1861131836dcc0ed6698c0a1b",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_5.dbc",
+      "fixture_id": 5,
+      "count": 273,
+      "sha256": "e7ace68a3e8248edbbe645779e13f1798cf06134ebae569bd717d11f776dcc8e",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_6.dbc",
+      "fixture_id": 6,
+      "count": 272,
+      "sha256": "63178a723a551529047d1d02fb00c9063c45fd3f9529b4a4217030e76a3e6d4b",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_7.dbc",
+      "fixture_id": 7,
+      "count": 273,
+      "sha256": "a24d552a0ced80c50a328c8f57e0e3fe3799e96833b558378f0559c029ed7a71",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_8.dbc",
+      "fixture_id": 8,
+      "count": 198,
+      "sha256": "b7001192d64c731ff03ef96e3db4f9374d1cef43f586c90fc5ae729d8feb6460",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_9.dbc",
+      "fixture_id": 9,
+      "count": 198,
+      "sha256": "c66a5a7709e1eeb7118b14bc350bd9b9f2bfc63edc9cac4f046f54056e0dcd41",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_10.dbc",
+      "fixture_id": 10,
+      "count": 198,
+      "sha256": "136947bdb26ce1fd499bb6a49c6f2fad2723b70100b1e827f94b6a246730563a",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_11.dbc",
+      "fixture_id": 11,
+      "count": 306,
+      "sha256": "8e7faeba7c3d2ae3cd7914b1cdfbc82965609a5fe87196f24f9a6d770ca906bf",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_12.dbc",
+      "fixture_id": 12,
+      "count": 306,
+      "sha256": "9c9f18efbdcdbed4edbd5ce09d9960eca82eb97189db9e71eec3b07a1b511281",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_13.dbc",
+      "fixture_id": 13,
+      "count": 240,
+      "sha256": "adbfa09f631b3517fe3197462418e801adf6280f12bedd652a6144a66ed7eab2",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_14.dbc",
+      "fixture_id": 14,
+      "count": 240,
+      "sha256": "650dfb6fb1295c62c4d6d81f3a496e6be6aaf13a2a474650f6d4bf726f40f594",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_15.dbc",
+      "fixture_id": 15,
+      "count": 210,
+      "sha256": "2a18ffd4a1ff9cf892ae8c6b4ebce2aac05e561221389df88c75f2bd9b8f5207",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_16.dbc",
+      "fixture_id": 16,
+      "count": 210,
+      "sha256": "e82b31b57080d08a4821c785e0ed5cb7e16b97fce74aa355a12d6d787ec282ba",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_17.dbc",
+      "fixture_id": 17,
+      "count": 132,
+      "sha256": "163f7bac4beb92eced77f895d722c470d9ca9bd1b6f62cdb759efa6c159d9372",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_18.dbc",
+      "fixture_id": 18,
+      "count": 132,
+      "sha256": "f10b851ac7ffbc221d038529d2ffcdd044bd9690e939047b631463c2690799a0",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_19.dbc",
+      "fixture_id": 19,
+      "count": 132,
+      "sha256": "b351927998f28dc17dfdec90dd8da1e98b72fe2c612e713448a8b6149d761e60",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_20.dbc",
+      "fixture_id": 20,
+      "count": 132,
+      "sha256": "8a2537adc3d79847646d925c14cdd8e3ab5601cfd849b30619e501bed7f42dfd",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_21.dbc",
+      "fixture_id": 21,
+      "count": 90,
+      "sha256": "4532a829964235cf11bc731c2e8be8c9a84b1aa7cd7bf6cfd710e75682f2bd92",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_22.dbc",
+      "fixture_id": 22,
+      "count": 552,
+      "sha256": "9568ea2e125136dff758768fed38a7c408086059fa473be00f70405da016736e",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_23.dbc",
+      "fixture_id": 23,
+      "count": 552,
+      "sha256": "fb39999ab80d64bef3743d9b3119aed4f45fda2aa54d7e27a11ed9922c3e4cc3",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_24.dbc",
+      "fixture_id": 24,
+      "count": 552,
+      "sha256": "7290aa93ab420bd4300c065f25635b89f4c864952487bc757ded536994bdec13",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_25.dbc",
+      "fixture_id": 25,
+      "count": 552,
+      "sha256": "ce7c677bb694ab0fb41da571b564d56d5084ab43c5a203567a31d4e81d66146f",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_26.dbc",
+      "fixture_id": 26,
+      "count": 552,
+      "sha256": "60d59e156ac5035463215d517353eef53fb18d1d3168900a1a78060276d8141d",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_27.dbc",
+      "fixture_id": 27,
+      "count": 552,
+      "sha256": "dc092ddbc11ce9964ccb333ba00c23459287ed890f7684c711ca7e900718bf80",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_28.dbc",
+      "fixture_id": 28,
+      "count": 380,
+      "sha256": "7b160a530d24bed84db00280a4ca3e78a1e77e48a5f06006e1cd38152501ed43",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_29.dbc",
+      "fixture_id": 29,
+      "count": 132,
+      "sha256": "57e6733c906f35af4312b802f6ac93c7bdbcd1f4600e02e729fa6dd154a01c75",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_30.dbc",
+      "fixture_id": 30,
+      "count": 182,
+      "sha256": "3692dc683dc0d83664a3142bf699d66592d07954d1f633845bf55a6549d2c0ac",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_31.dbc",
+      "fixture_id": 31,
+      "count": 306,
+      "sha256": "76b9b3a336467d2544d7cff84c2decaa034cce38f636f649a910d0d87450f3f1",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_32.dbc",
+      "fixture_id": 32,
+      "count": 380,
+      "sha256": "57917232e7dc4d016693088370030b0c399fbe6a8a73185646bcbe7f652527c2",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_33.dbc",
+      "fixture_id": 33,
+      "count": 380,
+      "sha256": "afa93be3b2c12423685fe5f9e79152e9ea4f049b2bc4cf9665835fa6da477baf",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_34.dbc",
+      "fixture_id": 34,
+      "count": 306,
+      "sha256": "ddbc403b6e0b5a7623bfd0d96487902eeabbbeda81d80139cd60f820639a991f",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_35.dbc",
+      "fixture_id": 35,
+      "count": 380,
+      "sha256": "8ffc09bb89cf1f8b8d9dd8a468cdc448428e6a476d8ec5c6e0d63d7e9bf6a57a",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_36.dbc",
+      "fixture_id": 36,
+      "count": 132,
+      "sha256": "0c6ae2c26146c73e09f4afd1de2b44938670435ee5fc46b6496332024fb7f1cb",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_37.dbc",
+      "fixture_id": 37,
+      "count": 306,
+      "sha256": "0ebd586230421f2e7f44aae81672a581d9d5c7ff67e17d7197c1deed997dfa50",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_38.dbc",
+      "fixture_id": 38,
+      "count": 306,
+      "sha256": "8dbf856b28678f0450caa965f64ad09d87f7e4bbdd06d2516d3c874c3a6d8a4b",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_39.dbc",
+      "fixture_id": 39,
+      "count": 380,
+      "sha256": "8f7f0d33ea40499fd4e97e7c5207eaf57e5eae743de176e40753a72c8e7f8482",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_40.dbc",
+      "fixture_id": 40,
+      "count": 182,
+      "sha256": "e8bb31558001cc3a55958db0678feaaf80f06a45abdbc9f646380ef7aef5459c",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_41.dbc",
+      "fixture_id": 41,
+      "count": 132,
+      "sha256": "a9feecc8887ecc153232679f8608ba44ae2806c659e0fc13fbb486421fecc24c",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_42.dbc",
+      "fixture_id": 42,
+      "count": 380,
+      "sha256": "477ddd35a19fe9a3dbe081a660db1839528bc70a77eb237f2fada82b8e33ae6e",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_43.dbc",
+      "fixture_id": 43,
+      "count": 132,
+      "sha256": "1dbca2e1820a1c5fa4c635a8be326258f7cfa708bd7f3da7a613b88ed9625410",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_44.dbc",
+      "fixture_id": 44,
+      "count": 180,
+      "sha256": "c797d66838646f0502ebb52491a1f89596f327567b10a4e4ddac402aec597f8d",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_45.dbc",
+      "fixture_id": 45,
+      "count": 180,
+      "sha256": "19c2bacbceb55524eb37d47a4767aa2fa17fab6582196e0c36168207f8823b5a",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_46.dbc",
+      "fixture_id": 46,
+      "count": 144,
+      "sha256": "a91018689621413a89a283369d70cb8d0be4e96fb1e8bcf358541a51950f7bf3",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_47.dbc",
+      "fixture_id": 47,
+      "count": 144,
+      "sha256": "687e7575947b8fc7796f26f6cdf4a9903b6be880f46b9ac71831ad39c655638b",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_48.dbc",
+      "fixture_id": 48,
+      "count": 380,
+      "sha256": "53ba7ce405bdedc676a538c6796f97ea218bb76b2a22269899b5ab1b39e9b4bf",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_49.dbc",
+      "fixture_id": 49,
+      "count": 306,
+      "sha256": "90ed75a07dbee4c784d4ff24ea6f898ca08987899c2c96f7a6def38b7b9ba9aa",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_50.dbc",
+      "fixture_id": 50,
+      "count": 132,
+      "sha256": "5346c6d197261fcb4f6279518d9d0774a8b7908fac0b1a00ad338deb41dc8a02",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_51.dbc",
+      "fixture_id": 51,
+      "count": 240,
+      "sha256": "1541f6b6973e2a9f5a5e9fcc9e4e0251e3b7f981a81521c42a40ff74bdb307ed",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_52.dbc",
+      "fixture_id": 52,
+      "count": 198,
+      "sha256": "d21eb3e4dd51c4f5aba2b9ee85a8da758bcc42dfb862f9e172638dc95746ad1e",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_53.dbc",
+      "fixture_id": 53,
+      "count": 306,
+      "sha256": "424f959c6d050d564bd9d5ec4d10eafac397c6f4156b438b93dce6a07c022a52",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_54.dbc",
+      "fixture_id": 54,
+      "count": 180,
+      "sha256": "08533a7d6ab848e24a5529b2b7569570160b00fce183749ae9d527fd326640e3",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_55.dbc",
+      "fixture_id": 55,
+      "count": 198,
+      "sha256": "0148cdfed3fe0122c1004c0107700113fc5affbd47e1fde93281c739502b6bb7",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_56.dbc",
+      "fixture_id": 56,
+      "count": 180,
+      "sha256": "1a4464108198aefea86c1c2b14ab25c4bfc36901974701024b0e9ae203a5c6b6",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_57.dbc",
+      "fixture_id": 57,
+      "count": 180,
+      "sha256": "e81a55413b98a6d63c27adafa0e77b27f43ef9a948e8913c32c1e2eafb64cae7",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_58.dbc",
+      "fixture_id": 58,
+      "count": 182,
+      "sha256": "e22a8f4c38731742ae4eab5ec1552fab000169c360b932c87a58feec2a43a33f",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_59.dbc",
+      "fixture_id": 59,
+      "count": 182,
+      "sha256": "237f29d793a5ae5467f10fcbd6633bdd0a14a374ace56ddc71eaf0d6bf81fa51",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_60.dbc",
+      "fixture_id": 60,
+      "count": 240,
+      "sha256": "d87dd01990edebd297831e44b192d82a46b3e1db9e2bb20830d0c1eca6012f53",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_61.dbc",
+      "fixture_id": 61,
+      "count": 240,
+      "sha256": "5f161e052c540c4f51e81f2024cfc757f348165f5cf484a0cb570dce50964332",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_62.dbc",
+      "fixture_id": 62,
+      "count": 240,
+      "sha256": "0c3ce64ec66e9a83bdbe54a50516f802d67348fce71c3b0245c0b917ab7c6ba5",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_63.dbc",
+      "fixture_id": 63,
+      "count": 132,
+      "sha256": "580947458bee94b2252be2e20e91b6f22ff62dfb9d3b65d93531b015d12b7c11",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_64.dbc",
+      "fixture_id": 64,
+      "count": 56,
+      "sha256": "9b289fc02e3d53372afb6dbdb268cacefa654ff53b0abc47e2a4759f42668a09",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_65.dbc",
+      "fixture_id": 65,
+      "count": 6,
+      "sha256": "357dfe3c6c2dfbc2545a11c7916265e1442e865ae1fc3008aa67d8fe9387e682",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_66.dbc",
+      "fixture_id": 66,
+      "count": 112,
+      "sha256": "efcc2c61f5e727e2d2eefa6bac06d4131814226bb3044d5600ab090525f46e00",
+      "diff_bytes": 0
+    },
+    {
+      "member": "comps/fixtures_67.dbc",
+      "fixture_id": 67,
+      "count": 510,
+      "sha256": "f848a0837332254027c9da2fd4ce8d6692bf8b52bb42c71a013cf63e53267f29",
+      "diff_bytes": 0
+    }
+  ],
+  "scope": "L1 samples + L3 code; no execution or editor load."
+}

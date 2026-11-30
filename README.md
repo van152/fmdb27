@@ -8,7 +8,8 @@ This repository contains original tooling and sanitized interoperability metadat
 
 - Python readers, validators, and round-trip helpers for the 13 FM27 DAT files.
 - SDK and CLI for querying people, competitions, clubs, history, and language tables.
-- FMF archive codecs and XML league-editing utilities.
+- FMF archive codecs and XML-first league validation/editing utilities.
+- Official-style XML instance-path validation with required-field coverage reporting.
 - Rule-group and `db_changes` dictionaries with 4CC and field-type metadata.
 - Sanitized, split JSON schemas with a deterministic local rebuild command.
 - Offline synthetic-byte tests and a fail-closed release cleanliness audit.
@@ -42,12 +43,22 @@ Never commit game files, generated databases, logs, credentials, or local paths.
 
 ## Quick start
 
+Official editor XML is the primary authoring format. Copy an XML file from your own editor workflow, then validate it and inspect field semantics:
+
+```bash
+python scripts/w4_06_xml_validator.py validate /path/to/league.xml
+python scripts/w4_06_xml_validator.py explain number_rounds
+python scripts/w4_06_xml_validator.py coverage /path/to/league.xml --manifest docs/examples/fmf_required_fields.json
+python scripts/w4_01_league_builder.py --help
+python scripts/w5_02_rule_group_dict.py --help
+```
+
+The JSON league builder is an optional preset compiler for a checked subset of basic nation-rule overrides. It is not a second authoring format and should not be expanded ahead of XML validation.
+
 ```bash
 python scripts/fm27_sdk.py --help
 python scripts/w3_06_fm27_cli.py --help
-python scripts/w4_01_league_builder.py --help
 python scripts/w4_07_xml_rename.py --help
-python scripts/w5_02_rule_group_dict.py --help
 ```
 
 The scripts use flat sibling imports and can be run directly from any working directory. Generated data defaults to `.work/` unless `FM27_WORK_DIR` is set.
@@ -57,7 +68,7 @@ The scripts use flat sibling imports and can be run directly from any working di
 Machine-readable metadata lives in [`schemas/`](schemas/). Large source dictionaries are split into modules rather than committed as multi-megabyte monoliths. Rebuild a complete local copy for offline analysis with:
 
 ```bash
-python scripts/rebuild_schemas.py --output-dir .work/rebuilt
+python scripts/rebuild_schemas.py --output .work/rebuilt
 ```
 
 Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, and FM27/FM24 atlas.

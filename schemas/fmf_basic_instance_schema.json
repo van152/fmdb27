@@ -1,0 +1,1195 @@
+{
+  "basic_observed": {
+    "/basic": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]": {
+      "cache": [
+        "boolean"
+      ],
+      "rule_group": [
+        "record"
+      ],
+      "rule_group_female": [
+        "record"
+      ],
+      "store_resource_list": [
+        "boolean"
+      ]
+    },
+    "/basic/[]/rule_group": {
+      "cup_comps": [
+        "list"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "fixture_rules": [
+        "list"
+      ],
+      "league_comps": [
+        "list"
+      ],
+      "nation": [
+        "integer"
+      ],
+      "odsl": [
+        "list"
+      ],
+      "required_teams": [
+        "list"
+      ],
+      "reserve_type_1": [
+        "record"
+      ],
+      "reserve_type_2": [
+        "record"
+      ],
+      "reserve_type_3": [
+        "record"
+      ],
+      "season_update_day": [
+        "record"
+      ],
+      "secondary_league_comps": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "transfer_windows": [
+        "list"
+      ],
+      "use_game_rules": [
+        "boolean"
+      ],
+      "version": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]": {
+      "child_competitions": [
+        "list"
+      ],
+      "competition": [
+        "integer"
+      ],
+      "date": [
+        "record"
+      ],
+      "format": [
+        "string"
+      ],
+      "has_sub_divisions": [
+        "boolean"
+      ],
+      "match_rules": [
+        "string"
+      ],
+      "number_teams": [
+        "unsigned_large"
+      ],
+      "rounds": [
+        "list"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/child_competitions": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/child_competitions/[]": {
+      "competition": [
+        "integer"
+      ],
+      "format": [
+        "string"
+      ],
+      "number_teams": [
+        "unsigned_large"
+      ],
+      "type": [
+        "string"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/date": {
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "month": [
+        "string"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/rounds": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/rounds/[]": {
+      "appearance_money": [
+        "integer"
+      ],
+      "date": [
+        "record"
+      ],
+      "date_2": [
+        "record"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "time": [
+        "integer"
+      ],
+      "time_2": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/rounds/[]/date": {
+      "appearance_money": [
+        "integer"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/rounds/[]/date_2": {
+      "appearance_money": [
+        "integer"
+      ],
+      "date": [
+        "record"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "time": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/cup_comps/[]/rounds/[]/date_2/date": {
+      "appearance_money": [
+        "integer"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/fixture_rules": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]": {
+      "bottom_playoff": [
+        "record"
+      ],
+      "child_competitions": [
+        "list"
+      ],
+      "competition": [
+        "integer"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "has_sub_divisions": [
+        "boolean"
+      ],
+      "level": [
+        "integer"
+      ],
+      "lower_division": [
+        "integer"
+      ],
+      "match_days": [
+        "record"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "number_extra_lower_teams_to_be_promoted": [
+        "integer"
+      ],
+      "number_rounds": [
+        "integer"
+      ],
+      "promotion_places": [
+        "integer"
+      ],
+      "relegation_places": [
+        "integer"
+      ],
+      "sort_rules": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "upper_division": [
+        "integer"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/bottom_playoff": {
+      "number_lower_division_places": [
+        "integer"
+      ],
+      "number_places": [
+        "integer"
+      ],
+      "relegation_places": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/child_competitions": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/child_competitions/[]": {
+      "competition": [
+        "integer"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "level": [
+        "integer"
+      ],
+      "lower_division": [
+        "integer"
+      ],
+      "match_days": [
+        "record"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "number_extra_lower_teams_to_be_promoted": [
+        "integer"
+      ],
+      "number_rounds": [
+        "integer"
+      ],
+      "promotion_places": [
+        "integer"
+      ],
+      "relegation_places": [
+        "integer"
+      ],
+      "sort_rules": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "upper_division": [
+        "integer"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/child_competitions/[]/match_days": {
+      "day_of_week": [
+        "string"
+      ],
+      "time": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/child_competitions/[]/sort_rules": {
+      "[]": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/match_days": {
+      "day_of_week": [
+        "string"
+      ],
+      "time": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/league_comps/[]/sort_rules": {
+      "[]": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/odsl": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/required_teams": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/required_teams/[]": {
+      "backup_teams": [
+        "integer"
+      ],
+      "competition": [
+        "integer"
+      ],
+      "ignore_minor_teams": [
+        "boolean"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "nation": [
+        "integer"
+      ],
+      "next_season": [
+        "boolean"
+      ],
+      "parent_competition": [
+        "integer"
+      ],
+      "set_parent_competition": [
+        "boolean"
+      ],
+      "use_min_or_max": [
+        "boolean"
+      ]
+    },
+    "/basic/[]/rule_group/reserve_type_1": {
+      "reserve_leagues": [
+        "integer"
+      ],
+      "type": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/reserve_type_2": {
+      "reserve_leagues": [
+        "integer"
+      ],
+      "type": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/reserve_type_3": {
+      "reserve_leagues": [
+        "integer"
+      ],
+      "type": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/season_update_day": {
+      "day_of_month": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]": {
+      "child_competitions": [
+        "list"
+      ],
+      "competition": [
+        "integer"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "has_sub_divisions": [
+        "boolean"
+      ],
+      "level": [
+        "integer"
+      ],
+      "match_days": [
+        "record"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "number_extra_lower_teams_to_be_promoted": [
+        "integer"
+      ],
+      "number_rounds": [
+        "integer"
+      ],
+      "sort_rules": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]/child_competitions": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]/child_competitions/[]": {
+      "competition": [
+        "integer"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "level": [
+        "integer"
+      ],
+      "lower_division": [
+        "integer"
+      ],
+      "match_days": [
+        "record"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "number_extra_lower_teams_to_be_promoted": [
+        "integer"
+      ],
+      "number_rounds": [
+        "integer"
+      ],
+      "relegation_places": [
+        "integer"
+      ],
+      "sort_rules": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]/child_competitions/[]/match_days": {
+      "day_of_week": [
+        "string"
+      ],
+      "time": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]/child_competitions/[]/sort_rules": {
+      "[]": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]/match_days": {
+      "day_of_week": [
+        "string"
+      ],
+      "time": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/secondary_league_comps/[]/sort_rules": {
+      "[]": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group/transfer_windows": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/transfer_windows/[]": {
+      "end_date": [
+        "record"
+      ],
+      "start_date": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group/transfer_windows/[]/end_date": {
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "month": [
+        "string"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group/transfer_windows/[]/start_date": {
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "month": [
+        "string"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female": {
+      "cup_comps": [
+        "list"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "fixture_rules": [
+        "list"
+      ],
+      "league_comps": [
+        "list"
+      ],
+      "nation": [
+        "integer"
+      ],
+      "odsl": [
+        "list"
+      ],
+      "required_teams": [
+        "list"
+      ],
+      "reserve_type_1": [
+        "record"
+      ],
+      "season_update_day": [
+        "record"
+      ],
+      "secondary_league_comps": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "transfer_windows": [
+        "list"
+      ],
+      "use_game_rules": [
+        "boolean"
+      ],
+      "version": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]": {
+      "competition": [
+        "integer"
+      ],
+      "date": [
+        "record"
+      ],
+      "format": [
+        "string"
+      ],
+      "match_rules": [
+        "string"
+      ],
+      "number_teams": [
+        "unsigned_large"
+      ],
+      "rounds": [
+        "list"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]/date": {
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "month": [
+        "string"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]/rounds": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]/rounds/[]": {
+      "appearance_money": [
+        "integer"
+      ],
+      "date": [
+        "record"
+      ],
+      "date_2": [
+        "record"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "time": [
+        "integer"
+      ],
+      "time_2": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]/rounds/[]/date": {
+      "appearance_money": [
+        "integer"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]/rounds/[]/date_2": {
+      "appearance_money": [
+        "integer"
+      ],
+      "date": [
+        "record"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "time": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/cup_comps/[]/rounds/[]/date_2/date": {
+      "appearance_money": [
+        "integer"
+      ],
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "loser_prize_money": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ],
+      "number_extra_teams": [
+        "integer"
+      ],
+      "number_legs": [
+        "integer"
+      ],
+      "number_matches": [
+        "integer"
+      ],
+      "number_replays": [
+        "integer"
+      ],
+      "winner_prize_money": [
+        "integer"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/fixture_rules": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps/[]": {
+      "bottom_playoff": [
+        "record"
+      ],
+      "child_competitions": [
+        "list"
+      ],
+      "competition": [
+        "integer"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "has_sub_divisions": [
+        "boolean"
+      ],
+      "level": [
+        "integer"
+      ],
+      "lower_division": [
+        "integer"
+      ],
+      "match_days": [
+        "record"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "number_extra_lower_teams_to_be_promoted": [
+        "integer"
+      ],
+      "number_rounds": [
+        "integer"
+      ],
+      "promotion_places": [
+        "integer"
+      ],
+      "relegation_places": [
+        "integer"
+      ],
+      "sort_rules": [
+        "list"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "subs_rules": [
+        "string"
+      ],
+      "type": [
+        "string"
+      ],
+      "upper_division": [
+        "integer"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps/[]/bottom_playoff": {
+      "number_lower_division_places": [
+        "integer"
+      ],
+      "number_places": [
+        "integer"
+      ],
+      "relegation_places": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps/[]/child_competitions": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps/[]/child_competitions/[]": {
+      "competition": [
+        "integer"
+      ],
+      "end_date": [
+        "date"
+      ],
+      "start_date": [
+        "date"
+      ],
+      "use_game_rules": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps/[]/match_days": {
+      "day_of_week": [
+        "string"
+      ],
+      "time": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/league_comps/[]/sort_rules": {
+      "[]": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group_female/odsl": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/required_teams": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/required_teams/[]": {
+      "backup_teams": [
+        "integer"
+      ],
+      "competition": [
+        "integer"
+      ],
+      "ignore_minor_teams": [
+        "boolean"
+      ],
+      "maximum_number_teams": [
+        "integer"
+      ],
+      "minimum_number_teams": [
+        "integer"
+      ],
+      "nation": [
+        "integer"
+      ],
+      "next_season": [
+        "boolean"
+      ],
+      "parent_competition": [
+        "integer"
+      ],
+      "use_min_or_max": [
+        "boolean"
+      ]
+    },
+    "/basic/[]/rule_group_female/reserve_type_1": {
+      "reserve_leagues": [
+        "integer"
+      ],
+      "type": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group_female/season_update_day": {
+      "day_of_month": [
+        "integer"
+      ],
+      "month": [
+        "string"
+      ]
+    },
+    "/basic/[]/rule_group_female/transfer_windows": {
+      "[]": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/transfer_windows/[]": {
+      "end_date": [
+        "record"
+      ],
+      "start_date": [
+        "record"
+      ]
+    },
+    "/basic/[]/rule_group_female/transfer_windows/[]/end_date": {
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "month": [
+        "string"
+      ],
+      "year": [
+        "integer"
+      ]
+    },
+    "/basic/[]/rule_group_female/transfer_windows/[]/start_date": {
+      "day_of_month": [
+        "integer"
+      ],
+      "day_of_week": [
+        "string"
+      ],
+      "month": [
+        "string"
+      ],
+      "year": [
+        "integer"
+      ]
+    }
+  },
+  "l4": 0,
+  "schema_id": "fm27.fmf.basic_instance_paths",
+  "schema_version": 1,
+  "scope": "structural XML instance paths only; no game text or assets",
+  "source": "user-supplied FM27 Pre-Game Editor basic comps.fmf"
+}

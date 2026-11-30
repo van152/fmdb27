@@ -1,0 +1,3183 @@
+{
+  "schema_version": 1,
+  "binary": "editor.exe",
+  "binary_sha256": "20b00d9a52281ef4eeb28af70450d00043578d516280b28a4f4c1a2c1f239002",
+  "image_base": "0x140000000",
+  "l4": 0,
+  "record_bytes": 25,
+  "layout": [
+    {
+      "offset": 0,
+      "width": 4,
+      "name": "team_a_id",
+      "memory_offset": 0,
+      "status": "static_use_verified",
+      "type": "i32",
+      "bits": [
+        0,
+        31
+      ],
+      "meaning": "First team reference; consumer can swap pair order in some branches.",
+      "evidence": [
+        {
+          "va": "0x140a3f895",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3fd70",
+          "function_va": "0x140a3fca0",
+          "instruction": "call    sub_1407238E0",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 4,
+      "width": 4,
+      "name": "team_b_id",
+      "memory_offset": 4,
+      "status": "static_use_verified",
+      "type": "i32",
+      "bits": [
+        0,
+        31
+      ],
+      "meaning": "Second team reference.",
+      "evidence": [
+        {
+          "va": "0x140a3f895",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3fd96",
+          "function_va": "0x140a3fca0",
+          "instruction": "call    sub_1407238E0",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 8,
+      "width": 2,
+      "name": "calendar_year",
+      "memory_offset": 14,
+      "status": "static_use_verified",
+      "type": "u16",
+      "bits": [
+        0,
+        15
+      ],
+      "meaning": "Year used for calendar/leap calculation and object date.",
+      "evidence": [
+        {
+          "va": "0x140a3f8a8",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3ffcf",
+          "function_va": "0x140a3fca0",
+          "instruction": "movzx   ecx, word ptr [rdi+0Eh]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 10,
+      "width": 2,
+      "name": "kickoff_hhmm",
+      "memory_offset": 16,
+      "status": "static_use_verified",
+      "type": "i16",
+      "bits": [
+        0,
+        15
+      ],
+      "meaning": "Decimal HHMM, not a packed minute count; 0 and -1 are handled by different default-time branches.",
+      "evidence": [
+        {
+          "va": "0x140a3f8a8",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3ffd3",
+          "function_va": "0x140a3fca0",
+          "instruction": "movzx   edx, word ptr [rdi+10h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 12,
+      "width": 1,
+      "name": "weekday_override",
+      "memory_offset": 18,
+      "status": "static_use_verified",
+      "type": "u8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "0 means no override; nonzero invokes weekday alignment and can select weekday kickoff defaults.",
+      "evidence": [
+        {
+          "va": "0x140a3f8a8",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3ffc1",
+          "function_va": "0x140a3fca0",
+          "instruction": "movzx   eax, byte ptr [rdi+12h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 13,
+      "width": 1,
+      "name": "day_of_month",
+      "memory_offset": 19,
+      "status": "static_use_verified",
+      "type": "i8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Day input is sign-extended and checked in the date constructor.",
+      "evidence": [
+        {
+          "va": "0x140a3f8a8",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3ffca",
+          "function_va": "0x140a3fca0",
+          "instruction": "movsx   r8d, byte ptr [rdi+13h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 14,
+      "width": 1,
+      "name": "month",
+      "memory_offset": 20,
+      "status": "static_use_verified",
+      "type": "u8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Month index passed to the year/day/month constructor (observed 1–12).",
+      "evidence": [
+        {
+          "va": "0x140a3f8a8",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3ffc5",
+          "function_va": "0x140a3fca0",
+          "instruction": "movzx   r9d, byte ptr [rdi+14h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 15,
+      "width": 4,
+      "name": "venue_ref",
+      "memory_offset": 8,
+      "status": "static_use_verified",
+      "type": "i32",
+      "bits": [
+        0,
+        31
+      ],
+      "meaning": "On result/scheduled-pair path, -1 keeps the default object pointer; otherwise resolves a venue reference to fixture +40.",
+      "evidence": [
+        {
+          "va": "0x140a3f8bb",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140bb0d24",
+          "function_va": "0x140bb0220",
+          "instruction": "call    sub_140723A10",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140bb0220.c",
+            "ida/140bb0220.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 19,
+      "width": 1,
+      "name": "context_override",
+      "memory_offset": 21,
+      "status": "partial",
+      "type": "i8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "-1 falls back to caller context; passed to fixture object +63. Exact flag/domain unknown.",
+      "evidence": [
+        {
+          "va": "0x140a3f8ce",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3fd1c",
+          "function_va": "0x140a3fca0",
+          "instruction": "movzx   r12d, byte ptr [rdx+15h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 20,
+      "width": 1,
+      "name": "fixture_flag_byte",
+      "memory_offset": 22,
+      "status": "partial",
+      "type": "u8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Byte selects behavior via nonzero test and fixture vslot +200; individual bit meanings unknown.",
+      "evidence": [
+        {
+          "va": "0x140a3f8ce",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140bb0ce1",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+3Fh], al",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140bb0220.c",
+            "ida/140bb0220.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 21,
+      "width": 1,
+      "name": "sequence_byte",
+      "memory_offset": 23,
+      "status": "partial",
+      "type": "u8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Copied to fixture +59; exact index domain and sentinel meaning held.",
+      "evidence": [
+        {
+          "va": "0x140a3f8ce",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140bb0cce",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+3Bh], al",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140bb0220.c",
+            "ida/140bb0220.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 22,
+      "width": 1,
+      "name": "use_explicit_pair",
+      "memory_offset": 24,
+      "status": "static_use_verified",
+      "type": "u8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Zero routes to alternate team scheduling, nonzero to explicitly specified team path. No bit mask on wire.",
+      "evidence": [
+        {
+          "va": "0x140a3f8ce",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140a3fd31",
+          "function_va": "0x140a3fca0",
+          "instruction": "cmp     byte ptr [rdi+18h], 0",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3fca0.c",
+            "ida/140a3fca0.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 23,
+      "width": 1,
+      "name": "team_a_goals",
+      "memory_offset": 12,
+      "status": "static_use_verified",
+      "type": "i8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Signed byte; -1 means no score. Results copy to FIXTURE_RESULT+100.",
+      "evidence": [
+        {
+          "va": "0x140a3f8e4",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140bb0d93",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+64h], al",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140bb0220.c",
+            "ida/140bb0220.asm"
+          ]
+        }
+      ]
+    },
+    {
+      "offset": 24,
+      "width": 1,
+      "name": "team_b_goals",
+      "memory_offset": 13,
+      "status": "static_use_verified",
+      "type": "i8",
+      "bits": [
+        0,
+        7
+      ],
+      "meaning": "Signed byte; -1 means no score. Results copy to FIXTURE_RESULT+105.",
+      "evidence": [
+        {
+          "va": "0x140a3f8e4",
+          "function_va": "0x140a3f1b0",
+          "instruction": "call    qword ptr [rax+28h]",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140a3f1b0.c",
+            "ida/140a3f1b0.asm"
+          ]
+        },
+        {
+          "va": "0x140bb0d9e",
+          "function_va": "0x140bb0220",
+          "instruction": "mov     [r15+69h], al",
+          "decompilation": null,
+          "artifacts": [
+            "ida/140bb0220.c",
+            "ida/140bb0220.asm"
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "va": "0x1408296bc",
+      "function_va": "0x140829530",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "LOBYTE(v39[0]) == 9",
+      "artifacts": [
+        "ida/140829530.c",
+        "ida/140829530.asm"
+      ]
+    },
+    {
+      "va": "0x1408296e9",
+      "function_va": "0x140829530",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "(_DWORD)v37 == a2",
+      "artifacts": [
+        "ida/140829530.c",
+        "ida/140829530.asm"
+      ]
+    },
+    {
+      "va": "0x140a3f623",
+      "function_va": "0x140a3f1b0",
+      "instruction": "call    qword ptr [rax+28h]",
+      "decompilation": "(_DWORD)v93 == 0",
+      "artifacts": [
+        "ida/140a3f1b0.c",
+        "ida/140a3f1b0.asm"
+      ]
+    },
+    {
+      "va": "0x140a3ffe5",
+      "function_va": "0x140a3fca0",
+      "instruction": "call    sub_140882F60",
+      "decompilation": "sub_140882F60(",
+      "artifacts": [
+        "ida/140a3fca0.c",
+        "ida/140a3fca0.asm"
+      ]
+    },
+    {
+      "va": "0x140bb0d93",
+      "function_va": "0x140bb0220",
+      "instruction": "mov     [r15+64h], al",
+      "decompilation": "*(_BYTE *)(v83 + 100) = a9",
+      "artifacts": [
+        "ida/140bb0220.c",
+        "ida/140bb0220.asm"
+      ]
+    }
+  ],
+  "header": {
+    "magic_version": "03016362642e0400",
+    "tag": {
+      "offset": 8,
+      "width": 1,
+      "value": 9,
+      "va": "0x1408296bc"
+    },
+    "fixture_id": {
+      "offset": 9,
+      "width": 4,
+      "type": "u32",
+      "va": "0x1408296e9"
+    },
+    "count": {
+      "offset": 13,
+      "width": 4,
+      "type": "u32",
+      "va": "0x140a3f623"
+    },
+    "rows_offset": 17
+  },
+  "packed_bitfields": "None demonstrated in the 25-byte wire record. Date conversion subsequently packs day/time internally (0x140882f60), not on wire.",
+  "samples": {
+    "blocks": 68,
+    "records": 16724,
+    "roundtrip_diff_bytes": 0,
+    "all_input_dates_valid": true,
+    "observations": {
+      "team_a_id": {
+        "distinct": 821,
+        "min": 168,
+        "max": 2000471473,
+        "most_common": [
+          [
+            130775,
+            56
+          ],
+          [
+            66032900,
+            56
+          ],
+          [
+            106813,
+            56
+          ],
+          [
+            5710867,
+            56
+          ],
+          [
+            136423,
+            56
+          ],
+          [
+            66010583,
+            56
+          ],
+          [
+            106812,
+            56
+          ],
+          [
+            5709008,
+            55
+          ],
+          [
+            66010556,
+            55
+          ],
+          [
+            875,
+            55
+          ]
+        ]
+      },
+      "team_b_id": {
+        "distinct": 821,
+        "min": 168,
+        "max": 2000471473,
+        "most_common": [
+          [
+            66033365,
+            56
+          ],
+          [
+            66010556,
+            56
+          ],
+          [
+            5709008,
+            56
+          ],
+          [
+            66034891,
+            56
+          ],
+          [
+            200373,
+            56
+          ],
+          [
+            66002956,
+            56
+          ],
+          [
+            66039783,
+            56
+          ],
+          [
+            858,
+            55
+          ],
+          [
+            826,
+            55
+          ],
+          [
+            2061,
+            55
+          ]
+        ]
+      },
+      "calendar_year": {
+        "distinct": 6,
+        "min": 2022,
+        "max": 2027,
+        "most_common": [
+          [
+            2026,
+            7211
+          ],
+          [
+            2027,
+            5089
+          ],
+          [
+            2025,
+            2675
+          ],
+          [
+            2023,
+            835
+          ],
+          [
+            2022,
+            490
+          ],
+          [
+            2024,
+            424
+          ]
+        ]
+      },
+      "kickoff_hhmm": {
+        "distinct": 43,
+        "min": 0,
+        "max": 2230,
+        "most_common": [
+          [
+            0,
+            6128
+          ],
+          [
+            1500,
+            3508
+          ],
+          [
+            1945,
+            1280
+          ],
+          [
+            1400,
+            999
+          ],
+          [
+            1900,
+            767
+          ],
+          [
+            1930,
+            585
+          ],
+          [
+            1630,
+            532
+          ],
+          [
+            2000,
+            298
+          ],
+          [
+            1430,
+            269
+          ],
+          [
+            1600,
+            221
+          ]
+        ]
+      },
+      "weekday_override": {
+        "distinct": 5,
+        "min": 0,
+        "max": 7,
+        "most_common": [
+          [
+            0,
+            16717
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "day_of_month": {
+        "distinct": 31,
+        "min": 1,
+        "max": 31,
+        "most_common": [
+          [
+            20,
+            774
+          ],
+          [
+            13,
+            749
+          ],
+          [
+            19,
+            714
+          ],
+          [
+            6,
+            708
+          ],
+          [
+            12,
+            656
+          ],
+          [
+            24,
+            639
+          ],
+          [
+            26,
+            620
+          ],
+          [
+            5,
+            617
+          ],
+          [
+            27,
+            595
+          ],
+          [
+            17,
+            591
+          ]
+        ]
+      },
+      "month": {
+        "distinct": 12,
+        "min": 1,
+        "max": 12,
+        "most_common": [
+          [
+            10,
+            1982
+          ],
+          [
+            8,
+            1870
+          ],
+          [
+            9,
+            1723
+          ],
+          [
+            3,
+            1716
+          ],
+          [
+            4,
+            1655
+          ],
+          [
+            2,
+            1552
+          ],
+          [
+            11,
+            1505
+          ],
+          [
+            1,
+            1451
+          ],
+          [
+            12,
+            1348
+          ],
+          [
+            5,
+            1213
+          ]
+        ]
+      },
+      "venue_ref": {
+        "distinct": 1,
+        "min": -1,
+        "max": -1,
+        "most_common": [
+          [
+            -1,
+            16724
+          ]
+        ]
+      },
+      "context_override": {
+        "distinct": 1,
+        "min": -1,
+        "max": -1,
+        "most_common": [
+          [
+            -1,
+            16724
+          ]
+        ]
+      },
+      "fixture_flag_byte": {
+        "distinct": 2,
+        "min": 0,
+        "max": 6,
+        "most_common": [
+          [
+            0,
+            16723
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "sequence_byte": {
+        "distinct": 47,
+        "min": 0,
+        "max": 255,
+        "most_common": [
+          [
+            255,
+            510
+          ],
+          [
+            0,
+            493
+          ],
+          [
+            1,
+            493
+          ],
+          [
+            2,
+            493
+          ],
+          [
+            3,
+            491
+          ],
+          [
+            4,
+            491
+          ],
+          [
+            5,
+            491
+          ],
+          [
+            6,
+            491
+          ],
+          [
+            7,
+            491
+          ],
+          [
+            8,
+            491
+          ]
+        ]
+      },
+      "use_explicit_pair": {
+        "distinct": 1,
+        "min": 1,
+        "max": 1,
+        "most_common": [
+          [
+            1,
+            16724
+          ]
+        ]
+      },
+      "team_a_goals": {
+        "distinct": 1,
+        "min": -1,
+        "max": -1,
+        "most_common": [
+          [
+            -1,
+            16724
+          ]
+        ]
+      },
+      "team_b_goals": {
+        "distinct": 1,
+        "min": -1,
+        "max": -1,
+        "most_common": [
+          [
+            -1,
+            16724
+          ]
+        ]
+      }
+    },
+    "team_uid_join": {
+      "source": "W2-03 warehouse teams.uid (read-only)",
+      "unique_total": 822,
+      "unique_hits": 822,
+      "missing": [],
+      "occurrences_hit": 33448,
+      "occurrences_total": 33448
+    },
+    "members": [
+      {
+        "path": "comps/fixtures_0.dbc",
+        "fixture_id": 0,
+        "bytes": 3917,
+        "count": 156,
+        "sha256": "d09f4cb84fa416890c20d9ccbd516db61638bbad2e7519dcb94e4d6fba6ab923",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "0ad813005f6ee500ea07d00700100affffffffff000001ffff",
+            "input_date": "2026-10-16",
+            "team_a_id": 1300490,
+            "team_b_id": 15035999,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 16,
+            "month": 10,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_1.dbc",
+        "fixture_id": 1,
+        "bytes": 3917,
+        "count": 156,
+        "sha256": "6d857a7272a7e44682732e530c9dd3b495af1af1c6a13d36f43bfb1caad12ece",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "140d81000bd81300e7077b0700140affffffffff000001ffff",
+            "input_date": "2023-10-20",
+            "team_a_id": 8457492,
+            "team_b_id": 1300491,
+            "calendar_year": 2023,
+            "kickoff_hhmm": 1915,
+            "weekday_override": 0,
+            "day_of_month": 20,
+            "month": 10,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_2.dbc",
+        "fixture_id": 2,
+        "bytes": 2767,
+        "count": 110,
+        "sha256": "016d24c6826fea3d71b5a9e46fde7a2518d3e19068e2d6e601c54981bcd5340e",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "c99c3777d89c3777ea07dc0500110affffffffff000001ffff",
+            "input_date": "2026-10-17",
+            "team_a_id": 2000133321,
+            "team_b_id": 2000133336,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 17,
+            "month": 10,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_3.dbc",
+        "fixture_id": 3,
+        "bytes": 3467,
+        "count": 138,
+        "sha256": "1a8d4545ad8df69708d63a4a71b3154aded06bdbef42d91cfccfcc38ff2173a4",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "3fcb3877080a3a77e8076c0700010bffffffffff000001ffff",
+            "input_date": "2024-11-01",
+            "team_a_id": 2000210751,
+            "team_b_id": 2000292360,
+            "calendar_year": 2024,
+            "kickoff_hhmm": 1900,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 11,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_4.dbc",
+        "fixture_id": 4,
+        "bytes": 1667,
+        "count": 66,
+        "sha256": "73f745db38cea5e919696b990751dec2cf2a39f1861131836dcc0ed6698c0a1b",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "a20f3977a30e3977ea070807001608ffffffffff000001ffff",
+            "input_date": "2026-08-22",
+            "team_a_id": 2000228258,
+            "team_b_id": 2000228003,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1800,
+            "weekday_override": 0,
+            "day_of_month": 22,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_5.dbc",
+        "fixture_id": 5,
+        "bytes": 6842,
+        "count": 273,
+        "sha256": "e7ace68a3e8248edbbe645779e13f1798cf06134ebae569bd717d11f776dcc8e",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d01c570013245700e9077805001602ffffffffff000001ffff",
+            "input_date": "2025-02-22",
+            "team_a_id": 5709008,
+            "team_b_id": 5710867,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1400,
+            "weekday_override": 0,
+            "day_of_month": 22,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_6.dbc",
+        "fixture_id": 6,
+        "bytes": 6817,
+        "count": 272,
+        "sha256": "63178a723a551529047d1d02fb00c9063c45fd3f9529b4a4217030e76a3e6d4b",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "0b20ef03e7afef03ea077805001c02ffffffffff000001ffff",
+            "input_date": "2026-02-28",
+            "team_a_id": 66002955,
+            "team_b_id": 66039783,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1400,
+            "weekday_override": 0,
+            "day_of_month": 28,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_7.dbc",
+        "fixture_id": 7,
+        "bytes": 6842,
+        "count": 273,
+        "sha256": "a24d552a0ced80c50a328c8f57e0e3fe3799e96833b558378f0559c029ed7a71",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d01c570013245700e9077805001602ffffffffff000001ffff",
+            "input_date": "2025-02-22",
+            "team_a_id": 5709008,
+            "team_b_id": 5710867,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1400,
+            "weekday_override": 0,
+            "day_of_month": 22,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_8.dbc",
+        "fixture_id": 8,
+        "bytes": 4967,
+        "count": 198,
+        "sha256": "b7001192d64c731ff03ef96e3db4f9374d1cef43f586c90fc5ae729d8feb6460",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "42a10100d6fe0100e9071405000f02ffffffffff000001ffff",
+            "input_date": "2025-02-15",
+            "team_a_id": 106818,
+            "team_b_id": 130774,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1300,
+            "weekday_override": 0,
+            "day_of_month": 15,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_9.dbc",
+        "fixture_id": 9,
+        "bytes": 4967,
+        "count": 198,
+        "sha256": "c66a5a7709e1eeb7118b14bc350bd9b9f2bfc63edc9cac4f046f54056e0dcd41",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d01c5700d9fe0100ea077805001c02ffffffffff000001ffff",
+            "input_date": "2026-02-28",
+            "team_a_id": 5709008,
+            "team_b_id": 130777,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1400,
+            "weekday_override": 0,
+            "day_of_month": 28,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_10.dbc",
+        "fixture_id": 10,
+        "bytes": 4967,
+        "count": 198,
+        "sha256": "136947bdb26ce1fd499bb6a49c6f2fad2723b70100b1e827f94b6a246730563a",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "42a10100d6fe0100e9071405000f02ffffffffff000001ffff",
+            "input_date": "2025-02-15",
+            "team_a_id": 106818,
+            "team_b_id": 130774,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1300,
+            "weekday_override": 0,
+            "day_of_month": 15,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_11.dbc",
+        "fixture_id": 11,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "8e7faeba7c3d2ae3cd7914b1cdfbc82965609a5fe87196f24f9a6d770ca906bf",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "e1da7800e4da7800ea070000000d08ffffffffff000001ffff",
+            "input_date": "2026-08-13",
+            "team_a_id": 7920353,
+            "team_b_id": 7920356,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 13,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_12.dbc",
+        "fixture_id": 12,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "9c9f18efbdcdbed4edbd5ce09d9960eca82eb97189db9e71eec3b07a1b511281",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "ba000000e7000000ea07fd07000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 186,
+            "team_b_id": 231,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2045,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_13.dbc",
+        "fixture_id": 13,
+        "bytes": 6017,
+        "count": 240,
+        "sha256": "adbfa09f631b3517fe3197462418e801adf6280f12bedd652a6144a66ed7eab2",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "ba000000e8000000e807fd07001a07ffffffffff000001ffff",
+            "input_date": "2024-07-26",
+            "team_a_id": 186,
+            "team_b_id": 232,
+            "calendar_year": 2024,
+            "kickoff_hhmm": 2045,
+            "weekday_override": 0,
+            "day_of_month": 26,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_14.dbc",
+        "fixture_id": 14,
+        "bytes": 6017,
+        "count": 240,
+        "sha256": "650dfb6fb1295c62c4d6d81f3a496e6be6aaf13a2a474650f6d4bf726f40f594",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "ba00000002010000e9072607001b07ffffffffff000001ffff",
+            "input_date": "2025-07-27",
+            "team_a_id": 186,
+            "team_b_id": 258,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1830,
+            "weekday_override": 0,
+            "day_of_month": 27,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_15.dbc",
+        "fixture_id": 15,
+        "bytes": 5267,
+        "count": 210,
+        "sha256": "2a18ffd4a1ff9cf892ae8c6b4ebce2aac05e561221389df88c75f2bd9b8f5207",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "fe000000490e0800ea07d007001108ffffffffff000001ffff",
+            "input_date": "2026-08-17",
+            "team_a_id": 254,
+            "team_b_id": 527945,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 17,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_16.dbc",
+        "fixture_id": 16,
+        "bytes": 5267,
+        "count": 210,
+        "sha256": "e82b31b57080d08a4821c785e0ed5cb7e16b97fce74aa355a12d6d787ec282ba",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d80000005d383877e807d007001008ffffffffff000001ffff",
+            "input_date": "2024-08-16",
+            "team_a_id": 216,
+            "team_b_id": 2000173149,
+            "calendar_year": 2024,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 16,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_17.dbc",
+        "fixture_id": 17,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "163f7bac4beb92eced77f895d722c470d9ca9bd1b6f62cdb759efa6c159d9372",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "90879c01a2310e00e9072607001207ffffffffff000001ffff",
+            "input_date": "2025-07-18",
+            "team_a_id": 27035536,
+            "team_b_id": 930210,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1830,
+            "weekday_override": 0,
+            "day_of_month": 18,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_18.dbc",
+        "fixture_id": 18,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "f10b851ac7ffbc221d038529d2ffcdd044bd9690e939047b631463c2690799a0",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "39020000f9010000e9076c07001207ffffffffff000001ffff",
+            "input_date": "2025-07-18",
+            "team_a_id": 569,
+            "team_b_id": 505,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1900,
+            "weekday_override": 0,
+            "day_of_month": 18,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_19.dbc",
+        "fixture_id": 19,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "b351927998f28dc17dfdec90dd8da1e98b72fe2c612e713448a8b6149d761e60",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "1e020000db660e00e9076c07000108ffffffffff000001ffff",
+            "input_date": "2025-08-01",
+            "team_a_id": 542,
+            "team_b_id": 943835,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1900,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_20.dbc",
+        "fixture_id": 20,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "8a2537adc3d79847646d925c14cdd8e3ab5601cfd849b30619e501bed7f42dfd",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "a1429c0116020000e9071405000208ffffffffff000001ffff",
+            "input_date": "2025-08-02",
+            "team_a_id": 27017889,
+            "team_b_id": 534,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1300,
+            "weekday_override": 0,
+            "day_of_month": 2,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_21.dbc",
+        "fixture_id": 21,
+        "bytes": 2267,
+        "count": 90,
+        "sha256": "4532a829964235cf11bc731c2e8be8c9a84b1aa7cd7bf6cfd710e75682f2bd92",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d16c3b77c2283877ea071405001907ffffffffff000001ffff",
+            "input_date": "2026-07-25",
+            "team_a_id": 2000383185,
+            "team_b_id": 2000169154,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1300,
+            "weekday_override": 0,
+            "day_of_month": 25,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_22.dbc",
+        "fixture_id": 22,
+        "bytes": 13817,
+        "count": 552,
+        "sha256": "9568ea2e125136dff758768fed38a7c408086059fa473be00f70405da016736e",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "e402000064020000ea07d007000e08ffffffffff000001ffff",
+            "input_date": "2026-08-14",
+            "team_a_id": 740,
+            "team_b_id": 612,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 14,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_23.dbc",
+        "fixture_id": 23,
+        "bytes": 13817,
+        "count": 552,
+        "sha256": "fb39999ab80d64bef3743d9b3119aed4f45fda2aa54d7e27a11ed9922c3e4cc3",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "b5020000a1020000ea07ce04000f08ffffffffff000001ffff",
+            "input_date": "2026-08-15",
+            "team_a_id": 693,
+            "team_b_id": 673,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1230,
+            "weekday_override": 0,
+            "day_of_month": 15,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_24.dbc",
+        "fixture_id": 24,
+        "bytes": 13817,
+        "count": 552,
+        "sha256": "7290aa93ab420bd4300c065f25635b89f4c864952487bc757ded536994bdec13",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "45020000bf020000ea07ce04000f08ffffffffff000001ffff",
+            "input_date": "2026-08-15",
+            "team_a_id": 581,
+            "team_b_id": 703,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1230,
+            "weekday_override": 0,
+            "day_of_month": 15,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_25.dbc",
+        "fixture_id": 25,
+        "bytes": 13817,
+        "count": 552,
+        "sha256": "ce7c677bb694ab0fb41da571b564d56d5084ab43c5a203567a31d4e81d66146f",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "0e3f8300b9d24d00ea07dc05000808ffffffffff000001ffff",
+            "input_date": "2026-08-08",
+            "team_a_id": 8601358,
+            "team_b_id": 5100217,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 8,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_26.dbc",
+        "fixture_id": 26,
+        "bytes": 13817,
+        "count": 552,
+        "sha256": "60d59e156ac5035463215d517353eef53fb18d1d3168900a1a78060276d8141d",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "704a830038d24d00ea07dc05000808ffffffffff000001ffff",
+            "input_date": "2026-08-08",
+            "team_a_id": 8604272,
+            "team_b_id": 5100088,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 8,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_27.dbc",
+        "fixture_id": 27,
+        "bytes": 13817,
+        "count": 552,
+        "sha256": "dc092ddbc11ce9964ccb333ba00c23459287ed890f7684c711ca7e900718bf80",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "db103d0087020000ea07dc05000808ffffffffff000001ffff",
+            "input_date": "2026-08-08",
+            "team_a_id": 4002011,
+            "team_b_id": 647,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 8,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_28.dbc",
+        "fixture_id": 28,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "7b160a530d24bed84db00280a4ca3e78a1e77e48a5f06006e1cd38152501ed43",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "5a0200007f020000ea07d007001508ffffffffff000001ffff",
+            "input_date": "2026-08-21",
+            "team_a_id": 602,
+            "team_b_id": 639,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 21,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 9,
+            "offset": 242,
+            "raw": "8e02000076020000ea07d007001808ffffffffff060001ffff",
+            "input_date": "2026-08-24",
+            "team_a_id": 654,
+            "team_b_id": 630,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 24,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 6,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_29.dbc",
+        "fixture_id": 29,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "57e6733c906f35af4312b802f6ac93c7bdbcd1f4600e02e729fa6dd154a01c75",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "70db3777c9213877ea078a07000409ffffffffff000001ffff",
+            "input_date": "2026-09-04",
+            "team_a_id": 2000149360,
+            "team_b_id": 2000167369,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1930,
+            "weekday_override": 0,
+            "day_of_month": 4,
+            "month": 9,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_30.dbc",
+        "fixture_id": 30,
+        "bytes": 4567,
+        "count": 182,
+        "sha256": "3692dc683dc0d83664a3142bf699d66592d07954d1f633845bf55a6549d2c0ac",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "ef3937777e2c3777ea076c07000409ffffffffff000001ffff",
+            "input_date": "2026-09-04",
+            "team_a_id": 2000108015,
+            "team_b_id": 2000104574,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1900,
+            "weekday_override": 0,
+            "day_of_month": 4,
+            "month": 9,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_31.dbc",
+        "fixture_id": 31,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "76b9b3a336467d2544d7cff84c2decaa034cce38f636f649a910d0d87450f3f1",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "6b0300005a030000ea070000001608ffffffffff000001ffff",
+            "input_date": "2026-08-22",
+            "team_a_id": 875,
+            "team_b_id": 858,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 22,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_32.dbc",
+        "fixture_id": 32,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "57917232e7dc4d016693088370030b0c399fbe6a8a73185646bcbe7f652527c2",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "6b0300004e030000e6070000000708ffffffffff000001ffff",
+            "input_date": "2022-08-07",
+            "team_a_id": 875,
+            "team_b_id": 846,
+            "calendar_year": 2022,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_33.dbc",
+        "fixture_id": 33,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "afa93be3b2c12423685fe5f9e79152e9ea4f049b2bc4cf9665835fa6da477baf",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "6b0300004e030000e6070000000708ffffffffff000001ffff",
+            "input_date": "2022-08-07",
+            "team_a_id": 875,
+            "team_b_id": 846,
+            "calendar_year": 2022,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_34.dbc",
+        "fixture_id": 34,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "ddbc403b6e0b5a7623bfd0d96487902eeabbbeda81d80139cd60f820639a991f",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d20700003b030000ea070000000808ffffffffff000001ffff",
+            "input_date": "2026-08-08",
+            "team_a_id": 2002,
+            "team_b_id": 827,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 8,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_35.dbc",
+        "fixture_id": 35,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "8ffc09bb89cf1f8b8d9dd8a468cdc448428e6a476d8ec5c6e0d63d7e9bf6a57a",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "8978fb0200080000e6070000001e07ffffffffff000001ffff",
+            "input_date": "2022-07-30",
+            "team_a_id": 50034825,
+            "team_b_id": 2048,
+            "calendar_year": 2022,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 30,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_36.dbc",
+        "fixture_id": 36,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "0c6ae2c26146c73e09f4afd1de2b44938670435ee5fc46b6496332024fb7f1cb",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "68ed38776edd3777ea070000000509ffffffffff000001ffff",
+            "input_date": "2026-09-05",
+            "team_a_id": 2000219496,
+            "team_b_id": 2000149870,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 5,
+            "month": 9,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_37.dbc",
+        "fixture_id": 37,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "0ebd586230421f2e7f44aae81672a581d9d5c7ff67e17d7197c1deed997dfa50",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "93030000c0030000ea07ee07001c08ffffffffff000001ffff",
+            "input_date": "2026-08-28",
+            "team_a_id": 915,
+            "team_b_id": 960,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2030,
+            "weekday_override": 0,
+            "day_of_month": 28,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_38.dbc",
+        "fixture_id": 38,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "8dbf856b28678f0450caa965f64ad09d87f7e4bbdd06d2516d3c874c3a6d8a4b",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "89030000c7080000ea07ee07000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 905,
+            "team_b_id": 2247,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2030,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_39.dbc",
+        "fixture_id": 39,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "8f7f0d33ea40499fd4e97e7c5207eaf57e5eae743de176e40753a72c8e7f8482",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "af03000099030000ea076c07000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 943,
+            "team_b_id": 921,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1900,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_40.dbc",
+        "fixture_id": 40,
+        "bytes": 4567,
+        "count": 182,
+        "sha256": "e8bb31558001cc3a55958db0678feaaf80f06a45abdbc9f646380ef7aef5459c",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "5f0e3b7744d73777ea071707001508ffffffffff000001ffff",
+            "input_date": "2026-08-21",
+            "team_a_id": 2000359007,
+            "team_b_id": 2000148292,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1815,
+            "weekday_override": 0,
+            "day_of_month": 21,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_41.dbc",
+        "fixture_id": 41,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "a9feecc8887ecc153232679f8608ba44ae2806c659e0fc13fbb486421fecc24c",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "24f22c0222f22c02e907340800050bffffffffff000001ffff",
+            "input_date": "2025-11-05",
+            "team_a_id": 36500004,
+            "team_b_id": 36500002,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 2100,
+            "weekday_override": 0,
+            "day_of_month": 5,
+            "month": 11,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_42.dbc",
+        "fixture_id": 42,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "477ddd35a19fe9a3dbe081a660db1839528bc70a77eb237f2fada82b8e33ae6e",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "9d0400005f040000ea07ee07001508ffffffffff000001ffff",
+            "input_date": "2026-08-21",
+            "team_a_id": 1181,
+            "team_b_id": 1119,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2030,
+            "weekday_override": 0,
+            "day_of_month": 21,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_43.dbc",
+        "fixture_id": 43,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "1dbca2e1820a1c5fa4c635a8be326258f7cfa708bd7f3da7a613b88ed9625410",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "08c53c77bd283877ea07e803001b09ffffffffff000001ffff",
+            "input_date": "2026-09-27",
+            "team_a_id": 2000471304,
+            "team_b_id": 2000169149,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1000,
+            "weekday_override": 0,
+            "day_of_month": 27,
+            "month": 9,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_44.dbc",
+        "fixture_id": 44,
+        "bytes": 4517,
+        "count": 180,
+        "sha256": "c797d66838646f0502ebb52491a1f89596f327567b10a4e4ddac402aec597f8d",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "9f87cd02643b8000ea070807000603ffffffffff000001ffff",
+            "input_date": "2026-03-06",
+            "team_a_id": 47024031,
+            "team_b_id": 8403812,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1800,
+            "weekday_override": 0,
+            "day_of_month": 6,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_45.dbc",
+        "fixture_id": 45,
+        "bytes": 4517,
+        "count": 180,
+        "sha256": "19c2bacbceb55524eb37d47a4767aa2fa17fab6582196e0c36168207f8823b5a",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "c121ce0287c8cd02e9078a07001c02ffffffffff000001ffff",
+            "input_date": "2025-02-28",
+            "team_a_id": 47063489,
+            "team_b_id": 47040647,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1930,
+            "weekday_override": 0,
+            "day_of_month": 28,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_46.dbc",
+        "fixture_id": 46,
+        "bytes": 3617,
+        "count": 144,
+        "sha256": "a91018689621413a89a283369d70cb8d0be4e96fb1e8bcf358541a51950f7bf3",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "c204000000d91300ea078705001502ffffffffff000001ffff",
+            "input_date": "2026-02-21",
+            "team_a_id": 1218,
+            "team_b_id": 1300736,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1415,
+            "weekday_override": 0,
+            "day_of_month": 21,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_47.dbc",
+        "fixture_id": 47,
+        "bytes": 3617,
+        "count": 144,
+        "sha256": "687e7575947b8fc7796f26f6cdf4a9903b6be880f46b9ac71831ad39c655638b",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "c204000000d91300ea078705001502ffffffffff000001ffff",
+            "input_date": "2026-02-21",
+            "team_a_id": 1218,
+            "team_b_id": 1300736,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1415,
+            "weekday_override": 0,
+            "day_of_month": 21,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_48.dbc",
+        "fixture_id": 48,
+        "bytes": 9517,
+        "count": 380,
+        "sha256": "53ba7ce405bdedc676a538c6796f97ea218bb76b2a22269899b5ab1b39e9b4bf",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "e903000036100d00ea07d007000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 1001,
+            "team_b_id": 856118,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_49.dbc",
+        "fixture_id": 49,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "90ed75a07dbee4c784d4ff24ea6f898ca08987899c2c96f7a6def38b7b9ba9aa",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "e2030000ec030000ea07d007000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 994,
+            "team_b_id": 1004,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_50.dbc",
+        "fixture_id": 50,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "5346c6d197261fcb4f6279518d9d0774a8b7908fac0b1a00ad338deb41dc8a02",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "6ffc0100f1590600ea070000000808ffffffffff000001ffff",
+            "input_date": "2026-08-08",
+            "team_a_id": 130159,
+            "team_b_id": 416241,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 8,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_51.dbc",
+        "fixture_id": 51,
+        "bytes": 6017,
+        "count": 240,
+        "sha256": "1541f6b6973e2a9f5a5e9fcc9e4e0251e3b7f981a81521c42a40ff74bdb307ed",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "87581a03effb0100ea079907000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 52058247,
+            "team_b_id": 130031,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1945,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_52.dbc",
+        "fixture_id": 52,
+        "bytes": 4967,
+        "count": 198,
+        "sha256": "d21eb3e4dd51c4f5aba2b9ee85a8da758bcc42dfb862f9e172638dc95746ad1e",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "fd040000ff040000ea079907000708ffffffffff000001ffff",
+            "input_date": "2026-08-07",
+            "team_a_id": 1277,
+            "team_b_id": 1279,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1945,
+            "weekday_override": 0,
+            "day_of_month": 7,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_53.dbc",
+        "fixture_id": 53,
+        "bytes": 7667,
+        "count": 306,
+        "sha256": "424f959c6d050d564bd9d5ec4d10eafac397c6f4156b438b93dce6a07c022a52",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "91d91300ab050000ea070000001907ffffffffff000001ffff",
+            "input_date": "2026-07-25",
+            "team_a_id": 1300881,
+            "team_b_id": 1451,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 25,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_54.dbc",
+        "fixture_id": 54,
+        "bytes": 4517,
+        "count": 180,
+        "sha256": "08533a7d6ab848e24a5529b2b7569570160b00fce183749ae9d527fd326640e3",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "0606000005060000ea07dc05000108ffffffffff000001ffff",
+            "input_date": "2026-08-01",
+            "team_a_id": 1542,
+            "team_b_id": 1541,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_55.dbc",
+        "fixture_id": 55,
+        "bytes": 4967,
+        "count": 198,
+        "sha256": "0148cdfed3fe0122c1004c0107700113fc5affbd47e1fde93281c739502b6bb7",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "1406000022060000ea07d007001f07ffffffffff000001ffff",
+            "input_date": "2026-07-31",
+            "team_a_id": 1556,
+            "team_b_id": 1570,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 2000,
+            "weekday_override": 0,
+            "day_of_month": 31,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_56.dbc",
+        "fixture_id": 56,
+        "bytes": 4517,
+        "count": 180,
+        "sha256": "1a4464108198aefea86c1c2b14ab25c4bfc36901974701024b0e9ae203a5c6b6",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "0306000016060000ea07dc05000108ffffffffff000001ffff",
+            "input_date": "2026-08-01",
+            "team_a_id": 1539,
+            "team_b_id": 1558,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_57.dbc",
+        "fixture_id": 57,
+        "bytes": 4517,
+        "count": 180,
+        "sha256": "e81a55413b98a6d63c27adafa0e77b27f43ef9a948e8913c32c1e2eafb64cae7",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "0406000041060000ea07dc05000108ffffffffff000001ffff",
+            "input_date": "2026-08-01",
+            "team_a_id": 1540,
+            "team_b_id": 1601,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1500,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_58.dbc",
+        "fixture_id": 58,
+        "bytes": 4567,
+        "count": 182,
+        "sha256": "e22a8f4c38731742ae4eab5ec1552fab000169c360b932c87a58feec2a43a33f",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "9b183977ce6e3977ea070000001c03ffffffffff000001ffff",
+            "input_date": "2026-03-28",
+            "team_a_id": 2000230555,
+            "team_b_id": 2000252622,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 28,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_59.dbc",
+        "fixture_id": 59,
+        "bytes": 4567,
+        "count": 182,
+        "sha256": "237f29d793a5ae5467f10fcbd6633bdd0a14a374ace56ddc71eaf0d6bf81fa51",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "d86e3977135e3877ea070000001c03ffffffffff000001ffff",
+            "input_date": "2026-03-28",
+            "team_a_id": 2000252632,
+            "team_b_id": 2000182803,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 28,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_60.dbc",
+        "fixture_id": 60,
+        "bytes": 6017,
+        "count": 240,
+        "sha256": "d87dd01990edebd297831e44b192d82a46b3e1db9e2bb20830d0c1eca6012f53",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "de5a0500db5a0500ea079605000108ffffffffff000001ffff",
+            "input_date": "2026-08-01",
+            "team_a_id": 350942,
+            "team_b_id": 350939,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1430,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 39,
+            "offset": 992,
+            "raw": "d75a0500775f0500ea079907061c08ffffffffff000401ffff",
+            "input_date": "2026-08-28",
+            "team_a_id": 350935,
+            "team_b_id": 352119,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1945,
+            "weekday_override": 6,
+            "day_of_month": 28,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 4,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_61.dbc",
+        "fixture_id": 61,
+        "bytes": 6017,
+        "count": 240,
+        "sha256": "5f161e052c540c4f51e81f2024cfc757f348165f5cf484a0cb570dce50964332",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "5cdb13004a5b0500ea079605000108ffffffffff000001ffff",
+            "input_date": "2026-08-01",
+            "team_a_id": 1301340,
+            "team_b_id": 351050,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1430,
+            "weekday_override": 0,
+            "day_of_month": 1,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_62.dbc",
+        "fixture_id": 62,
+        "bytes": 6017,
+        "count": 240,
+        "sha256": "0c3ce64ec66e9a83bdbe54a50516f802d67348fce71c3b0245c0b917ab7c6ba5",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "8ba569042d2c6904ea079907001f07ffffffffff000001ffff",
+            "input_date": "2026-07-31",
+            "team_a_id": 74032523,
+            "team_b_id": 74001453,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1945,
+            "weekday_override": 0,
+            "day_of_month": 31,
+            "month": 7,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_63.dbc",
+        "fixture_id": 63,
+        "bytes": 3317,
+        "count": 132,
+        "sha256": "580947458bee94b2252be2e20e91b6f22ff62dfb9d3b65d93531b015d12b7c11",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "8707000092070000e7070000000c08ffffffffff000001ffff",
+            "input_date": "2023-08-12",
+            "team_a_id": 1927,
+            "team_b_id": 1938,
+            "calendar_year": 2023,
+            "kickoff_hhmm": 0,
+            "weekday_override": 0,
+            "day_of_month": 12,
+            "month": 8,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_64.dbc",
+        "fixture_id": 64,
+        "bytes": 1417,
+        "count": 56,
+        "sha256": "9b289fc02e3d53372afb6dbdb268cacefa654ff53b0abc47e2a4759f42668a09",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "85d1397728613a77ea077805000609ffffffffff000001ffff",
+            "input_date": "2026-09-06",
+            "team_a_id": 2000277893,
+            "team_b_id": 2000314664,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1400,
+            "weekday_override": 0,
+            "day_of_month": 6,
+            "month": 9,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_65.dbc",
+        "fixture_id": 65,
+        "bytes": 167,
+        "count": 6,
+        "sha256": "357dfe3c6c2dfbc2545a11c7916265e1442e865ae1fc3008aa67d8fe9387e682",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "6b2a3877c92a3877ea071405010103ffffffffff000001ffff",
+            "input_date": "2026-03-01",
+            "team_a_id": 2000169579,
+            "team_b_id": 2000169673,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1300,
+            "weekday_override": 1,
+            "day_of_month": 1,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 1,
+            "offset": 42,
+            "raw": "822a3877c52a3877ea074006010103ffffffffff000001ffff",
+            "input_date": "2026-03-01",
+            "team_a_id": 2000169602,
+            "team_b_id": 2000169669,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1600,
+            "weekday_override": 1,
+            "day_of_month": 1,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 2,
+            "offset": 67,
+            "raw": "c52a3877c92a3877ea07fa05040403ffffffffff000101ffff",
+            "input_date": "2026-03-04",
+            "team_a_id": 2000169669,
+            "team_b_id": 2000169673,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1530,
+            "weekday_override": 4,
+            "day_of_month": 4,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 1,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 3,
+            "offset": 92,
+            "raw": "822a38776b2a3877ea073507040403ffffffffff000101ffff",
+            "input_date": "2026-03-04",
+            "team_a_id": 2000169602,
+            "team_b_id": 2000169579,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1845,
+            "weekday_override": 4,
+            "day_of_month": 4,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 1,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 4,
+            "offset": 117,
+            "raw": "6b2a3877c52a3877ea07ce04070703ffffffffff000201ffff",
+            "input_date": "2026-03-07",
+            "team_a_id": 2000169579,
+            "team_b_id": 2000169669,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1230,
+            "weekday_override": 7,
+            "day_of_month": 7,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 2,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          },
+          {
+            "index": 5,
+            "offset": 142,
+            "raw": "822a3877c92a3877ea07fa05070703ffffffffff000201ffff",
+            "input_date": "2026-03-07",
+            "team_a_id": 2000169602,
+            "team_b_id": 2000169673,
+            "calendar_year": 2026,
+            "kickoff_hhmm": 1530,
+            "weekday_override": 7,
+            "day_of_month": 7,
+            "month": 3,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 2,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_66.dbc",
+        "fixture_id": 66,
+        "bytes": 2817,
+        "count": 112,
+        "sha256": "efcc2c61f5e727e2d2eefa6bac06d4131814226bb3044d5600ab090525f46e00",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "6fdc3801cdd93801e907b004000504ffffffffff000001ffff",
+            "input_date": "2025-04-05",
+            "team_a_id": 20503663,
+            "team_b_id": 20502989,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1200,
+            "weekday_override": 0,
+            "day_of_month": 5,
+            "month": 4,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 0,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      },
+      {
+        "path": "comps/fixtures_67.dbc",
+        "fixture_id": 67,
+        "bytes": 12767,
+        "count": 510,
+        "sha256": "f848a0837332254027c9da2fd4ce8d6692bf8b52bb42c71a013cf63e53267f29",
+        "diff_bytes": 0,
+        "examples": [
+          {
+            "index": 0,
+            "offset": 17,
+            "raw": "a1624b0460a23101e9075e06001602ffffffffff00ff01ffff",
+            "input_date": "2025-02-22",
+            "team_a_id": 72049313,
+            "team_b_id": 20030048,
+            "calendar_year": 2025,
+            "kickoff_hhmm": 1630,
+            "weekday_override": 0,
+            "day_of_month": 22,
+            "month": 2,
+            "venue_ref": -1,
+            "context_override": -1,
+            "fixture_flag_byte": 0,
+            "sequence_byte": 255,
+            "use_explicit_pair": 1,
+            "team_a_goals": -1,
+            "team_b_goals": -1
+          }
+        ]
+      }
+    ]
+  }
+}

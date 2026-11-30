@@ -33,18 +33,30 @@ py -V:3.12 -B scripts/w4_03_user_fmf_xml.py to-xml sample.dbc --diagnostic --out
 
 检查按签名而非文件后缀分类；可列出 FMF v8 的成员，但不认证其为用户补丁。`--diagnostic` 输出 `<cbd_wire>`，可由 `w4_02_dbc_fmf_codec.py pack` 编回 DBC，**不能导入编辑器**。未加 `--diagnostic` 的 `to-xml` 和 `to-fmf` 返回 `held`，不生成文件。`editor.exe:0x14086E500` 的通用 `float` 导出使用 `%f`，可把两个不同的二进制浮点值输出成相同文本。不能把诊断 XML 的零字节差异等同于标准 XML 无损。
 
-## 2. 用 JSON 写基础国家规则覆盖
+## 2. XML-first：直接编辑官方规则 XML
+
+官方编辑器 XML 是联赛制作的主格式。先使用自己的编辑器导出或复制基础规则 XML，再直接编辑节点；不要先扩展一套 JSON 格式。
+
+```powershell
+py -V:3.12 -B scripts/w4_06_xml_validator.py validate .work/my_league.xml
+py -V:3.12 -B scripts/w4_06_xml_validator.py explain number_rounds
+py -V:3.12 -B scripts/w4_06_xml_validator.py coverage .work/my_league.xml --manifest docs/examples/fmf_required_fields.json
+```
+
+校验器使用从官方 `basic comps.fmf` 提取的实例路径目录，检查 `rule_group` / `rule_group_female` 下的字段路径、XML 类型和标量值。完整 XML 信封中 `rule_group` 之外字段目前只列出、不校验；结构通过也不等于原生编辑器验收通过。
+
+`docs/examples/fmf_required_fields.json` 是初始的“基础国家规则”工作流清单。后续每增加一种 FMF 制作场景，应先声明该场景真正需要的字段，再统计结构覆盖率、词典语义候选覆盖率和原生证据覆盖率。
+
+### 可选：JSON 预设编译器
+
+`w4_01_league_builder.py` 仅作为少量基础规则覆盖的可选预设，不是主编辑流程：
 
 ```powershell
 py -V:3.12 -B scripts/w4_01_league_builder.py validate docs/examples/demo_custom_league.json
 py -V:3.12 -B scripts/w4_01_league_builder.py build docs/examples/demo_custom_league.json --out .work/w4_01_fmf/my_league
 ```
 
-让 AI 从示例改写 JSON，不要让它发明规则节点。`template` 是 `basic comps.fmf` 内的国家模板，`nation_uid` 与 `comp_uid` 须在只读 SQLite 中匹配。`references` 可提供只需核对、不写入规则的对象，例如 `[{"club_uid": 676}]`。报告给出匹配名称（仓库无唯一名称时为 `null`）。`author`、`description` 写入构建报告。`2700` 是目录版本，不是 `.dat` 二进制版本 4000，也不是规则节点的内部 `version`。
-
-可覆盖现有赛事的 `number_rounds`、`promotion_places`、`relegation_places`、`start_date`/`end_date`；可改现有 `bottom_playoff` 的整数项、现有杯赛轮次的回合/重赛/奖金，或已有显式日期的 `transfer_windows`（用零基 `index` 加 `start_date`/`end_date`，格式 `YYYY-MM-DD`）。不支持新建球队/赛事、任意指定参赛队、变更 DB 对象、洲际/高级规则、外援和全套报名限制。不支持的声明会报错，而不是跳过。
-
-构建物有 `.xml`、`.resource.fmf` 和 `build_report.json`。需要真实用户补丁时传入 `--require-user-fmf`，当前会在写文件前明确阻断。模板 `use_game_rules` 原样保留，内置规则可能优先于候选字段。若要人工验证，请在独立的编辑器工作环境中尝试导入 XML，再用官方「验证规则」并由编辑器保存真正的 `.fmf`。仓库未验证该导入步骤，也不建议将资源 FMF 直接放进游戏的 editor data。
+它支持现有赛事的轮次、升降级名额、日期、杯赛轮次/重赛/奖金和转会窗口覆盖；不支持新建球队/赛事、任意指定参赛队或完整 `db_changes`。构建结果仍应先用 XML 校验器检查，再交给官方编辑器做原生验收。
 
 ## 3. FM24 体检与候选迁移
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compile a checked subset of basic nation-rule overrides to XML/resource FMF."""
+"""Optional JSON preset compiler for a checked subset of basic nation-rule XML overrides."""
 from __future__ import annotations
 
 import argparse

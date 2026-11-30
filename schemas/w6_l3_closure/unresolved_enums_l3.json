@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "binary": "editor.exe",
+  "binary_sha256": "20b00d9a52281ef4eeb28af70450d00043578d516280b28a4f4c1a2c1f239002",
+  "image_base": "0x140000000",
+  "l4": 0,
+  "enums": [
+    {
+      "code": "EdST",
+      "status": "static_registry_with_resource_labels",
+      "va": "0x1401c0893",
+      "explicit_groups": {
+        "root": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          1024,
+          32,
+          64,
+          128,
+          4096,
+          268435456,
+          131072,
+          134217728,
+          2048,
+          512
+        ],
+        "Division Levels": [
+          262144,
+          524288,
+          1048576,
+          2097152,
+          4194304,
+          8388608
+        ],
+        "Test Old Savegames": [
+          256
+        ],
+        "Test Old Databases": [
+          65536
+        ],
+        "Years": [
+          8192,
+          16384,
+          32768
+        ]
+      },
+      "dynamic_entries": [
+        {
+          "value": 256,
+          "names": "current .dat archive listing"
+        },
+        {
+          "value": 65536,
+          "names": "filtered historical savegame/database listing"
+        }
+      ],
+      "separator_value": "0x2d2d2d2d (GUI separator; not a bit flag)",
+      "evidence": [
+        {
+          "va": "0x1401c0893",
+          "function_va": "0x1401bdbc0",
+          "instruction": "call    sub_1405F6E00",
+          "decompilation": "sub_1405F6E00(v240, 1164202836, v255)",
+          "artifacts": [
+            "ida/1401bdbc0.c",
+            "ida/1401bdbc0.asm"
+          ]
+        },
+        {
+          "va": "0x1401c62a0",
+          "function_va": "0x1401c62a0",
+          "instruction": "push    r14",
+          "decompilation": "sub_1405DABD0(v7, a2)",
+          "artifacts": [
+            "ida/1401c62a0.c",
+            "ida/1401c62a0.asm"
+          ]
+        },
+        {
+          "va": "0x1401c5880",
+          "function_va": "0x1401c5880",
+          "instruction": "push    rsi",
+          "decompilation": "FM - Division Level 0",
+          "artifacts": [
+            "ida/1401c5880.c",
+            "ida/1401c5880.asm"
+          ]
+        }
+      ],
+      "stop_va": "0x1401c087e",
+      "limitation": "Runtime inventory determines filenames of child choices; no claim about valid combinations of test masks."
+    },
+    {
+      "code": "srdl",
+      "status": "static_values_registered_runtime_loaded_labels",
+      "va": "0x1401bf919",
+      "integers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "count": 89,
+      "omitted": [
+        31,
+        42
+      ],
+      "evidence": [
+        {
+          "va": "0x1401bf919",
+          "function_va": "0x1401bdbc0",
+          "instruction": "call    sub_1401C2520",
+          "decompilation": "sub_1401C2520(v240, 1936876652)",
+          "artifacts": [
+            "ida/1401bdbc0.c",
+            "ida/1401bdbc0.asm"
+          ]
+        },
+        {
+          "va": "0x1401c2756",
+          "function_va": "0x1401c2520",
+          "instruction": "call    sub_1405DBFC0",
+          "decompilation": "v28 = v16;",
+          "artifacts": [
+            "ida/1401c2520.c",
+            "ida/1401c2520.asm"
+          ]
+        },
+        {
+          "va": "0x1401c27ce",
+          "function_va": "0x1401c2520",
+          "instruction": "cmp     bl, 5Bh ; '['",
+          "decompilation": "while ( (_BYTE)v16 != 91 );",
+          "artifacts": [
+            "ida/1401c2520.c",
+            "ida/1401c2520.asm"
+          ]
+        },
+        {
+          "va": "0x1401c2860",
+          "function_va": "0x1401c2520",
+          "instruction": "call    sub_1405F6E00",
+          "decompilation": "sub_1405F6E00(v20, v17, v24)",
+          "artifacts": [
+            "ida/1401c2520.c",
+            "ida/1401c2520.asm"
+          ]
+        }
+      ],
+      "label_va": [
+        "0x1410c6430",
+        "0x140892f60"
+      ],
+      "stop_va": "0x1410c6430",
+      "limitation": "Enum IDs are generated statically. Display names use translation/resource calls; numeric IDs are not decoded to substitution tuples here."
+    },
+    {
+      "code": "subs",
+      "status": "static_values_registered_runtime_loaded_labels",
+      "va": "0x1401bf90c",
+      "integers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "count": 91,
+      "omitted": [],
+      "evidence": [
+        {
+          "va": "0x1401bf90c",
+          "function_va": "0x1401bdbc0",
+          "instruction": "call    sub_1401C2520",
+          "decompilation": "sub_1401C2520(v240, 1937072755)",
+          "artifacts": [
+            "ida/1401bdbc0.c",
+            "ida/1401bdbc0.asm"
+          ]
+        },
+        {
+          "va": "0x1401c2756",
+          "function_va": "0x1401c2520",
+          "instruction": "call    sub_1405DBFC0",
+          "decompilation": "v28 = v16;",
+          "artifacts": [
+            "ida/1401c2520.c",
+            "ida/1401c2520.asm"
+          ]
+        },
+        {
+          "va": "0x1401c27ce",
+          "function_va": "0x1401c2520",
+          "instruction": "cmp     bl, 5Bh ; '['",
+          "decompilation": "while ( (_BYTE)v16 != 91 );",
+          "artifacts": [
+            "ida/1401c2520.c",
+            "ida/1401c2520.asm"
+          ]
+        },
+        {
+          "va": "0x1401c2860",
+          "function_va": "0x1401c2520",
+          "instruction": "call    sub_1405F6E00",
+          "decompilation": "sub_1405F6E00(v20, v17, v24)",
+          "artifacts": [
+            "ida/1401c2520.c",
+            "ida/1401c2520.asm"
+          ]
+        }
+      ],
+      "label_va": [
+        "0x1410c6430",
+        "0x140892f60"
+      ],
+      "stop_va": "0x1410c6430",
+      "limitation": "Enum IDs are generated statically. Display names use translation/resource calls; numeric IDs are not decoded to substitution tuples here."
+    }
+  ],
+  "source_xml_refs": [
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic continental cup.xml",
+      "line": 71
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic cup settings.xml",
+      "line": 857
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic international cup.xml",
+      "line": 277
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic league fixture rules.xml",
+      "line": 7
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic league settings.xml",
+      "line": 352
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic other continental cup.xml",
+      "line": 222
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/basic reserve cup settings.xml",
+      "line": 532
+    },
+    {
+      "code": "subs_rules",
+      "ref": "srdl",
+      "file": "format/rule group/advanced/comp.xml",
+      "line": 3281
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/comp.xml",
+      "line": 11594
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/cup round.xml",
+      "line": 123
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/cup round.xml",
+      "line": 239
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/default cup round.xml",
+      "line": 41
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/league.xml",
+      "line": 797
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/league.xml",
+      "line": 1617
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/reserves.xml",
+      "line": 762
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/stage.xml",
+      "line": 1665
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/database test/comp test.xml",
+      "line": 4508
+    },
+    {
+      "code": "subs_rules",
+      "ref": "subs",
+      "file": "format/rule group/advanced/database test/comp test.xml",
+      "line": 4883
+    },
+    {
+      "code": "ETts",
+      "ref": "EdST",
+      "file": "format/rule group/advanced/database test/test.xml",
+      "line": 388
+    }
+  ]
+}

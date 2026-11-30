@@ -1,0 +1,29 @@
+{
+  "workflow": "basic_nation_rules",
+  "description": "Initial FMF workflow: validate and adjust an existing nation's basic league rules. This is not yet a complete new-league authoring manifest.",
+  "required": [
+    {"path": "nation", "purpose": "Nation record reference"},
+    {"path": "required_teams/[]/competition", "purpose": "Competition required by the rule group"},
+    {"path": "required_teams/[]/minimum_number_teams", "purpose": "Minimum participating teams"},
+    {"path": "required_teams/[]/maximum_number_teams", "purpose": "Maximum participating teams"},
+    {"path": "season_update_day/day_of_month", "purpose": "Season update day"},
+    {"path": "season_update_day/month", "purpose": "Season update month"},
+    {"path": "start_date", "purpose": "Season start date"},
+    {"path": "end_date", "purpose": "Season end date"},
+    {"path": "transfer_windows/[]/start_date/day_of_month", "purpose": "Transfer window start day"},
+    {"path": "transfer_windows/[]/start_date/month", "purpose": "Transfer window start month"},
+    {"path": "transfer_windows/[]/start_date/year", "purpose": "Transfer window start year"},
+    {"path": "transfer_windows/[]/end_date/day_of_month", "purpose": "Transfer window end day"},
+    {"path": "transfer_windows/[]/end_date/month", "purpose": "Transfer window end month"},
+    {"path": "transfer_windows/[]/end_date/year", "purpose": "Transfer window end year"},
+    {"path": "league_comps/[]/competition", "purpose": "League competition reference"},
+    {"path": "league_comps/[]/level", "purpose": "League division level"},
+    {"path": "league_comps/[]/number_rounds", "purpose": "League round count"},
+    {"path": "league_comps/[]/minimum_number_teams", "purpose": "League minimum teams"},
+    {"path": "league_comps/[]/maximum_number_teams", "purpose": "League maximum teams"},
+    {"path": "league_comps/[]/relegation_places", "purpose": "Automatic relegation places"},
+    {"path": "league_comps/[]/match_days/day_of_week", "purpose": "Match day"},
+    {"path": "league_comps/[]/match_days/time", "purpose": "Kickoff time"}
+  ],
+  "native_evidence": {}
+}

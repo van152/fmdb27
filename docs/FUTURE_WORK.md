@@ -15,6 +15,13 @@ For each FMF milestone, track:
 
 Do not use total database field counts or a 100% decoding target as the acceptance metric.
 
+## XML-first tooling
+
+- Official editor XML is the primary authoring format; JSON is an optional preset compiler only.
+- `scripts/w4_06_xml_validator.py` validates rule-group instance paths and scalar types against `schemas/fmf_basic_instance_schema.json`.
+- `docs/examples/fmf_required_fields.json` defines the initial basic-nation-rules workflow. Add new workflow manifests only when a concrete FMF scenario needs them.
+- Structural validation and dictionary semantic candidates do not replace native editor evidence. The L4 boundary below still applies.
+
 ## B1 — Competition and club detail
 
 - `COMP (25)`: investigate only competition format, history, or prize fields required by the active FMF workflow. Current named coverage is 69/188, with 119 fields intentionally left unanalyzed.
