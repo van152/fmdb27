@@ -1,0 +1,2496 @@
+{
+  "game_root": "<BYOG_PATH> Manager 27",
+  "archive_count": 14,
+  "archive_records": [
+    {
+      "archive": "data/game_simulation/achievements.fmf",
+      "bytes": 5906,
+      "sha256": "5729a07d4986bcebbe845d56b2d7618e8d4404d2beb4fb944b9bd1ee303e3fb2",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 1
+    },
+    {
+      "archive": "data/game_simulation/constants.fmf",
+      "bytes": 1153,
+      "sha256": "9887b4154fc7bbd3c6c5c38d207bc05e21773e9a660a4e942db70a781c78b0a2",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 4
+    },
+    {
+      "archive": "data/game_simulation/filters.fmf",
+      "bytes": 14221,
+      "sha256": "06bc7c5f723e7bbc45e68907497f8707cb7eaad2b68e9f30514c46e3b29ee103",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 2
+    },
+    {
+      "archive": "data/game_simulation/languages.fmf",
+      "bytes": 209319196,
+      "sha256": "3a9e3ea52c68d4b9f9f290b7102337a7cf64d27cc458578f5b3157203f414091",
+      "archive_parse": "TOC fallback",
+      "roundtrip_exact": false,
+      "archive_error": "ValueError: unsupported member frame: languages/arabic.ltc",
+      "member_count": 26
+    },
+    {
+      "archive": "data/game_simulation/leaderboards.fmf",
+      "bytes": 1122,
+      "sha256": "3d196642179fce08f7917c872156109215854e77a5925cfb344b9663055047f7",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 1
+    },
+    {
+      "archive": "data/game_simulation/media.fmf",
+      "bytes": 3959840,
+      "sha256": "e8e32a59a547331694d0cd57848f6bd97ca42b4a918f1eeb20d64a9353cb80f1",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 651
+    },
+    {
+      "archive": "data/game_simulation/profanity_filter.fmf",
+      "bytes": 3411,
+      "sha256": "2d82e3fca7945aa3a340cf95b3e8da47731f109b9d1dea6b8bf570a2cad83773",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 2
+    },
+    {
+      "archive": "data/game_simulation/settings.fmf",
+      "bytes": 3139,
+      "sha256": "44e0b7554439d45352b52646f71cf103c14b9cc455ac569e8c1b413017955c1c",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 9
+    },
+    {
+      "archive": "data/game_simulation/store.fmf",
+      "bytes": 1475,
+      "sha256": "ec5823d3f4f43c1f740d3ea5fbf8fa8473c3d8c602a50aeb7fa2d41866603ad6",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 2
+    },
+    {
+      "archive": "data/game_simulation/training.fmf",
+      "bytes": 6496,
+      "sha256": "929502501af56c1d4d7b10b3e6aa6b5f44e98dc55390d9921a61b89ad768f81d",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 5
+    },
+    {
+      "archive": "shared/data/editor.fmf",
+      "bytes": 206656,
+      "sha256": "4008c82b17ef3c270d7f0959affb431073dc94aa89043a8e90c75beb45f80baf",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 106
+    },
+    {
+      "archive": "shared/data/shared/tables.fmf",
+      "bytes": 1040,
+      "sha256": "a06411fd958c929142e269e247fca6e6261910d8659d49f9e8525616f863def2",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 3
+    },
+    {
+      "archive": "shared/data/simatch.fmf",
+      "bytes": 1346521,
+      "sha256": "6fc7b8a856b08d485d90a4287340a02324e39921415d38d3a1c38d80ae05c745",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 315
+    },
+    {
+      "archive": "shared/data/simatchshared.fmf",
+      "bytes": 12128,
+      "sha256": "790a85638f925528a40369b1ecad89e370fa5b1c9f3ec9ca016e92daa3d27c83",
+      "archive_parse": "Archive",
+      "roundtrip_diff_bytes": 0,
+      "roundtrip_exact": true,
+      "member_count": 75
+    }
+  ],
+  "jsb_count": 295,
+  "total_uncompressed_jsb_bytes": 1363919,
+  "members": [
+    {
+      "id": "data/game_simulation/constants.fmf::constants/generated_colour_pair_constants.jsb",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_colour_pair_constants.jsb",
+      "byte_length": 38,
+      "sha256": "cf6df476740f51367fefe9d04974c5c35744e3ff567d619382a54a29e272de4d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__constants.fmf/constants/generated_colour_pair_constants.jsb"
+    },
+    {
+      "id": "data/game_simulation/constants.fmf::constants/generated_match_crowd_constants.jsb",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_match_crowd_constants.jsb",
+      "byte_length": 514,
+      "sha256": "f3f309375c8bf1f7c90804e98b3425892000f229bea1bc51bfd590cd8b94e607",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__constants.fmf/constants/generated_match_crowd_constants.jsb"
+    },
+    {
+      "id": "data/game_simulation/constants.fmf::constants/generated_shuffle_draft_constants.jsb",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_shuffle_draft_constants.jsb",
+      "byte_length": 667,
+      "sha256": "3e421264b71434d797225953f2465e6dc22a7abcf6f17667817371de88fe4591",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__constants.fmf/constants/generated_shuffle_draft_constants.jsb"
+    },
+    {
+      "id": "data/game_simulation/constants.fmf::constants/generated_training_constants.jsb",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_training_constants.jsb",
+      "byte_length": 586,
+      "sha256": "dda841248d6180ae5b8c1d126efa099c940fa2e1aa0b547b05a284bdf5d6df8f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__constants.fmf/constants/generated_training_constants.jsb"
+    },
+    {
+      "id": "data/game_simulation/media.fmf::media/lookups/interaction_flags.jsb",
+      "source_archive": "data/game_simulation/media.fmf",
+      "member_path": "media/lookups/interaction_flags.jsb",
+      "byte_length": 85781,
+      "sha256": "a3075e3998674a61603e2892ad7d1fa95143b7d27e9d4848da2862a63efe40fe",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__media.fmf/media/lookups/interaction_flags.jsb"
+    },
+    {
+      "id": "data/game_simulation/media.fmf::media/lookups/interaction_topic_flags.jsb",
+      "source_archive": "data/game_simulation/media.fmf",
+      "member_path": "media/lookups/interaction_topic_flags.jsb",
+      "byte_length": 46922,
+      "sha256": "365902df77b055af01f07f5a3afe13453269656f145d34084b60ac7a4d64755c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__media.fmf/media/lookups/interaction_topic_flags.jsb"
+    },
+    {
+      "id": "data/game_simulation/training.fmf::training/training_schedule_templates.jsb",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_schedule_templates.jsb",
+      "byte_length": 55493,
+      "sha256": "f8cecb97768b1071949ab73dbe6fedd76de46cfcc4252c8d72517df2fc194b18",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__training.fmf/training/training_schedule_templates.jsb"
+    },
+    {
+      "id": "data/game_simulation/training.fmf::training/training_schedule_templates_fmc.jsb",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_schedule_templates_fmc.jsb",
+      "byte_length": 38890,
+      "sha256": "2a192e03744124cc68af9e01e6a8e46de92115f36e0ec79968b689eefd04aaac",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__training.fmf/training/training_schedule_templates_fmc.jsb"
+    },
+    {
+      "id": "data/game_simulation/training.fmf::training/training_session_categories.jsb",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_session_categories.jsb",
+      "byte_length": 523,
+      "sha256": "0f16414822aef1d3521f653ca24efb77812e376f15b82e35577951574daeb054",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__training.fmf/training/training_session_categories.jsb"
+    },
+    {
+      "id": "data/game_simulation/training.fmf::training/training_sessions.jsb",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_sessions.jsb",
+      "byte_length": 18878,
+      "sha256": "9f99d3db032fb12b0dfc6f50cbb389e3ce6e449f4344e317a576c611ac3f7c6c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/data__game_simulation__training.fmf/training/training_sessions.jsb"
+    },
+    {
+      "id": "shared/data/shared/tables.fmf::tables/aerial_reach.jsb",
+      "source_archive": "shared/data/shared/tables.fmf",
+      "member_path": "tables/aerial_reach.jsb",
+      "byte_length": 3721,
+      "sha256": "e7d125c7558cb613b72d1ef8e7accec88b02d97af001253c6e80643fbe2d72bd",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__shared__tables.fmf/tables/aerial_reach.jsb"
+    },
+    {
+      "id": "shared/data/shared/tables.fmf::tables/jumping_reach.jsb",
+      "source_archive": "shared/data/shared/tables.fmf",
+      "member_path": "tables/jumping_reach.jsb",
+      "byte_length": 3253,
+      "sha256": "2ab14acdace31bc437c866d69d71fcb17e1be3b2a7ff94a2e03bd759de3869d7",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__shared__tables.fmf/tables/jumping_reach.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/constants/generated_tactical_complexity_constants.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/constants/generated_tactical_complexity_constants.jsb",
+      "byte_length": 3880,
+      "sha256": "b9c9c9612cdee378bb26172d808af1ab5e5aee070caca39b3656352cbde9fce9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/constants/generated_tactical_complexity_constants.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/constants/generated_tactical_effectiveness_constants.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/constants/generated_tactical_effectiveness_constants.jsb",
+      "byte_length": 2600,
+      "sha256": "bb3129b51bab242ec2441cba6639647ab06ea2bbe54b999cdd91df369f47cb2d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/constants/generated_tactical_effectiveness_constants.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/constants/generated_training_contribution_constants.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/constants/generated_training_contribution_constants.jsb",
+      "byte_length": 1716,
+      "sha256": "ea8daafe5ec5f0d833a32b0bcd03e85832304bf6620f1e1c190460c71fc8265e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/constants/generated_training_contribution_constants.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_free_kicks.jsb",
+      "byte_length": 384,
+      "sha256": "af3068b7fdaf112a2f6cf49d0745da827284f69b0471196efa5cdc873b991fea",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_headers.jsb",
+      "byte_length": 442,
+      "sha256": "5f40ed14d1c56a7581d00eeae17b3fc66c4abc8fc8bd44cafcad929e223cc8e0",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_headers.jsb",
+      "byte_length": 455,
+      "sha256": "577656638ab77098ce9b632f6de082438b56bb9b7f0619109361dbd3757dcb28",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_regular.jsb",
+      "byte_length": 424,
+      "sha256": "b6c2094adc127bced9eac772399634206da7d9710286dc742acdcbc244618348",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 455,
+      "sha256": "707ba0397ea4f909b34774765b43a3bb012e91110f7414608f32637c911329f4",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 456,
+      "sha256": "3e05a2c1bb40f36a02ac25ecc4b7e5b9c63e659c23d2b501a27362b159f25084",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 425,
+      "sha256": "90ddb9112fcf091f877de46f6a4d58b0639e6c3839608d5f628b6e71692ad387",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 456,
+      "sha256": "fce145ff6f9cd5d970cc29161d83ad427be4ba18b0d6f744e96128853cc494a6",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_penalties.jsb",
+      "byte_length": 180,
+      "sha256": "f0413aa04839da1369ae257703e744a57b3f869640248b7bdb20ad5dd1385c33",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_regular.jsb",
+      "byte_length": 411,
+      "sha256": "986a2d4e24286b243fef4a79d1d007821c850847712661d95b55a7577f553d5b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/24_5_2_2/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/24_5_2_2/coefficient_output_volleys.jsb",
+      "byte_length": 442,
+      "sha256": "0296ddabab0cc65fbf0e2bb5ecdc63e7db09e62cd53b50505caa76c8dfa9db94",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/24_5_2_2/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_free_kicks.jsb",
+      "byte_length": 384,
+      "sha256": "a511754bd5328cdabf09af0356eb8461fd4f0d3e0a7d440a20274e578fe9c4c1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_headers.jsb",
+      "byte_length": 442,
+      "sha256": "c9323d3b27bf640930178280388d7d4fc1b8c882e2d9ac978b38218a72b7b2f7",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_headers.jsb",
+      "byte_length": 455,
+      "sha256": "3be7dc3819baea450ac7bccb777b43a3429a7b19496bc9d394577ad70171a2d7",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_regular.jsb",
+      "byte_length": 424,
+      "sha256": "02307a68aaeecd02e94f078948f91414c20b16563b0c4dcaf717c74972abfa02",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 455,
+      "sha256": "ec07b9de579afe0fdb22bf18489f5592914e5941d890dbd378e0c467a9b69642",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 456,
+      "sha256": "f11ab0187618f26e41277c55fbb9195ad9f9201c0481218a2adf62ee6d70d540",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 425,
+      "sha256": "e0d4ff4a7b56fae09f8b739053f0a05b93b394af9cbadb541c296dab48909947",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 456,
+      "sha256": "a29f1a34c61f10d2c74e20523409fad0e999d6ca72e64def68929a40f5e61e9f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_penalties.jsb",
+      "byte_length": 184,
+      "sha256": "580eee9dbcabcc735b3800ec66721b3c3c3a181e1d607c84c4994a2b46b29856",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_regular.jsb",
+      "byte_length": 411,
+      "sha256": "c26b90334001af7148847a9a12cd7d97df4adf8a460cd2b4fab4ff01d63f0e46",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_0_4/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_0_4/coefficient_output_volleys.jsb",
+      "byte_length": 442,
+      "sha256": "364a78c80038a0560a695b95f79dccfcd3aa120de67ce11039b6844f2310f047",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_0_4/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "44d3202da0413be62983c782979521d7a6d3e4277966e4dcf362870cfd4c55a3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "4948e56a9a3984f046cdce2e2f25df69fb5da0723fb86710d757b3341838b5aa",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "cab5c840d05628dd5cfef0566fd94c34553aca1f441dc27dd038877b35af6f8f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "32ce2f2c9563e15236d19b43015f4072fa17696b297d8a8a79f2561d8f655b94",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "e384e2f66978c4d3353862898ceaa530a31ec09c1d9709f19453e8a8f3de6373",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "5004ddfd96a4f7aaad38eaa6802b4ec388caa612c83f1415d8eef87d96292711",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "ed50992e6847a2b416c7cb77b5fce2bfc102e1233f407ed3aef1d270e8eacf42",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "6935749446fe0448ee5d2409851d1bf16a9006084dba96be7945be55e6a14135",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "4b5ab29c9c2ba535900adf83ae0742d6145ae17f76013efed6c945434948f420",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "35d0e259b17c343739f967033e1ba7f361532f89a393742436e5f7712ac67dfa",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/25_0_5_13/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/25_0_5_13/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "a19c32918076147ecf1b910f5d763291f00a17e090f8d010daa13a3c188c608e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/25_0_5_13/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_free_kicks.jsb",
+      "byte_length": 384,
+      "sha256": "535e71102ea4ac718540c615a0be1af100edb116456e610e26150b38b9736524",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_headers.jsb",
+      "byte_length": 442,
+      "sha256": "877b856630fa3daeb4400d85a5db6ecdd1c34d17d63942907f9575e4ffb7974d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_headers.jsb",
+      "byte_length": 455,
+      "sha256": "127862529aa72d6b9364dfecd354be70868018e6ee4d3a757ad7919b1d5b477d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_regular.jsb",
+      "byte_length": 424,
+      "sha256": "a0bd3ec17ff31400cd510cf4e92f3fe61ed929e4a159864fbe03bd0a364ce367",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 455,
+      "sha256": "38a21f7e41d7941fb72622d655ae8a3be2c7e8ccdc9b89b54a992897c1dc084d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 456,
+      "sha256": "a9a2f082a79a0b7d3aa892a0074a1054e297d9ca49bac2c4d1ca1e678125cb26",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 425,
+      "sha256": "188f9e1eee73cbe1f4c57423f9d3dfefbf15f0ba639e0ec21b832b76bc989968",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 456,
+      "sha256": "c173b60b65a0e9a85826cdb7dfddb3531de7928ec9600e1b0d0d1669679cccea",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_penalties.jsb",
+      "byte_length": 180,
+      "sha256": "a43965ae1c4add5c4bd5d60f8a76749e606585ff95f9105d71a62c18daff3baf",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_regular.jsb",
+      "byte_length": 411,
+      "sha256": "2e3647580e21cd2bc6e25d1a103cc869d5844cf7dea462b69b1fbf5b9f0decd9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_0_5_1/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_0_5_1/coefficient_output_volleys.jsb",
+      "byte_length": 442,
+      "sha256": "0a5e2d612630442e66023da92d8b9e34947a8b6b17042c5fd36bdbf9d91bfd63",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_0_5_1/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_free_kicks.jsb",
+      "byte_length": 384,
+      "sha256": "8b79d46a838f0f60256ba682a1ae62b8177e82f11a14795e32fcd1a89aec29d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_headers.jsb",
+      "byte_length": 442,
+      "sha256": "4069ee518fde9cfc3ffa3544d7867d9e9d1a9083f6376d059cf10b29fb27a9aa",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_headers.jsb",
+      "byte_length": 455,
+      "sha256": "374a0a0b7703778eb42ea984063b921db54e3657ade350325469caeb275b29bb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_regular.jsb",
+      "byte_length": 424,
+      "sha256": "2dfe04c6a9bdad2b1b9715b6cc516072691cb339ecfbd095dcfd53e1046afa5a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 455,
+      "sha256": "368494067af215fc4859bb9e83fb01e64652156517e923df405b6d0069a4e3aa",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 456,
+      "sha256": "173d047814dd7ddc9b9a05509ccbf0d4ad74d8ff84f36264343a0eea7049ebe8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 425,
+      "sha256": "257ff36dd837a7b5cc13220d6ba928688a03d52b24271b8c0938fb65d895a3bb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 456,
+      "sha256": "b0640848c7b470a3c32a315d97873fd73d0cdc62648938ab3775bcb3be520c5e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_penalties.jsb",
+      "byte_length": 184,
+      "sha256": "0f75f5f9b72bec84fe93f0e0e42232f1a94131d4615ce1440e0f44310d1b5769",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_regular.jsb",
+      "byte_length": 411,
+      "sha256": "ef251f478c2b0698c1a17ef920bdf7d416ad90d4f68521e31b98e2e2273f7a45",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_1_4_1/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_1_4_1/coefficient_output_volleys.jsb",
+      "byte_length": 442,
+      "sha256": "1eafa66238710b5840e03a0c88c4c73622fe326147b3fda4423e540ed1d3dc45",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_1_4_1/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_free_kicks.jsb",
+      "byte_length": 392,
+      "sha256": "8d8acad0cd445186f28dedc2ac63147e7d2a0024cffa6c82ec1c1fbb8ebfaf02",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_headers.jsb",
+      "byte_length": 450,
+      "sha256": "38e3ee6ab43a7329a751c8601436d211ea501e0ca995f3f5c746d49eca53beb5",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_headers.jsb",
+      "byte_length": 463,
+      "sha256": "11aeb77fb1d72504858d6fde5d5602fc1a2542cd6b727adbf3458754af2a67e2",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_regular.jsb",
+      "byte_length": 432,
+      "sha256": "4f52756add86415671361f50d1cfa197adc93ad42f0a02b50f7008f919cae151",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 463,
+      "sha256": "fadd1859908be5342cbff454399737458d21cbef5eb9ec626d343cbef18add63",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 464,
+      "sha256": "4ba1a044ffe7c406d8b918e6dd9cb0a34844c2213a29b560a7cb20433d13287c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 433,
+      "sha256": "20e9d45ddc5178b2de6afd1aa2c8fbb623ccc85c4040bf596bf73cbc6cc01b5c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 464,
+      "sha256": "061b1aff9f59c24df84ed7fda72b1c751042e9181fe0a4221de81f2ec6670a1b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "3664da1845680b5b89ab1db019d2e934bfb629738df2d68b3c2885275d2dc26d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_regular.jsb",
+      "byte_length": 419,
+      "sha256": "06abb3b76bb3ce8c5364c219aea7ffb98565a939f599a3125bc22506f1589e5a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_0_45/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_0_45/coefficient_output_volleys.jsb",
+      "byte_length": 450,
+      "sha256": "ca5ff28e93be687b2a13d16f34756d1f9cacd5866d1a3784c108fe05c61b6a3d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_0_45/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_free_kicks.jsb",
+      "byte_length": 392,
+      "sha256": "7235771acf9fcef0eb825355df5dff619300a2ff6cb368756e33ba8fa1e7c963",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_headers.jsb",
+      "byte_length": 450,
+      "sha256": "ca2712ba86751a1545dbe3497b2c04d808797bd0a5a84df72703dd775bcc315b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_headers.jsb",
+      "byte_length": 463,
+      "sha256": "0f38da1f260c852d56282f84a07809ae12a815c74cca4f54cd99042a3769a09e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_regular.jsb",
+      "byte_length": 432,
+      "sha256": "b83e2783d7f5fbe900f2f68a84564f09b9fa9f36e10255c93283cf5d17f51cdf",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 463,
+      "sha256": "be50b5b4a87ce8108dfd6a8ec8ac3e654fe1f5d929e9b2a18c66002ba067eca8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 464,
+      "sha256": "10952b3ee70c8ff106f5c0c77d2ff5c1a23359d77294dc209534db7284ad44f8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 433,
+      "sha256": "2bb6226dcca654d2a79320eef413bc8996e52c4bd95c49e0b259b66528047bdb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 464,
+      "sha256": "9c7f41832aef256eb96bd49a5599973823d6476f8ab168d6a1554b95fc574674",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_penalties.jsb",
+      "byte_length": 192,
+      "sha256": "fd020ba865ee9cb39214b77ce2fb4b6763dcfd1952730e87ca718dc067d6f55f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_regular.jsb",
+      "byte_length": 419,
+      "sha256": "0303ea8d73dd0641d7de2e42ab4dca3fe99028cc8d8585262f6bbe0090c9ebab",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_1_41/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_1_41/coefficient_output_volleys.jsb",
+      "byte_length": 450,
+      "sha256": "2d2ca99e30c31b762f57849a73be39f5f1676e9a9f14c3f9ac218520c3ce4119",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_1_41/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_free_kicks.jsb",
+      "byte_length": 392,
+      "sha256": "96443a7935e21b37aa4045d89ae852902ffc4522e19b1a19c7a2d81ac081ad56",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_headers.jsb",
+      "byte_length": 450,
+      "sha256": "4378a762168e257fb8333f945b931561951647b84e7ea0c4b1dd197532e5e810",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_headers.jsb",
+      "byte_length": 463,
+      "sha256": "cd0ab176688b54e05de2cc40ad885c5081faa43e23d3a2aa70444a4f7cce5c33",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_regular.jsb",
+      "byte_length": 432,
+      "sha256": "38c63dc947fb8f21930bbb2477c926cbf6a55e77452b6e05a20e366d879b86ee",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 463,
+      "sha256": "ba859f792ebd5d630567b49f661da1a928d14218126ca0274082c3dd48ea4b31",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 464,
+      "sha256": "480c8c243fb8884aa47a98be5edf11d48828842d4b2d22494e12053e3091ba0d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 433,
+      "sha256": "3703dfbf9fd70eeff220e2c01280b3be131ca0c0e5fceb50d3efcbdb90d40b4e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 464,
+      "sha256": "f2c2f77922640a4a6d583a018a72baed73785d06b3530e9df26a97cdc4cf689a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_penalties.jsb",
+      "byte_length": 192,
+      "sha256": "1e008c63a5411123bc3daa4b3a3d308ca41f0b926356b5943ebfd93d16cbc086",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_regular.jsb",
+      "byte_length": 419,
+      "sha256": "2199e5d949c6cd771ae1a65591563cdf202ba67f721b3c3428f08b2a625e3571",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_2_32/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_2_32/coefficient_output_volleys.jsb",
+      "byte_length": 450,
+      "sha256": "916f0a9521816128bcfd40fe683d4e2799e43bb1c6b58d1374ead8183bb4ce9a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_2_32/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "43d0161cb31ab81a4c6bd50d1e01014aec8a0a03fd7daa31a99c0f094385db38",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "3258ad03c3026ad5b79dc8921d4056d8eba5a146b94293e1c52552753aa720f1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "787216b478a43ee95284d84f7ede07e817de02d3b118bff2d91494a24efe2581",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "45838bbbecb3ef444bc3575eaee574ac5079378e33987c768d9297be54a70091",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "39b76ea8a9f8c1a61999d163fd06138a81e11ed32886d4ef728c63ff1e8bce82",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "d8350898f5edca7e26d80fc062a5fd66b84c98b60442ebf189b3d7371e113ad3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "6fd7aadf6f82c7216df93d7fa06ed26632fa5f39d1022c2c148f6da4c1a73178",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "4bd1fd8e644c04a941334733413f5781c1cee84c5514701bc7460fa18f5c663a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "b1d2c3f2fd87982dbcc42bc6f87da56b1608e0217c37518bf1384bf3ae0de6c1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "74a9926d88f2f3b56dee3c7154672fce8382ebec7807f6b2595a375e8f8fe96c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_1/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_1/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "4415e361d5089f2643f5a063fd0759b60f1ad4ab4b5a04c1287594624ea4274c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_1/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_free_kicks.jsb",
+      "byte_length": 392,
+      "sha256": "204ccf502e38ded6463e90c819f15a318c659e194a43d4e250e139ea4e774fe9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_headers.jsb",
+      "byte_length": 450,
+      "sha256": "3c2f78813b553cb82c55dc963525c1b82b7feaa47356c7305b4324593610a004",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_headers.jsb",
+      "byte_length": 463,
+      "sha256": "57c47df6c52164761bdc12f7f2662671cf6d4b8db8a1195c4549a20ad496f360",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_regular.jsb",
+      "byte_length": 432,
+      "sha256": "38bdf171aa0d97753ea759518e5ef9aa145e425b6ac6e705119c5be8e96cc9a4",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 463,
+      "sha256": "20d53f247e8c2da064f62b9501c7a588338e36782a5867b5ff51abad7f798823",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 464,
+      "sha256": "5ee3e3b99aad0500e0572abbd9c27ec5ede624cad84b44e87cc2c880e5556fb9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 433,
+      "sha256": "8264ade044e68fdfe18f0f16db1f5935bb8440d3b252fbac2d81ec28dda9df49",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 464,
+      "sha256": "4097f637c9f911647d4ab961ee0bd6488be783eb9a8b0756a04ddc7edd8b9bcb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_penalties.jsb",
+      "byte_length": 192,
+      "sha256": "d501e335a2671a014b39be1840e777e86a1ae7663f84ca48f7a2b294a6734e30",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_regular.jsb",
+      "byte_length": 419,
+      "sha256": "14fc39bcd56b94240ae7600190128686e3ffe661672b3251007232426b7785d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_27/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_27/coefficient_output_volleys.jsb",
+      "byte_length": 450,
+      "sha256": "d1bc5539624f05dec1eae5f5acd3e40bc5582968b1a33b33fd7df76348e223bb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_27/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_free_kicks.jsb",
+      "byte_length": 392,
+      "sha256": "a8dd781c53b7b09e19dcd003584cc9cc531a8b875cf8eef049fc285f1e8d2fef",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_headers.jsb",
+      "byte_length": 450,
+      "sha256": "a893a4f5934ff03897e2bedc67a781bf9ae848fc855ebdbf6928bb9530fc0a64",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_headers.jsb",
+      "byte_length": 463,
+      "sha256": "2b1b67bd646e4a7aab64567db017702afc7c29cdc177620aa155e08575d32d2d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_regular.jsb",
+      "byte_length": 432,
+      "sha256": "0e817e3d732c7d12003b0f296c4d93629b15998993a75a0582662471579c80ab",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 463,
+      "sha256": "cf4999caa55e869d4171164601f9d2c9699104795740ed4240d400ca01673e9c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 464,
+      "sha256": "314905d4e3e4985631328833ae6cd8ea1d93b0ac834c856b25f4d5ac8789ae28",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 433,
+      "sha256": "c6c6010189d85b7f17ca97b1ddf29275939d110b2c45fe42f26bcb8f68749b03",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 464,
+      "sha256": "71ddf5cb54f512d9834faca2e2d498f63eaecaa221b682c04e20af7a2c9d219c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_penalties.jsb",
+      "byte_length": 192,
+      "sha256": "b481beb34d8ed4859cddd5bc8137924f9a0ff7ea208f93553ef97d8a2a193666",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_regular.jsb",
+      "byte_length": 419,
+      "sha256": "788a08d3bc6358b8488a99a631a29ec314d46dbc8c0e5126f277cbf4542206cb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/26_8_4_34/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/26_8_4_34/coefficient_output_volleys.jsb",
+      "byte_length": 450,
+      "sha256": "2431687ef4a9709863d510e42b2a69afa509ce269dd0dd8dbb2cc1ca625e6be0",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/26_8_4_34/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_free_kicks.jsb",
+      "byte_length": 384,
+      "sha256": "e3d67bc2b0dff4e7c4f5f132915b48a5f01a60aad545176a0d811638fc803600",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_headers.jsb",
+      "byte_length": 442,
+      "sha256": "ef4217cb2adc4672b937932dc35ba2c9d800bc90f17c7dfc374fb6ff03d6ba24",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_headers.jsb",
+      "byte_length": 455,
+      "sha256": "5be3a08ee1bdd97ad698e9015091bb741fa7264cd02fef04c65940f542f5b159",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_regular.jsb",
+      "byte_length": 424,
+      "sha256": "d61af007ec6c170ca5e2e7dc084f6252fc4e0b7fde56ca9592ae4f1114fe780f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 455,
+      "sha256": "5466bd722c9d2488c03f322154e2aa4ad911bb099463410c7f2c125cf23ae782",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 456,
+      "sha256": "b45941d6e733589c3f375a4ca7c90c508d9d3ac60a2d21b106d1f54b4f5174a7",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 425,
+      "sha256": "8a21af5a1d5182f6076e2e5374b655536c7af858b6c5c3ebe3bb22082dbf3981",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 456,
+      "sha256": "d759a66e2c2e019fb43963f3e7e562ff99720c9fcee54372e1dfb0026faa8d60",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_penalties.jsb",
+      "byte_length": 184,
+      "sha256": "6365a0b8c57be2313dcaa5e39f64f674bbc4a2641bb773f2877a831551fe43d7",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_regular.jsb",
+      "byte_length": 411,
+      "sha256": "bfec4eb1af05bbcddf21b5a0e665e44ebec80669e6185694dc5c1378d89e414a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_0_2/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_0_2/coefficient_output_volleys.jsb",
+      "byte_length": 442,
+      "sha256": "450ac86e780f7b9ae3bf0f6e6fb3c1259ca6a981eac9a5ab5a58e44f5a2a5b86",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_0_2/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "432e7835a0d7f328795662fe93abb65d3dafa10fae42e6547a8ec2c2ca6bb9d2",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "fc13ac6b57c4d6c3c4a2b9d5574fc11bfcbdad6a5f29778b8d20ac7fb2b0bdb8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "4e5341be0470e424d521e6bf25e400b225ea48f122989b1bf0131773638947ee",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "61668bb203abbeab6c0e9a11110b836ef950635252d17fe7bfbdfa68289f72ba",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "07b9a36e0f3342d75afa672ac9e864b5e688128d197999441886b05ff1d51e5d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "b30e1dc67e4b30fe0332f3165a6dff99e270bac97301f05310e2a69370aff918",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "89954b0cfddcd013ec9848a0f4eef3a8c290787545caff69b58683a0bbf9f508",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "72fd90b97167ce8f4bc9f5233765022f89c6e49b0a0273cd9238675bc711aab8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "eade545fbd85b2e4bcd8c527658dc559a6cf1d5795a60df7fb3e76b2bca0ddf1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "5dde2a6cf3076872a3147c3f6aa41e4d39b6b13250ee06dffceee7f0792dff96",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_11/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_11/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "144a912665f73f3ea4f63f3f18c309f1f1bb0d8f12d952ef9bce04d2d804e9ca",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_11/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "0c1fa4c41095db97a1c36c52e82fbb8339ae02b5a8be6af09570fa85521a9de0",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "28a9f933282627a500f61c59bf048f019eefccd35428d30926e804398cfa5f4a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "0c65b3d136f01da5613e25b953488a31d190baf4a922841d9d41d3a33d62d113",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "a8fd810371f3c7057ce6b9fd0636649abd23976277658fa53a0c35058a3a1dd8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "4fdb341653e2d184d1049a46c6ee1d97e5160e9623749b7494e48fd2d90456d1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "23cc4c55d8e81ff8861086aa063303c609009e68eb3c8c94a7f17534500d099b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "28f169decd889af0325c6ec0bb55662768040ef35a0db8bdba137aa118c41b85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "d3d7b2d309ccc31e38f449bfc1edc17a9a4154339fe46c3af8bdc32ad6010103",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "d7ec017757e12595850b78bd564e8033c50d6453bdfdcb3d17ee2c29ddc31e94",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "4b8b8c542b4ad2c4e28e7477b48315a073407722f0b15b1144ad95744ecfece8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_33/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_33/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "3ac08f7190f982600364fa5af1ab07a085295706c282ee85ea810c9ce4e1e72e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_33/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "f43aefa8f6767a2b1871931e323727b3550e0733357c70177237ab7966ab5615",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "bade247c23027863f661bdbf3336be3faca979103eeb968934defef6c5f089a6",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "ee4a35833b410aee304e4613625de08fdef1a6d8f9d3e728c744c35d60721daa",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "850f91274562d2e1f1a47e1fda14dba91e2101ad8acdd7ed6b4895b928bcb8da",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "2e24b185ea10ee842f572cb5cb48d034bebe2251f5897753ce22f4e5aa153e40",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "ba574cccc07b7ca514081d919ec9f2733f7207741ee97b69b3cc8db15a40964a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "a13c92be9303766f5125b8fff9aab562886e714d5996e39d1d07fa84e7b74b10",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "22814b57a4f38e5397073c2333b779f7b9d1611ed51754f9ee800ab9f6e33d07",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "7357d5f4fd3387facad1ec52d382a8ec568abfc383275193057dca185dba61d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "d3855c1757927db6395325501d87895bcee5aa27156ac9e0cdbf4893d64c832b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_1_42/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_1_42/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "095542758e3500e4fc598eaeec9143b2404de4732fee88cb0e03dae3f67ddf65",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_1_42/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "18b9ec25a3d4f32016998869666ce26e1eae28f078f3c073990e6d5a31750cd5",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "03d304e1e87aad6825fb10cb352fde9f25d56ac2b9956dba7987d712ecf1aad8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "c3e7295a1af6a7631bf8ef7c47bf8daeb04bd27313605b2cce26f302e112c641",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "2c2a07b0ddb33b12fdb1519857506fed89a9ad2f75d8dba390fef895f15a3140",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "e5ae8684b7f394335e03cf514149a80cec7907e7cc43a2e722c7cf2e7ce0dd7b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "9167d22329a77e6ec67648e9879108693095f8db5e5fe693f469658fee4376eb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "7f6921eaab09f7697c9c8e7737ca366cc2f6dbd94d516dae55ae142e46050235",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "81728789ac62d3bd2b128151442ee6fad2b971913e9bf3fcc702ba6efc13728a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "2d4a79cb0ecb161c481593b5fbbbe2ecdb17ea23a816d4410c6be0ac6806e8b5",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "fbe41cce9e7e957f24a1c2d3260ec43e718bec4fe7816b619def85b20b52e346",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_2_18/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_2_18/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "9952a4d977422ffec933cad4a091e7958cdcf6fed56b6442d31f556636b40647",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_2_18/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_free_kicks.jsb",
+      "byte_length": 388,
+      "sha256": "4bb0ee1d2db1d2d2423dca35aa72ed897100f73c86087133239a4e3da027b88d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_headers.jsb",
+      "byte_length": 446,
+      "sha256": "632973612e9da32592a32871d7eedf719fb17a500bc55299d74a1207129855ab",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_headers.jsb",
+      "byte_length": 459,
+      "sha256": "4258ca0a11d212b8cdd8fc4ae313f2b2023f2856e0bdd20b9c0cd5b00e9d764d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_regular.jsb",
+      "byte_length": 428,
+      "sha256": "1855de3d4db421de47d49560897d7c3f9a5a31c1e4e03e5b5a2e234ef9771d00",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 459,
+      "sha256": "5d2a7a8f06fa4964f0f81cb1134e8211ecd2073868591ecdd9a8830571090c68",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 460,
+      "sha256": "32b3c6770a3d5bcc8009141f411bbde243d61715f00a068e5adb46c1c6943c88",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 429,
+      "sha256": "22d2fa92861cb82e1fb983e8800069173f188004803c85a07bafe775414b79a4",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 460,
+      "sha256": "3bc9b6862b7240d1b0edd71b9ca4b5bb9d5f7efb491a65cd99f8840d253417c0",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_penalties.jsb",
+      "byte_length": 188,
+      "sha256": "2b5a325c5ebfc24e39850c67d37fea927c592492dd87dfaa6fc0b4b26050eabd",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_regular.jsb",
+      "byte_length": 415,
+      "sha256": "922b92b00e91f6d130faf3691cbaaddca59760877e5e28f0b2a7a9b2e1432907",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/27_0_3_26/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/27_0_3_26/coefficient_output_volleys.jsb",
+      "byte_length": 446,
+      "sha256": "e61e8922583aa781b42fade95b933903819f5cfa954ded7d08f2215414bcf2cc",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/27_0_3_26/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_free_kicks.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_free_kicks.jsb",
+      "byte_length": 356,
+      "sha256": "49d19f7a654197d0a6e274fbe286e5991c0691bca58f8f08a7ee2d2bb18dbc69",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_free_kicks.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_headers.jsb",
+      "byte_length": 406,
+      "sha256": "cb0d901b45ab854277237400eaca6c5873724d09587dd02ccebd0b21720f0d2e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_obscured_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_obscured_headers.jsb",
+      "byte_length": 419,
+      "sha256": "79cb5d6183d9c783cac8d091692640ab229310476d09ddf25e3abbdf2ca8f0b2",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_obscured_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_obscured_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_obscured_regular.jsb",
+      "byte_length": 392,
+      "sha256": "2bd27cc5d4676390b14160d76f8add7554cd3284e62d267558890495e0229506",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_obscured_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_obscured_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_obscured_volleys.jsb",
+      "byte_length": 419,
+      "sha256": "8ecc912bab28f6fde386200936e437c7646ff04dc9947ab23a6faf1224561d9e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_obscured_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_open_goal_headers.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_open_goal_headers.jsb",
+      "byte_length": 420,
+      "sha256": "e1be329c0ad98738d01a3401e865d7c5988232554d134d5dc38af64f175762d4",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_open_goal_headers.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_open_goal_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_open_goal_regular.jsb",
+      "byte_length": 393,
+      "sha256": "c3db575e7ad9356ac4250567a04c3129f9a54599205f15fb7b9d17cbc81cea5b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_open_goal_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_open_goal_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_open_goal_volleys.jsb",
+      "byte_length": 420,
+      "sha256": "276cf4962e0fd644ac7730c58bfca5f8f4c19db140408fadb1884c13dea69f6a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_open_goal_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_penalties.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_penalties.jsb",
+      "byte_length": 172,
+      "sha256": "d8bec6fa579efa1a3814a0af57ef83aa192cec402a78bf2da660d33ec12b9978",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_penalties.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_regular.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_regular.jsb",
+      "byte_length": 379,
+      "sha256": "9cb35c402bc839e985d9696b7adaeb5cb275249a286298cc38ea5ef59ba6a194",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_regular.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/expected_goals/models/configs/coefficient_output_volleys.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/expected_goals/models/configs/coefficient_output_volleys.jsb",
+      "byte_length": 406,
+      "sha256": "750a2fc7cb97c804f9ede67d247fd75055c271191ab34888990f7c268b817bf1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/expected_goals/models/configs/coefficient_output_volleys.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/momentum_weightings_data.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/momentum_weightings_data.jsb",
+      "byte_length": 5236,
+      "sha256": "7a9339626e18a40642252d48b22837081d8c2abcca4bbad84a84e84285d7752a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/momentum_weightings_data.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/oop_attributes_scoring.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/oop_attributes_scoring.jsb",
+      "byte_length": 2115,
+      "sha256": "101dce02aef5908e697cf32976f9044a6b447b295322631ba54782a8a885fee9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/oop_attributes_scoring.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/oop_pitch_proximity_scores.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/oop_pitch_proximity_scores.jsb",
+      "byte_length": 93500,
+      "sha256": "721a3ac8f45d03c999bfe40b0434be1cfb95974d003d7c58d40d4d5a445f5697",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/oop_pitch_proximity_scores.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/player_ratings_data.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/player_ratings_data.jsb",
+      "byte_length": 245146,
+      "sha256": "762bcbc8b4dc2fe6464f076d15321cb7317ba36d4a7fc1b270d25ed8c3f677bf",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/player_ratings_data.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/qme_distribution_data.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/qme_distribution_data.jsb",
+      "byte_length": 625403,
+      "sha256": "f9296e513a525f7b0c31e41531ae231f50ceed91449c660fad52385dbb94fbf6",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/qme_distribution_data.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/qme_stat_relevant_attribute_data.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/qme_stat_relevant_attribute_data.jsb",
+      "byte_length": 1608,
+      "sha256": "38c6bc5d449097ffaa98901dc759eb460d7416b04696ad37111a8bd34584cfb1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/qme_stat_relevant_attribute_data.jsb"
+    },
+    {
+      "id": "shared/data/simatch.fmf::simatch/weights.jsb",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/weights.jsb",
+      "byte_length": 6464,
+      "sha256": "f1bf80a66db3c577844d57c5252004e3dc1ef9d15cfedd1f9a3653316ae7f4b8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatch.fmf/simatch/weights.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/accessories_jewel.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/accessories_jewel.jsb",
+      "byte_length": 361,
+      "sha256": "965ecf4fa26e6f8cf4ef760ddae1ec984db521c65605d26e1f65572041e30a89",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/accessories_jewel.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/accessories_metal.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/accessories_metal.jsb",
+      "byte_length": 409,
+      "sha256": "8be0f3c976198897f715c67830c6b68d586d776718c0fcd14ed3ebda776f8889",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/accessories_metal.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/boots.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/boots.jsb",
+      "byte_length": 377,
+      "sha256": "2c5f6ef0d381043eacfd1842f823f86c8f2def8ac220de5ea88549500db1ced0",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/boots.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_dots_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_dots_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_dots_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_dots_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_dots_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_dots_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_hearts_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_hearts_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_hearts_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_hearts_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_hearts_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_hearts_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_red.jsb",
+      "byte_length": 377,
+      "sha256": "c5b2c500b77df798f20e76b67403382784132d1df91a32d7a96d3413d41711e8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_stars_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_stars_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_stars_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_stars_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_stars_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_stars_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_stripes_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_stripes_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_stripes_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/eye_patch_strap_stripes_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/eye_patch_strap_stripes_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/eye_patch_strap_stripes_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/glasses.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/glasses.jsb",
+      "byte_length": 393,
+      "sha256": "823d78670f828772d8f563965590f5e46f8a9a36e531e8138a3e196370659541",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/glasses.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hair.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hair.jsb",
+      "byte_length": 1980,
+      "sha256": "de9c00fd4c5c7238383919ec59d8771ae045c85a79fb7e88db526be462ab4e8c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hair.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hairband.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hairband.jsb",
+      "byte_length": 401,
+      "sha256": "9788f34ad4dec4fdc12f2ebe29dc77573c0d064400580f58436270587619ec5f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hairband.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_01_blue.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_01_blue.jsb",
+      "byte_length": 385,
+      "sha256": "be836c856515bac4fc9c033c1f830a4c172eb4ed87f58f96259b9837b3861d29",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_01_blue.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_01_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_01_green.jsb",
+      "byte_length": 377,
+      "sha256": "b52e0b733db727d542a9795fbd9cf89b1973e622363ed66b26127cc8b94d7e53",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_01_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_01_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_01_red.jsb",
+      "byte_length": 385,
+      "sha256": "9754eecd5cadecb4be308de48302f24c69b6e5246996542242a23b77f9e14cbb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_01_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_02_blue.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_02_blue.jsb",
+      "byte_length": 385,
+      "sha256": "be836c856515bac4fc9c033c1f830a4c172eb4ed87f58f96259b9837b3861d29",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_02_blue.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_02_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_02_green.jsb",
+      "byte_length": 377,
+      "sha256": "b52e0b733db727d542a9795fbd9cf89b1973e622363ed66b26127cc8b94d7e53",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_02_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_02_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_02_red.jsb",
+      "byte_length": 385,
+      "sha256": "9754eecd5cadecb4be308de48302f24c69b6e5246996542242a23b77f9e14cbb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_02_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_03_blue.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_03_blue.jsb",
+      "byte_length": 385,
+      "sha256": "be836c856515bac4fc9c033c1f830a4c172eb4ed87f58f96259b9837b3861d29",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_03_blue.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_03_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_03_green.jsb",
+      "byte_length": 377,
+      "sha256": "b52e0b733db727d542a9795fbd9cf89b1973e622363ed66b26127cc8b94d7e53",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_03_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/hearing_aid_03_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/hearing_aid_03_red.jsb",
+      "byte_length": 385,
+      "sha256": "9754eecd5cadecb4be308de48302f24c69b6e5246996542242a23b77f9e14cbb",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/hearing_aid_03_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/highlight.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/highlight.jsb",
+      "byte_length": 361,
+      "sha256": "fa1c1f8028a9f935cb314258e6e36c245ff65228105691a8c1ef6eb93054550a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/highlight.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/jacket.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/jacket.jsb",
+      "byte_length": 369,
+      "sha256": "d8e6075ad90f5a961dbde11d906eebfabdecb0240eb197a025af7987385fc4ba",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/jacket.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/jeans.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/jeans.jsb",
+      "byte_length": 393,
+      "sha256": "4ef4daf12b86427e3a363d2c79c5465e2914c63854a713c548d128e50e8c2bae",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/jeans.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/jumper.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/jumper.jsb",
+      "byte_length": 369,
+      "sha256": "184ebcaf094df40ebe0ec6b2f4c3e2a8c5d156448dd641699abc6818d4a3393c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/jumper.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/luxury_watch.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/luxury_watch.jsb",
+      "byte_length": 409,
+      "sha256": "8be0f3c976198897f715c67830c6b68d586d776718c0fcd14ed3ebda776f8889",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/luxury_watch.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/overcoat.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/overcoat.jsb",
+      "byte_length": 377,
+      "sha256": "4f51a9f33e3578e2dd436a64bc516e46e0281f69e5266e8dd37eaf9705c2d717",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/overcoat.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/polo.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/polo.jsb",
+      "byte_length": 393,
+      "sha256": "9f535d27e768c38e5bd4453d08714aa4df37a3a0effa632c316c2fb8396cacee",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/polo.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/polo_secondary.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/polo_secondary.jsb",
+      "byte_length": 409,
+      "sha256": "647cdb3b8a871e536d4f951c3a546ba318aa5b85753eb8b9de8d42ae36f3498e",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/polo_secondary.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/shirt.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/shirt.jsb",
+      "byte_length": 393,
+      "sha256": "70eb18f6293e94a9f8cd8a58e5fc071a08293739556212f911040a5f9bab5d4f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/shirt.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/shoes.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/shoes.jsb",
+      "byte_length": 377,
+      "sha256": "4cf26c8d44d20d2141305aba906a0c0df59682ea7e8b9dbaca115c74e60fad92",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/shoes.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/shorts_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/shorts_green.jsb",
+      "byte_length": 409,
+      "sha256": "8be0f3c976198897f715c67830c6b68d586d776718c0fcd14ed3ebda776f8889",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/shorts_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/shorts_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/shorts_red.jsb",
+      "byte_length": 401,
+      "sha256": "99156782fd1302604b2b384b320b9d57ef96c7b452a986c2783971fe7cc7f67d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/shorts_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/smart_watch_highlight.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/smart_watch_highlight.jsb",
+      "byte_length": 345,
+      "sha256": "19b726d4b6415d0d66b7a89562c98dd9c2918cc32345c61af01f20c99b34eade",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/smart_watch_highlight.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/smart_watch_main.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/smart_watch_main.jsb",
+      "byte_length": 401,
+      "sha256": "5029028a924568786cd9a030cae47e9462cb167c8a82829d18cc2706079a0e8c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/smart_watch_main.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/socks_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/socks_green.jsb",
+      "byte_length": 353,
+      "sha256": "acc8ca825c20cecb715d383f5a52e364c0d3008299c877a67cecca57dbb0fb4b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/socks_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/socks_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/socks_red.jsb",
+      "byte_length": 353,
+      "sha256": "159856288b78fec460a8c6747fc4899f63b3c068fc964331427018ce9c5f067d",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/socks_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/sports_shorts_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/sports_shorts_green.jsb",
+      "byte_length": 353,
+      "sha256": "acc8ca825c20cecb715d383f5a52e364c0d3008299c877a67cecca57dbb0fb4b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/sports_shorts_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/sports_shorts_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/sports_shorts_red.jsb",
+      "byte_length": 345,
+      "sha256": "548d9df0ed28ce5796480b6497cffe38b4aef0bcb4f47b71ffd4e76e1475f3b9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/sports_shorts_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_dots_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_dots_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_dots_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_dots_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_dots_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_dots_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_hearts_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_hearts_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_hearts_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_hearts_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_hearts_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_hearts_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_red.jsb",
+      "byte_length": 377,
+      "sha256": "c5b2c500b77df798f20e76b67403382784132d1df91a32d7a96d3413d41711e8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_stars_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_stars_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_stars_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_stars_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_stars_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_stars_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_stripes_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_stripes_green.jsb",
+      "byte_length": 385,
+      "sha256": "c3899b1acbfb3a441ce5f4fc9a7cc47c60276c59871d24df985c4b0e78b696d3",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_stripes_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stick_on_eye_patch_stripes_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stick_on_eye_patch_stripes_red.jsb",
+      "byte_length": 385,
+      "sha256": "7afef7ec02dc36df6d601bfdc5142a112871b2ffaf0427d2116bb1112a38ee85",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stick_on_eye_patch_stripes_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/stripe.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/stripe.jsb",
+      "byte_length": 361,
+      "sha256": "1ae0b88c72089d1340e035cabc945efc9a2db14a6bd5d77bbd3471a34ab4e146",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/stripe.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/three_piece_blazer.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/three_piece_blazer.jsb",
+      "byte_length": 393,
+      "sha256": "56a57bd517de3f783b5b063d61aaf9a41b9636d4507621739a0e1360890c53c8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/three_piece_blazer.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/three_piece_scarf.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/three_piece_scarf.jsb",
+      "byte_length": 401,
+      "sha256": "9788f34ad4dec4fdc12f2ebe29dc77573c0d064400580f58436270587619ec5f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/three_piece_scarf.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/three_piece_scarf_highlight.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/three_piece_scarf_highlight.jsb",
+      "byte_length": 409,
+      "sha256": "27ac03e18ff09b63cd97b91db68283184e769887650b81a859c55399d55e622b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/three_piece_scarf_highlight.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/three_piece_shirt.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/three_piece_shirt.jsb",
+      "byte_length": 409,
+      "sha256": "09fb363860ae16c261f3bc3bea75c406d90ecc6acbd5f56759269bd0de29d007",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/three_piece_shirt.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/three_piece_tie.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/three_piece_tie.jsb",
+      "byte_length": 409,
+      "sha256": "772a2ae11fdaa4f13fd249cd20ccc51b112045810abbb441b96209b1b21f0856",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/three_piece_tie.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/three_piece_trousers.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/three_piece_trousers.jsb",
+      "byte_length": 393,
+      "sha256": "56a57bd517de3f783b5b063d61aaf9a41b9636d4507621739a0e1360890c53c8",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/three_piece_trousers.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tie.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tie.jsb",
+      "byte_length": 377,
+      "sha256": "ffe668f78f6c8c00e29f4c6032648afdd60ca344cabe188d1351bf0159b9b443",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tie.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit.jsb",
+      "byte_length": 369,
+      "sha256": "184ebcaf094df40ebe0ec6b2f4c3e2a8c5d156448dd641699abc6818d4a3393c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit_bottom.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit_bottom.jsb",
+      "byte_length": 369,
+      "sha256": "184ebcaf094df40ebe0ec6b2f4c3e2a8c5d156448dd641699abc6818d4a3393c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit_bottom.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit_bottoms_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit_bottoms_green.jsb",
+      "byte_length": 377,
+      "sha256": "aa70c67683fcf6609b14aad62d514b83487b6e3f1143ad8f5636f00594b65802",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit_bottoms_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit_bottoms_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit_bottoms_red.jsb",
+      "byte_length": 377,
+      "sha256": "a99a7630fa147e053552101521c0c0be0fd31d11db231e2999e2cb6b16ec146c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit_bottoms_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit_hoody_blue.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit_hoody_blue.jsb",
+      "byte_length": 385,
+      "sha256": "8ff651ff9017f24fc006a3946bbefe5a537baf07a366259d2944bf6bc91f2f30",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit_hoody_blue.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit_hoody_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit_hoody_green.jsb",
+      "byte_length": 377,
+      "sha256": "aa70c67683fcf6609b14aad62d514b83487b6e3f1143ad8f5636f00594b65802",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit_hoody_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tracksuit_hoody_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tracksuit_hoody_red.jsb",
+      "byte_length": 377,
+      "sha256": "a99a7630fa147e053552101521c0c0be0fd31d11db231e2999e2cb6b16ec146c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tracksuit_hoody_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/trainers_blue.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/trainers_blue.jsb",
+      "byte_length": 385,
+      "sha256": "a2e302cd7b44529c72ef974530831a39e91eae9d52a22492afda4f9801b0ffa9",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/trainers_blue.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/trainers_green.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/trainers_green.jsb",
+      "byte_length": 385,
+      "sha256": "5eb8af1ec3103a2b27cdcf85150afb2c057cf8a81666d7712d4d683c7a43b69a",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/trainers_green.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/trainers_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/trainers_red.jsb",
+      "byte_length": 385,
+      "sha256": "c2fc18a63aa59c17da7f8c947e1fded97ba9e0b9aa779ee34090e3c253444f0f",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/trainers_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/trousers.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/trousers.jsb",
+      "byte_length": 369,
+      "sha256": "d8e6075ad90f5a961dbde11d906eebfabdecb0240eb197a025af7987385fc4ba",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/trousers.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/tshirt_red.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/tshirt_red.jsb",
+      "byte_length": 393,
+      "sha256": "c37cbe0095847ea5a0251675c90812affcc09be26c2192f76055d14dd62f6084",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/tshirt_red.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/warmup_trousers.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/warmup_trousers.jsb",
+      "byte_length": 369,
+      "sha256": "184ebcaf094df40ebe0ec6b2f4c3e2a8c5d156448dd641699abc6818d4a3393c",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/warmup_trousers.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/colours/wenger_coat.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/colours/wenger_coat.jsb",
+      "byte_length": 393,
+      "sha256": "c2b357d594a18f15d3cf32773cc3fff47ca7005ee66cac844cd43d189ffc32b1",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/colours/wenger_coat.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/hair_colours.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/hair_colours.jsb",
+      "byte_length": 1980,
+      "sha256": "bcb15b53bed9518981489181082421b5e8aa627f891c2f5c3fa1d5140fb1cf71",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/hair_colours.jsb"
+    },
+    {
+      "id": "shared/data/simatchshared.fmf::simatchshared/configs/hair_config.jsb",
+      "source_archive": "shared/data/simatchshared.fmf",
+      "member_path": "simatchshared/configs/hair_config.jsb",
+      "byte_length": 7461,
+      "sha256": "df14a3a377851c5b0762d8c2862ed6600208871e6c6aaf84f4828a2a0bdb816b",
+      "workspace_sample": "tracks/t01_jsb_core/samples/shared__data__simatchshared.fmf/simatchshared/configs/hair_config.jsb"
+    }
+  ]
+}

@@ -1,0 +1,6433 @@
+{
+  "format": "FM27_PKM_remaining_blocks",
+  "schema_version": 1,
+  "samples": [
+    {
+      "file": "match.pkm",
+      "source_path": "data/game_simulation/test match/match.pkm",
+      "sha256": "39c594c7e876cc0ad325dfa51c377f4cf360840612479ed72d800ec548e504b6",
+      "size_bytes": 60314,
+      "roundtrip_diff": 0,
+      "header_6_32_hex": "00001a0800004500000236550300040000003237303000000000",
+      "build": {
+        "offset": 3840,
+        "label": "FM27.fm27-dev-match.2376376"
+      },
+      "competition": {
+        "offset": 3768,
+        "name": "Premier League",
+        "short_name": "Premier League"
+      },
+      "competition_stage_string_candidates": [],
+      "venue": {
+        "name": "Emirates Stadium",
+        "span": [
+          6493,
+          6522
+        ],
+        "duplicate_span": [
+          7024,
+          7053
+        ]
+      },
+      "teams": [
+        {
+          "name": "Arsenal",
+          "short_name": "Arsenal",
+          "name_offset": 7439,
+          "pre_lineup_reference_count_offset": 7488,
+          "pre_lineup_reference_records": 17,
+          "candidate_pair_offset": 7476,
+          "candidate_pair_u32le": [
+            0,
+            1
+          ],
+          "starting_XI": [
+            {
+              "id": 29111433,
+              "name": "David Raya",
+              "alias": ""
+            },
+            {
+              "id": 37063644,
+              "name": "Jurriën Timber",
+              "alias": ""
+            },
+            {
+              "id": 2000030816,
+              "name": "Cristhian Mosquera",
+              "alias": ""
+            },
+            {
+              "id": 19242094,
+              "name": "Gabriel dos Santos Magalhães",
+              "alias": "Gabriel"
+            },
+            {
+              "id": 43424738,
+              "name": "Riccardo Calafiori",
+              "alias": ""
+            },
+            {
+              "id": 2000283274,
+              "name": "Myles Lewis-Skelly",
+              "alias": ""
+            },
+            {
+              "id": 53095137,
+              "name": "Martin Ødegaard",
+              "alias": ""
+            },
+            {
+              "id": 28106491,
+              "name": "Declan Rice",
+              "alias": ""
+            },
+            {
+              "id": 28122642,
+              "name": "Bukayo Saka",
+              "alias": ""
+            },
+            {
+              "id": 19351309,
+              "name": "Gabriel Martinelli",
+              "alias": ""
+            },
+            {
+              "id": 93070271,
+              "name": "Viktor Gyökeres",
+              "alias": ""
+            }
+          ],
+          "non_XI_person_ids_in_team_span": [
+            6701089,
+            28086459,
+            29177745,
+            29111433,
+            67157624,
+            43424738,
+            19242094,
+            86066853,
+            29141472,
+            49039004,
+            28121290,
+            2000030816,
+            37063644,
+            2000283274,
+            37076092,
+            28106491,
+            18054004,
+            27039017,
+            29156522,
+            53095137,
+            19351309,
+            28122642,
+            93070271,
+            91151081,
+            19220266,
+            67211760
+          ]
+        },
+        {
+          "name": "Manchester City",
+          "short_name": "Man City",
+          "name_offset": 32290,
+          "pre_lineup_reference_count_offset": 32348,
+          "pre_lineup_reference_records": 15,
+          "candidate_pair_offset": 32336,
+          "candidate_pair_u32le": [
+            1,
+            0
+          ],
+          "starting_XI": [
+            {
+              "id": 43252073,
+              "name": "Gianluigi Donnarumma",
+              "alias": ""
+            },
+            {
+              "id": 83188780,
+              "name": "Matheus Luiz Nunes",
+              "alias": "Matheus Nunes"
+            },
+            {
+              "id": 55070299,
+              "name": "Rúben Dias",
+              "alias": ""
+            },
+            {
+              "id": 28108033,
+              "name": "Marc Guéhi",
+              "alias": ""
+            },
+            {
+              "id": 24060473,
+              "name": "Joško Gvardiol",
+              "alias": ""
+            },
+            {
+              "id": 67217524,
+              "name": "Rodrigo Hernández",
+              "alias": "Rodri"
+            },
+            {
+              "id": 67276127,
+              "name": "Nicolás González Iglesias",
+              "alias": "Nico González"
+            },
+            {
+              "id": 55041632,
+              "name": "Bernardo Silva",
+              "alias": ""
+            },
+            {
+              "id": 49056279,
+              "name": "Rayan Cherki",
+              "alias": ""
+            },
+            {
+              "id": 18106083,
+              "name": "Jérémy Doku",
+              "alias": ""
+            },
+            {
+              "id": 29179241,
+              "name": "Erling Haaland",
+              "alias": ""
+            }
+          ],
+          "non_XI_person_ids_in_team_span": [
+            703149,
+            28037245,
+            28111273,
+            43252073,
+            28126242,
+            24060473,
+            37025551,
+            28108033,
+            2000101285,
+            28060397,
+            2000168014,
+            2000098727,
+            55070299,
+            83188780,
+            67276127,
+            24016925,
+            37071126,
+            67217524,
+            28067800,
+            2000254793,
+            2000416598,
+            28108494,
+            49056279,
+            2000011972,
+            55041632,
+            29179241,
+            18106083,
+            29194724,
+            2000094152
+          ]
+        }
+      ],
+      "person_records": {
+        "records": 79,
+        "unique_person_ids": 56,
+        "with_display_names": 56,
+        "lineup_id_intersections": 22,
+        "pre_team_person_candidates": [
+          {
+            "offset": 6127,
+            "id": 103896,
+            "name": "Thomas Bramall"
+          },
+          {
+            "offset": 7099,
+            "id": 103896,
+            "name": "Thomas Bramall"
+          }
+        ],
+        "duplicate_id_records": [
+          {
+            "person_id": 103896,
+            "occurrences": 2,
+            "offsets": [
+              6127,
+              7099
+            ],
+            "name": "Thomas Bramall"
+          },
+          {
+            "person_id": 29111433,
+            "occurrences": 2,
+            "offsets": [
+              7854,
+              15862
+            ],
+            "name": "David Raya"
+          },
+          {
+            "person_id": 37063644,
+            "occurrences": 2,
+            "offsets": [
+              7936,
+              22097
+            ],
+            "name": "Jurriën Timber"
+          },
+          {
+            "person_id": 2000030816,
+            "occurrences": 2,
+            "offsets": [
+              8023,
+              21336
+            ],
+            "name": "Cristhian Mosquera"
+          },
+          {
+            "person_id": 19242094,
+            "occurrences": 2,
+            "offsets": [
+              8113,
+              17964
+            ],
+            "name": "Gabriel dos Santos Magalhães"
+          },
+          {
+            "person_id": 43424738,
+            "occurrences": 2,
+            "offsets": [
+              8221,
+              17242
+            ],
+            "name": "Riccardo Calafiori"
+          },
+          {
+            "person_id": 2000283274,
+            "occurrences": 2,
+            "offsets": [
+              8311,
+              22880
+            ],
+            "name": "Myles Lewis-Skelly"
+          },
+          {
+            "person_id": 53095137,
+            "occurrences": 2,
+            "offsets": [
+              8401,
+              27381
+            ],
+            "name": "Martin Ødegaard"
+          },
+          {
+            "person_id": 28106491,
+            "occurrences": 2,
+            "offsets": [
+              8489,
+              24355
+            ],
+            "name": "Declan Rice"
+          },
+          {
+            "person_id": 28122642,
+            "occurrences": 2,
+            "offsets": [
+              8572,
+              28912
+            ],
+            "name": "Bukayo Saka"
+          },
+          {
+            "person_id": 19351309,
+            "occurrences": 2,
+            "offsets": [
+              8655,
+              28208
+            ],
+            "name": "Gabriel Martinelli"
+          },
+          {
+            "person_id": 93070271,
+            "occurrences": 2,
+            "offsets": [
+              8745,
+              29551
+            ],
+            "name": "Viktor Gyökeres"
+          },
+          {
+            "person_id": 43252073,
+            "occurrences": 2,
+            "offsets": [
+              32680,
+              40936
+            ],
+            "name": "Gianluigi Donnarumma"
+          },
+          {
+            "person_id": 83188780,
+            "occurrences": 2,
+            "offsets": [
+              32772,
+              48298
+            ],
+            "name": "Matheus Luiz Nunes"
+          },
+          {
+            "person_id": 55070299,
+            "occurrences": 2,
+            "offsets": [
+              32875,
+              47434
+            ],
+            "name": "Rúben Dias"
+          },
+          {
+            "person_id": 28108033,
+            "occurrences": 2,
+            "offsets": [
+              32958,
+              43877
+            ],
+            "name": "Marc Guéhi"
+          },
+          {
+            "person_id": 24060473,
+            "occurrences": 2,
+            "offsets": [
+              33041,
+              42318
+            ],
+            "name": "Joško Gvardiol"
+          },
+          {
+            "person_id": 67217524,
+            "occurrences": 2,
+            "offsets": [
+              33128,
+              51428
+            ],
+            "name": "Rodrigo Hernández"
+          },
+          {
+            "person_id": 67276127,
+            "occurrences": 2,
+            "offsets": [
+              33223,
+              49039
+            ],
+            "name": "Nicolás González Iglesias"
+          },
+          {
+            "person_id": 55041632,
+            "occurrences": 2,
+            "offsets": [
+              33336,
+              56844
+            ],
+            "name": "Bernardo Silva"
+          },
+          {
+            "person_id": 49056279,
+            "occurrences": 2,
+            "offsets": [
+              33422,
+              55353
+            ],
+            "name": "Rayan Cherki"
+          },
+          {
+            "person_id": 18106083,
+            "occurrences": 2,
+            "offsets": [
+              33506,
+              58451
+            ],
+            "name": "Jérémy Doku"
+          },
+          {
+            "person_id": 29179241,
+            "occurrences": 2,
+            "offsets": [
+              33591,
+              57635
+            ],
+            "name": "Erling Haaland"
+          }
+        ]
+      },
+      "unknown_blocks": [
+        {
+          "kind": "unknown",
+          "offset": 6,
+          "length": 562,
+          "sha256": "2d8723a464127149cbcf1a0bb590f180a4002c32ede59817f100835c5964d6c2",
+          "first32_hex": "00001a0800004500000236550300040000003237303000000000ce3177438101",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 18,
+              "text": "2700"
+            },
+            {
+              "relative_offset": 329,
+              "text": "hffdbZZZTJHFJFDD:4"
+            },
+            {
+              "relative_offset": 378,
+              "text": "hfZZJDDD:"
+            },
+            {
+              "relative_offset": 455,
+              "text": " \"#$%&'(*+,./012356789:;<>?@ABCDEFGHIJKLYdefghijklmnopqruv|}~"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 3745,
+          "length": 23,
+          "sha256": "7216f84dc199ea80e64b67483ecff1527aff7ea122a924a54a50a479d3229d25",
+          "first32_hex": "0207000000000b0000008b000000fd0200000300000000",
+          "last16_hex": "0000008b000000fd0200000300000000",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 3804,
+          "length": 36,
+          "sha256": "e7c1042f5a88509d54a9f8bd346cde507c90e65c3f9b6fe813eb1039b1a884b1",
+          "first32_hex": "001200040000020b000000020b000000fd0200000700f8f8f8ff380030ff0000",
+          "last16_hex": "0700f8f8f8ff380030ff000000ffea07",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 3871,
+          "length": 2256,
+          "sha256": "b8e651659cede58056d85a87c361e1e1a60ffff93a568e3268536e185755a961",
+          "first32_hex": "000605040000001932d8fc04000000000500fe04000000000000000400000000",
+          "last16_hex": "00000501ff00ff000100130b110f0f04",
+          "ascii_strings": [
+            {
+              "relative_offset": 318,
+              "text": "<((("
+            },
+            {
+              "relative_offset": 328,
+              "text": "P(<<"
+            },
+            {
+              "relative_offset": 348,
+              "text": "P<(("
+            },
+            {
+              "relative_offset": 358,
+              "text": "P<<<"
+            },
+            {
+              "relative_offset": 378,
+              "text": "PP(("
+            },
+            {
+              "relative_offset": 388,
+              "text": "PP<<"
+            },
+            {
+              "relative_offset": 508,
+              "text": "<((("
+            },
+            {
+              "relative_offset": 518,
+              "text": "F2(("
+            },
+            {
+              "relative_offset": 528,
+              "text": "F2(("
+            },
+            {
+              "relative_offset": 538,
+              "text": "F2<<"
+            },
+            {
+              "relative_offset": 648,
+              "text": "2(22"
+            },
+            {
+              "relative_offset": 658,
+              "text": "<2FF"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 6242,
+          "length": 251,
+          "sha256": "1563c71617154e015fdd994bcc1d7af2081031a9d7c96aed079a0b0f33d63bc2",
+          "first32_hex": "000b0d0e0b100a00000000fd020000ffffffff862400000e00000024008d613e",
+          "last16_hex": "0000000000000000a61b264200000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Bramall, T"
+            },
+            {
+              "relative_offset": 119,
+              "text": "q=j@"
+            },
+            {
+              "relative_offset": 203,
+              "text": "q=j@"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 6522,
+          "length": 502,
+          "sha256": "f9487885b583402af1ea0140a50c46cfe323281ee7a5ee596f5fed379113592d",
+          "first32_hex": "90e60000d8da0000b80b00000000004020ed00000000c80008401f00001b1400",
+          "last16_hex": "ffffffffffffffff0000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 106,
+              "text": "NBIf"
+            },
+            {
+              "relative_offset": 439,
+              "text": "Premier League"
+            },
+            {
+              "relative_offset": 457,
+              "text": "Premier League"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 7053,
+          "length": 46,
+          "sha256": "f96464be95140bb20a724038136c6420f9e32b27f6a61d69bafba5c564e77b86",
+          "first32_hex": "0302a9010000025a020000000001270100005a020000000302f501000002a702",
+          "last16_hex": "a702000000000173010000a702000000",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 7185,
+          "length": 254,
+          "sha256": "557fc46fd9c2a894d0acfa0cede6c1b7aea03098b9a591c27080fc85f1b0675c",
+          "first32_hex": "ffffffff0000000002ffffffffffffffff0000000002ffffffffffffffff0000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 7778,
+          "length": 76,
+          "sha256": "0575496c39ad2f94dc9d1102e35ac7ee236518ee840f167e66ca17e39dd538a3",
+          "first32_hex": "0a025a020000095a0200005a0200000e0000002000c0fff8f8f8fff8f8f8fffd",
+          "last16_hex": "00ffff01460000000300000410110900",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 8833,
+          "length": 1449,
+          "sha256": "6dd8d24560b628fbee57e8a30415af4b68d4406dc855991a38d2fba558c30891",
+          "first32_hex": "0b000000c0001ffff8f8f8fff8f8f8fff0e860ff080808ffa00820ffc00020ff",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 250,
+              "text": "AKTX"
+            },
+            {
+              "relative_offset": 255,
+              "text": "FF7#ZKP72F7"
+            },
+            {
+              "relative_offset": 270,
+              "text": "#2<P"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 11456,
+          "length": 205,
+          "sha256": "ab8fe37dff9f8bbea3acd8d6435b066be9e7b14f539bbd574d3fa8d93d1166a7",
+          "first32_hex": "0100000000000000000000000001000000952449100860150005050907052549",
+          "last16_hex": "09000700070007000700070007000f22",
+          "ascii_strings": [
+            {
+              "relative_offset": 160,
+              "text": "I JB"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 12299,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 13142,
+          "length": 1304,
+          "sha256": "98adf0b287366f9b89284b271d8225a4307b58eb40d8c70219b9fb5c6ac84d9e",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "8d810084000000170000ff0000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 14556,
+          "length": 529,
+          "sha256": "291cd9abf6634285e53ed640d23e04a0080b455167e4deb8839c1106331e00d0",
+          "first32_hex": "000c13110e0e0a000000001c03000046bf0100f02300001b0000002c200d1c3e",
+          "last16_hex": "e03f47000600c9bd0f01000000000300",
+          "ascii_strings": [
+            {
+              "relative_offset": 502,
+              "text": "Arteta, M"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 15195,
+          "length": 71,
+          "sha256": "9d93978cc109fe6aae3f10d582f14a0917eaa1bc3fdc440cc0e158faf280569a",
+          "first32_hex": "000d0c0c13090a00000000fd020000ffffffff862400000e0000002680884f3e",
+          "last16_hex": "3f4d001300c9bd100100000000040001",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Murphy, S"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 15378,
+          "length": 484,
+          "sha256": "243932afcc3100da6a302a833c002bf7a8ed218b39bb576360d1cccef0c8affa",
+          "first32_hex": "000b0b0b0d0c0a00000000fd020000ffffffff862400000e00000020400f813e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Chadwick, B"
+            },
+            {
+              "relative_offset": 148,
+              "text": "JT@JJJKE<OO_;;<dA"
+            },
+            {
+              "relative_offset": 169,
+              "text": "AP<;46;;;<"
+            },
+            {
+              "relative_offset": 180,
+              "text": "6AZ<^A"
+            },
+            {
+              "relative_offset": 187,
+              "text": "VPUEB"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 15966,
+          "length": 580,
+          "sha256": "e33ad60969e3d9a7d7bcf9347718379489c839734131fc4d6880dbc9b065df9c",
+          "first32_hex": "00090f0e0c100a110000001c030000fffffffff02300001b0000001fc02d883e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 162,
+              "text": "Raya, Dq="
+            },
+            {
+              "relative_offset": 244,
+              "text": "6J@@EJAEEJET112d"
+            },
+            {
+              "relative_offset": 270,
+              "text": ";;;E2(@2D(J<(H<AEP"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 16672,
+          "length": 570,
+          "sha256": "8a1f89ad6eb24672baab6f368244d4cd5123a98d7867cbbf4d4891f8691b2f79",
+          "first32_hex": "000e0f110c08070e0000001c03000046bf0100f02300001b00000020e08d803e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Arrizabalaga, K"
+            },
+            {
+              "relative_offset": 140,
+              "text": "=A-F>FBK#KB"
+            },
+            {
+              "relative_offset": 162,
+              "text": "FKd2A"
+            },
+            {
+              "relative_offset": 176,
+              "text": "FLHF4<FANKBF<6KKLG"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 17367,
+          "length": 597,
+          "sha256": "b39eb0a9df9b196e2cbe97c200eb6647ee7687854e1e26f1155f7263704aa4be",
+          "first32_hex": "000f110c0c10071300000008030000ffffffff342100000d0000001880bfbd3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 162,
+              "text": "Calafiori, R"
+            },
+            {
+              "relative_offset": 239,
+              "text": "#1'_#U-@#ZA"
+            },
+            {
+              "relative_offset": 261,
+              "text": "=Bd2("
+            },
+            {
+              "relative_offset": 275,
+              "text": "_TNUFKEZZUAF("
+            },
+            {
+              "relative_offset": 289,
+              "text": "K_@G!\""
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 18094,
+          "length": 562,
+          "sha256": "b21e3da2c395f00a8c665a8022db7b508bf8e69325d3b59f808f70693bbbe64d",
+          "first32_hex": "00080f11080f0a1900000073060000fffffffff0230000170000001c00549a3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Gabriel33"
+            },
+            {
+              "relative_offset": 132,
+              "text": "<<#A#K2A2UB"
+            },
+            {
+              "relative_offset": 154,
+              "text": "AAd(8"
+            },
+            {
+              "relative_offset": 168,
+              "text": "KKPK8KLZKUAF2GFZFF8%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 18775,
+          "length": 628,
+          "sha256": "68b0efc6ed527819c871029ce1de1af063602ff571380631edb667733b8eb2cf",
+          "first32_hex": "00090d0a090e043900000076060000ffffffff32190000180000001840e4ba3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 77,
+              "text": "Hincapi"
+            },
+            {
+              "relative_offset": 154,
+              "text": "A;(E-KAF"
+            },
+            {
+              "relative_offset": 176,
+              "text": "FG7dA"
+            },
+            {
+              "relative_offset": 190,
+              "text": "EKJF7#AKFAF<7IAFPIC$"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 19516,
+          "length": 562,
+          "sha256": "ded505b9c40a439dbf5ff62bcba1303e777e51b9344a7b35063e265557438c37",
+          "first32_hex": "000c0f080f0e0a06000000fd020000ffffffff862400000e0000001d00bf983e",
+          "last16_hex": "0000000a101e0800ffff010000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 111,
+              "text": "White, B"
+            },
+            {
+              "relative_offset": 184,
+              "text": "2<'O7O'A'Y="
+            },
+            {
+              "relative_offset": 206,
+              "text": "KO2d7"
+            },
+            {
+              "relative_offset": 220,
+              "text": "SPJP32PPZKAP#$PP_KN\"T#T#"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 20192,
+          "length": 480,
+          "sha256": "48c8cde61292af267d16e4046d3f433ccadaeef69c88ab25462a06b366170dea",
+          "first32_hex": "000f121110120a21000000010300000b000000ea2400001b00000019607fb43e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Saliba, W"
+            },
+            {
+              "relative_offset": 144,
+              "text": ",FL66KF<<J@K-,(d"
+            },
+            {
+              "relative_offset": 166,
+              "text": "<2-#@12OA(;A?2F2#CAP<B"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 20774,
+          "length": 562,
+          "sha256": "c275cc5f64c1b8aa4c11beee675ab07a093d47dfdd07bf0847f762d9b7f316a3",
+          "first32_hex": "000f100d0e0e0a2d000000fe020000ffffffff6e0f00001d0000001800f5bc3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Hein, K="
+            },
+            {
+              "relative_offset": 132,
+              "text": "16\"@'O\"@'T@"
+            },
+            {
+              "relative_offset": 154,
+              "text": ";6(d2"
+            },
+            {
+              "relative_offset": 166,
+              "text": "E\"KJPF2-@KAK@A--PA@A"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 21460,
+          "length": 637,
+          "sha256": "3db8e84453af2fa3ab741aa214150e0ae322c38320a4b03ab805676e48704f17",
+          "first32_hex": "000d100c0c0f05020000001c03000075060000f02300001b00000016c0aace3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 111,
+              "text": "Mosquera, C"
+            },
+            {
+              "relative_offset": 190,
+              "text": "F$KFK)Q<"
+            },
+            {
+              "relative_offset": 209,
+              "text": "GK<d<"
+            },
+            {
+              "relative_offset": 221,
+              "text": "F#FKKA=-CPPFHFAHFPKKt#"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 22213,
+          "length": 667,
+          "sha256": "c2d8e705f7b4fa274c589554a8222d9672644b0dac059c10a79a554099e90f5e",
+          "first32_hex": "000f100d0c100a17000000100300007c010000fc2100000500000019805db63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 179,
+              "text": "Timber, J"
+            },
+            {
+              "relative_offset": 253,
+              "text": "=K()77>G2AE"
+            },
+            {
+              "relative_offset": 275,
+              "text": "LNd2A3KK&"
+            },
+            {
+              "relative_offset": 287,
+              "text": "Q2LGK2/A\\AFFUP#FUKPC"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 23008,
+          "length": 682,
+          "sha256": "52b732412433940f36057b47339d3a060518cfc4120fe44f3708670bf721e08e",
+          "first32_hex": "000b0e0f0b120a0b000000fd02000069010000862400000e00000014e0b4e03e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Lewis-Skelly, M"
+            },
+            {
+              "relative_offset": 208,
+              "text": "@U@'@"
+            },
+            {
+              "relative_offset": 230,
+              "text": "OJd7P@<@"
+            },
+            {
+              "relative_offset": 242,
+              "text": "O2F@J@"
+            },
+            {
+              "relative_offset": 249,
+              "text": "#O2=-Q<K&K<K7)%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 23801,
+          "length": 554,
+          "sha256": "7efb191bc3b235e46bdb5195f3f830e08dcd6c0eaee892e39b7fa04a69f7409d",
+          "first32_hex": "00090c0a0b0c0a10000000fd02000026000000862400000e00000018c035bc3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 77,
+              "text": "Madueke, N"
+            },
+            {
+              "relative_offset": 152,
+              "text": "JE7E;KJJ2UE"
+            },
+            {
+              "relative_offset": 174,
+              "text": "OK7d2c^VJ"
+            },
+            {
+              "relative_offset": 186,
+              "text": "@PEYAEP<JP_A@P"
+            },
+            {
+              "relative_offset": 201,
+              "text": "GZZTL"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 24461,
+          "length": 615,
+          "sha256": "598bc1fe817c772baf5c39b11af95542daff79a7ed8cf6a425f45d0e9b89f8e5",
+          "first32_hex": "0010130f0e100a56000000fd02000015030000862400000e0000001b60eba23e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 77,
+              "text": "Rice, D"
+            },
+            {
+              "relative_offset": 171,
+              "text": "JOFdKEEE"
+            },
+            {
+              "relative_offset": 183,
+              "text": "O;+@E"
+            },
+            {
+              "relative_offset": 189,
+              "text": "((?ACAEK#M<KFE"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 25196,
+          "length": 538,
+          "sha256": "b9a247272980bbd0ba5274a10838b62829e07211fb747d20dd00ac41c837a31d",
+          "first32_hex": "000c0c0a0b0d0a3c000000f5020000ffffffff6c200000050000001fa0ea813e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Trossard, L"
+            },
+            {
+              "relative_offset": 136,
+              "text": "2;-A-F<A(KA"
+            },
+            {
+              "relative_offset": 158,
+              "text": "FF7d2-PP<"
+            },
+            {
+              "relative_offset": 170,
+              "text": "5-9P7FK(APKP4K7QFKKK"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 25861,
+          "length": 733,
+          "sha256": "023f5293b7f70c4814e15df295fd40b77462dd4cb97bf2b78471ac72a3b72427",
+          "first32_hex": "0010100e0d0e0a29000000fc020000ffffffff521c00001a0000002080017c3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 165,
+              "text": "rgaard, C)\\"
+            },
+            {
+              "relative_offset": 245,
+              "text": "OJ1\"O"
+            },
+            {
+              "relative_offset": 261,
+              "text": "JOAdZEJ<"
+            },
+            {
+              "relative_offset": 273,
+              "text": "EE;@B,7"
+            },
+            {
+              "relative_offset": 281,
+              "text": "O(H2OKAIAFL;"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 26695,
+          "length": 686,
+          "sha256": "7bb8e5f8390519ed674f4a37bf8fcb1860e92a74565aaac5046afaa346d20d8d",
+          "first32_hex": "000c0f0d100e0a16000000fd02000026000000862400000e0000001c008c9e3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 145,
+              "text": "Eze, E"
+            },
+            {
+              "relative_offset": 216,
+              "text": "KS@(J-UYE2^"
+            },
+            {
+              "relative_offset": 238,
+              "text": "Y^d2QPYJ"
+            },
+            {
+              "relative_offset": 250,
+              "text": "AF6GA-K"
+            },
+            {
+              "relative_offset": 258,
+              "text": "Q2H-OA<DBPPO %"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 27502,
+          "length": 706,
+          "sha256": "33e34238b613b8303301074df4f5b216e8fa7100ff89ebae3f725a81b578086e",
+          "first32_hex": "0010140f120f0a4f00000012030000ffffffff201c00001a0000001be04da23e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 181,
+              "text": "degaard, M"
+            },
+            {
+              "relative_offset": 256,
+              "text": ":QG8-"
+            },
+            {
+              "relative_offset": 278,
+              "text": "FL2dKAPU"
+            },
+            {
+              "relative_offset": 290,
+              "text": "P47KU7$7HGKFQA2?KUC<"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 28334,
+          "length": 578,
+          "sha256": "a26efd70067c243adfd4b379ae05a6dc1c72a02a6961a40a0609ec0ca0c10a06",
+          "first32_hex": "000a110f0e0f0a1b0000007306000008030000f023000017000000192063b63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Martinelli, Gff"
+            },
+            {
+              "relative_offset": 172,
+              "text": "MVF/U*WAK3N"
+            },
+            {
+              "relative_offset": 194,
+              "text": "QWd7QZUQ"
+            },
+            {
+              "relative_offset": 206,
+              "text": "UHBPK-H([<RARK([ZULI"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 29018,
+          "length": 533,
+          "sha256": "9e48a58d82e8c272ba36a06abbf6b52a1c55de38431ec40e2d23d94fc8922834",
+          "first32_hex": "000f111210120a3e000000fd02000026000000862400000e00000019801fb83e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Saka, B"
+            },
+            {
+              "relative_offset": 115,
+              "text": "3DO@;"
+            },
+            {
+              "relative_offset": 121,
+              "text": "@@O'@"
+            },
+            {
+              "relative_offset": 137,
+              "text": "F@2dA"
+            },
+            {
+              "relative_offset": 149,
+              "text": "E\"^YOE#FYPBU<<27UZFE"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 29672,
+          "length": 682,
+          "sha256": "3678c74d9d5316bbfbd4ce4c9eb0fe9c8e6c34766d4c08b0e962716451370a51",
+          "first32_hex": "000b0c0a0b0e0a2b0000001d03000005030000321900001a0000001c60ff9d3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 115,
+              "text": "keres, V)\\"
+            },
+            {
+              "relative_offset": 188,
+              "text": "3KFF7(UPA3K"
+            },
+            {
+              "relative_offset": 210,
+              "text": "PUd2F2KF("
+            },
+            {
+              "relative_offset": 222,
+              "text": "A7FKFF#(K7H7AAARUFB7"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 30463,
+          "length": 723,
+          "sha256": "8aef8992b4ceed2ecff42ba9a7261d760a854af5157662fbdfca430124cc6f66",
+          "first32_hex": "000f0f0c110d0a3700000003030000ffffffff66210000050000001be02ba63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 230,
+              "text": "Havertz, K"
+            },
+            {
+              "relative_offset": 305,
+              "text": "<OBF7$PAA(F"
+            },
+            {
+              "relative_offset": 327,
+              "text": "KPFdF(UU"
+            },
+            {
+              "relative_offset": 339,
+              "text": "A7AAA27<FFDFFFK>2FAF"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 31330,
+          "length": 584,
+          "sha256": "296052c6595b75b441ee56d41251d4723da4c0ff3e61d46fef9632ec80622611",
+          "first32_hex": "000e0e0c0f0e074000000073060000fffffffff0230000170000001d809d943e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Gabriel Jesus"
+            },
+            {
+              "relative_offset": 138,
+              "text": "7FKK<FFK2AK"
+            },
+            {
+              "relative_offset": 160,
+              "text": "FKd2A(PK("
+            },
+            {
+              "relative_offset": 172,
+              "text": "72PU7K<-FKGK7K2VPPFK"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 32024,
+          "length": 266,
+          "sha256": "26d36bf916a76c5b67864833f37fe96dc1838b94c85c98db89deb574e401d8c3",
+          "first32_hex": "000c0f0c0a1007230000001c03000046bf0100f02300001b0000001e605a8e3e",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 145,
+              "text": "Merino, M)\\"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 32604,
+          "length": 76,
+          "sha256": "1186524b8d75a5a77f6fab75aeec50bbfa51936530effbfceb984677538e6fb0",
+          "first32_hex": "0a02a702000006a7020000a70200000e000000e0a080fff8f8f8fff8f8f8fffd",
+          "last16_hex": "00ffffff560000000320000312090a00",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 33677,
+          "length": 1459,
+          "sha256": "30a548b567206b4627ada40bb7690f7093bff0fc2252463acd53abdb3641bfc0",
+          "first32_hex": "0b00000080a0e0fff8f8f8ff80a0e0ff388850fff8f8f8fff08840ff80a0e0ff",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 260,
+              "text": "<<<F"
+            },
+            {
+              "relative_offset": 265,
+              "text": "Z<M2FAUA2K<"
+            },
+            {
+              "relative_offset": 281,
+              "text": "77-A"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 36315,
+          "length": 205,
+          "sha256": "d00eefab6d1ba2a57fbf99115aaeeb2690cdedd095bdaac88a9428d37a638e83",
+          "first32_hex": "0100000000000000000000000001000000952449100860150005050907052549",
+          "last16_hex": "09000700070007000700070007000f22",
+          "ascii_strings": [
+            {
+              "relative_offset": 160,
+              "text": "I RB"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 37158,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 38001,
+          "length": 1304,
+          "sha256": "f4450a511d836ebd78f49a8114a1cee0f89f5d948749ab1d7eed2f94dd582709",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "8d8100840000001a0000ff0000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 39416,
+          "length": 768,
+          "sha256": "519ad9f9a12ebb6a775ecfd17f5ef9448111a309bb1426dd63a27999ebeaafd3",
+          "first32_hex": "0011120e0e0e080000000008030000ffffffff342100000d0000002ec0050b3e",
+          "last16_hex": "e63f4c0001004d5c0904000000000400",
+          "ascii_strings": [
+            {
+              "relative_offset": 740,
+              "text": "Maresca, Eff"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 40297,
+          "length": 72,
+          "sha256": "0613a8e41f43853b2a58832aa3953c9443c28908b9bf36f6732873ab54516f91",
+          "first32_hex": "000b0e0a0f0a0a00000000fd020000ffffffff862400000e000000330070e83d",
+          "last16_hex": "3f4d000a004d5c0f0100000000020001",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Baldwin, J"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 40473,
+          "length": 463,
+          "sha256": "1f0cf577b1d46dac62ebb1a8bfbb66163fe2bd3d5d749e3a939ebdf4d76ffe89",
+          "first32_hex": "00090b0b0f0b0a00000000fd020000ffffffff862400000e000000236016693e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 30,
+              "text": "i>0N"
+            },
+            {
+              "relative_offset": 43,
+              "text": "Dunn, H"
+            },
+            {
+              "relative_offset": 126,
+              "text": "#)OLFFE@OJTOY6"
+            },
+            {
+              "relative_offset": 144,
+              "text": "!J@(-7K1'AJ7YF"
+            },
+            {
+              "relative_offset": 159,
+              "text": "TPL<OK"
+            },
+            {
+              "relative_offset": 166,
+              "text": "HKKFK"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 41066,
+          "length": 552,
+          "sha256": "cd73fbf5410dda8ee3620e16512d32cd40b7b766bf0bfe65f4d4afb6d5864871",
+          "first32_hex": "000f0b0d070f025900000008030000ffffffff342100000d0000001ba0d7a33e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Donnarumma, GH"
+            },
+            {
+              "relative_offset": 216,
+              "text": "<ALA=FF77FKK-A(d2"
+            },
+            {
+              "relative_offset": 237,
+              "text": "7A<A"
+            },
+            {
+              "relative_offset": 242,
+              "text": "AAAL<"
+            },
+            {
+              "relative_offset": 248,
+              "text": "KFH7AF"
+            },
+            {
+              "relative_offset": 255,
+              "text": "?K<:F"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 41734,
+          "length": 584,
+          "sha256": "19f07bd1bc815e7578af44d50a1823a0354ed6f95ecc8849ae41563021a1a928",
+          "first32_hex": "000d0e0b0c0d0a02000000fd020000ffffffff862400000e0000001880e9c03e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Trafford, J"
+            },
+            {
+              "relative_offset": 170,
+              "text": "<B<N*GDQ$GM"
+            },
+            {
+              "relative_offset": 192,
+              "text": "HHd<A"
+            },
+            {
+              "relative_offset": 206,
+              "text": "PLLCD2KUKKEP"
+            },
+            {
+              "relative_offset": 219,
+              "text": "HLURL"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 42436,
+          "length": 693,
+          "sha256": "910ed7b47732919e0a015c0120b1bd632cab88fe030c15024a8febd0ed3588d2",
+          "first32_hex": "000a100c0a120630000000f9020000ffffffff141e00000d000000180033bb3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 179,
+              "text": "Gvardiol, J"
+            },
+            {
+              "relative_offset": 255,
+              "text": "2?(K2P"
+            },
+            {
+              "relative_offset": 277,
+              "text": "GFd2"
+            },
+            {
+              "relative_offset": 291,
+              "text": "KKE<A2APQ<AK<LFKKP"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 43235,
+          "length": 642,
+          "sha256": "68e03881dbb4a3e1d25f9f1aedb4b2993d69c6950cf05bd0a7f8b4bbffd19964",
+          "first32_hex": "000b0f0c0f0c0a3b0000001003000018000000fc210000050000001f2096833e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 132,
+              "text": ", Nff"
+            },
+            {
+              "relative_offset": 200,
+              "text": ";E'E'P1E\"J@"
+            },
+            {
+              "relative_offset": 222,
+              "text": "JJKd7"
+            },
+            {
+              "relative_offset": 234,
+              "text": "J\"FJEEU2JFP7KF#HPUJF4$"
+            },
+            {
+              "relative_offset": 267,
+              "text": " J!9"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 43985,
+          "length": 698,
+          "sha256": "04a2ee837a58f77477f53d3b0dde8d7d132ab271237f71e661ebf7ef21e7fe9f",
+          "first32_hex": "000e120e110f0a2b000000fd02000018000000862400000e0000001aa0eaae3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 98,
+              "text": "hi, M"
+            },
+            {
+              "relative_offset": 168,
+              "text": "AL7;(9@@,EF"
+            },
+            {
+              "relative_offset": 190,
+              "text": "@Od2P'@E-"
+            },
+            {
+              "relative_offset": 202,
+              "text": "P-BJEL$"
+            },
+            {
+              "relative_offset": 210,
+              "text": "B<P2K72PFKEB"
+            },
+            {
+              "relative_offset": 223,
+              "text": "'m$m$"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 44797,
+          "length": 534,
+          "sha256": "71129f823e91797b80f6cf09d24f258ba0c3671e48a60c8f663a7a2fe11209d7",
+          "first32_hex": "000e100b0e0d0a0d000000fd02000079010000862400000e00000015a088d43e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "O'Reilly, N="
+            },
+            {
+              "relative_offset": 141,
+              "text": "AKK<PF"
+            },
+            {
+              "relative_offset": 158,
+              "text": "FP<d<"
+            },
+            {
+              "relative_offset": 172,
+              "text": "FCCPA(<KPA<FPAKAUK"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 45439,
+          "length": 583,
+          "sha256": "78e30a8704f00213d49edd2c95c15b7394dfca2652bb5054df20d786ff58a435",
+          "first32_hex": "000d0f0f100e0a5e000000fd020000ffffffff862400000e00000020e0bd7d3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 30,
+              "text": "}>&!"
+            },
+            {
+              "relative_offset": 111,
+              "text": "Stones, J"
+            },
+            {
+              "relative_offset": 185,
+              "text": "#-#A)A>B2P="
+            },
+            {
+              "relative_offset": 207,
+              "text": "><2d#"
+            },
+            {
+              "relative_offset": 221,
+              "text": "KLUL<FAPAPA<(<KABF"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 46146,
+          "length": 658,
+          "sha256": "eb018aeccff677a41186d7ca63ee16415a04f27ac2637490ba477617f95f6dbd",
+          "first32_hex": "000c0d0b0f0a082100000090000000ffffffffb41400000f00000016600dcc3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Khusanov, A)\\"
+            },
+            {
+              "relative_offset": 204,
+              "text": "1A';"
+            },
+            {
+              "relative_offset": 209,
+              "text": ";@A;@<"
+            },
+            {
+              "relative_offset": 226,
+              "text": "AA(d<"
+            },
+            {
+              "relative_offset": 240,
+              "text": "@KE'<2AUAKVF"
+            },
+            {
+              "relative_offset": 253,
+              "text": "UAUFA"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 46909,
+          "length": 525,
+          "sha256": "979206cb2e8cd63c1899d8b9e3a10762f80a8cea07cca4cde9e9d441517e8b50",
+          "first32_hex": "000e100b100e0a05000000fd020000ffffffff862400000e00000016a0e5d13e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Lewis, R"
+            },
+            {
+              "relative_offset": 172,
+              "text": "U(B(UA"
+            },
+            {
+              "relative_offset": 189,
+              "text": "AA<d("
+            },
+            {
+              "relative_offset": 203,
+              "text": "PZBPUA<ZPPAP"
+            },
+            {
+              "relative_offset": 216,
+              "text": "(ZZKF"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 47540,
+          "length": 758,
+          "sha256": "46426b4494f495354711016c60ab9c489fecf4ab9baf882d9f48f9d85a95d2a4",
+          "first32_hex": "000e121010100a5500000014030000ffffffff412200001b0000001d2084953e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 196,
+              "text": "Dias, R{"
+            },
+            {
+              "relative_offset": 268,
+              "text": "OE;1@.E@66E"
+            },
+            {
+              "relative_offset": 290,
+              "text": "EL<dK@OO;"
+            },
+            {
+              "relative_offset": 302,
+              "text": "E7EJK;(A@PLK@U"
+            },
+            {
+              "relative_offset": 317,
+              "text": "QUKEO"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 48435,
+          "length": 604,
+          "sha256": "c57280d01c556ab57e7ad6c90d42fa9cac0b3218d5e8b2da76feb4096cead7b7",
+          "first32_hex": "000d120d0f1107190000001403000073060000412200001b0000001ce0d79f3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Matheus Nunes"
+            },
+            {
+              "relative_offset": 206,
+              "text": "'E6;17AP'@J"
+            },
+            {
+              "relative_offset": 228,
+              "text": "OOFdF"
+            },
+            {
+              "relative_offset": 240,
+              "text": "A'EP@A77O2PF@K(KKFTA@%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 49188,
+          "length": 603,
+          "sha256": "28d559f9e1ebb3aff90cc698a8e79d4c605a7fdc36274d4177bf94b238279946",
+          "first32_hex": "000c10100e0e04000000001c030000fffffffff02300001b0000001880c2ba3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Nico Gonz"
+            },
+            {
+              "relative_offset": 173,
+              "text": "2N(2-<AG<KK"
+            },
+            {
+              "relative_offset": 195,
+              "text": "QP7dF2KU#"
+            },
+            {
+              "relative_offset": 207,
+              "text": "K<ADC-7<OFCF<A<K<UU8"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 49910,
+          "length": 771,
+          "sha256": "f55e255e6259674b732a109c6c088b5401ca1eff57de5a630388cc4b7450e69e",
+          "first32_hex": "000e100c110e0774000000f9020000f3020000141e00000d0000002020427d3e",
+          "last16_hex": "000001fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 27,
+              "text": "  B}>J"
+            },
+            {
+              "relative_offset": 264,
+              "text": "Kova"
+            },
+            {
+              "relative_offset": 341,
+              "text": "<FA7K2KF<(P"
+            },
+            {
+              "relative_offset": 363,
+              "text": "KK<dFAPF("
+            },
+            {
+              "relative_offset": 375,
+              "text": "F<<KA6<"
+            },
+            {
+              "relative_offset": 383,
+              "text": "FAG(KA"
+            },
+            {
+              "relative_offset": 390,
+              "text": "AKAFKv%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 50804,
+          "length": 624,
+          "sha256": "48169d3ca839262ee4f21de086784b78490523550ab0a7b313dc2459276c2aad",
+          "first32_hex": "000f0f0d0f0e0a170000001003000071000000fc210000050000001cc0349f3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 145,
+              "text": "Reijnders, T"
+            },
+            {
+              "relative_offset": 222,
+              "text": "'A@AJBEP'UO"
+            },
+            {
+              "relative_offset": 244,
+              "text": "KFAd-"
+            },
+            {
+              "relative_offset": 256,
+              "text": "E(OU@UA2<K[A@Z"
+            },
+            {
+              "relative_offset": 271,
+              "text": "4PAcV2$"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 51541,
+          "length": 672,
+          "sha256": "d1887bd8f89ac2dfedbea20fdebb91e04d82d4b6105df84b0dca2d61ce66e8e0",
+          "first32_hex": "000d120d100f0a3e0000001c030000fffffffff02300001b0000001e605a8e3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Rodri"
+            },
+            {
+              "relative_offset": 198,
+              "text": "FS-72"
+            },
+            {
+              "relative_offset": 204,
+              "text": "AF<-F"
+            },
+            {
+              "relative_offset": 220,
+              "text": "PUKdPAAK"
+            },
+            {
+              "relative_offset": 232,
+              "text": "@2?F<#<ADK?-JF70KFF<"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 52327,
+          "length": 800,
+          "sha256": "ad81617a8d4cb63bc5a3795c5fc067b46fe8bf7c0d84c749a363215b0ec1ca46",
+          "first32_hex": "00080a0f04100a29000000fd02000015030000862400000e0000001fa011883e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 230,
+              "text": "Grealish, J"
+            },
+            {
+              "relative_offset": 306,
+              "text": "6@.\"3(7@"
+            },
+            {
+              "relative_offset": 328,
+              "text": "AAZdP-;8"
+            },
+            {
+              "relative_offset": 340,
+              "text": "@-)9>'#(A12<AA<KAP4."
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 53236,
+          "length": 617,
+          "sha256": "ed43d90fc27aa63dece3752e32b3542f9dd1e2bb03e145e1550c173d9d62d048",
+          "first32_hex": "000f120e0e0e0a0100000012030000ffffffff201c00001a00000013608de23e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Nypan, S"
+            },
+            {
+              "relative_offset": 167,
+              "text": "%G9$%"
+            },
+            {
+              "relative_offset": 189,
+              "text": "B4d7K"
+            },
+            {
+              "relative_offset": 201,
+              "text": "V$)9G\""
+            },
+            {
+              "relative_offset": 208,
+              "text": "7L(27HF"
+            },
+            {
+              "relative_offset": 216,
+              "text": "F=75"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 53964,
+          "length": 609,
+          "sha256": "11e100e5c91b79358ff69a771671e1c44c009b3cf08e2c83fdea416707500d40",
+          "first32_hex": "000d0c0b0c0a0a00000000fd020000ffffffff862400000e0000001200b4ee3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "McAidoo, RR"
+            },
+            {
+              "relative_offset": 135,
+              "text": "CUG(A)RV<*U"
+            },
+            {
+              "relative_offset": 157,
+              "text": "UVd-PAKF"
+            },
+            {
+              "relative_offset": 169,
+              "text": "PA.FK#*"
+            },
+            {
+              "relative_offset": 177,
+              "text": "KAE#VP#HFFMK/&"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 54678,
+          "length": 675,
+          "sha256": "d77e90fccbb1269e9a58647deee44288cb27b3a0f285f114b1d856f815e0cee3",
+          "first32_hex": "000e0e0d100c0a37000000fd020000ffffffff862400000e0000001ae0e7ad3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Foden, PH"
+            },
+            {
+              "relative_offset": 223,
+              "text": "UVZdZFBA"
+            },
+            {
+              "relative_offset": 235,
+              "text": "FGA<H"
+            },
+            {
+              "relative_offset": 243,
+              "text": "C<J(MF#IBAM5"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 55463,
+          "length": 618,
+          "sha256": "9215dcd8b149d964e7dcf518ce56024286e6e7684d40c6421f497e1987ac5808",
+          "first32_hex": "000e0d0f0d0f06080000000103000005000000ea2400001b00000017e0bec73e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Cherki, R\\"
+            },
+            {
+              "relative_offset": 190,
+              "text": "ZUd#ZA<F<"
+            },
+            {
+              "relative_offset": 202,
+              "text": "U=#AP(2(F"
+            },
+            {
+              "relative_offset": 216,
+              "text": "<<AK<<"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 56208,
+          "length": 636,
+          "sha256": "9881be52b4f94ee65d12ac876781bb11f622e0a162dd246a5a6a54c0cfb55655",
+          "first32_hex": "000d0c0b0d0d0a0f00000073060000fffffffff0230000170000001600f4cc3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Savinho"
+            },
+            {
+              "relative_offset": 166,
+              "text": "LUK2A<VUA(U"
+            },
+            {
+              "relative_offset": 188,
+              "text": "UZd(UGUd"
+            },
+            {
+              "relative_offset": 200,
+              "text": "AA-P<#F2PKQAKP"
+            },
+            {
+              "relative_offset": 215,
+              "text": "dUPPFo#"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 56957,
+          "length": 678,
+          "sha256": "ccd7684e63d54d1ef5afddae7a3ac1f7990b0357eff1f37c25a3f1787843a509",
+          "first32_hex": "000c110b080d0a7600000014030000ffffffff412200001b00000020205e7f3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 247,
+              "text": "Silva, B"
+            },
+            {
+              "relative_offset": 320,
+              "text": "3EZE@ ZAU\"F"
+            },
+            {
+              "relative_offset": 342,
+              "text": "AFd7Q#F@"
+            },
+            {
+              "relative_offset": 354,
+              "text": "TATE^[B-QKQKOF2)`dT]7%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 57750,
+          "length": 701,
+          "sha256": "3657c98cfb3a8e0db974103ade832326f5a65d2398f177219143389fc6423d68",
+          "first32_hex": "000a110f0c120a3d00000012030000fd020000201c00001a0000001aa017af3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 196,
+              "text": "Haaland, E"
+            },
+            {
+              "relative_offset": 277,
+              "text": "AFH#B"
+            },
+            {
+              "relative_offset": 293,
+              "text": "FP<dU8KF"
+            },
+            {
+              "relative_offset": 305,
+              "text": "_)FAQ( #BAIAPA-;KFAB%%"
+            },
+            {
+              "relative_offset": 337,
+              "text": ": }!. "
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 58561,
+          "length": 630,
+          "sha256": "f8c9fcaa0100afeca2a59f847e9a2cd553dcb6d28496b17ffa03e0aedf1b4cb6",
+          "first32_hex": "000d0d0d0a0d0a36000000f5020000150000006c200000050000001880ecbd3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Doku, JH"
+            },
+            {
+              "relative_offset": 200,
+              "text": "6OO1@"
+            },
+            {
+              "relative_offset": 206,
+              "text": "J;1\"A"
+            },
+            {
+              "relative_offset": 222,
+              "text": "OJPdU"
+            },
+            {
+              "relative_offset": 234,
+              "text": "N\"EEJ6(AE<EFJ7-FFAK6<&"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 59308,
+          "length": 697,
+          "sha256": "dba7b3ab7416680b7f83474df34752ee3c0b229dc3e776379b628a6e6dc294b6",
+          "first32_hex": "000b0c0e0a090a1d00000015000000fd020000da160000130000001a20c9aa3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 128,
+              "text": "Semenyo, A"
+            },
+            {
+              "relative_offset": 207,
+              "text": "C\"<>>'?"
+            },
+            {
+              "relative_offset": 225,
+              "text": "HN-dU?9C"
+            },
+            {
+              "relative_offset": 237,
+              "text": "DC';D"
+            },
+            {
+              "relative_offset": 243,
+              "text": ";7;@7FIF(<=F;+"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 60128,
+          "length": 186,
+          "sha256": "8ae04db5ede8fd8ba114b635fb88d4d81c48a79b00eaa0590ba285bc90f9e011",
+          "first32_hex": "000e0b090a0c0a0000000071060000ffffffff86240000170000001400d7da3e",
+          "last16_hex": "000000020000000000000000ffff4300",
+          "ascii_strings": [
+            {
+              "relative_offset": 145,
+              "text": "Echeverri, CH"
+            }
+          ]
+        }
+      ],
+      "unknown_total_bytes": 42878,
+      "embedded_tactic_count": 6,
+      "embedded_tactics": [
+        {
+          "span": [
+            10282,
+            10345
+          ],
+          "name": "4-3-3 DM Wide",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            10345,
+            11456
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            11661,
+            11716
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            11716,
+            12299
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            12504,
+            12559
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            12559,
+            13142
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            35136,
+            35204
+          ],
+          "name": "4-2-3-1 DM AM Wide",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            35204,
+            36315
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            36520,
+            36575
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            36575,
+            37158
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            37363,
+            37418
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            37418,
+            38001
+          ],
+          "slot_records": 11
+        }
+      ],
+      "metadata_candidates": {
+        "team_pair_fields_not_score_proven": [
+          {
+            "offset": 7476,
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "offset": 32336,
+            "values": [
+              1,
+              0
+            ]
+          }
+        ],
+        "ISO_date_string_candidates": [],
+        "date_year_string_candidates": [],
+        "time_string_candidates": [],
+        "weather_or_pitch_string_candidates": [],
+        "score": null,
+        "season": null,
+        "date": null,
+        "weather": null,
+        "home_away_flag": null
+      },
+      "compression_probe": {
+        "common_magic_offsets": {
+          "zstd": [],
+          "gzip": [],
+          "lz4_frame": [],
+          "FMF": []
+        },
+        "zlib_header_candidates": 4,
+        "closed_zlib_streams_from_all_valid_header_candidates": [],
+        "raw_deflate_start_offsets_tested": [
+          0,
+          6,
+          3745,
+          3804,
+          3871,
+          6242,
+          6522,
+          7053,
+          7185,
+          7778,
+          8833,
+          11456,
+          12299,
+          13142,
+          14556,
+          15195,
+          15378,
+          15966,
+          16672,
+          17367,
+          18094,
+          18775,
+          19516,
+          20192,
+          20774,
+          21460,
+          22213,
+          23008,
+          23801,
+          24461,
+          25196,
+          25861,
+          26695,
+          27502,
+          28334,
+          29018,
+          29672,
+          30463,
+          31330,
+          32024,
+          32604,
+          33677,
+          36315,
+          37158,
+          38001,
+          39416,
+          40297,
+          40473,
+          41066,
+          41734,
+          42436,
+          43235,
+          43985,
+          44797,
+          45439,
+          46146,
+          46909,
+          47540,
+          48435,
+          49188,
+          49910,
+          50804,
+          51541,
+          52327,
+          53236,
+          53964,
+          54678,
+          55463,
+          56208,
+          56957,
+          57750,
+          58561,
+          59308,
+          60128
+        ],
+        "closed_raw_deflate_candidates": [
+          {
+            "offset": 8833,
+            "compressed_bytes": 3,
+            "output_bytes": 1,
+            "trailing_bytes": 51478,
+            "within_opaque_block": true,
+            "plausible_payload": false
+          },
+          {
+            "offset": 33677,
+            "compressed_bytes": 3,
+            "output_bytes": 1,
+            "trailing_bytes": 26634,
+            "within_opaque_block": true,
+            "plausible_payload": false
+          }
+        ],
+        "plausible_closed_raw_deflate_streams": [],
+        "result": "no plausible common compressed stream identified"
+      },
+      "LEB128_boundary_probe": {
+        "algorithm": "unsigned LEB128 from each opaque-block boundary only",
+        "qualifying_blocks": [
+          {
+            "offset": 6242,
+            "block_bytes": 251,
+            "decoded_values": 221,
+            "max_value": 1238829629439,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 11456,
+            "block_bytes": 205,
+            "decoded_values": 199,
+            "max_value": 9237,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 12299,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 13142,
+            "block_bytes": 1304,
+            "decoded_values": 1283,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 14556,
+            "block_bytes": 529,
+            "decoded_values": 363,
+            "max_value": 268435455,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 15195,
+            "block_bytes": 71,
+            "decoded_values": 57,
+            "max_value": 1238829629439,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 36315,
+            "block_bytes": 205,
+            "decoded_values": 199,
+            "max_value": 9237,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 37158,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 38001,
+            "block_bytes": 1304,
+            "decoded_values": 1283,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 39416,
+            "block_bytes": 768,
+            "decoded_values": 511,
+            "max_value": 14227079167,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 40297,
+            "block_bytes": 72,
+            "decoded_values": 61,
+            "max_value": 1238829629439,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 60128,
+            "block_bytes": 186,
+            "decoded_values": 135,
+            "max_value": 1238829629439,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          }
+        ],
+        "interpretation": "A bounded boundary probe, not proof of a varint timeline; no schema/record boundaries are established."
+      },
+      "ASCII_string_count_min_length4": 719,
+      "recognized_fixture_text_strings": [
+        {
+          "offset": 3772,
+          "text": "Premier League"
+        },
+        {
+          "offset": 3790,
+          "text": "Premier League"
+        },
+        {
+          "offset": 3844,
+          "text": "FM27.fm27-dev-match.2376376"
+        },
+        {
+          "offset": 5443,
+          "text": "Premier League"
+        },
+        {
+          "offset": 6506,
+          "text": "Emirates Stadium"
+        },
+        {
+          "offset": 6961,
+          "text": "Premier League"
+        },
+        {
+          "offset": 6979,
+          "text": "Premier League"
+        },
+        {
+          "offset": 7037,
+          "text": "Emirates Stadium"
+        },
+        {
+          "offset": 7443,
+          "text": "Arsenal"
+        },
+        {
+          "offset": 7454,
+          "text": "Arsenal"
+        },
+        {
+          "offset": 32294,
+          "text": "Manchester City"
+        }
+      ]
+    },
+    {
+      "file": "match_female.pkm",
+      "source_path": "data/game_simulation/test match/match_female.pkm",
+      "sha256": "688e52a5085fa84264f7f274802c94ee825d1f23b11fdeef6756ec8a69ccc04d",
+      "size_bytes": 98499,
+      "roundtrip_diff": 0,
+      "header_6_32_hex": "00001a0800004a0000028fbd11000000000020000000a7638b2a",
+      "build": {
+        "offset": 3841,
+        "label": "FM27.fm27-dev-graphics.2412588"
+      },
+      "competition": {
+        "offset": 3764,
+        "name": "German Women's Super Cup",
+        "short_name": "Super Cup"
+      },
+      "competition_stage_string_candidates": [
+        [
+          7240,
+          "Final"
+        ]
+      ],
+      "venue": {
+        "name": "Rudolf-Harbig-Stadion",
+        "span": [
+          6505,
+          6539
+        ],
+        "duplicate_span": [
+          7046,
+          7080
+        ]
+      },
+      "teams": [
+        {
+          "name": "VfL Wolfsburg",
+          "short_name": "VfL Wolfsburg",
+          "name_offset": 7491,
+          "pre_lineup_reference_count_offset": 7552,
+          "pre_lineup_reference_records": 5,
+          "candidate_pair_offset": 7540,
+          "candidate_pair_u32le": [
+            0,
+            0
+          ],
+          "starting_XI": [
+            {
+              "id": 2000209278,
+              "name": "Anneke Borbe",
+              "alias": ""
+            },
+            {
+              "id": 2000209610,
+              "name": "Joelle Wedemeyer",
+              "alias": ""
+            },
+            {
+              "id": 2000209377,
+              "name": "Camilla Küver",
+              "alias": ""
+            },
+            {
+              "id": 2000227028,
+              "name": "Caitlin Dijkstra",
+              "alias": ""
+            },
+            {
+              "id": 2000215405,
+              "name": "Vanessa Praher",
+              "alias": ""
+            },
+            {
+              "id": 2000209410,
+              "name": "Jana Feldkamp",
+              "alias": ""
+            },
+            {
+              "id": 2000224767,
+              "name": "Justine Kielland",
+              "alias": ""
+            },
+            {
+              "id": 2000209601,
+              "name": "Sveindís Jónsdóttir",
+              "alias": ""
+            },
+            {
+              "id": 2000302725,
+              "name": "Alma Aagaard",
+              "alias": ""
+            },
+            {
+              "id": 2000257924,
+              "name": "Jaqueline Ovalle",
+              "alias": ""
+            },
+            {
+              "id": 2000168970,
+              "name": "Ariana Arias",
+              "alias": ""
+            }
+          ],
+          "non_XI_person_ids_in_team_span": [
+            2000209628,
+            2000317972,
+            2000215599,
+            2000209278,
+            2000170824,
+            2000209610,
+            2000209377,
+            2002075579,
+            2002070750,
+            2002071729,
+            2002071790,
+            2000209615,
+            2000209607,
+            2002071490,
+            2002075580,
+            2000224767,
+            2002071489,
+            2002071292,
+            2000258552,
+            2000209595,
+            2000376154,
+            2000209606,
+            2000209601,
+            2000227023,
+            2000209596,
+            2002075578,
+            2002071665
+          ]
+        },
+        {
+          "name": "FC Bayern München",
+          "short_name": "FC Bayern München",
+          "name_offset": 33432,
+          "pre_lineup_reference_count_offset": 33503,
+          "pre_lineup_reference_records": 3,
+          "candidate_pair_offset": 33491,
+          "candidate_pair_u32le": [
+            0,
+            0
+          ],
+          "starting_XI": [
+            {
+              "id": 2000209555,
+              "name": "Anna Wellmann",
+              "alias": ""
+            },
+            {
+              "id": 2000224208,
+              "name": "Tuva Hansen",
+              "alias": ""
+            },
+            {
+              "id": 2000209514,
+              "name": "Glódís Viggósdóttir",
+              "alias": ""
+            },
+            {
+              "id": 2000100172,
+              "name": "Magdalena Eriksson",
+              "alias": ""
+            },
+            {
+              "id": 2000209508,
+              "name": "Carolin Simon",
+              "alias": ""
+            },
+            {
+              "id": 2000209502,
+              "name": "Sarah Zadrazil",
+              "alias": ""
+            },
+            {
+              "id": 2000108619,
+              "name": "Georgia Stanway",
+              "alias": ""
+            },
+            {
+              "id": 2000314907,
+              "name": "Alara Şehitler",
+              "alias": ""
+            },
+            {
+              "id": 2000102635,
+              "name": "Pernille Harder",
+              "alias": ""
+            },
+            {
+              "id": 2000209506,
+              "name": "Linda Dallmann",
+              "alias": ""
+            },
+            {
+              "id": 2000209500,
+              "name": "Jovana Damnjanović",
+              "alias": ""
+            }
+          ],
+          "non_XI_person_ids_in_team_span": [
+            2002075144,
+            2000317979,
+            2000209517,
+            2000224208,
+            2000209514,
+            2000100172,
+            2000209508,
+            2000209502,
+            2000108619,
+            2000102635,
+            2000157223,
+            2000209506,
+            2000209500,
+            2000210828,
+            2000290558,
+            2000314907,
+            2000208710,
+            2000209510,
+            53056442,
+            91124138,
+            2000214992,
+            2000316490,
+            2000376390,
+            2002075093,
+            2002074663
+          ]
+        }
+      ],
+      "person_records": {
+        "records": 76,
+        "unique_person_ids": 60,
+        "with_display_names": 53,
+        "lineup_id_intersections": 22,
+        "pre_team_person_candidates": [
+          {
+            "offset": 6117,
+            "id": 2000329515,
+            "name": "Anna-Lena Heidenreich"
+          },
+          {
+            "offset": 7126,
+            "id": 2000329515,
+            "name": "Anna-Lena Heidenreich"
+          }
+        ],
+        "duplicate_id_records": [
+          {
+            "person_id": 2000329515,
+            "occurrences": 2,
+            "offsets": [
+              6117,
+              7126
+            ],
+            "name": "Anna-Lena Heidenreich"
+          },
+          {
+            "person_id": 2000209278,
+            "occurrences": 2,
+            "offsets": [
+              7714,
+              16853
+            ],
+            "name": "Anneke Borbe"
+          },
+          {
+            "person_id": 2000209610,
+            "occurrences": 2,
+            "offsets": [
+              7798,
+              18297
+            ],
+            "name": "Joelle Wedemeyer"
+          },
+          {
+            "person_id": 2000209377,
+            "occurrences": 2,
+            "offsets": [
+              7886,
+              18997
+            ],
+            "name": "Camilla Küver"
+          },
+          {
+            "person_id": 2000224767,
+            "occurrences": 2,
+            "offsets": [
+              8231,
+              25269
+            ],
+            "name": "Justine Kielland"
+          },
+          {
+            "person_id": 2000209601,
+            "occurrences": 2,
+            "offsets": [
+              8319,
+              30358
+            ],
+            "name": "Sveindís Jónsdóttir"
+          },
+          {
+            "person_id": 2000224208,
+            "occurrences": 2,
+            "offsets": [
+              33716,
+              45122
+            ],
+            "name": "Tuva Hansen"
+          },
+          {
+            "person_id": 2000209514,
+            "occurrences": 2,
+            "offsets": [
+              33799,
+              45825
+            ],
+            "name": "Glódís Viggósdóttir"
+          },
+          {
+            "person_id": 2000100172,
+            "occurrences": 2,
+            "offsets": [
+              33894,
+              46585
+            ],
+            "name": "Magdalena Eriksson"
+          },
+          {
+            "person_id": 2000209508,
+            "occurrences": 2,
+            "offsets": [
+              33984,
+              47362
+            ],
+            "name": "Carolin Simon"
+          },
+          {
+            "person_id": 2000209502,
+            "occurrences": 2,
+            "offsets": [
+              34069,
+              48087
+            ],
+            "name": "Sarah Zadrazil"
+          },
+          {
+            "person_id": 2000108619,
+            "occurrences": 2,
+            "offsets": [
+              34155,
+              48858
+            ],
+            "name": "Georgia Stanway"
+          },
+          {
+            "person_id": 2000314907,
+            "occurrences": 2,
+            "offsets": [
+              34242,
+              54092
+            ],
+            "name": "Alara Şehitler"
+          },
+          {
+            "person_id": 2000102635,
+            "occurrences": 2,
+            "offsets": [
+              34329,
+              49648
+            ],
+            "name": "Pernille Harder"
+          },
+          {
+            "person_id": 2000209506,
+            "occurrences": 2,
+            "offsets": [
+              34416,
+              51211
+            ],
+            "name": "Linda Dallmann"
+          },
+          {
+            "person_id": 2000209500,
+            "occurrences": 2,
+            "offsets": [
+              34502,
+              51963
+            ],
+            "name": "Jovana Damnjanović"
+          }
+        ]
+      },
+      "unknown_blocks": [
+        {
+          "kind": "unknown",
+          "offset": 6,
+          "length": 558,
+          "sha256": "cfb2a652dea3c18f6bfc3f2be2bb384a0bc4304a921cd9476fa25ad5e3d4cb6a",
+          "first32_hex": "00001a0800004a0000028fbd11000000000020000000a7638b2a810196003c00",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 325,
+              "text": "hffdbZZZTJHFJFDD:4"
+            },
+            {
+              "relative_offset": 374,
+              "text": "hfZZJDDD:"
+            },
+            {
+              "relative_offset": 451,
+              "text": " \"#$%&'(*+,./012356789:;<>?@ABCDEFGHIJKLYdefghijklmnopqruv|}~"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 3741,
+          "length": 23,
+          "sha256": "8df1227a7136e4bb9d301553e168c007735b66369388551534c8b21c2c114519",
+          "first32_hex": "02d11d000000c1443b7791000000030300000300000000",
+          "last16_hex": "443b7791000000030300000300000000",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 3805,
+          "length": 36,
+          "sha256": "936891ff067facf8da919043c844efcf6c8bb8128d7f8d0929ed4d688d723101",
+          "first32_hex": "000c0006080002c1443b7702c1443b77030300000a00f8f8f8ff080808ff0000",
+          "last16_hex": "0a00f8f8f8ff080808ff000000ffe807",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 3875,
+          "length": 2242,
+          "sha256": "2c0a6e98af030531ceac549824eb3afe106e59749c59c6bc6cb0a89fe7831030",
+          "first32_hex": "000605040000001932d8fc04000000000500fe04000000000000000400000000",
+          "last16_hex": "00000501ff00ff0001000d0f11060603",
+          "ascii_strings": [
+            {
+              "relative_offset": 318,
+              "text": "Z<<<"
+            },
+            {
+              "relative_offset": 328,
+              "text": "x<ZZ"
+            },
+            {
+              "relative_offset": 348,
+              "text": "xZ<<"
+            },
+            {
+              "relative_offset": 358,
+              "text": "xZZZ"
+            },
+            {
+              "relative_offset": 378,
+              "text": "xx<<"
+            },
+            {
+              "relative_offset": 388,
+              "text": "xxZZ"
+            },
+            {
+              "relative_offset": 498,
+              "text": "<-<<"
+            },
+            {
+              "relative_offset": 508,
+              "text": "Z<<<"
+            },
+            {
+              "relative_offset": 518,
+              "text": "iK<<"
+            },
+            {
+              "relative_offset": 528,
+              "text": "iK<<"
+            },
+            {
+              "relative_offset": 538,
+              "text": "iKZZ"
+            },
+            {
+              "relative_offset": 560,
+              "text": "--<K"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 6250,
+          "length": 255,
+          "sha256": "eaaed9518b0b59e2ef1e506c6a819e73e85af1718efe0ca35d8bd6e89791eb87",
+          "first32_hex": "010a0a0a0a050a0000000003030000ffffffff95210000050000002120d6613e",
+          "last16_hex": "0000000000000000a61b264200000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Heidenreich, A"
+            },
+            {
+              "relative_offset": 123,
+              "text": "q=j@"
+            },
+            {
+              "relative_offset": 207,
+              "text": "q=j@"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 6539,
+          "length": 507,
+          "sha256": "28998c0a8e30fdbf30076b2673b396aadabba8ee03d164a7a77887e961352bc4",
+          "first32_hex": "73500000043200006f1e000000000040f97d00007201c80001bd1800001b1000",
+          "last16_hex": "ffffffffffffffff0000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 386,
+              "text": "K}p?k"
+            },
+            {
+              "relative_offset": 439,
+              "text": "German Women's Super Cup"
+            },
+            {
+              "relative_offset": 467,
+              "text": "Super Cup"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 7080,
+          "length": 46,
+          "sha256": "19c9ffae9b94b72e4c119b23bc533973b6266052653710741c8dcc290b27c567",
+          "first32_hex": "0302f95f000002fdd63777000001c15a0000fdd63777010302026000000244d7",
+          "last16_hex": "44d73777000001ca5a000044d7377701",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 7219,
+          "length": 272,
+          "sha256": "71dc320f55d898c5d9864ea69b720d6c9855bb23780b84f6b087ab8537f2f1ae",
+          "first32_hex": "ffffffff000000000213000000140000000500000046696e616c02ffffffffff",
+          "last16_hex": "00000000bc0000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 21,
+              "text": "Final"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 7638,
+          "length": 76,
+          "sha256": "136192d55c6d0e355bf42aa22f30950034219d48a2fe8972ac41fb5aac29de9e",
+          "first32_hex": "0a02fdd6377701fdd63777fdd637770500000040c880ff78c048ff00e828ff03",
+          "last16_hex": "00ffff0041000000002400040e0f0c00",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 8669,
+          "length": 1474,
+          "sha256": "bb4a101fc37c92e8d3a5d6cf057651807614b18e6962534f150c1e93996601ef",
+          "first32_hex": "c1443b77380001005080c840ff505050ff48c078ff384040fff8f8f8ff202838",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 1,
+              "text": "D;w8"
+            },
+            {
+              "relative_offset": 243,
+              "text": "<(GLLC"
+            },
+            {
+              "relative_offset": 250,
+              "text": ">LCAGC9F"
+            },
+            {
+              "relative_offset": 266,
+              "text": ">GKL"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 11322,
+          "length": 205,
+          "sha256": "d4984ddffe99beaeb3ed777378a3228e6d61c8375a98773c3040847cd607ab11",
+          "first32_hex": "0100000000000000000000000001000000952449100860150005050907052549",
+          "last16_hex": "09000700070007000700090109010f22",
+          "ascii_strings": [
+            {
+              "relative_offset": 160,
+              "text": "I RB"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 12165,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 13008,
+          "length": 2189,
+          "sha256": "1e137873dcd9061cb670db7a0580a1f27ad586988bd1e7cfbde56b4733e7ca64",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000041",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 15307,
+          "length": 87,
+          "sha256": "a69dc5bf4793c33a4aa4a53c9baed80b4b3c045fb193f537edf11925b1b309c3",
+          "first32_hex": "00100f0e100d0a0000000003030000ffffffff602200000500000023c036523e",
+          "last16_hex": "e83f4d000000b38a0901000000000400",
+          "ascii_strings": [
+            {
+              "relative_offset": 29,
+              "text": "6R>!"
+            },
+            {
+              "relative_offset": 43,
+              "text": "Nh:w"
+            },
+            {
+              "relative_offset": 60,
+              "text": "Stroot, T"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 15505,
+          "length": 691,
+          "sha256": "9acc7ba084fb170eaa795c852b90e5086d3dabd287ec65286f44871a1e4125d2",
+          "first32_hex": "000a0a0a0a0a0a0000000003030000ffffffff602200000500000024605e4e3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 27,
+              "text": "$`^N>+"
+            },
+            {
+              "relative_offset": 46,
+              "text": "ppel, O"
+            },
+            {
+              "relative_offset": 273,
+              "text": "888=L-8E=4B;"
+            },
+            {
+              "relative_offset": 299,
+              "text": "1.-02#=A((4"
+            },
+            {
+              "relative_offset": 311,
+              "text": "-AFF88"
+            },
+            {
+              "relative_offset": 318,
+              "text": "'\"$\"$"
+            },
+            {
+              "relative_offset": 611,
+              "text": "@@^MM"
+            },
+            {
+              "relative_offset": 623,
+              "text": "@@G:"
+            },
+            {
+              "relative_offset": 630,
+              "text": "N72?d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 16307,
+          "length": 546,
+          "sha256": "50b5c86de71c7e4575162f6ea46cd301e992ffce7e1577c1d9c91b74e8ed45b8",
+          "first32_hex": "010f0f0e100d0a0200000003030000ffffffff952100000500000020a02c6d3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 29,
+              "text": ",m>3^"
+            },
+            {
+              "relative_offset": 43,
+              "text": "Schmitz, L"
+            },
+            {
+              "relative_offset": 128,
+              "text": "3=<5B5B<303;"
+            },
+            {
+              "relative_offset": 150,
+              "text": "(F' 1.-I<"
+            },
+            {
+              "relative_offset": 160,
+              "text": "8<A#+<<<FK88"
+            },
+            {
+              "relative_offset": 466,
+              "text": "@@SMM"
+            },
+            {
+              "relative_offset": 478,
+              "text": "@@?/"
+            },
+            {
+              "relative_offset": 485,
+              "text": "K325c"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 16962,
+          "length": 587,
+          "sha256": "a9cef7d7553f0049f430875344ecaf6cf92be040c8d510a1cdf306ba012da8ef",
+          "first32_hex": "01100e0d110f0a0000000003030000ffffffff952100000500000017e05db03e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Borbe, Aff"
+            },
+            {
+              "relative_offset": 116,
+              "text": "@A(3$A3;*<A"
+            },
+            {
+              "relative_offset": 143,
+              "text": "<<F0"
+            },
+            {
+              "relative_offset": 150,
+              "text": "<44U>/2"
+            },
+            {
+              "relative_offset": 162,
+              "text": "@F7ZKKAC"
+            },
+            {
+              "relative_offset": 171,
+              "text": "%\"$\"$"
+            },
+            {
+              "relative_offset": 507,
+              "text": "@@NMM"
+            },
+            {
+              "relative_offset": 519,
+              "text": "@@,:"
+            },
+            {
+              "relative_offset": 526,
+              "text": "M32C_"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 17662,
+          "length": 635,
+          "sha256": "bc466f2c2222df7a62e2b08662170b24c3c7597786dac8f753872cb4c3115a81",
+          "first32_hex": "0111100d100f04010000001c030000ffffffff542400001b000000196042a63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 46,
+              "text": "bano, N33"
+            },
+            {
+              "relative_offset": 118,
+              "text": "?>>A2C,3 C4"
+            },
+            {
+              "relative_offset": 140,
+              "text": "H>Ad"
+            },
+            {
+              "relative_offset": 154,
+              "text": ">M<0)<>=F29Z#_PF/C{#"
+            },
+            {
+              "relative_offset": 555,
+              "text": "@@%MM"
+            },
+            {
+              "relative_offset": 567,
+              "text": "@@):"
+            },
+            {
+              "relative_offset": 574,
+              "text": "N52Fd"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 18418,
+          "length": 579,
+          "sha256": "65f506655bd6780a52580f6834a75afd438d068db296d0dae1b51be0af3a1fe8",
+          "first32_hex": "010e0f1310100a0100000003030000ffffffff95210000050000001c40798f3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Wedemeyer, J"
+            },
+            {
+              "relative_offset": 142,
+              "text": "7<(d"
+            },
+            {
+              "relative_offset": 156,
+              "text": "<K5DF(<A<K7K(KKK(A"
+            },
+            {
+              "relative_offset": 499,
+              "text": "@@KMM"
+            },
+            {
+              "relative_offset": 511,
+              "text": "@@R:"
+            },
+            {
+              "relative_offset": 518,
+              "text": "L12>c"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 19111,
+          "length": 591,
+          "sha256": "b6ecf1b2db254777ab8f4974b22133fe07d15d329f6e16d683904bef958eebc4",
+          "first32_hex": "01100e0a100f0a0000000003030000120300009521000005000000156040c63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 63,
+              "text": "ver, Cq="
+            },
+            {
+              "relative_offset": 134,
+              "text": "#*(\"!*$'()+"
+            },
+            {
+              "relative_offset": 161,
+              "text": "#*( "
+            },
+            {
+              "relative_offset": 168,
+              "text": "#\"!)%#"
+            },
+            {
+              "relative_offset": 189,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 525,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 19835,
+          "length": 563,
+          "sha256": "bbe822411eb3db80bbab1f192f364486be818d4ced6ce4e22fb25c232e8a144f",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff952100000500000010e0d5ec3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Haber"
+            },
+            {
+              "relative_offset": 50,
+              "text": "cker, C="
+            },
+            {
+              "relative_offset": 122,
+              "text": "\"%$!"
+            },
+            {
+              "relative_offset": 127,
+              "text": "%!$$('"
+            },
+            {
+              "relative_offset": 177,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 497,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 20504,
+          "length": 572,
+          "sha256": "f117d42f0934ffb4f2a5e392df9042f7725fbe10dcf08ca8c86e1b7d1fd25a10",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff952100000500000010e097ee3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Keil, B"
+            },
+            {
+              "relative_offset": 122,
+              "text": "\"&$&"
+            },
+            {
+              "relative_offset": 170,
+              "text": "!]$]$"
+            },
+            {
+              "relative_offset": 506,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 21189,
+          "length": 561,
+          "sha256": "fb4f5b4886c12977bfd435d25cdda911443e5b4a0ce3838c89666ef51f93a3a4",
+          "first32_hex": "010a0a0a0a0a050000000010030000030300003e210000050000000fa07bf03e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Heigl, F\\"
+            },
+            {
+              "relative_offset": 116,
+              "text": "#(%#"
+            },
+            {
+              "relative_offset": 121,
+              "text": "(#&&()"
+            },
+            {
+              "relative_offset": 171,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 495,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 21863,
+          "length": 608,
+          "sha256": "1fe96ba32f8027adce9a723f525f272af927de27aa825bad14edf605619c4326",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff952100000500000010c04eee3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Kopplin, C"
+            },
+            {
+              "relative_offset": 118,
+              "text": "IB$41B8@.GB"
+            },
+            {
+              "relative_offset": 140,
+              "text": "GG2dF4BL1"
+            },
+            {
+              "relative_offset": 152,
+              "text": "<)5GD47"
+            },
+            {
+              "relative_offset": 160,
+              "text": "HAG(8UAPPKCG"
+            },
+            {
+              "relative_offset": 528,
+              "text": "@@XMM"
+            },
+            {
+              "relative_offset": 540,
+              "text": "@@(D"
+            },
+            {
+              "relative_offset": 547,
+              "text": "N62Kc"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 22576,
+          "length": 575,
+          "sha256": "565ca9aabaca1cadcdd0043bc297589a5830828a6aa2d2ff7a1ccaa3716aeac1",
+          "first32_hex": "010f100e100e062f00000010030000ffffffff3e2100000500000017e0b7b03e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Wilms, L"
+            },
+            {
+              "relative_offset": 116,
+              "text": "/F234<3;A<A"
+            },
+            {
+              "relative_offset": 138,
+              "text": "<BAd"
+            },
+            {
+              "relative_offset": 150,
+              "text": "<,DU57AAGFdF7"
+            },
+            {
+              "relative_offset": 165,
+              "text": "UUKAF"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 23265,
+          "length": 580,
+          "sha256": "5be4d616bef02b54d664bd313fb7054001d542eaa8dd6688490ba77c6fa5f37e",
+          "first32_hex": "0111100d0e0f0a2400000003030000ffffffff952100000500000018a055ad3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Lattwein, L"
+            },
+            {
+              "relative_offset": 126,
+              "text": "\"##&"
+            },
+            {
+              "relative_offset": 174,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 514,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 23961,
+          "length": 556,
+          "sha256": "b1549f5b0b650c45f75c561182e4bbc38907997611e3c164c7fe206c1f200e1c",
+          "first32_hex": "010a0a0a0a0a050000000005030000030300007c15000006000000100011ec3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Fitschen, J"
+            },
+            {
+              "relative_offset": 124,
+              "text": "& \"%%%"
+            },
+            {
+              "relative_offset": 174,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 490,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 24635,
+          "length": 634,
+          "sha256": "11363bb3da31bf61659ff0d0cc28ee4039dca42f33bd6b11572fafab0265980b",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff95210000050000000f00fdf03e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Rausch, C"
+            },
+            {
+              "relative_offset": 117,
+              "text": ",>40245E*HM"
+            },
+            {
+              "relative_offset": 139,
+              "text": "HD<d"
+            },
+            {
+              "relative_offset": 154,
+              "text": "43$@"
+            },
+            {
+              "relative_offset": 159,
+              "text": "5;F7="
+            },
+            {
+              "relative_offset": 165,
+              "text": "KP-<C9"
+            },
+            {
+              "relative_offset": 573,
+              "text": "M62>_"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 25389,
+          "length": 593,
+          "sha256": "4c31284c352d6893edaa3fc39590b1754e279d6176d3744f8b811f1756b97681",
+          "first32_hex": "010a0a0a0a0a000100000012030000ffffffff461e00001a0000001560dbc13e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Kielland, J"
+            },
+            {
+              "relative_offset": 141,
+              "text": "&!\"#%&"
+            },
+            {
+              "relative_offset": 191,
+              "text": "!]$]$"
+            },
+            {
+              "relative_offset": 527,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 26100,
+          "length": 526,
+          "sha256": "08bba8b95af044f39b18ff13048f151429307f467aa1554e88f0b787f9b12cc3",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff952100000500000010a0caec3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Gerber, A"
+            },
+            {
+              "relative_offset": 127,
+              "text": "''#!)!'\")#(\"%%"
+            },
+            {
+              "relative_offset": 172,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 460,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 26734,
+          "length": 686,
+          "sha256": "98b0e6ab291b610293c2035674c5f2548fff7a94ed762bbfb97e44340eea7fad",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff95210000050000000f40e9f13e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Michel, S"
+            },
+            {
+              "relative_offset": 117,
+              "text": "8BQ4-88I0)8"
+            },
+            {
+              "relative_offset": 139,
+              "text": "GB2dK48B)"
+            },
+            {
+              "relative_offset": 151,
+              "text": "I11GQ+-"
+            },
+            {
+              "relative_offset": 159,
+              "text": "=AC78F7VKU8="
+            },
+            {
+              "relative_offset": 172,
+              "text": "$Z#Z#"
+            },
+            {
+              "relative_offset": 625,
+              "text": "K823@"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 27547,
+          "length": 601,
+          "sha256": "a9dbaed36da9fa5820931038504345c1c959e4f0d4726d6be6894c865f5a9351",
+          "first32_hex": "010a0a0a0a0a0a6c00000010030000ffffffff3e210000050000001bc0ca903e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Beerensteyn, L)\\"
+            },
+            {
+              "relative_offset": 122,
+              "text": "@AA&0"
+            },
+            {
+              "relative_offset": 128,
+              "text": "<;<#A"
+            },
+            {
+              "relative_offset": 144,
+              "text": "AAKdK+<A"
+            },
+            {
+              "relative_offset": 156,
+              "text": "@(0KG3-KAFFA7-KFKK7F"
+            },
+            {
+              "relative_offset": 521,
+              "text": "@@:MM"
+            },
+            {
+              "relative_offset": 540,
+              "text": "I320B"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 28261,
+          "length": 635,
+          "sha256": "78bbd3221c587f4d78fda6bd774e3eee9e33903a5c28619c586b019683b9310d",
+          "first32_hex": "01100e0b110f0a1900000003030000ffffffff95210000050000001c60c28f3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Sellner, T"
+            },
+            {
+              "relative_offset": 118,
+              "text": "!@E.3@/C$6J"
+            },
+            {
+              "relative_offset": 140,
+              "text": "JJ<dA.;E"
+            },
+            {
+              "relative_offset": 155,
+              "text": "6B%5"
+            },
+            {
+              "relative_offset": 160,
+              "text": ";5P2?U<dKFE'B%"
+            },
+            {
+              "relative_offset": 574,
+              "text": "J62*A"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 28998,
+          "length": 625,
+          "sha256": "4e020c16a9d470ceacf35574652ef35b18ea268bef1b75b6d49e2be040eabbd0",
+          "first32_hex": "010a0a0b0a0a001800000005030000ffffffff7c1500000600000016e032bd3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Papp, L"
+            },
+            {
+              "relative_offset": 115,
+              "text": "DTK38<DH<"
+            },
+            {
+              "relative_offset": 137,
+              "text": "ZPAdZHFF0"
+            },
+            {
+              "relative_offset": 149,
+              "text": ">8$K>\"F"
+            },
+            {
+              "relative_offset": 157,
+              "text": "K<GKD"
+            },
+            {
+              "relative_offset": 164,
+              "text": "UKKPF"
+            },
+            {
+              "relative_offset": 564,
+              "text": "K627@"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 29729,
+          "length": 629,
+          "sha256": "53fdfdf45c6e2b91cab611d198a42d0696b5e4c418de31b48a2da4a416012033",
+          "first32_hex": "010f101110100a5700000003030000ffffffff95210000050000002100f5623e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Huth, S"
+            },
+            {
+              "relative_offset": 115,
+              "text": "7A8/0#@22"
+            },
+            {
+              "relative_offset": 137,
+              "text": "AG(dK"
+            },
+            {
+              "relative_offset": 151,
+              "text": "0FY<#FFFd#<A"
+            },
+            {
+              "relative_offset": 164,
+              "text": "LZK<<"
+            },
+            {
+              "relative_offset": 549,
+              "text": "@@IMM"
+            },
+            {
+              "relative_offset": 568,
+              "text": "K922?"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 30494,
+          "length": 601,
+          "sha256": "ebc139e778176d492086291b60163984adf81241ab67b17d37e84651d454b15a",
+          "first32_hex": "0110100e0f0e0a2c00000006030000ffffffff461e00001a00000017001ab63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 51,
+              "text": "ttir, S"
+            },
+            {
+              "relative_offset": 123,
+              "text": "/<KI0(<2A#A"
+            },
+            {
+              "relative_offset": 145,
+              "text": "FF(dA477"
+            },
+            {
+              "relative_offset": 157,
+              "text": "70@K><7"
+            },
+            {
+              "relative_offset": 165,
+              "text": "AFKK377LFFAA"
+            },
+            {
+              "relative_offset": 178,
+              "text": "%\"$\"$"
+            },
+            {
+              "relative_offset": 521,
+              "text": "@@+MM"
+            },
+            {
+              "relative_offset": 540,
+              "text": "M22Fa"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 31202,
+          "length": 595,
+          "sha256": "dee6175a60ea85966b9a0d316a718162f3b2688e787f3ff755408afa58edc686",
+          "first32_hex": "01100f0d100e040900000010030000ffffffff3e210000050000001860c6a93e",
+          "last16_hex": "0000000a150a0c00eeff010000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Kalma, Fff"
+            },
+            {
+              "relative_offset": 116,
+              "text": "AOO;'"
+            },
+            {
+              "relative_offset": 138,
+              "text": "E@Ad256E'"
+            },
+            {
+              "relative_offset": 150,
+              "text": "?//OF2("
+            },
+            {
+              "relative_offset": 158,
+              "text": "@Ad2;-7APU@;"
+            },
+            {
+              "relative_offset": 515,
+              "text": "@@:MM"
+            },
+            {
+              "relative_offset": 534,
+              "text": "J620@"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 31920,
+          "length": 529,
+          "sha256": "3bba4eb616912c514d36ccc7c4e5d248209281f45a1183ffe54190a94929c4f0",
+          "first32_hex": "0111100f110f0a1c0000001d030000ffffffffc42200001a0000001b8013973e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Blomqvist, R"
+            },
+            {
+              "relative_offset": 134,
+              "text": "( &\"'\"(\"%$"
+            },
+            {
+              "relative_offset": 175,
+              "text": "!]$]$"
+            },
+            {
+              "relative_offset": 463,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 32567,
+          "length": 582,
+          "sha256": "50ce3ec48cf3315994ada4966df10a0c4df21ef9414ba0095f0508b2d384a2b7",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff95210000050000001020d0ee3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Andres, M"
+            },
+            {
+              "relative_offset": 117,
+              "text": "$,*$\")#&)')"
+            },
+            {
+              "relative_offset": 144,
+              "text": "\"*) "
+            },
+            {
+              "relative_offset": 151,
+              "text": "%  +&#"
+            },
+            {
+              "relative_offset": 172,
+              "text": "!c#c#"
+            },
+            {
+              "relative_offset": 516,
+              "text": "222222222d"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 33256,
+          "length": 176,
+          "sha256": "dd979dd3244f66cb4370413fa122867a09ce7208ce583249f7897572336b69a4",
+          "first32_hex": "010a0a0a0a0a050000000003030000ffffffff95210000050000000fa02ff13e",
+          "last16_hex": "00000000bc0000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Bartz, E"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 33555,
+          "length": 76,
+          "sha256": "47ba66ff7cf55d1a3817a6d4291fe20f3aa6ca9f9db56a110742341c5af1d1fa",
+          "first32_hex": "0a0244d737770c44d7377744d73777050000001810d0ff302850ff302850ff03",
+          "last16_hex": "00ffff004b000000002400020d100d00",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 34593,
+          "length": 2103,
+          "sha256": "38afe779d3f44d3d0874a58bba09f24e2114505268a70493cd2d90d945e58440",
+          "first32_hex": "c1443b773880000050d01017ff080808ff080808ff7f7f7fffffffffff7f7f7f",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 1,
+              "text": "D;w8"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 39153,
+          "length": 511,
+          "sha256": "f3d9d7098248fbeedc6e9f583c6ef00efcf6a607339604c076430d87e3850f9d",
+          "first32_hex": "01140000009e0800000100000044000200402000000101050000004000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 466,
+              "text": "I R\""
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 40302,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 41145,
+          "length": 2255,
+          "sha256": "8f0f76f3e2f851367f975d512a51f3107380769041aa0bfdd46a0ce40b810e42",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "0000000000000000000000000000002f",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN("
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN!"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 574,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 627,
+              "text": "LLUN'"
+            },
+            {
+              "relative_offset": 677,
+              "text": "LLUN'"
+            },
+            {
+              "relative_offset": 725,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 772,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 43501,
+          "length": 67,
+          "sha256": "ca84aa60bd46359a42c008c77617d5ab0b02dadf273665a7c3cea51d96a78186",
+          "first32_hex": "000a0a0a0a0a001d000000fd020000ffffffff862400000e0000001e4018783e",
+          "last16_hex": "233c0001050000000601110200000400",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "guy, c"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 43694,
+          "length": 694,
+          "sha256": "71346d65812e73e27b5fad4c7d9c0b1e193a5d8c54aacdc30d4bf3c7d21e5e32",
+          "first32_hex": "010a0a0a0a0a0a0000000003030000ffffffff952100000500000029c017263e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Hauenstein, L"
+            },
+            {
+              "relative_offset": 276,
+              "text": "<K<<F<<DF<AG<<2d"
+            },
+            {
+              "relative_offset": 302,
+              "text": "02$HA"
+            },
+            {
+              "relative_offset": 308,
+              "text": "AFU-4<<8AF7F"
+            },
+            {
+              "relative_offset": 628,
+              "text": "(??C"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 44507,
+          "length": 615,
+          "sha256": "b47ab11935bbff4822807138d063c55781595855da370b444072f6464ff07eed",
+          "first32_hex": "010e0f0e100e0a0000000003030000ffffffff9521000005000000170047b63e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Grohs, Mff"
+            },
+            {
+              "relative_offset": 116,
+              "text": "9>/9.>58*H/"
+            },
+            {
+              "relative_offset": 138,
+              "text": "99(d"
+            },
+            {
+              "relative_offset": 152,
+              "text": ":W<0G(CB="
+            },
+            {
+              "relative_offset": 164,
+              "text": "<KPUCH"
+            },
+            {
+              "relative_offset": 171,
+              "text": "%4!4!"
+            },
+            {
+              "relative_offset": 549,
+              "text": ",??,"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 45230,
+          "length": 595,
+          "sha256": "10e78c22098449ad1c3d3554c1e5c2448022b9ff5aed95cfd3cb06987bab7cb6",
+          "first32_hex": "01110f0f1110072e00000012030000ffffffff461e00001a0000001b6051973e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Hansen, T33"
+            },
+            {
+              "relative_offset": 139,
+              "text": "882d"
+            },
+            {
+              "relative_offset": 153,
+              "text": "EGDAZ7=UKK8K"
+            },
+            {
+              "relative_offset": 166,
+              "text": "KUKGL"
+            },
+            {
+              "relative_offset": 172,
+              "text": "#T$T$"
+            },
+            {
+              "relative_offset": 529,
+              "text": "dJ?,"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 45965,
+          "length": 620,
+          "sha256": "1c8ec4fe776554801be2e77ebf77609c1e3177d53c81417fb434fb86a40c4dcd",
+          "first32_hex": "011312111010068400000006030000ffffffff461e00001a0000001dc06b863e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Vigg"
+            },
+            {
+              "relative_offset": 53,
+              "text": "ttir, G"
+            },
+            {
+              "relative_offset": 159,
+              "text": "@ @P:<Z-APZK7U"
+            },
+            {
+              "relative_offset": 174,
+              "text": "(U_FP1%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 46709,
+          "length": 653,
+          "sha256": "a376718288578ccd9099934f1bf480f6e7fb4764e7f238b3076cb558618d12da",
+          "first32_hex": "010d1210121205720000001d030000ffffffffc42200001a0000001e20fc773e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 30,
+              "text": "w>-B"
+            },
+            {
+              "relative_offset": 60,
+              "text": "Eriksson, M"
+            },
+            {
+              "relative_offset": 136,
+              "text": "MF774A7?AAF"
+            },
+            {
+              "relative_offset": 158,
+              "text": "UKd(FHFK("
+            },
+            {
+              "relative_offset": 170,
+              "text": "<<8O=3A2KAL<;A2>FFPK"
+            },
+            {
+              "relative_offset": 587,
+              "text": ".D?8"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 47473,
+          "length": 614,
+          "sha256": "020aa8e3ea14e6529345247d3c82e9aae74b6900663fa0b0bdcaf74fa0eaeae5",
+          "first32_hex": "010f0e100c0f0a1600000003030000ffffffff95210000050000001f20a8713e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Simon, C"
+            },
+            {
+              "relative_offset": 117,
+              "text": "A(30K7;"
+            },
+            {
+              "relative_offset": 138,
+              "text": "FA<d"
+            },
+            {
+              "relative_offset": 150,
+              "text": "< @Z:7KFFP8K<(2LZP<AP$"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 48203,
+          "length": 655,
+          "sha256": "91ec34925bda7aba5c2f29734bc28051965c630fc1210f6cf5af95a2bcfa3eec",
+          "first32_hex": "01101110110f0a79000000f3020000ffffffff131e0000050000001f8091733e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Zadrazil, S="
+            },
+            {
+              "relative_offset": 119,
+              "text": "/G<+DB@D_UL"
+            },
+            {
+              "relative_offset": 141,
+              "text": "PK<d$+Z_"
+            },
+            {
+              "relative_offset": 153,
+              "text": "<4<U>+P2QZFP@<7[ZKFQ<%"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 48975,
+          "length": 673,
+          "sha256": "389cbdc4268d9b269f4845cca9b4fcd54d02e8c5f90c1fd8c3ec27b85d91f992",
+          "first32_hex": "010b110e0a10034d000000fd020000ffffffff8c2300000e0000001980ada23e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Stanway, G"
+            },
+            {
+              "relative_offset": 135,
+              "text": "GTT;;6C>J"
+            },
+            {
+              "relative_offset": 157,
+              "text": "JJPdP!@E"
+            },
+            {
+              "relative_offset": 169,
+              "text": "? 3OB*KA@<[K6P7LUZEJa$"
+            },
+            {
+              "relative_offset": 201,
+              "text": ".\"4!4!"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 49764,
+          "length": 657,
+          "sha256": "783479b115f6545d1ffc4ea91ed7c71ea57fb55d963a8fe282c8ff40a97877fc",
+          "first32_hex": "011112120f110a9c000000fc020000ffffffffbf1e00001a0000001f8075713e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Harder, P"
+            },
+            {
+              "relative_offset": 134,
+              "text": "3773,F<?-KL"
+            },
+            {
+              "relative_offset": 156,
+              "text": "A<(d#/KK"
+            },
+            {
+              "relative_offset": 168,
+              "text": "@0 KC"
+            },
+            {
+              "relative_offset": 174,
+              "text": "<-<KAK7F"
+            },
+            {
+              "relative_offset": 183,
+              "text": "5KKFF"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 50552,
+          "length": 659,
+          "sha256": "47e4b9e840070137c4ba967060ba448dab634e31cf7f653b1184e370c04c0f53",
+          "first32_hex": "010f0f0b0f0f00220000001d030000ffffffffc42200001a0000001a20709a3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 60,
+              "text": "Zigiotti Olme, J"
+            },
+            {
+              "relative_offset": 145,
+              "text": "0(<?,(A"
+            },
+            {
+              "relative_offset": 163,
+              "text": "ZJKdU+<7"
+            },
+            {
+              "relative_offset": 175,
+              "text": "@)8<=\"-#P<B"
+            },
+            {
+              "relative_offset": 187,
+              "text": "M-7P_FF<.$"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 51327,
+          "length": 636,
+          "sha256": "80c63b210908d935aaea40714dd05a6ff26ac2045ccf62f37670e3878ed9acea",
+          "first32_hex": "0111100d120f0a3b00000003030000ffffffff95210000050000001d80df7f3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Dallmann, Lq="
+            },
+            {
+              "relative_offset": 119,
+              "text": "3FK302@2<2A"
+            },
+            {
+              "relative_offset": 141,
+              "text": "FF(dF"
+            },
+            {
+              "relative_offset": 153,
+              "text": "H DFP7KKFU_PA("
+            },
+            {
+              "relative_offset": 168,
+              "text": "KPFFA>$"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 52093,
+          "length": 568,
+          "sha256": "636c305155d4278b0fd7a1d39e18ef730ff9f0320a2cbe844f3bd641ef7ea4a7",
+          "first32_hex": "010a0f100a0e0a330000002203000003030000d4170000060000001d60b2813e",
+          "last16_hex": "0000000b05130800f7ff010000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "F78w"
+            },
+            {
+              "relative_offset": 60,
+              "text": "Damnjanovi"
+            },
+            {
+              "relative_offset": 150,
+              "text": "=G8-=A=A=AB6..Kd"
+            },
+            {
+              "relative_offset": 181,
+              "text": "A)KK7'-"
+            },
+            {
+              "relative_offset": 189,
+              "text": "FFFBL\\\""
+            },
+            {
+              "relative_offset": 502,
+              "text": "(??C"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 52779,
+          "length": 599,
+          "sha256": "6ec32e1b11f1d0b3e96bc615bfc7dff19f4c2d64753f08561ad0218ae2b17f48",
+          "first32_hex": "010f0e0c100e0a0000000003030000ffffffff952100000500000014e08eca3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Mahmutovic, E\\"
+            },
+            {
+              "relative_offset": 122,
+              "text": "79A&M9A4MC"
+            },
+            {
+              "relative_offset": 143,
+              "text": "94Ad"
+            },
+            {
+              "relative_offset": 157,
+              "text": ">C7=LK>GFF7"
+            },
+            {
+              "relative_offset": 169,
+              "text": "#UAF/C"
+            },
+            {
+              "relative_offset": 533,
+              "text": "UD?,"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 53494,
+          "length": 598,
+          "sha256": "87d93ac989edeebcf3dd061c505e3fd08e78b52a7c863fe6277410bc47c05d89",
+          "first32_hex": "010f100d100f019a0000001d030000ffffffffc42200001a00000025a045453e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Sembrant, L"
+            },
+            {
+              "relative_offset": 120,
+              "text": "P<083D;-<8"
+            },
+            {
+              "relative_offset": 141,
+              "text": "<Gd2F\"FK "
+            },
+            {
+              "relative_offset": 153,
+              "text": "8,136D"
+            },
+            {
+              "relative_offset": 160,
+              "text": "<A77-4-(<FF<8"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 54211,
+          "length": 627,
+          "sha256": "3e8e5666981336bd9881f4d2cca798a6b7c9ba066cc9c63788177eba00c6e398",
+          "first32_hex": "010f0f0e0f0d0a0000000003030000ffffffff952100000500000011a011e23e",
+          "last16_hex": "0000000a150a0e00f0ff010000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 45,
+              "text": "ehitler, A"
+            },
+            {
+              "relative_offset": 120,
+              "text": "+<P/(736627"
+            },
+            {
+              "relative_offset": 142,
+              "text": "27d<(/27+"
+            },
+            {
+              "relative_offset": 154,
+              "text": "<,(2C/22<2_<72"
+            },
+            {
+              "relative_offset": 169,
+              "text": "KKK7<"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 54969,
+          "length": 600,
+          "sha256": "b00c5ea695191c7b67de00f84f56581e93279dd06a008aa6c50869904f4fe7f7",
+          "first32_hex": "010e100c100e032300000013030000ffffffff6419000005000000180053aa3e",
+          "last16_hex": "000000fdff00ffffffff000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Zawistowska, W="
+            },
+            {
+              "relative_offset": 124,
+              "text": ">=\">0<*H>"
+            },
+            {
+              "relative_offset": 144,
+              "text": "CCAd"
+            },
+            {
+              "relative_offset": 158,
+              "text": "6>@=="
+            },
+            {
+              "relative_offset": 164,
+              "text": ">8GK9A<HAF>9"
+            },
+            {
+              "relative_offset": 534,
+              "text": "I:?,"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 55695,
+          "length": 1327,
+          "sha256": "bd7093cf800475370817ed6f5338d9591e8685f02a13dcc17f74544159fd2794",
+          "first32_hex": "01110e0d110f020100000073060000ffffffff342100001700000019000da53e",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "TainaraR"
+            },
+            {
+              "relative_offset": 107,
+              "text": "7797"
+            },
+            {
+              "relative_offset": 116,
+              "text": "!+'AK7-"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 57660,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 58503,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 59346,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 61641,
+          "length": 1368,
+          "sha256": "44a717addd72be0764b45586622697967f8c746391013aac0432c7064383c053",
+          "first32_hex": "000a0a0a0a0a0a0000000012030000ffffffff201c00001a00000036e075b73d",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Lone, K"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 63647,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 64490,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 65333,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 67651,
+          "length": 1424,
+          "sha256": "4c881c75e8943e046b90d5db9bfcfd5460c1813fd820c7c8f8ea8b74d705d353",
+          "first32_hex": "00100f0b120b0a0000000003030000ffffffff60220000050000001ee0c07a3e",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 94,
+              "text": "Netolitzk"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 69713,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 70556,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 71399,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 73701,
+          "length": 1369,
+          "sha256": "94b48e91f607bf9a586ba69324a7244ab8f1e3064a68a22f1a0b8ec673b98296",
+          "first32_hex": "000a0a0a0a0a0a0000000003030000ffffffff60220000050000001f2094763e",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 48,
+              "text": "ne, C"
+            },
+            {
+              "relative_offset": 109,
+              "text": "54SH"
+            },
+            {
+              "relative_offset": 120,
+              "text": ")(KFK"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 75708,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 76551,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 77394,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 79690,
+          "length": 1367,
+          "sha256": "1f993eb0a0f9afc4792cf74393c3026502fd10cb043fff9a69478c210b5b149f",
+          "first32_hex": "000a0a0a0a0a0a0000000003030000ffffffff60220000050000002260d95a3e",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Beygi, H"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 81695,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 82538,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 83381,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 85682,
+          "length": 1378,
+          "sha256": "200e33ecf71de36bcf2314995226422313279e3936b42ae1ef71e5477491c1e5",
+          "first32_hex": "000a0a0a0a0a0a0000000003030000ffffffff60220000050000002320e84f3e",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Lemmle, M"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 87698,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 88541,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 89384,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 91688,
+          "length": 1380,
+          "sha256": "282d6c17234c443f325e1fc1d5d4573ec7cefe025af7502f8654d057a3ff8d98",
+          "first32_hex": "00050b050c0d0a00000000030300001703000060220000050000002020a3673e",
+          "last16_hex": "00000000000000000000000001000022",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Herodes, G"
+            },
+            {
+              "relative_offset": 129,
+              "text": "_P_K"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 93706,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 94549,
+          "length": 205,
+          "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000022",
+          "ascii_strings": []
+        },
+        {
+          "kind": "unknown",
+          "offset": 95392,
+          "length": 2189,
+          "sha256": "be9160953c954e93dae147f8656064def8801376737d8618d81f89a9c6286c8f",
+          "first32_hex": "0100000000000000000000000001000000000000000000000000000000000000",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 248,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 296,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 337,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 382,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 434,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 479,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 528,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 571,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 624,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 671,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 713,
+              "text": "LLUN"
+            },
+            {
+              "relative_offset": 754,
+              "text": "LLUN"
+            }
+          ]
+        },
+        {
+          "kind": "unknown",
+          "offset": 97702,
+          "length": 797,
+          "sha256": "1b13650bf4e1a4a751505e3b7c71675350ece09ed4c238367ec3417b9da0eb80",
+          "first32_hex": "00100c0e0f0f0a00000000030300001703000060220000050000001e00bb7e3e",
+          "last16_hex": "00000000000000000000000000000000",
+          "ascii_strings": [
+            {
+              "relative_offset": 43,
+              "text": "Schneider, N"
+            },
+            {
+              "relative_offset": 474,
+              "text": "K<7w"
+            }
+          ]
+        }
+      ],
+      "unknown_total_bytes": 67114,
+      "embedded_tactic_count": 27,
+      "embedded_tactics": [
+        {
+          "span": [
+            10143,
+            10211
+          ],
+          "name": "4-2-3-1 DM AM Wide",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            10211,
+            11322
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            11527,
+            11582
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            11582,
+            12165
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            12370,
+            12425
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            12425,
+            13008
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            36696,
+            36794
+          ],
+          "name": "Positive 4-2-3-1 DM AM Wide - Tiki-Taka",
+          "style_label": "Tiki-Taka",
+          "settings_hex": "040205070203d05003000814822264880000",
+          "slot_span": [
+            36794,
+            39153
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            39664,
+            39719
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            39719,
+            40302
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            40507,
+            40562
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            40562,
+            41145
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            57022,
+            57077
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            57077,
+            57660
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            57865,
+            57920
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            57920,
+            58503
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            58708,
+            58763
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            58763,
+            59346
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            63009,
+            63064
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            63064,
+            63647
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            63852,
+            63907
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            63907,
+            64490
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            64695,
+            64750
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            64750,
+            65333
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            69075,
+            69130
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            69130,
+            69713
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            69918,
+            69973
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            69973,
+            70556
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            70761,
+            70816
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            70816,
+            71399
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            75070,
+            75125
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            75125,
+            75708
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            75913,
+            75968
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            75968,
+            76551
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            76756,
+            76811
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            76811,
+            77394
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            81057,
+            81112
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            81112,
+            81695
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            81900,
+            81955
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            81955,
+            82538
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            82743,
+            82798
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            82798,
+            83381
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            87060,
+            87115
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            87115,
+            87698
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            87903,
+            87958
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            87958,
+            88541
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            88746,
+            88801
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            88801,
+            89384
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            93068,
+            93123
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            93123,
+            93706
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            93911,
+            93966
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            93966,
+            94549
+          ],
+          "slot_records": 11
+        },
+        {
+          "span": [
+            94754,
+            94809
+          ],
+          "name": "4-4-2",
+          "style_label": "",
+          "settings_hex": "040204070203000000000000004000000000",
+          "slot_span": [
+            94809,
+            95392
+          ],
+          "slot_records": 11
+        }
+      ],
+      "metadata_candidates": {
+        "team_pair_fields_not_score_proven": [
+          {
+            "offset": 7540,
+            "values": [
+              0,
+              0
+            ]
+          },
+          {
+            "offset": 33491,
+            "values": [
+              0,
+              0
+            ]
+          }
+        ],
+        "ISO_date_string_candidates": [],
+        "date_year_string_candidates": [],
+        "time_string_candidates": [],
+        "weather_or_pitch_string_candidates": [],
+        "score": null,
+        "season": null,
+        "date": null,
+        "weather": null,
+        "home_away_flag": null
+      },
+      "compression_probe": {
+        "common_magic_offsets": {
+          "zstd": [],
+          "gzip": [],
+          "lz4_frame": [],
+          "FMF": []
+        },
+        "zlib_header_candidates": 6,
+        "closed_zlib_streams_from_all_valid_header_candidates": [],
+        "raw_deflate_start_offsets_tested": [
+          0,
+          6,
+          3741,
+          3805,
+          3875,
+          6250,
+          6539,
+          7080,
+          7219,
+          7638,
+          8669,
+          11322,
+          12165,
+          13008,
+          15307,
+          15505,
+          16307,
+          16962,
+          17662,
+          18418,
+          19111,
+          19835,
+          20504,
+          21189,
+          21863,
+          22576,
+          23265,
+          23961,
+          24635,
+          25389,
+          26100,
+          26734,
+          27547,
+          28261,
+          28998,
+          29729,
+          30494,
+          31202,
+          31920,
+          32567,
+          33256,
+          33555,
+          34593,
+          39153,
+          40302,
+          41145,
+          43501,
+          43694,
+          44507,
+          45230,
+          45965,
+          46709,
+          47473,
+          48203,
+          48975,
+          49764,
+          50552,
+          51327,
+          52093,
+          52779,
+          53494,
+          54211,
+          54969,
+          55695,
+          57660,
+          58503,
+          59346,
+          61641,
+          63647,
+          64490,
+          65333,
+          67651,
+          69713,
+          70556,
+          71399,
+          73701,
+          75708,
+          76551,
+          77394,
+          79690,
+          81695,
+          82538,
+          83381,
+          85682,
+          87698,
+          88541,
+          89384,
+          91688,
+          93706,
+          94549,
+          95392,
+          97702
+        ],
+        "closed_raw_deflate_candidates": [
+          {
+            "offset": 6539,
+            "compressed_bytes": 4,
+            "output_bytes": 2,
+            "trailing_bytes": 91956,
+            "within_opaque_block": true,
+            "plausible_payload": false
+          }
+        ],
+        "plausible_closed_raw_deflate_streams": [],
+        "result": "no plausible common compressed stream identified"
+      },
+      "LEB128_boundary_probe": {
+        "algorithm": "unsigned LEB128 from each opaque-block boundary only",
+        "qualifying_blocks": [
+          {
+            "offset": 6250,
+            "block_bytes": 255,
+            "decoded_values": 226,
+            "max_value": 1139776946175,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 7638,
+            "block_bytes": 76,
+            "decoded_values": 50,
+            "max_value": 2952789916,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 11322,
+            "block_bytes": 205,
+            "decoded_values": 199,
+            "max_value": 9237,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 12165,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 13008,
+            "block_bytes": 2189,
+            "decoded_values": 2161,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 15307,
+            "block_bytes": 87,
+            "decoded_values": 71,
+            "max_value": 26038239231,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 33555,
+            "block_bytes": 76,
+            "decoded_values": 56,
+            "max_value": 2952789916,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 39153,
+            "block_bytes": 511,
+            "decoded_values": 483,
+            "max_value": 268435455,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 40302,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 41145,
+            "block_bytes": 2255,
+            "decoded_values": 2230,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 43501,
+            "block_bytes": 67,
+            "decoded_values": 59,
+            "max_value": 1238829629439,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 57660,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 58503,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 59346,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 63647,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 64490,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 65333,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 69713,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 70556,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 71399,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 75708,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 76551,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 77394,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 81695,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 82538,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 83381,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 87698,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 88541,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 89384,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          },
+          {
+            "offset": 93706,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 94549,
+            "block_bytes": 205,
+            "decoded_values": 205,
+            "max_value": 34,
+            "nondecreasing": false,
+            "time_range_candidate_ms": true
+          },
+          {
+            "offset": 95392,
+            "block_bytes": 2189,
+            "decoded_values": 2168,
+            "max_value": 805306367,
+            "nondecreasing": false,
+            "time_range_candidate_ms": false
+          }
+        ],
+        "interpretation": "A bounded boundary probe, not proof of a varint timeline; no schema/record boundaries are established."
+      },
+      "ASCII_string_count_min_length4": 1001,
+      "recognized_fixture_text_strings": [
+        {
+          "offset": 3768,
+          "text": "German Women's Super Cup"
+        },
+        {
+          "offset": 3796,
+          "text": "Super Cup"
+        },
+        {
+          "offset": 3845,
+          "text": "FM27.fm27-dev-graphics.2412588"
+        },
+        {
+          "offset": 6978,
+          "text": "German Women's Super Cup"
+        },
+        {
+          "offset": 7006,
+          "text": "Super Cup"
+        },
+        {
+          "offset": 7240,
+          "text": "Final"
+        },
+        {
+          "offset": 7495,
+          "text": "VfL Wolfsburg"
+        },
+        {
+          "offset": 7512,
+          "text": "VfL Wolfsburg"
+        },
+        {
+          "offset": 33436,
+          "text": "FC Bayern M"
+        },
+        {
+          "offset": 33458,
+          "text": "FC Bayern M"
+        }
+      ]
+    }
+  ],
+  "cross_file_unknown_block_matches": {
+    "distinct_length_sha256_pairs": 1,
+    "matched_block_instances": 2,
+    "matched_bytes_counted_per_pair": 410,
+    "examples": [
+      {
+        "length": 205,
+        "sha256": "d9f5dfa3f24bff9d66e137f2bbdb0a1f9c3c24c98a3411cc7fed82b2ffd9ca11",
+        "instances": 2
+      }
+    ],
+    "interpretation": "Exact same opaque blocks recur across unrelated men's/women's fixtures; this supports shared tables/templates, not frame-by-frame event playback."
+  },
+  "metadata_verdict": {
+    "confirmed": [
+      "build label, competition string, venue string and two team names are length-bounded text anchors with source offsets",
+      "two distinct XI sections each contain 11 player records"
+    ],
+    "high_confidence": [
+      "pre-team duplicated person record is an official/person candidate in both fixture containers"
+    ],
+    "hypothesis": [
+      "the pre-team person may be a referee; no explicit role label is attached to the record"
+    ],
+    "not_decoded": [
+      "score, season, date, weather, turf parameters, and home/away flag"
+    ],
+    "reason": "team-header u32 pairs are (0,1)/(1,0) in match.pkm and (0,0)/(0,0) in match_female.pkm; they cannot be assigned as scores from these two samples alone. No validated date/time/weather text or numeric field mapping was found."
+  },
+  "timeline_verdict": {
+    "common compression magics": "scanned both raw files and every valid zlib header; no closed zlib stream or plausible bounded raw-deflate stream was identified; tiny 3-4 byte raw-deflate false positives are retained in the evidence",
+    "variable_length_probe": "LEB128 boundary parses are listed per file but no record schema/event timestamps are identified",
+    "event_timeline": "not established; the decoder's unknown spans include person/squad/template data and repeated cross-fixture blocks, not a verified frame sequence",
+    "confidence": "high_confidence_for_negative_result_within_tested_probes; not proof that every arbitrary embedded stream is absent"
+  }
+}

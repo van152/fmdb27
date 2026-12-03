@@ -1,0 +1,1101 @@
+{
+  "source": {
+    "file": "<BYOG_PATH> Manager 27\\fm_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "size": 15803380,
+    "sha256": "a307ba7844c35d9e9ee2c63ac6dd2d4dac74ffb730ea903444fc1f0b0baac8fd",
+    "read_only_source_root": "<BYOG_PATH> Manager 27"
+  },
+  "header": {
+    "sanity": "0xFAB11BAF",
+    "version": 39,
+    "header_bytes": 380,
+    "table_count": 31,
+    "layout": "sanity:u32 + version:u32 + 31 x (offset:i32, size:i32, count:i32)",
+    "string_index_semantics": "byte offset into string blob (T2), NOT array index"
+  },
+  "tables": [
+    {
+      "index": 0,
+      "role": "stringLiteral",
+      "offset": 380,
+      "size": 129300,
+      "count": 32325,
+      "stride": 4
+    },
+    {
+      "index": 1,
+      "role": "stringLiteralData",
+      "offset": 129680,
+      "size": 854027,
+      "count": 32324,
+      "stride": 26
+    },
+    {
+      "index": 2,
+      "role": "string",
+      "offset": 983708,
+      "size": 2877112,
+      "count": 146581,
+      "stride": 19
+    },
+    {
+      "index": 3,
+      "role": "events",
+      "offset": 3860820,
+      "size": 8382,
+      "count": 381,
+      "stride": 22
+    },
+    {
+      "index": 4,
+      "role": "properties",
+      "offset": 3869204,
+      "size": 582700,
+      "count": 29135,
+      "stride": 20
+    },
+    {
+      "index": 5,
+      "role": "methods",
+      "offset": 4451904,
+      "size": 4310850,
+      "count": 143695,
+      "stride": 30
+    },
+    {
+      "index": 6,
+      "role": "parameterDefaultValue",
+      "offset": 8762756,
+      "size": 29060,
+      "count": 2906,
+      "stride": 10
+    },
+    {
+      "index": 7,
+      "role": "unknown_T7",
+      "offset": 8791816,
+      "size": 213400,
+      "count": 21340,
+      "stride": 10
+    },
+    {
+      "index": 8,
+      "role": "customAttributeData_blob",
+      "offset": 9005216,
+      "size": 205922,
+      "count": 205922,
+      "stride": 1
+    },
+    {
+      "index": 9,
+      "role": "unknown_T9",
+      "offset": 9211140,
+      "size": 61120,
+      "count": 6112,
+      "stride": 10
+    },
+    {
+      "index": 10,
+      "role": "unknown_T10",
+      "offset": 9272260,
+      "size": 1377680,
+      "count": 137768,
+      "stride": 10
+    },
+    {
+      "index": 11,
+      "role": "fields",
+      "offset": 10649940,
+      "size": 919320,
+      "count": 91932,
+      "stride": 10
+    },
+    {
+      "index": 12,
+      "role": "attributes",
+      "offset": 11569260,
+      "size": 63924,
+      "count": 4566,
+      "stride": 14
+    },
+    {
+      "index": 13,
+      "role": "unknown_T13",
+      "offset": 11633184,
+      "size": 2940,
+      "count": 1470,
+      "stride": 2
+    },
+    {
+      "index": 14,
+      "role": "unknown_T14",
+      "offset": 11636124,
+      "size": 50000,
+      "count": 3125,
+      "stride": 16
+    },
+    {
+      "index": 15,
+      "role": "nestedTypes",
+      "offset": 11686124,
+      "size": 27980,
+      "count": 6995,
+      "stride": 4
+    },
+    {
+      "index": 16,
+      "role": "interfaces",
+      "offset": 11714104,
+      "size": 13708,
+      "count": 6854,
+      "stride": 2
+    },
+    {
+      "index": 17,
+      "role": "vtableMethods",
+      "offset": 11727812,
+      "size": 1036284,
+      "count": 259071,
+      "stride": 4
+    },
+    {
+      "index": 18,
+      "role": "interfaceOffsets",
+      "offset": 12764096,
+      "size": 145806,
+      "count": 24301,
+      "stride": 6
+    },
+    {
+      "index": 19,
+      "role": "typeDefinitions",
+      "offset": 12909904,
+      "size": 1527904,
+      "count": 20104,
+      "stride": 76
+    },
+    {
+      "index": 20,
+      "role": "images",
+      "offset": 14437808,
+      "size": 5148,
+      "count": 143,
+      "stride": 36
+    },
+    {
+      "index": 21,
+      "role": "assemblies",
+      "offset": 14442956,
+      "size": 9724,
+      "count": 143,
+      "stride": 68
+    },
+    {
+      "index": 22,
+      "role": "unknown_T22",
+      "offset": 14452680,
+      "size": 5904,
+      "count": 984,
+      "stride": 6
+    },
+    {
+      "index": 23,
+      "role": "unknown_T23",
+      "offset": 14458584,
+      "size": 4044,
+      "count": 1011,
+      "stride": 4
+    },
+    {
+      "index": 24,
+      "role": "genericData_blob",
+      "offset": 14462628,
+      "size": 908252,
+      "count": 908252,
+      "stride": 1
+    },
+    {
+      "index": 25,
+      "role": "unknown_T25",
+      "offset": 15370880,
+      "size": 324256,
+      "count": 40532,
+      "stride": 8
+    },
+    {
+      "index": 26,
+      "role": "unknown_T26",
+      "offset": 15695136,
+      "size": 40158,
+      "count": 20079,
+      "stride": 2
+    },
+    {
+      "index": 27,
+      "role": "unknown_T27",
+      "offset": 15735296,
+      "size": 55480,
+      "count": 6935,
+      "stride": 8
+    },
+    {
+      "index": 28,
+      "role": "empty_T28",
+      "offset": 15790776,
+      "size": 0,
+      "count": 0,
+      "stride": 0
+    },
+    {
+      "index": 29,
+      "role": "empty_T29",
+      "offset": 15790776,
+      "size": 0,
+      "count": 0,
+      "stride": 0
+    },
+    {
+      "index": 30,
+      "role": "referencedClasses",
+      "offset": 15790776,
+      "size": 12604,
+      "count": 3151,
+      "stride": 4
+    }
+  ],
+  "counts": {
+    "assemblies": 143,
+    "types": 20104,
+    "methods": 143695,
+    "fields": 91932,
+    "properties": 29135,
+    "events": 381,
+    "string_literals": 32325,
+    "string_literal_data_bytes": 854027,
+    "strings": 146581
+  },
+  "string_literal_encoding_note": "T1 854027 字节仅含 52 个 NUL，非 NUL 结尾 UTF-8；为 IL2CPP 字典/压缩编码，故仅给出 dataIndex 与头部 hex 片段",
+  "string_literal_samples": [
+    {
+      "index": 0,
+      "dataIndex": 0,
+      "head_hex": "000000010900000164000001efbfb700"
+    },
+    {
+      "index": 1,
+      "dataIndex": 0,
+      "head_hex": "000000010900000164000001efbfb700"
+    },
+    {
+      "index": 2,
+      "dataIndex": 1,
+      "head_hex": "0000010900000164000001efbfb70000"
+    },
+    {
+      "index": 3,
+      "dataIndex": 5,
+      "head_hex": "00000164000001efbfb700000a000204"
+    },
+    {
+      "index": 4,
+      "dataIndex": 9,
+      "head_hex": "000001efbfb700000a00020405030106"
+    },
+    {
+      "index": 5,
+      "dataIndex": 15,
+      "head_hex": "00000a00020405030106091300000100"
+    },
+    {
+      "index": 6,
+      "dataIndex": 28,
+      "head_hex": "00010000000200303a00020301000002"
+    },
+    {
+      "index": 7,
+      "dataIndex": 32,
+      "head_hex": "000200303a0002030100000204050301"
+    },
+    {
+      "index": 8,
+      "dataIndex": 37,
+      "head_hex": "00020301000002040503010000020405"
+    },
+    {
+      "index": 9,
+      "dataIndex": 42,
+      "head_hex": "00020405030100000204050301060913"
+    },
+    {
+      "index": 10,
+      "dataIndex": 49,
+      "head_hex": "00020405030106091300000400090e20"
+    },
+    {
+      "index": 11,
+      "dataIndex": 59,
+      "head_hex": "000400090e2021000708060000090a0b"
+    },
+    {
+      "index": 12,
+      "dataIndex": 66,
+      "head_hex": "000708060000090a0b0000090e202100"
+    },
+    {
+      "index": 13,
+      "dataIndex": 71,
+      "head_hex": "00090a0b0000090e2021000a00303a41"
+    },
+    {
+      "index": 14,
+      "dataIndex": 76,
+      "head_hex": "00090e2021000a00303a415b5f60617b"
+    },
+    {
+      "index": 15,
+      "dataIndex": 81,
+      "head_hex": "000a00303a415b5f60617bc4b0c4b100"
+    },
+    {
+      "index": 16,
+      "dataIndex": 96,
+      "head_hex": "000d0e0c00000f101e12110000131416"
+    },
+    {
+      "index": 17,
+      "dataIndex": 101,
+      "head_hex": "000f101e121100001314161915181700"
+    },
+    {
+      "index": 18,
+      "dataIndex": 108,
+      "head_hex": "001314161915181700001b1c1a1d0000"
+    },
+    {
+      "index": 19,
+      "dataIndex": 117,
+      "head_hex": "001b1c1a1d0000303a00303a415b5f60"
+    }
+  ],
+  "key_string_constants": {
+    "game_plugin": [
+      "game_plugin_plugin_build_timestamp",
+      "marshalling_init_game_plugin",
+      "marshalling_shutdown_game_plugin"
+    ],
+    "marshalling_init_game_plugin": [
+      "marshalling_init_game_plugin"
+    ],
+    "DllImportAttribute": [
+      "DllImportAttribute",
+      "GetDllImportAttributeData"
+    ],
+    "MonoPInvokeCallbackAttribute": [
+      "MonoPInvokeCallbackAttribute"
+    ],
+    "GameUISkin": [
+      "GameUISkin",
+      "GameUISkinManager"
+    ],
+    "Skinning": [
+      "customSkinningBoneRecords",
+      "customSkinningSetting",
+      "CustomSkinningSettings",
+      "InitSerializeData_CustomSkinningBoneCountMismatch",
+      "customSkinningBone",
+      "ImportMeshSkinning",
+      "SetCustomSkinningBones",
+      "CreateCustomSkinning",
+      "get_CustomSkinningBoneCount",
+      "customSkinningBoneIndices",
+      "CustomSkinningBoneCount",
+      "Import_CalcSkinningJob",
+      "SkinningBoneInfo",
+      "Proxy_CalcCustomSkinningWeightsJobV2",
+      "SIShared.Skinning",
+      "SIShared.Skinning.dll"
+    ],
+    "ThemeStyleSheet": [
+      "ApplyThemeStyleSheet",
+      "ThemeStyleSheet",
+      "get_ProjectSpecificThemeStyleSheet",
+      "m_projectSpecificThemeStyleSheet",
+      "ProjectSpecificThemeStyleSheet",
+      "ThemeStyleSheetPath"
+    ],
+    "VisualTreeAsset": [
+      "m_addressableVisualTreeAssetPreloader",
+      "m_VisualTreeAssetSource",
+      "OnVisualTreeAssetChanged",
+      "SetVisualTreeAssetWithOutNotify",
+      "SetVisualTreeAsset",
+      "m_VisualTreeAsset",
+      "VisualTreeAsset",
+      "System.Collections.Generic.IEnumerator<UnityEngine.UIElements.VisualTreeAsset>.get_Current",
+      "System.Collections.Generic.IEnumerable<UnityEngine.UIElements.VisualTreeAsset>.GetEnumerator",
+      "System.Collections.Generic.IEnumerator<UnityEngine.UIElements.VisualTreeAsset>.Current",
+      "VisualTreeAssetUtilities",
+      "VisualTreeAssetInternRegistration",
+      "VisualTreeAssetExtensions",
+      "LoadVisualTreeAsset",
+      "VisualTreeAssetBridge",
+      "VisualTreeAssetInterner",
+      "VisualTreeAssetQuery",
+      "m_globalVisualTreeAssetPreloader"
+    ],
+    "UxmlAttribute": [
+      "EnabledStateBinding_UxmlAttributeFlags",
+      "CustomTrainingScheduleBinding_UxmlAttributeFlags",
+      "TrainingCalendarBinding_UxmlAttributeFlags",
+      "IsPlayingAnimation_UxmlAttributeFlags",
+      "NumberOfManagers_UxmlAttributeFlags",
+      "TutorialActionEvents_UxmlAttributeFlags",
+      "TutorialActionID_UxmlAttributeFlags",
+      "ElementID_UxmlAttributeFlags",
+      "CustomPanelToCloseOnBackgroundClick_UxmlAttributeFlags",
+      "CardSettings_UxmlAttributeFlags",
+      "DisallowClickToClose_UxmlAttributeFlags",
+      "DisallowSettingClickableTargets_UxmlAttributeFlags",
+      "ChartPointTemplate_UxmlAttributeFlags",
+      "ActionZoneMapBinding_UxmlAttributeFlags",
+      "ChartPointTemplateParamName_UxmlAttributeFlags",
+      "PlayerVisualElementTemplate_UxmlAttributeFlags",
+      "DataBinding_UxmlAttributeFlags",
+      "DataPointTemplateBinding_UxmlAttributeFlags",
+      "BindDataPointsFunction_UxmlAttributeFlags",
+      "MomentumItemTemplate_UxmlAttributeFlags",
+      "MatchMomentumDataBindingPath_UxmlAttributeFlags",
+      "MomentumItemYAxisOffset_UxmlAttributeFlags",
+      "MomentumItemXFillWidthPercentage_UxmlAttributeFlags",
+      "MomentumItemDataName_UxmlAttributeFlags",
+      "BindDataFunction_UxmlAttributeFlags",
+      "InnerRadius_UxmlAttributeFlags",
+      "InnerRadiusPercentage_UxmlAttributeFlags",
+      "PieChartRadiusPercentage_UxmlAttributeFlags",
+      "LabelsTemplate_UxmlAttributeFlags",
+      "ChartPointTemplates_UxmlAttributeFlags",
+      "LabelTemplateParamName_UxmlAttributeFlags",
+      "LabelDistanceFromChart_UxmlAttributeFlags",
+      "NumberOfInnerRings_UxmlAttributeFlags",
+      "SizeOfInnerRings_UxmlAttributeFlags",
+      "SpiderChartRadiusPercentage_UxmlAttributeFlags",
+      "BindGraphInitFunc_UxmlAttributeFlags",
+      "PropDataCollection_UxmlAttributeFlags",
+      "ColorColumnName_UxmlAttributeFlags",
+      "BorderRadius_UxmlAttributeFlags",
+      "BorderWidth_UxmlAttributeFlags"
+    ],
+    "Addressables": [
+      "AddressablesConfigName",
+      "LoadAddressables",
+      "LoadURPGameDataFromAddressables",
+      "get_AddressablesInitialised",
+      "set_AddressablesInitialised",
+      "<AddressablesInitialised>k__BackingField",
+      "AddressablesInitialised",
+      "RegisterAddressables",
+      "InitialiseAddressables",
+      "<RegisterAddressables>b__92_0",
+      "k_AddressablesLogConditional",
+      "SI.AddressablesBridge",
+      "Unity.Addressables",
+      "Unity.Addressables.dll",
+      "m_Addressables",
+      "Addressables",
+      "get_m_Addressables",
+      "reinitializeAddressables",
+      "m_AddressablesInstance",
+      "kAddressablesRuntimeDataPath",
+      "kAddressablesRuntimeBuildLogPath",
+      "AddressablesImpl",
+      "AddressablesPlatform",
+      "GetAddressablesPlatformInternal",
+      "GetAddressablesPlatformPathInternal",
+      "AddressablesRuntimeProperties",
+      "get_AddressablesVersion",
+      "set_AddressablesVersion",
+      "m_AddressablesVersion",
+      "AddressablesVersion",
+      "m_initAddressablesOp",
+      "get_AddressablesGroupName",
+      "AddressablesGroupName",
+      "SI.Addressables",
+      "SI.Addressables.dll",
+      "SI.Addressables.Runtime"
+    ],
+    "ReloadSkinEvent": [
+      "ReloadSkinEvent",
+      "ReloadSkinEventContext"
+    ]
+  },
+  "assemblies": {
+    "count": 143,
+    "names": [
+      "FM.UI.dll",
+      "mscorlib.dll",
+      "UnityEngine.UIElementsModule.dll",
+      "SI.Bindable.dll",
+      "System.Xml.dll",
+      "UnityEngine.CoreModule.dll",
+      "System.dll",
+      "Unity.InputSystem.dll",
+      "Unity.RenderPipelines.Universal.Runtime.dll",
+      "FM.Graphics.dll",
+      "System.Data.dll",
+      "Unity.RenderPipelines.Core.Runtime.dll",
+      "FM.Match.dll",
+      "SI.UI.dll",
+      "System.Core.dll",
+      "Newtonsoft.Json.dll",
+      "System.Text.Json.dll",
+      "MagicaClothV2.dll",
+      "SI.Core.dll",
+      "UnityEngine.TextCoreTextEngineModule.dll",
+      "ExCSS.Unity.dll",
+      "FM.GamePlugin.dll",
+      "UnityEngine.UI.dll",
+      "Unity.RenderPipelines.GPUDriven.Runtime.dll",
+      "SI.VisualScripting.dll",
+      "Backtrace.Unity.dll",
+      "Unity.ResourceManager.dll",
+      "Unity.Cinemachine.dll",
+      "SI.CityGen.dll",
+      "Mono.Security.dll",
+      "Unity.Addressables.dll",
+      "UnityEngine.AdaptivePerformanceModule.dll",
+      "UnityEngine.dll",
+      "Unity.Collections.dll",
+      "UnityEngine.IMGUIModule.dll",
+      "UnityEngine.PropertiesModule.dll",
+      "Unity.Timeline.dll",
+      "Gadsme.dll",
+      "UnityEngine.AnimationModule.dll",
+      "FMGame.dll",
+      "UnityEngine.Physics2DModule.dll",
+      "System.Net.Http.dll",
+      "UnityEngine.ParticleSystemModule.dll",
+      "Microsoft.Extensions.DependencyInjection.dll",
+      "Pragma.FirstLook.dll",
+      "UnityEngine.AndroidJNIModule.dll",
+      "Unity.Mathematics.dll",
+      "ScreenSpaceReflections.dll",
+      "SI.MatchTypes.dll",
+      "ZLogger.dll",
+      "Tayx.Graphy.dll",
+      "System.Collections.Immutable.dll",
+      "System.Drawing.dll",
+      "UnityEngine.UnityWebRequestModule.dll",
+      "Unity.Splines.dll",
+      "UnityEngine.InputForUIModule.dll",
+      "UnityEngine.VFXModule.dll",
+      "UnityEngine.AudioModule.dll",
+      "System.Numerics.dll",
+      "SI.Input.dll",
+      "FM.Input.dll",
+      "System.Xml.Linq.dll",
+      "UnityEngine.HierarchyCoreModule.dll",
+      "UnityEngine.PhysicsModule.dll",
+      "UnityEngine.UIModule.dll",
+      "System.Text.Encodings.Web.dll",
+      "SI.Anim.dll",
+      "SI.Match.dll",
+      "Unity.Burst.dll",
+      "ZString.dll",
+      "SI.Audio.dll",
+      "UnityEngine.TextCoreFontEngineModule.dll",
+      "FM.Lattice.dll",
+      "Microsoft.Extensions.Logging.dll",
+      "UnityEngine.DirectorModule.dll",
+      "System.Diagnostics.DiagnosticSource.dll",
+      "UnityEngine.VideoModule.dll",
+      "FM.GameSimulation.dll",
+      "UnityEngine.XRModule.dll",
+      "FM.Graphics.Tools.dll",
+      "UnityEngine.InputLegacyModule.dll",
+      "UnityEngine.TerrainModule.dll",
+      "UnityEngine.TilemapModule.dll",
+      "UnityEngine.SubsystemsModule.dll",
+      "UnityEngine.UnityAnalyticsCommonModule.dll",
+      "UnityEngine.AccessibilityModule.dll",
+      "UnityEngine.TextRenderingModule.dll",
+      "FastNoise Lite.dll",
+      "Utf8StringInterpolation.dll",
+      "FM.GameConfig.dll",
+      "SI.Lattice.dll",
+      "System.IO.Hashing.dll",
+      "Microsoft.Extensions.Logging.Abstractions.dll",
+      "RTLTMPro.dll",
+      "UnityEngine.AssetBundleModule.dll",
+      "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "Microsoft.Extensions.Options.dll",
+      "SI.UnityBuildVerification.dll",
+      "UnityEngine.InputModule.dll",
+      "UnityEngine.JSONSerializeModule.dll",
+      "UnityEngine.UnityAnalyticsModule.dll",
+      "SI.Addressables.dll",
+      "SI.Marshalling.dll",
+      "UnityEngine.ImageConversionModule.dll",
+      "UnityEngine.ScreenCaptureModule.dll",
+      "Unity.InputSystem.ForUI.dll",
+      "UnityEngine.AIModule.dll",
+      "UnityEngine.SharedInternalsModule.dll",
+      "SI.Bindable.Reference.Core.dll",
+      "UnityEngine.GridModule.dll",
+      "UnityEngine.VRModule.dll",
+      "SI.Data.dll",
+      "Unity.InternalAPIEngineBridge.015.dll",
+      "SI.Services.dll",
+      "SIShared.Skinning.dll",
+      "Microsoft.Extensions.Primitives.dll",
+      "SI.Interop.dll",
+      "Unity.UnifiedRayTracing.Runtime.dll",
+      "SI.Playerloop.dll",
+      "Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+      "Assembly-CSharp.dll",
+      "Microsoft.Bcl.TimeProvider.dll",
+      "Unity.MemoryProfiler.dll",
+      "System.Runtime.Serialization.dll",
+      "Unity.VisualEffectGraph.Runtime.dll",
+      "System.Runtime.CompilerServices.Unsafe.dll",
+      "UnityEngine.MultiplayerModule.dll",
+      "ZLogger.Unity.dll",
+      "FM.Performance.dll",
+      "SceneLoadTest.dll",
+      "SI.Debug.dll",
+      "Unity.Animation.Rigging.dll",
+      "Unity.RenderPipelines.Core.Runtime.Shared.dll",
+      "Unity.RenderPipelines.Universal.2D.Runtime.dll",
+      "UnityEngine.UnityConsentModule.dll",
+      "Gadsme.GadsmeSdk.dll",
+      "SI.VisualScripting.Core.dll",
+      "Unity.Profiling.Core.dll",
+      "SI.MatchDevUI.dll",
+      "Unity.Collections.LowLevel.ILSupport.dll",
+      "Unity.Burst.Unsafe.dll",
+      "__Generated"
+    ]
+  },
+  "namespace_top": [
+    {
+      "namespace": "",
+      "count": 7280
+    },
+    {
+      "namespace": "FM.UI",
+      "count": 1875
+    },
+    {
+      "namespace": "UnityEngine.UIElements",
+      "count": 672
+    },
+    {
+      "namespace": "SI.Bindable",
+      "count": 566
+    },
+    {
+      "namespace": "UnityEngine",
+      "count": 515
+    },
+    {
+      "namespace": "UnityEngine.Rendering",
+      "count": 505
+    },
+    {
+      "namespace": "ExCSS",
+      "count": 450
+    },
+    {
+      "namespace": "System",
+      "count": 360
+    },
+    {
+      "namespace": "System.Xml.Schema",
+      "count": 253
+    },
+    {
+      "namespace": "UnityEngine.Rendering.Universal",
+      "count": 240
+    },
+    {
+      "namespace": "SI.VisualScripting",
+      "count": 223
+    },
+    {
+      "namespace": "System.Xml",
+      "count": 175
+    },
+    {
+      "namespace": "SI.Core",
+      "count": 168
+    },
+    {
+      "namespace": "SI.UI",
+      "count": 160
+    },
+    {
+      "namespace": "FM.Match",
+      "count": 156
+    },
+    {
+      "namespace": "System.Data",
+      "count": 127
+    },
+    {
+      "namespace": "System.Linq.Expressions.Interpreter",
+      "count": 125
+    },
+    {
+      "namespace": "System.Net",
+      "count": 117
+    },
+    {
+      "namespace": "MagicaCloth2",
+      "count": 104
+    },
+    {
+      "namespace": "System.Linq.Expressions",
+      "count": 103
+    },
+    {
+      "namespace": "Unity.Collections",
+      "count": 99
+    },
+    {
+      "namespace": "SI.CityGen",
+      "count": 92
+    },
+    {
+      "namespace": "System.Security.Cryptography",
+      "count": 86
+    },
+    {
+      "namespace": "System.ComponentModel",
+      "count": 86
+    },
+    {
+      "namespace": "System.Text.Json.Serialization.Converters",
+      "count": 84
+    },
+    {
+      "namespace": "UnityEngine.UIElements.UIR",
+      "count": 83
+    },
+    {
+      "namespace": "SI.Bindable.Events",
+      "count": 82
+    },
+    {
+      "namespace": "System.Reflection",
+      "count": 78
+    },
+    {
+      "namespace": "System.Xml.Serialization",
+      "count": 77
+    },
+    {
+      "namespace": "UnityEngine.TextCore.Text",
+      "count": 76
+    },
+    {
+      "namespace": "Unity.Properties",
+      "count": 76
+    },
+    {
+      "namespace": "System.Threading",
+      "count": 75
+    },
+    {
+      "namespace": "UnityEngine.AdaptivePerformance",
+      "count": 71
+    },
+    {
+      "namespace": "FM.Match.Cutscene",
+      "count": 68
+    },
+    {
+      "namespace": "UnityEngine.InputSystem",
+      "count": 67
+    },
+    {
+      "namespace": "UnityEngine.InputSystem.LowLevel",
+      "count": 67
+    },
+    {
+      "namespace": "MS.Internal.Xml.XPath",
+      "count": 65
+    },
+    {
+      "namespace": "SI.Match",
+      "count": 65
+    },
+    {
+      "namespace": "SI.Bindable.Reference.Core",
+      "count": 64
+    },
+    {
+      "namespace": "UnityEngine.UI",
+      "count": 62
+    }
+  ],
+  "si_fm_namespace_top": [
+    {
+      "namespace": "FM.UI",
+      "count": 1875
+    },
+    {
+      "namespace": "SI.Bindable",
+      "count": 566
+    },
+    {
+      "namespace": "SI.VisualScripting",
+      "count": 223
+    },
+    {
+      "namespace": "SI.Core",
+      "count": 168
+    },
+    {
+      "namespace": "SI.UI",
+      "count": 160
+    },
+    {
+      "namespace": "FM.Match",
+      "count": 156
+    },
+    {
+      "namespace": "SI.CityGen",
+      "count": 92
+    },
+    {
+      "namespace": "SI.Bindable.Events",
+      "count": 82
+    },
+    {
+      "namespace": "FM.Match.Cutscene",
+      "count": 68
+    },
+    {
+      "namespace": "SI.Match",
+      "count": 65
+    },
+    {
+      "namespace": "SI.Bindable.Reference.Core",
+      "count": 64
+    },
+    {
+      "namespace": "FM.Graphics.CharacterBuilder.AppearanceController",
+      "count": 48
+    },
+    {
+      "namespace": "FM.Match.Camera",
+      "count": 48
+    },
+    {
+      "namespace": "FM.UI.Bodymovin",
+      "count": 41
+    },
+    {
+      "namespace": "FM.Game",
+      "count": 38
+    },
+    {
+      "namespace": "SI.Anim",
+      "count": 33
+    },
+    {
+      "namespace": "FM.GamePlugin",
+      "count": 28
+    },
+    {
+      "namespace": "FM.Graphics",
+      "count": 25
+    },
+    {
+      "namespace": "FM.Graphics.StadiumBuilder",
+      "count": 25
+    },
+    {
+      "namespace": "FM.Graphics.Lighting",
+      "count": 22
+    },
+    {
+      "namespace": "FM.Graphics.EnvironmentBuilder",
+      "count": 22
+    },
+    {
+      "namespace": "FM.Graphics.Crowd",
+      "count": 22
+    },
+    {
+      "namespace": "SI.Audio",
+      "count": 22
+    },
+    {
+      "namespace": "FM.UI.Widgets",
+      "count": 19
+    },
+    {
+      "namespace": "FM.Graphics.CharacterBuilder.AssetRegistry",
+      "count": 19
+    },
+    {
+      "namespace": "SI.UI.Focus",
+      "count": 18
+    },
+    {
+      "namespace": "SI.Core.StateMachine",
+      "count": 18
+    },
+    {
+      "namespace": "SI.Core.Metrics",
+      "count": 18
+    },
+    {
+      "namespace": "FM.Graphics.CharacterBuilder.AssetRegistry.Data",
+      "count": 17
+    },
+    {
+      "namespace": "FM.Graphics.Utility",
+      "count": 16
+    },
+    {
+      "namespace": "FM.Match.Animation",
+      "count": 16
+    },
+    {
+      "namespace": "SI.UI.Focus.Zones",
+      "count": 16
+    },
+    {
+      "namespace": "SI.Core.Configuration",
+      "count": 16
+    },
+    {
+      "namespace": "FM.Graphics.Environment",
+      "count": 15
+    },
+    {
+      "namespace": "FM.Match.Mood",
+      "count": 15
+    },
+    {
+      "namespace": "FM.Graphics.CharacterBuilder",
+      "count": 13
+    },
+    {
+      "namespace": "SI.Marshalling",
+      "count": 13
+    },
+    {
+      "namespace": "SI.Translation",
+      "count": 12
+    },
+    {
+      "namespace": "FM.UI.ManagerAppearance",
+      "count": 11
+    },
+    {
+      "namespace": "FM.Graphics.Props",
+      "count": 11
+    }
+  ],
+  "core_types": [
+    {
+      "index": 130,
+      "namespace": "FM.Game",
+      "name": "PluginContextMenuContributor",
+      "methodCount": 22,
+      "fieldCount": 27,
+      "propertyCount": 1
+    },
+    {
+      "index": 1283,
+      "namespace": "FM.UI",
+      "name": "InteropChannels",
+      "methodCount": 4,
+      "fieldCount": 1,
+      "propertyCount": 0
+    },
+    {
+      "index": 1284,
+      "namespace": "FM.UI",
+      "name": "InteropDataHandler",
+      "methodCount": 11,
+      "fieldCount": 6,
+      "propertyCount": 2
+    },
+    {
+      "index": 2187,
+      "namespace": "FM.UI",
+      "name": "GameUISkin",
+      "methodCount": 0,
+      "fieldCount": 3,
+      "propertyCount": 0
+    },
+    {
+      "index": 2188,
+      "namespace": "FM.UI",
+      "name": "GameUISkinManager",
+      "methodCount": 6,
+      "fieldCount": 1,
+      "propertyCount": 1
+    },
+    {
+      "index": 7068,
+      "namespace": "SI.Bindable.Events",
+      "name": "ReloadSkinEvent",
+      "methodCount": 2,
+      "fieldCount": 0,
+      "propertyCount": 0
+    },
+    {
+      "index": 15718,
+      "namespace": "FM.GamePlugin",
+      "name": "EventToPlugin",
+      "methodCount": 8,
+      "fieldCount": 3,
+      "propertyCount": 3
+    },
+    {
+      "index": 15719,
+      "namespace": "FM.GamePlugin",
+      "name": "EventToPluginContext",
+      "methodCount": 8,
+      "fieldCount": 5,
+      "propertyCount": 1
+    },
+    {
+      "index": 15848,
+      "namespace": "FM.GamePlugin.Bindings",
+      "name": "MarshallingWrappers",
+      "methodCount": 78,
+      "fieldCount": 0,
+      "propertyCount": 0
+    },
+    {
+      "index": 19691,
+      "namespace": "SI.Lattice.uss",
+      "name": "ConfinedSkinResolver",
+      "methodCount": 3,
+      "fieldCount": 0,
+      "propertyCount": 0
+    },
+    {
+      "index": 19692,
+      "namespace": "SI.Lattice.uss",
+      "name": "FileSkinAssetLoader",
+      "methodCount": 8,
+      "fieldCount": 1,
+      "propertyCount": 0
+    },
+    {
+      "index": 19695,
+      "namespace": "SI.Lattice.uss",
+      "name": "SIStylesheetParser",
+      "methodCount": 4,
+      "fieldCount": 1,
+      "propertyCount": 1
+    }
+  ]
+}

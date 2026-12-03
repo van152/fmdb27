@@ -1,0 +1,756 @@
+{
+ "image_base": "0x140000000",
+ "attr_string_pool_rva": [
+  "0x1d4125c",
+  "0x1d415a2"
+ ],
+ "total": 74,
+ "distinct_strings": 71,
+ "funcs": [
+  "0x103dcf0",
+  "0xee1750",
+  "0xf80710"
+ ],
+ "entries": [
+  {
+   "string": "Acceleration",
+   "str_rva": "0x1d4125c",
+   "instr_rva": "0xee1797",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1797",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4125Ch]"
+  },
+  {
+   "string": "Agility",
+   "str_rva": "0x1d41269",
+   "instr_rva": "0xee17dd",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee17dd",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41269h]"
+  },
+  {
+   "string": "Balance",
+   "str_rva": "0x1d41271",
+   "instr_rva": "0xee1823",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1823",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41271h]"
+  },
+  {
+   "string": "Injury Proneness",
+   "str_rva": "0x1d41279",
+   "instr_rva": "0xee1869",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1869",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41279h]"
+  },
+  {
+   "string": "Injury_Proneness",
+   "str_rva": "0x1d4128a",
+   "instr_rva": "0xee18ae",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee18ae",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4128Ah]"
+  },
+  {
+   "string": "Jumping Reach",
+   "str_rva": "0x1d4129b",
+   "instr_rva": "0xee18f0",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee18f0",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4129Bh]"
+  },
+  {
+   "string": "Jumping_Reach",
+   "str_rva": "0x1d412a9",
+   "instr_rva": "0xee1935",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1935",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412A9h]"
+  },
+  {
+   "string": "Natural Fitness",
+   "str_rva": "0x1d412b7",
+   "instr_rva": "0xee1977",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1977",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412B7h]"
+  },
+  {
+   "string": "Natural_Fitness",
+   "str_rva": "0x1d412c7",
+   "instr_rva": "0xee19bc",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee19bc",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412C7h]"
+  },
+  {
+   "string": "Pace",
+   "str_rva": "0x1d412d7",
+   "instr_rva": "0xee19fe",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee19fe",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412D7h]"
+  },
+  {
+   "string": "Stamina",
+   "str_rva": "0x1d412dc",
+   "instr_rva": "0xee1a44",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1a44",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412DCh]"
+  },
+  {
+   "string": "Strength",
+   "str_rva": "0x1d412e4",
+   "instr_rva": "0xee1a8a",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1a8a",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412E4h]"
+  },
+  {
+   "string": "Corners",
+   "str_rva": "0x1d412ed",
+   "instr_rva": "0xee1ad0",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1ad0",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412EDh]"
+  },
+  {
+   "string": "Crossing",
+   "str_rva": "0x1d412f5",
+   "instr_rva": "0xee1b16",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1b16",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412F5h]"
+  },
+  {
+   "string": "Dribbling",
+   "str_rva": "0x1d412fe",
+   "instr_rva": "0xee1b5c",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1b5c",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D412FEh]"
+  },
+  {
+   "string": "Finishing",
+   "str_rva": "0x1d41308",
+   "instr_rva": "0xee1ba2",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1ba2",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41308h]"
+  },
+  {
+   "string": "First Touch",
+   "str_rva": "0x1d41312",
+   "instr_rva": "0xee1be8",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1be8",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41312h]"
+  },
+  {
+   "string": "First_Touch",
+   "str_rva": "0x1d4131e",
+   "instr_rva": "0xee1c2d",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1c2d",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4131Eh]"
+  },
+  {
+   "string": "Free Kicks",
+   "str_rva": "0x1d4132a",
+   "instr_rva": "0xee1c6f",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1c6f",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4132Ah]"
+  },
+  {
+   "string": "Free_Kicks",
+   "str_rva": "0x1d41335",
+   "instr_rva": "0xee1cb4",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1cb4",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41335h]"
+  },
+  {
+   "string": "Heading",
+   "str_rva": "0x1d41340",
+   "instr_rva": "0xee1cf6",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1cf6",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41340h]"
+  },
+  {
+   "string": "Long Shots",
+   "str_rva": "0x1d41348",
+   "instr_rva": "0xee1d3c",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1d3c",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41348h]"
+  },
+  {
+   "string": "Long_Shots",
+   "str_rva": "0x1d41353",
+   "instr_rva": "0xee1d81",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1d81",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41353h]"
+  },
+  {
+   "string": "Long Throws",
+   "str_rva": "0x1d4135e",
+   "instr_rva": "0xee1dc3",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1dc3",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4135Eh]"
+  },
+  {
+   "string": "Long_Throws",
+   "str_rva": "0x1d4136a",
+   "instr_rva": "0xee1e08",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1e08",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4136Ah]"
+  },
+  {
+   "string": "Marking",
+   "str_rva": "0x1d41376",
+   "instr_rva": "0xee1e4a",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1e4a",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41376h]"
+  },
+  {
+   "string": "Passing",
+   "str_rva": "0x1d4137e",
+   "instr_rva": "0xee1e90",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1e90",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4137Eh]"
+  },
+  {
+   "string": "Penalty Taking",
+   "str_rva": "0x1d41386",
+   "instr_rva": "0xee1ed6",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1ed6",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41386h]"
+  },
+  {
+   "string": "Penalties",
+   "str_rva": "0x1d41395",
+   "instr_rva": "0xee1f1b",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1f1b",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41395h]"
+  },
+  {
+   "string": "Tackling",
+   "str_rva": "0x1d4139f",
+   "instr_rva": "0xee1f5d",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1f5d",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4139Fh]"
+  },
+  {
+   "string": "Technique",
+   "str_rva": "0x1d413a8",
+   "instr_rva": "0xee1fa3",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1fa3",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413A8h]"
+  },
+  {
+   "string": "Versatility",
+   "str_rva": "0x1d413b2",
+   "instr_rva": "0xee1fe9",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee1fe9",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413B2h]"
+  },
+  {
+   "string": "Aggression",
+   "str_rva": "0x1d413be",
+   "instr_rva": "0xee202f",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee202f",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413BEh]"
+  },
+  {
+   "string": "Anticipation",
+   "str_rva": "0x1d413c9",
+   "instr_rva": "0xee2075",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2075",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413C9h]"
+  },
+  {
+   "string": "Bravery",
+   "str_rva": "0x1d413d6",
+   "instr_rva": "0xee20bb",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee20bb",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413D6h]"
+  },
+  {
+   "string": "Composure",
+   "str_rva": "0x1d413de",
+   "instr_rva": "0xee2101",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2101",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413DEh]"
+  },
+  {
+   "string": "Concentration",
+   "str_rva": "0x1d413e8",
+   "instr_rva": "0xee2147",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2147",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413E8h]"
+  },
+  {
+   "string": "Consistency",
+   "str_rva": "0x1d413f6",
+   "instr_rva": "0xee218d",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee218d",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D413F6h]"
+  },
+  {
+   "string": "Decisions",
+   "str_rva": "0x1d41402",
+   "instr_rva": "0xee21d3",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee21d3",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41402h]"
+  },
+  {
+   "string": "Dirtiness",
+   "str_rva": "0x1d4140c",
+   "instr_rva": "0xee2219",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2219",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4140Ch]"
+  },
+  {
+   "string": "Flair",
+   "str_rva": "0x1d41416",
+   "instr_rva": "0xee225f",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee225f",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41416h]"
+  },
+  {
+   "string": "Important Matches",
+   "str_rva": "0x1d4141c",
+   "instr_rva": "0xee22a5",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee22a5",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4141Ch]"
+  },
+  {
+   "string": "Important_Matches",
+   "str_rva": "0x1d4142e",
+   "instr_rva": "0xee22ea",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee22ea",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4142Eh]"
+  },
+  {
+   "string": "Leadership",
+   "str_rva": "0x1d41440",
+   "instr_rva": "0xee232c",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee232c",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41440h]"
+  },
+  {
+   "string": "Movement",
+   "str_rva": "0x1d4144b",
+   "instr_rva": "0xee2372",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2372",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4144Bh]"
+  },
+  {
+   "string": "Positioning",
+   "str_rva": "0x1d41454",
+   "instr_rva": "0xee23b8",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee23b8",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41454h]"
+  },
+  {
+   "string": "Team Work",
+   "str_rva": "0x1d41460",
+   "instr_rva": "0xee23fe",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee23fe",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41460h]"
+  },
+  {
+   "string": "Team_Work",
+   "str_rva": "0x1d4146a",
+   "instr_rva": "0xee2443",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2443",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4146Ah]"
+  },
+  {
+   "string": "Vision",
+   "str_rva": "0x1d41474",
+   "instr_rva": "0xee2485",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2485",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41474h]"
+  },
+  {
+   "string": "Work Rate",
+   "str_rva": "0x1d4147b",
+   "instr_rva": "0xee24cb",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee24cb",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4147Bh]"
+  },
+  {
+   "string": "Work_Rate",
+   "str_rva": "0x1d41485",
+   "instr_rva": "0xee2510",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2510",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41485h]"
+  },
+  {
+   "string": "Aerial Reach",
+   "str_rva": "0x1d4148f",
+   "instr_rva": "0xee2552",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2552",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4148Fh]"
+  },
+  {
+   "string": "Aerial_Reach",
+   "str_rva": "0x1d4149c",
+   "instr_rva": "0xee2597",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2597",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4149Ch]"
+  },
+  {
+   "string": "Aerial Ability, sicore::CASE_INSENSITIVE",
+   "str_rva": "0x1d414a9",
+   "instr_rva": "0xee25d9",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee25d9",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D414A9h]"
+  },
+  {
+   "string": "Aerial_Ability",
+   "str_rva": "0x1d414d2",
+   "instr_rva": "0xee261b",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee261b",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D414D2h]"
+  },
+  {
+   "string": "Command Of Area",
+   "str_rva": "0x1d414e1",
+   "instr_rva": "0xee265d",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee265d",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D414E1h]"
+  },
+  {
+   "string": "Command_Of_Area",
+   "str_rva": "0x1d414f1",
+   "instr_rva": "0xee26a2",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee26a2",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D414F1h]"
+  },
+  {
+   "string": "Communication",
+   "str_rva": "0x1d41501",
+   "instr_rva": "0xee26e4",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee26e4",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41501h]"
+  },
+  {
+   "string": "GK Eccentricity",
+   "str_rva": "0x1d4150f",
+   "instr_rva": "0xee272a",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee272a",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4150Fh]"
+  },
+  {
+   "string": "Eccentricity",
+   "str_rva": "0x1d4151f",
+   "instr_rva": "0xee276f",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee276f",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4151Fh]"
+  },
+  {
+   "string": "Handling",
+   "str_rva": "0x1d4152c",
+   "instr_rva": "0xee27b1",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee27b1",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4152Ch]"
+  },
+  {
+   "string": "Kicking",
+   "str_rva": "0x1d41535",
+   "instr_rva": "0xee27f7",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee27f7",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41535h]"
+  },
+  {
+   "string": "One On Ones",
+   "str_rva": "0x1d4153d",
+   "instr_rva": "0xee283d",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee283d",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4153Dh]"
+  },
+  {
+   "string": "One_on_Ones",
+   "str_rva": "0x1d41549",
+   "instr_rva": "0xee2882",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2882",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41549h]"
+  },
+  {
+   "string": "Reflexes",
+   "str_rva": "0x1d41555",
+   "instr_rva": "0xee28c4",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee28c4",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41555h]"
+  },
+  {
+   "string": "Rushing Out",
+   "str_rva": "0x1d4155e",
+   "instr_rva": "0xee290a",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee290a",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4155Eh]"
+  },
+  {
+   "string": "Rushing_Out",
+   "str_rva": "0x1d4156a",
+   "instr_rva": "0xee294f",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee294f",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4156Ah]"
+  },
+  {
+   "string": "Tendency To Punch",
+   "str_rva": "0x1d41576",
+   "instr_rva": "0xee2991",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2991",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41576h]"
+  },
+  {
+   "string": "Tendency_To_Punch",
+   "str_rva": "0x1d41588",
+   "instr_rva": "0xee29d6",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee29d6",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41588h]"
+  },
+  {
+   "string": "Throwing",
+   "str_rva": "0x1d4159a",
+   "instr_rva": "0xee2a14",
+   "func_rva": "0xee1750",
+   "instr_va": "0x140ee2a14",
+   "func_va": "0x140ee1750",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4159Ah]"
+  },
+  {
+   "string": "city",
+   "str_rva": "0x1d41527",
+   "instr_rva": "0xf80c54",
+   "func_rva": "0xf80710",
+   "instr_va": "0x140f80c54",
+   "func_va": "0x140f80710",
+   "mnemonic": "414",
+   "disasm": "mov ecx,[141D41527h]"
+  },
+  {
+   "string": "Eccentricity",
+   "str_rva": "0x1d4151f",
+   "instr_rva": "0xf80c5d",
+   "func_rva": "0xf80710",
+   "instr_va": "0x140f80c5d",
+   "func_va": "0x140f80710",
+   "mnemonic": "414",
+   "disasm": "mov rcx,[141D4151Fh]"
+  },
+  {
+   "string": "Marking",
+   "str_rva": "0x1d41376",
+   "instr_rva": "0x104d2c7",
+   "func_rva": "0x103dcf0",
+   "instr_va": "0x14104d2c7",
+   "func_va": "0x14103dcf0",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D41376h]"
+  },
+  {
+   "string": "Eccentricity",
+   "str_rva": "0x1d4151f",
+   "instr_rva": "0x104f252",
+   "func_rva": "0x103dcf0",
+   "instr_va": "0x14104f252",
+   "func_va": "0x14103dcf0",
+   "mnemonic": "374",
+   "disasm": "lea rdx,[141D4151Fh]"
+  }
+ ]
+}

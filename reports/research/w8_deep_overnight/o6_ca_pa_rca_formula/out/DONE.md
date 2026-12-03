@@ -1,0 +1,1 @@
+Full 701,095-row people walk closed exactly; 517,459 type-2 rows joined with BASIC_PERSON CA/PA by ordinal. 349,033 valid rows regressed. Empirical coefficients are not native formula evidence; slot labels and RCA remain unknown. Read REPORT.md.

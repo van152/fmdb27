@@ -1,0 +1,4781 @@
+{
+  "scope": "GameAssembly.dll PE/.pdata + IL2CPP metadata v39 + USYM v2; static/offline",
+  "source_hashes": {
+    "GameAssembly.dll": "8b5707a924a6c8cb493cd67bc620be25a456ae5dc6b6f313f3f1d4f70fdeb552",
+    "global-metadata.dat": "a307ba7844c35d9e9ee2c63ac6dd2d4dac74ffb730ea903444fc1f0b0baac8fd",
+    "il2cpp.usym": "cd1c31ca5d86538ddc2d7eee5ac2e4e59ab3ce5be1056f5ba0dc3670caaa0f1b"
+  },
+  "image": {
+    "size": 59904472,
+    "image_base": "0x180000000",
+    "size_of_image": "0x3BD0000",
+    "sections": [
+      {
+        "name": ".text",
+        "virtual_address": 4096,
+        "virtual_size": 2778796,
+        "raw_offset": 1024,
+        "raw_size": 2779136
+      },
+      {
+        "name": "il2cpp",
+        "virtual_address": 2785280,
+        "virtual_size": 35051900,
+        "raw_offset": 2780160,
+        "raw_size": 35052032
+      },
+      {
+        "name": ".rdata",
+        "virtual_address": 37838848,
+        "virtual_size": 14822820,
+        "raw_offset": 37832192,
+        "raw_size": 14822912
+      },
+      {
+        "name": ".data",
+        "virtual_address": 52662272,
+        "virtual_size": 6487008,
+        "raw_offset": 52655104,
+        "raw_size": 3678208
+      },
+      {
+        "name": ".pdata",
+        "virtual_address": 59150336,
+        "virtual_size": 2129268,
+        "raw_offset": 56333312,
+        "raw_size": 2129408
+      },
+      {
+        "name": "_RDATA",
+        "virtual_address": 61280256,
+        "virtual_size": 48,
+        "raw_offset": 58462720,
+        "raw_size": 512
+      },
+      {
+        "name": ".fptable",
+        "virtual_address": 61284352,
+        "virtual_size": 256,
+        "raw_offset": 58463232,
+        "raw_size": 512
+      },
+      {
+        "name": ".reloc",
+        "virtual_address": 61288448,
+        "virtual_size": 1425424,
+        "raw_offset": 58463744,
+        "raw_size": 1425920
+      }
+    ]
+  },
+  "schema_reconstruction": {
+    "catalog_type": "FM.Lattice.SkinCatalog",
+    "catalog_declared_fields_in_metadata_order": [
+      "m_skinsRoot",
+      "m_registration",
+      "m_skins"
+    ],
+    "catalog_methods": [
+      ".ctor",
+      "get_Skins",
+      "Resolve",
+      "Rescan",
+      "CollectSkin"
+    ],
+    "manifest_filename_literal": {
+      "index": 30148,
+      "literal_data_offset": 783308,
+      "literal_file_offset": 912988,
+      "text": "skin.json"
+    },
+    "manifest_type": "FM.Lattice.SkinManifest",
+    "manifest_declared_fields_in_metadata_order": [
+      "Name",
+      "Sheets"
+    ],
+    "candidate_serialized_member_names": [
+      "Name",
+      "Sheets"
+    ],
+    "parse_method": {
+      "index": 140894,
+      "name": "TryParse",
+      "native_rva": "0x41E2FD",
+      "usym_source": {
+        "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinManifest.cs",
+        "line": 33,
+        "usym_record_index": 148897,
+        "usym_rva": "0x41E2FD"
+      },
+      "runtime_function": {
+        "begin_rva": "0x41E2F0",
+        "end_rva": "0x41E382"
+      }
+    },
+    "literal_parse_diagnostics": [
+      {
+        "index": 663,
+        "literal_data_offset": 18850,
+        "literal_file_offset": 148530,
+        "text": "': skin.json is malformed or lists no sheets."
+      },
+      {
+        "index": 22600,
+        "literal_data_offset": 666044,
+        "literal_file_offset": 795724,
+        "text": "[Skins] Failed to parse skin.json: "
+      },
+      {
+        "index": 30148,
+        "literal_data_offset": 783308,
+        "literal_file_offset": 912988,
+        "text": "skin.json"
+      }
+    ],
+    "confirmed_wire_format": "skin.json is named by metadata literal; SkinManifest declares Name and Sheets and exposes TryParse. Serializer key matching/case, required Name rules, and YAML/XML support are not claimed from names alone.",
+    "yaml_xml_evidence": {
+      "yaml": "not established",
+      "xml": "not established"
+    }
+  },
+  "asset_loader": {
+    "types": {
+      "FM.Lattice.SkinCatalog": {
+        "type_index": 19356,
+        "namespace": "FM.Lattice",
+        "name": "SkinCatalog",
+        "full_name": "FM.Lattice.SkinCatalog",
+        "assembly": "FM.Lattice",
+        "token": "0x0200000C",
+        "method_count": 5,
+        "field_count": 3,
+        "property_count": 1,
+        "methods": [
+          {
+            "index": 140882,
+            "name": ".ctor",
+            "native_rva": "0x41D340",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+              "line": 44,
+              "usym_record_index": 148485,
+              "usym_rva": "0x41D340"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41D310",
+              "end_rva": "0x41D3D0"
+            }
+          },
+          {
+            "index": 140883,
+            "name": "get_Skins",
+            "native_rva": "0x41C69D",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+              "line": 57,
+              "usym_record_index": 148176,
+              "usym_rva": "0x41C69D"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41C610",
+              "end_rva": "0x41CC43"
+            }
+          },
+          {
+            "index": 140884,
+            "name": "Resolve",
+            "native_rva": "0x41C6AD",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+              "line": 70,
+              "usym_record_index": 148177,
+              "usym_rva": "0x41C6AD"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41C610",
+              "end_rva": "0x41CC43"
+            }
+          },
+          {
+            "index": 140885,
+            "name": "Rescan",
+            "native_rva": "0x41DA60",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+              "line": 114,
+              "usym_record_index": 148695,
+              "usym_rva": "0x41DA60"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            }
+          },
+          {
+            "index": 140886,
+            "name": "CollectSkin",
+            "native_rva": "0x41DA89",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+              "line": 118,
+              "usym_record_index": 148698,
+              "usym_rva": "0x41DA89"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "index": 89899,
+            "name": "m_skinsRoot",
+            "type_tag_raw": "0x9F69",
+            "byte_offset": null
+          },
+          {
+            "index": 89900,
+            "name": "m_registration",
+            "type_tag_raw": "0xCB8F",
+            "byte_offset": null
+          },
+          {
+            "index": 89901,
+            "name": "m_skins",
+            "type_tag_raw": "0x3CEB",
+            "byte_offset": null
+          }
+        ]
+      },
+      "FM.Lattice.SkinManifest": {
+        "type_index": 19357,
+        "namespace": "FM.Lattice",
+        "name": "SkinManifest",
+        "full_name": "FM.Lattice.SkinManifest",
+        "assembly": "FM.Lattice",
+        "token": "0x0200000F",
+        "method_count": 1,
+        "field_count": 2,
+        "property_count": 0,
+        "methods": [
+          {
+            "index": 140894,
+            "name": "TryParse",
+            "native_rva": "0x41E2FD",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinManifest.cs",
+              "line": 33,
+              "usym_record_index": 148897,
+              "usym_rva": "0x41E2FD"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41E2F0",
+              "end_rva": "0x41E382"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "index": 89907,
+            "name": "Name",
+            "type_tag_raw": "0x9F65",
+            "byte_offset": null
+          },
+          {
+            "index": 89908,
+            "name": "Sheets",
+            "type_tag_raw": "0x5B0F",
+            "byte_offset": null
+          }
+        ]
+      },
+      "FM.Lattice.SkinReloadInput": {
+        "type_index": 19358,
+        "namespace": "FM.Lattice",
+        "name": "SkinReloadInput",
+        "full_name": "FM.Lattice.SkinReloadInput",
+        "assembly": "FM.Lattice",
+        "token": "0x02000010",
+        "method_count": 3,
+        "field_count": 2,
+        "property_count": 0,
+        "methods": [
+          {
+            "index": 140895,
+            "name": ".ctor",
+            "native_rva": "0x41E390",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+              "line": 31,
+              "usym_record_index": 148913,
+              "usym_rva": "0x41E390"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41E390",
+              "end_rva": "0x41E3E2"
+            }
+          },
+          {
+            "index": 140896,
+            "name": "Initialise",
+            "native_rva": "0x41E394",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+              "line": 35,
+              "usym_record_index": 148914,
+              "usym_rva": "0x41E394"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41E390",
+              "end_rva": "0x41E3E2"
+            }
+          },
+          {
+            "index": 140897,
+            "name": "OnReloadPerformed",
+            "native_rva": "0x41E544",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+              "line": 53,
+              "usym_record_index": 148949,
+              "usym_rva": "0x41E544"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41E540",
+              "end_rva": "0x41E57E"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "index": 89909,
+            "name": "s_instance",
+            "type_tag_raw": "0x9CBE",
+            "byte_offset": null
+          },
+          {
+            "index": 89910,
+            "name": "m_action",
+            "type_tag_raw": "0x80A3",
+            "byte_offset": null
+          }
+        ]
+      },
+      "SI.Lattice.uss.ConfinedSkinResolver": {
+        "type_index": 19691,
+        "namespace": "SI.Lattice.uss",
+        "name": "ConfinedSkinResolver",
+        "full_name": "SI.Lattice.uss.ConfinedSkinResolver",
+        "assembly": "SI.Lattice",
+        "token": "0x02000002",
+        "method_count": 3,
+        "field_count": 0,
+        "property_count": 0,
+        "methods": [
+          {
+            "index": 142492,
+            "name": "Create",
+            "native_rva": "0x194F8B4",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 22,
+              "usym_record_index": 2496694,
+              "usym_rva": "0x194F8B4"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194F870",
+              "end_rva": "0x194F8CA"
+            }
+          },
+          {
+            "index": 142493,
+            "name": "TryConfinePath",
+            "native_rva": "0x194F990",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 87,
+              "usym_record_index": 2496720,
+              "usym_rva": "0x194F990"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194F990",
+              "end_rva": "0x194FB15"
+            }
+          },
+          {
+            "index": 142494,
+            "name": "IsWithin",
+            "native_rva": "0x194F9A5",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 93,
+              "usym_record_index": 2496721,
+              "usym_rva": "0x194F9A5"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194F990",
+              "end_rva": "0x194FB15"
+            }
+          }
+        ],
+        "fields": []
+      },
+      "SI.Lattice.uss.FileSkinAssetLoader": {
+        "type_index": 19692,
+        "namespace": "SI.Lattice.uss",
+        "name": "FileSkinAssetLoader",
+        "full_name": "SI.Lattice.uss.FileSkinAssetLoader",
+        "assembly": "SI.Lattice",
+        "token": "0x02000004",
+        "method_count": 8,
+        "field_count": 1,
+        "property_count": 0,
+        "methods": [
+          {
+            "index": 142497,
+            "name": ".ctor",
+            "native_rva": "0x19503E0",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 38,
+              "usym_record_index": 2496933,
+              "usym_rva": "0x19503E0"
+            },
+            "runtime_function": {
+              "begin_rva": "0x19503E0",
+              "end_rva": "0x195040A"
+            }
+          },
+          {
+            "index": 142498,
+            "name": "Load",
+            "native_rva": "0x1950290",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 62,
+              "usym_record_index": 2496907,
+              "usym_rva": "0x1950290"
+            },
+            "runtime_function": {
+              "begin_rva": "0x1950290",
+              "end_rva": "0x19503D9"
+            }
+          },
+          {
+            "index": 142499,
+            "name": "LoadTexture",
+            "native_rva": "0x19501D0",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 90,
+              "usym_record_index": 2496892,
+              "usym_rva": "0x19501D0"
+            },
+            "runtime_function": {
+              "begin_rva": "0x19501D0",
+              "end_rva": "0x195028A"
+            }
+          },
+          {
+            "index": 142500,
+            "name": "LoadFont",
+            "native_rva": "0x194FE10",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 113,
+              "usym_record_index": 2496817,
+              "usym_rva": "0x194FE10"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194FE10",
+              "end_rva": "0x19500C9"
+            }
+          },
+          {
+            "index": 142501,
+            "name": "ChainToFamilyOriginal",
+            "native_rva": "0x194FE23",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 123,
+              "usym_record_index": 2496818,
+              "usym_rva": "0x194FE23"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194FE10",
+              "end_rva": "0x19500C9"
+            }
+          },
+          {
+            "index": 142502,
+            "name": "DestroyTexture",
+            "native_rva": "0x19500D9",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 149,
+              "usym_record_index": 2496861,
+              "usym_rva": "0x19500D9"
+            },
+            "runtime_function": {
+              "begin_rva": "0x19500D0",
+              "end_rva": "0x19500FD"
+            }
+          },
+          {
+            "index": 142503,
+            "name": "IsSupportedImage",
+            "native_rva": "0x1950100",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 163,
+              "usym_record_index": 2496868,
+              "usym_rva": "0x1950100"
+            },
+            "runtime_function": {
+              "begin_rva": "0x1950100",
+              "end_rva": "0x1950152"
+            }
+          },
+          {
+            "index": 142504,
+            "name": "IsSupportedFont",
+            "native_rva": "0x1950109",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 169,
+              "usym_record_index": 2496869,
+              "usym_rva": "0x1950109"
+            },
+            "runtime_function": {
+              "begin_rva": "0x1950100",
+              "end_rva": "0x1950152"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "index": 91023,
+            "name": "m_originalProvider",
+            "type_tag_raw": "0x7D32",
+            "byte_offset": null
+          }
+        ]
+      },
+      "SI.Lattice.uss.SIStylesheetParser": {
+        "type_index": 19695,
+        "namespace": "SI.Lattice.uss",
+        "name": "SIStylesheetParser",
+        "full_name": "SI.Lattice.uss.SIStylesheetParser",
+        "assembly": "SI.Lattice",
+        "token": "0x02000007",
+        "method_count": 4,
+        "field_count": 1,
+        "property_count": 1,
+        "methods": [
+          {
+            "index": 142507,
+            "name": "get_Errors",
+            "native_rva": "0x1950A80",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 24,
+              "usym_record_index": 2497113,
+              "usym_rva": "0x1950A80"
+            },
+            "runtime_function": {
+              "begin_rva": "0x1950A80",
+              "end_rva": "0x1950B2E"
+            }
+          },
+          {
+            "index": 142508,
+            "name": ".ctor",
+            "native_rva": "0x1950A20",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 43,
+              "usym_record_index": 2497099,
+              "usym_rva": "0x1950A20"
+            },
+            "runtime_function": {
+              "begin_rva": "0x1950A20",
+              "end_rva": "0x1950A78"
+            }
+          },
+          {
+            "index": 142509,
+            "name": "Parse",
+            "native_rva": "0x19509B0",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 48,
+              "usym_record_index": 2497080,
+              "usym_rva": "0x19509B0"
+            },
+            "runtime_function": {
+              "begin_rva": "0x19509B0",
+              "end_rva": "0x1950A1C"
+            }
+          },
+          {
+            "index": 142510,
+            "name": "HandleError",
+            "native_rva": "0x194FD90",
+            "usym_source": {
+              "source_file": "<BYOG_PATH>",
+              "line": 54,
+              "usym_record_index": 2496801,
+              "usym_rva": "0x194FD90"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194FD90",
+              "end_rva": "0x194FE10"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "index": 91024,
+            "name": "m_errors",
+            "type_tag_raw": "0x3B70",
+            "byte_offset": null
+          }
+        ]
+      },
+      "SI.Lattice.uss.UssAssetResolver": {
+        "type_index": 19696,
+        "namespace": "SI.Lattice.uss",
+        "name": "UssAssetResolver",
+        "full_name": "SI.Lattice.uss.UssAssetResolver",
+        "assembly": "SI.Lattice",
+        "token": "0x02000008",
+        "method_count": 2,
+        "field_count": 0,
+        "property_count": 0,
+        "methods": [
+          {
+            "index": 142511,
+            "name": ".ctor",
+            "native_rva": "0x194F8E5",
+            "usym_source": {
+              "source_file": "<no-source>",
+              "line": 1,
+              "usym_record_index": 2496700,
+              "usym_rva": "0x194F8E5"
+            },
+            "runtime_function": {
+              "begin_rva": "0x194F8CA",
+              "end_rva": "0x194F966"
+            }
+          },
+          {
+            "index": 142512,
+            "name": "Invoke",
+            "native_rva": "0x1951332",
+            "usym_source": {
+              "source_file": "<no-source>",
+              "line": 1,
+              "usym_record_index": 2497324,
+              "usym_rva": "0x1951332"
+            },
+            "runtime_function": {
+              "begin_rva": "0x19510C0",
+              "end_rva": "0x195183A"
+            }
+          }
+        ],
+        "fields": []
+      },
+      "FM.Lattice.StyleSheetLocalResourceProvider": {
+        "type_index": 19363,
+        "namespace": "FM.Lattice",
+        "name": "StyleSheetLocalResourceProvider",
+        "full_name": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "assembly": "FM.Lattice",
+        "token": "0x02000013",
+        "method_count": 7,
+        "field_count": 3,
+        "property_count": 1,
+        "methods": [
+          {
+            "index": 140901,
+            "name": ".ctor",
+            "native_rva": "0x41D1E5",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 97,
+              "usym_record_index": 148441,
+              "usym_rva": "0x41D1E5"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41D030",
+              "end_rva": "0x41D2F9"
+            }
+          },
+          {
+            "index": 140902,
+            "name": "get_GetResourceType",
+            "native_rva": "0x41EB30",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 113,
+              "usym_record_index": 149093,
+              "usym_rva": "0x41EB30"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41EB30",
+              "end_rva": "0x41EF04"
+            }
+          },
+          {
+            "index": 140903,
+            "name": "Provide",
+            "native_rva": "0x41EB5B",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 117,
+              "usym_record_index": 149095,
+              "usym_rva": "0x41EB5B"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41EB30",
+              "end_rva": "0x41EF04"
+            }
+          },
+          {
+            "index": 140904,
+            "name": "TryGetDiagnostics",
+            "native_rva": "0x41E78C",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 174,
+              "usym_record_index": 149002,
+              "usym_rva": "0x41E78C"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41E6A0",
+              "end_rva": "0x41E9D2"
+            }
+          },
+          {
+            "index": 140905,
+            "name": "CanProvide",
+            "native_rva": "0x41E9E6",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 179,
+              "usym_record_index": 149060,
+              "usym_rva": "0x41E9E6"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41E9E0",
+              "end_rva": "0x41EA83"
+            }
+          },
+          {
+            "index": 140906,
+            "name": "Release",
+            "native_rva": "0x41EA90",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 208,
+              "usym_record_index": 149072,
+              "usym_rva": "0x41EA90"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41EA90",
+              "end_rva": "0x41EAA4"
+            }
+          },
+          {
+            "index": 140907,
+            "name": "DestroyLoadedFont",
+            "native_rva": "0x41EA96",
+            "usym_source": {
+              "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+              "line": 215,
+              "usym_record_index": 149073,
+              "usym_rva": "0x41EA96"
+            },
+            "runtime_function": {
+              "begin_rva": "0x41EA90",
+              "end_rva": "0x41EAA4"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "index": 89913,
+            "name": "m_assetsBySheet",
+            "type_tag_raw": "0x1DD1",
+            "byte_offset": null
+          },
+          {
+            "index": 89914,
+            "name": "m_diagnosticsByKey",
+            "type_tag_raw": "0x1D9F",
+            "byte_offset": null
+          },
+          {
+            "index": 89915,
+            "name": "m_originalProvider",
+            "type_tag_raw": "0x7D32",
+            "byte_offset": null
+          }
+        ]
+      }
+    },
+    "extension_string_literals": [
+      {
+        "index": 1362,
+        "literal_data_offset": 38171,
+        "literal_file_offset": 167851,
+        "text": ".jpeg"
+      },
+      {
+        "index": 1363,
+        "literal_data_offset": 38176,
+        "literal_file_offset": 167856,
+        "text": ".jpg"
+      },
+      {
+        "index": 1369,
+        "literal_data_offset": 38203,
+        "literal_file_offset": 167883,
+        "text": ".otf"
+      },
+      {
+        "index": 1370,
+        "literal_data_offset": 38207,
+        "literal_file_offset": 167887,
+        "text": ".png"
+      },
+      {
+        "index": 1375,
+        "literal_data_offset": 38243,
+        "literal_file_offset": 167923,
+        "text": ".ttf"
+      }
+    ],
+    "extension_association_caveat": "Literal presence alone does not assign a literal to IsSupportedImage/IsSupportedFont; native body xrefs are recorded separately.",
+    "native_static_evidence": {
+      "skin_catalog_rescan": {
+        "function_start_rva": "0x41DA60",
+        "function_end_rva": "0x41DEF3",
+        "method_labels": [
+          "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+          "FM.Lattice.SkinCatalog::CollectSkin [method#140886]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x41DAB4",
+            "target_rva": "0x1E1E80",
+            "kind": "call",
+            "instruction_bytes": "e8c743dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAC6",
+            "target_rva": "0x162BFB0",
+            "kind": "call",
+            "instruction_bytes": "e8e5e42001",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x162BFB0",
+              "end_rva": "0x162C10C"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAD3",
+            "target_rva": "0x161A760",
+            "kind": "call",
+            "instruction_bytes": "e888cc1f01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161A760",
+              "end_rva": "0x161A7DF"
+            },
+            "target_managed_candidates": [
+              "System.IO.File::Exists [method#37015]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAE5",
+            "target_rva": "0x161B810",
+            "kind": "call",
+            "instruction_bytes": "e826dd1f01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161B810",
+              "end_rva": "0x161B869"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAF8",
+            "target_rva": "0x41E2F0",
+            "kind": "call",
+            "instruction_bytes": "e8f3070000",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41E2F0",
+              "end_rva": "0x41E382"
+            },
+            "target_managed_candidates": [
+              "<>c::<Rescan>b__12_0 [method#140893]",
+              "FM.Lattice.SkinManifest::TryParse [method#140894]"
+            ],
+            "graph_target_node": "fn_0041E2F0_0041E382"
+          },
+          {
+            "instruction_rva": "0x41DB38",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e86342dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DB4D",
+            "target_rva": "0xE81D50",
+            "kind": "call",
+            "instruction_bytes": "e8fe41a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xE81D50",
+              "end_rva": "0xE81E02"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DB77",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e82442dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DB8C",
+            "target_rva": "0xE81D50",
+            "kind": "call",
+            "instruction_bytes": "e8bf41a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xE81D50",
+              "end_rva": "0xE81E02"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DBE6",
+            "target_rva": "0x194FB20",
+            "kind": "call",
+            "instruction_bytes": "e8351f5301",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x194FB20",
+              "end_rva": "0x194FD89"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DBFA",
+            "target_rva": "0x161A760",
+            "kind": "call",
+            "instruction_bytes": "e861cb1f01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161A760",
+              "end_rva": "0x161A7DF"
+            },
+            "target_managed_candidates": [
+              "System.IO.File::Exists [method#37015]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DC2A",
+            "target_rva": "0x152FC60",
+            "kind": "call",
+            "instruction_bytes": "e831201101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FC60",
+              "end_rva": "0x152FF1F"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DC48",
+            "target_rva": "0x1535C00",
+            "kind": "call",
+            "instruction_bytes": "e8b37f1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1535C00",
+              "end_rva": "0x1535C3B"
+            },
+            "target_managed_candidates": [
+              "System.String::System.IConvertible.ToType [method#26472]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DC63",
+            "target_rva": "0x41D8C0",
+            "kind": "call",
+            "instruction_bytes": "e858fcffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41D8C0",
+              "end_rva": "0x41D8F2"
+            },
+            "target_managed_candidates": [
+              "TrackingSkinAssetLoader::DestroyLoaded [method#140912]",
+              "LoadedSheetAssets::.ctor [method#140913]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCA1",
+            "target_rva": "0xE83620",
+            "kind": "call",
+            "instruction_bytes": "e87a59a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xE83620",
+              "end_rva": "0xE836CE"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCA6",
+            "target_rva": "0x41DCCB",
+            "kind": "jmp",
+            "instruction_bytes": "eb23",
+            "relative_offset": 1,
+            "relative_size": 1,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DCC6",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e85532dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCD8",
+            "target_rva": "0x2B83B0",
+            "kind": "call",
+            "instruction_bytes": "e8d3a6e9ff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCE1",
+            "target_rva": "0x41DBB3",
+            "kind": "jmp",
+            "instruction_bytes": "e9cdfeffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DCF2",
+            "target_rva": "0x1E0FA0",
+            "kind": "call",
+            "instruction_bytes": "e8a932dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD12",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e80932dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD36",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8e531dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD4A",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8d131dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD5A",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8c131dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD6E",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8ad31dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD78",
+            "target_rva": "0x152F9F0",
+            "kind": "call",
+            "instruction_bytes": "e8731c1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152F9F0",
+              "end_rva": "0x152FBD7"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26482]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD82",
+            "target_rva": "0x20C0120",
+            "kind": "call",
+            "instruction_bytes": "e89923ca01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20C0120",
+              "end_rva": "0x20C0176"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DDAE",
+            "target_rva": "0xE83520",
+            "kind": "call",
+            "instruction_bytes": "e86d57a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DDCA",
+            "target_rva": "0x1533FC0",
+            "kind": "call",
+            "instruction_bytes": "e8f1611101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1533FC0",
+              "end_rva": "0x1534026"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DDE9",
+            "target_rva": "0x41DE00",
+            "kind": "jmp",
+            "instruction_bytes": "eb15",
+            "relative_offset": 1,
+            "relative_size": 1,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DE1D",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e87e3fdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE30",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8eb30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE40",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8db30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE50",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8cb30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE8B",
+            "target_rva": "0xED5D90",
+            "kind": "call",
+            "instruction_bytes": "e8007fab00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xED5D90",
+              "end_rva": "0xED5E33"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE90",
+            "target_rva": "0x41DD87",
+            "kind": "jmp",
+            "instruction_bytes": "e9f2feffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DEAC",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e86f30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DEB1",
+            "target_rva": "0x41DD87",
+            "kind": "jmp",
+            "instruction_bytes": "e9d1feffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DEDD",
+            "target_rva": "0x152FC60",
+            "kind": "call",
+            "instruction_bytes": "e87e1d1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FC60",
+              "end_rva": "0x152FF1F"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DEE2",
+            "target_rva": "0x41DD7D",
+            "kind": "jmp",
+            "instruction_bytes": "e996feffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DEE7",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8043fdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DEED",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8fe3edcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x41DAA2",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0dc76bf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x41DAB9",
+            "target_rva": "0x33A15F0",
+            "instruction_bytes": "488b15303bf802",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x339F9F0",
+            "raw_qword_le": "0x00000000A000EB89"
+          },
+          {
+            "instruction_rva": "0x41DB2E",
+            "target_rva": "0x33AA358",
+            "instruction_bytes": "488b0d23c8f802",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33A8758",
+            "raw_qword_le": "0x00000000200079A1"
+          },
+          {
+            "instruction_rva": "0x41DB3D",
+            "target_rva": "0x331EF60",
+            "instruction_bytes": "4c8b051c14f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D360",
+            "raw_qword_le": "0x00000000C0038CE3"
+          },
+          {
+            "instruction_rva": "0x41DB70",
+            "target_rva": "0x339BC80",
+            "instruction_bytes": "488b0d09e1f702",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x339A080",
+            "ascii_cstring": "Av"
+          },
+          {
+            "instruction_rva": "0x41DB7C",
+            "target_rva": "0x336C398",
+            "instruction_bytes": "4c8b0515e8f402",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x336A798",
+            "raw_qword_le": "0x00000000C007671B"
+          },
+          {
+            "instruction_rva": "0x41DC1A",
+            "target_rva": "0x334DCD0",
+            "instruction_bytes": "488b15af00f302",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334C0D0",
+            "raw_qword_le": "0x00000000A0000AC5"
+          },
+          {
+            "instruction_rva": "0x41DC6C",
+            "target_rva": "0x331F058",
+            "instruction_bytes": "4c8b05e513f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D458",
+            "raw_qword_le": "0x00000000C0038CE5"
+          },
+          {
+            "instruction_rva": "0x41DCCB",
+            "target_rva": "0x336C488",
+            "instruction_bytes": "4c8b05b6e7f402",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x336A888",
+            "raw_qword_le": "0x00000000C007671D"
+          },
+          {
+            "instruction_rva": "0x41DCE6",
+            "target_rva": "0x335D998",
+            "instruction_bytes": "488b0dabfcf302",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x335BD98",
+            "raw_qword_le": "0x000000002000B615"
+          },
+          {
+            "instruction_rva": "0x41DD03",
+            "target_rva": "0x33290E0",
+            "instruction_bytes": "488b15d6b3f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33274E0",
+            "raw_qword_le": "0x00000000A000B093"
+          },
+          {
+            "instruction_rva": "0x41DD3B",
+            "target_rva": "0x3323998",
+            "instruction_bytes": "488b15565cf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321D98",
+            "raw_qword_le": "0x00000000A000052B"
+          },
+          {
+            "instruction_rva": "0x41DD5F",
+            "target_rva": "0x33213F0",
+            "instruction_bytes": "488b158a36f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331F7F0",
+            "raw_qword_le": "0x00000000A00004D9"
+          },
+          {
+            "instruction_rva": "0x41DDA1",
+            "target_rva": "0x331F148",
+            "instruction_bytes": "4c8b05a013f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D548",
+            "raw_qword_le": "0x00000000C0038CE9"
+          },
+          {
+            "instruction_rva": "0x41DE13",
+            "target_rva": "0x331F198",
+            "instruction_bytes": "488b0d7e13f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D598",
+            "raw_qword_le": "0x0000000020019C43"
+          },
+          {
+            "instruction_rva": "0x41DE62",
+            "target_rva": "0x3323BF8",
+            "instruction_bytes": "4c8b058f5df002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321FF8",
+            "raw_qword_le": "0x00000000C0076DDD"
+          },
+          {
+            "instruction_rva": "0x41DEC9",
+            "target_rva": "0x3323B80",
+            "instruction_bytes": "4c8b05b05cf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321F80",
+            "raw_qword_le": "0x00000000A000052F"
+          },
+          {
+            "instruction_rva": "0x41DED3",
+            "target_rva": "0x33290E0",
+            "instruction_bytes": "488b0d06b2f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33274E0",
+            "raw_qword_le": "0x00000000A000B093"
+          }
+        ]
+      },
+      "skin_manifest_try_parse": {
+        "function_start_rva": "0x41E2F0",
+        "function_end_rva": "0x41E382",
+        "method_labels": [
+          "FM.Lattice.SkinManifest::TryParse [method#140894]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x41E304",
+            "target_rva": "0xBC9CA0",
+            "kind": "call",
+            "instruction_bytes": "e897b97a00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xBC9CA0",
+              "end_rva": "0xBC9D28"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E312",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8092cdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E31E",
+            "target_rva": "0x41E376",
+            "kind": "jmp",
+            "instruction_bytes": "eb56",
+            "relative_offset": 1,
+            "relative_size": 1,
+            "target_function": {
+              "begin_rva": "0x41E2F0",
+              "end_rva": "0x41E382"
+            },
+            "target_managed_candidates": [
+              "<>c::<Rescan>b__12_0 [method#140893]",
+              "FM.Lattice.SkinManifest::TryParse [method#140894]"
+            ],
+            "graph_target_node": "fn_0041E2F0_0041E382"
+          },
+          {
+            "instruction_rva": "0x41E344",
+            "target_rva": "0x1E1BC0",
+            "kind": "call",
+            "instruction_bytes": "e87738dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E352",
+            "target_rva": "0x152FFD0",
+            "kind": "call",
+            "instruction_bytes": "e8791c1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FFD0",
+              "end_rva": "0x1530006"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26478]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E35C",
+            "target_rva": "0x20C0120",
+            "kind": "call",
+            "instruction_bytes": "e8bf1dca01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20C0120",
+              "end_rva": "0x20C0176"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E36F",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8ac2bdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E37C",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e86f3adcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x41E2FD",
+            "target_rva": "0x3327720",
+            "instruction_bytes": "488b151c94f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3325B20",
+            "raw_qword_le": "0x00000000C0079655"
+          },
+          {
+            "instruction_rva": "0x41E33D",
+            "target_rva": "0x3328FE8",
+            "instruction_bytes": "488d0da4acf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33273E8",
+            "raw_qword_le": "0x00000000A000B091"
+          }
+        ]
+      },
+      "confined_skin_resolver": {
+        "function_start_rva": "0x194F990",
+        "function_end_rva": "0x194FB15",
+        "method_labels": [
+          "SI.Lattice.uss.ConfinedSkinResolver::TryConfinePath [method#142493]",
+          "SI.Lattice.uss.ConfinedSkinResolver::IsWithin [method#142494]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x194F9B8",
+            "target_rva": "0x1E0FA0",
+            "kind": "call",
+            "instruction_bytes": "e8e31589fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194F9D0",
+            "target_rva": "0x1E1E80",
+            "kind": "call",
+            "instruction_bytes": "e8ab2489fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA1C",
+            "target_rva": "0x1537D40",
+            "kind": "call",
+            "instruction_bytes": "e81f83beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1537D40",
+              "end_rva": "0x1537D7A"
+            },
+            "target_managed_candidates": [
+              "System.String::TrimEnd [method#26537]",
+              "System.String::TrimEnd [method#26538]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA43",
+            "target_rva": "0x15E5E80",
+            "kind": "call",
+            "instruction_bytes": "e83864c9ff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA51",
+            "target_rva": "0x152FFD0",
+            "kind": "call",
+            "instruction_bytes": "e87a05beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FFD0",
+              "end_rva": "0x1530006"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26478]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA65",
+            "target_rva": "0x1E0FA0",
+            "kind": "call",
+            "instruction_bytes": "e8361589fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAAD",
+            "target_rva": "0x1537D40",
+            "kind": "call",
+            "instruction_bytes": "e88e82beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1537D40",
+              "end_rva": "0x1537D7A"
+            },
+            "target_managed_candidates": [
+              "System.String::TrimEnd [method#26537]",
+              "System.String::TrimEnd [method#26538]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAD3",
+            "target_rva": "0x15E5E80",
+            "kind": "call",
+            "instruction_bytes": "e8a863c9ff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAE1",
+            "target_rva": "0x152FFD0",
+            "kind": "call",
+            "instruction_bytes": "e8ea04beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FFD0",
+              "end_rva": "0x1530006"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26478]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAFA",
+            "target_rva": "0x1537510",
+            "kind": "call",
+            "instruction_bytes": "e8117abeff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1537510",
+              "end_rva": "0x15376A0"
+            },
+            "target_managed_candidates": [
+              "System.String::StartsWith [method#26419]",
+              "System.String::StartsWith [method#26420]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FB0F",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8dc2289fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x194F9A5",
+            "target_rva": "0x3350800",
+            "instruction_bytes": "488b0d540ea001",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334EC00",
+            "raw_qword_le": "0x000000002000B109"
+          },
+          {
+            "instruction_rva": "0x194F9BD",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0dac4c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194F9D5",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0d944c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194F9F4",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b05754c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FA21",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0d484c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FA56",
+            "target_rva": "0x3350800",
+            "instruction_bytes": "488b0da30da001",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334EC00",
+            "raw_qword_le": "0x000000002000B109"
+          },
+          {
+            "instruction_rva": "0x194FA73",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0df64b9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FA89",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0de04b9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FAB2",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0db74b9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          }
+        ]
+      },
+      "file_skin_asset_loader_load": {
+        "function_start_rva": "0x1950290",
+        "function_end_rva": "0x19503D9",
+        "method_labels": [
+          "SI.Lattice.uss.FileSkinAssetLoader::Load [method#142498]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x19502A9",
+            "target_rva": "0x161B5C0",
+            "kind": "call",
+            "instruction_bytes": "e812b3ccff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161B5C0",
+              "end_rva": "0x161B7A6"
+            },
+            "target_managed_candidates": [
+              "System.IO.File::WriteAllText [method#37025]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502B8",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e8e31a89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502CE",
+            "target_rva": "0x20EF150",
+            "kind": "call",
+            "instruction_bytes": "e87dee7900",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20EF150",
+              "end_rva": "0x20EF188"
+            },
+            "target_managed_candidates": [
+              "UnityEngine.Texture2D::.ctor [method#71448]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502E3",
+            "target_rva": "0x1E1E80",
+            "kind": "call",
+            "instruction_bytes": "e8981b89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502ED",
+            "target_rva": "0x162CA10",
+            "kind": "call",
+            "instruction_bytes": "e81ec7cdff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x162CA10",
+              "end_rva": "0x162CB78"
+            },
+            "target_managed_candidates": [
+              "System.IO.Path::GetFileName [method#37373]",
+              "System.IO.Path::GetFileNameWithoutExtension [method#37374]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502FB",
+            "target_rva": "0x21115E0",
+            "kind": "call",
+            "instruction_bytes": "e8e0127c00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950309",
+            "target_rva": "0x2144BD0",
+            "kind": "call",
+            "instruction_bytes": "e8c2487f00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x2144BD0",
+              "end_rva": "0x2144C99"
+            },
+            "target_managed_candidates": [
+              "UnityEngine.ImageConversion::LoadImage [method#143194]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950314",
+            "target_rva": "0x20B7B90",
+            "kind": "call",
+            "instruction_bytes": "e877787600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950322",
+            "target_rva": "0x2110230",
+            "kind": "call",
+            "instruction_bytes": "e809ff7b00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950339",
+            "target_rva": "0x2110290",
+            "kind": "call",
+            "instruction_bytes": "e852ff7b00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950387",
+            "target_rva": "0x1E1BC0",
+            "kind": "call",
+            "instruction_bytes": "e8341889fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950396",
+            "target_rva": "0x1E1BC0",
+            "kind": "call",
+            "instruction_bytes": "e8251889fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19503B2",
+            "target_rva": "0x152F8F0",
+            "kind": "call",
+            "instruction_bytes": "e839f5bdff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152F8F0",
+              "end_rva": "0x152F954"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26480]",
+              "System.String::Concat [method#26481]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19503BC",
+            "target_rva": "0x20C0120",
+            "kind": "call",
+            "instruction_bytes": "e85ffd7600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20C0120",
+              "end_rva": "0x20C0176"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19503D3",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8181a89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x19502B1",
+            "target_rva": "0x3389928",
+            "instruction_bytes": "488b0d7096a301",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3387D28",
+            "raw_qword_le": "0x000000002001473F"
+          },
+          {
+            "instruction_rva": "0x19502D3",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0d96439d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x1950380",
+            "target_rva": "0x33237D8",
+            "instruction_bytes": "488d0d51349d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321BD8",
+            "raw_qword_le": "0x00000000A0000527"
+          },
+          {
+            "instruction_rva": "0x195038F",
+            "target_rva": "0x332A4C8",
+            "instruction_bytes": "488d0d32a19d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33288C8",
+            "raw_qword_le": "0x00000000A000B0BD"
+          }
+        ]
+      },
+      "supported_asset_predicates": {
+        "function_start_rva": "0x1950100",
+        "function_end_rva": "0x1950152",
+        "method_labels": [
+          "SI.Lattice.uss.FileSkinAssetLoader::IsSupportedImage [method#142503]",
+          "SI.Lattice.uss.FileSkinAssetLoader::IsSupportedFont [method#142504]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x195011E",
+            "target_rva": "0x1532010",
+            "kind": "call",
+            "instruction_bytes": "e8ed1ebeff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1532010",
+              "end_rva": "0x15321A4"
+            },
+            "target_managed_candidates": [
+              "System.String::Equals [method#26410]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950147",
+            "target_rva": "0x1532010",
+            "kind": "jmp",
+            "instruction_bytes": "e9c41ebeff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1532010",
+              "end_rva": "0x15321A4"
+            },
+            "target_managed_candidates": [
+              "System.String::Equals [method#26410]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x195014C",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e89f1c89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x195010E",
+            "target_rva": "0x334D470",
+            "instruction_bytes": "488b155bd39f01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334B870",
+            "raw_qword_le": "0x00000000A0000AB3"
+          },
+          {
+            "instruction_rva": "0x195012F",
+            "target_rva": "0x334DA18",
+            "instruction_bytes": "488b15e2d89f01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334BE18",
+            "raw_qword_le": "0x00000000A0000ABF"
+          }
+        ]
+      },
+      "skin_reload_callback": {
+        "function_start_rva": "0x41E540",
+        "function_end_rva": "0x41E57E",
+        "method_labels": [
+          "FM.Lattice.SkinReloadInput::OnReloadPerformed [method#140897]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x41E559",
+            "target_rva": "0xBAB1B0",
+            "kind": "call",
+            "instruction_bytes": "e852cc7800",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xBAB1B0",
+              "end_rva": "0xBAB1FC"
+            },
+            "target_managed_candidates": [
+              "SI.Core.GameSubsystems::TryGet [method#113855]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E56E",
+            "target_rva": "0x41D4B0",
+            "kind": "call",
+            "instruction_bytes": "e83defffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41D4B0",
+              "end_rva": "0x41D51D"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.LatticeSubsystem::.ctor [method#140877]",
+              "FM.Lattice.LatticeSubsystem::<Initialise>b__27_1 [method#140878]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E578",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e87338dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x41E544",
+            "target_rva": "0x3347758",
+            "instruction_bytes": "488b150d92f202",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3345B58",
+            "raw_qword_le": "0x00000000C0079399"
+          }
+        ]
+      },
+      "starts_with_comparison_immediate": {
+        "instruction_rva": "0x194FAEE",
+        "instruction_bytes": "41B805000000",
+        "decoded": "mov r8d, 5; immediately precedes System.String.StartsWith at 0x194FAFA"
+      }
+    },
+    "filesystem_method_runtime_ranges": [
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140882,
+        "name": ".ctor",
+        "usym_rva": "0x41D340",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 44,
+          "usym_record_index": 148485,
+          "usym_rva": "0x41D340"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41D310",
+          "end_rva": "0x41D3D0",
+          "length": 192
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140883,
+        "name": "get_Skins",
+        "usym_rva": "0x41C69D",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 57,
+          "usym_record_index": 148176,
+          "usym_rva": "0x41C69D"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41C610",
+          "end_rva": "0x41CC43",
+          "length": 1587
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140884,
+        "name": "Resolve",
+        "usym_rva": "0x41C6AD",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 70,
+          "usym_record_index": 148177,
+          "usym_rva": "0x41C6AD"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41C610",
+          "end_rva": "0x41CC43",
+          "length": 1587
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140885,
+        "name": "Rescan",
+        "usym_rva": "0x41DA60",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 114,
+          "usym_record_index": 148695,
+          "usym_rva": "0x41DA60"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41DA60",
+          "end_rva": "0x41DEF3",
+          "length": 1171
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140886,
+        "name": "CollectSkin",
+        "usym_rva": "0x41DA89",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 118,
+          "usym_record_index": 148698,
+          "usym_rva": "0x41DA89"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41DA60",
+          "end_rva": "0x41DEF3",
+          "length": 1171
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinManifest",
+        "method_index": 140894,
+        "name": "TryParse",
+        "usym_rva": "0x41E2FD",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinManifest.cs",
+          "line": 33,
+          "usym_record_index": 148897,
+          "usym_rva": "0x41E2FD"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E2F0",
+          "end_rva": "0x41E382",
+          "length": 146
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinReloadInput",
+        "method_index": 140895,
+        "name": ".ctor",
+        "usym_rva": "0x41E390",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+          "line": 31,
+          "usym_record_index": 148913,
+          "usym_rva": "0x41E390"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E390",
+          "end_rva": "0x41E3E2",
+          "length": 82
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinReloadInput",
+        "method_index": 140896,
+        "name": "Initialise",
+        "usym_rva": "0x41E394",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+          "line": 35,
+          "usym_record_index": 148914,
+          "usym_rva": "0x41E394"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E390",
+          "end_rva": "0x41E3E2",
+          "length": 82
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinReloadInput",
+        "method_index": 140897,
+        "name": "OnReloadPerformed",
+        "usym_rva": "0x41E544",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+          "line": 53,
+          "usym_record_index": 148949,
+          "usym_rva": "0x41E544"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E540",
+          "end_rva": "0x41E57E",
+          "length": 62
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140901,
+        "name": ".ctor",
+        "usym_rva": "0x41D1E5",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 97,
+          "usym_record_index": 148441,
+          "usym_rva": "0x41D1E5"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41D030",
+          "end_rva": "0x41D2F9",
+          "length": 713
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140902,
+        "name": "get_GetResourceType",
+        "usym_rva": "0x41EB30",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 113,
+          "usym_record_index": 149093,
+          "usym_rva": "0x41EB30"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41EB30",
+          "end_rva": "0x41EF04",
+          "length": 980
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140903,
+        "name": "Provide",
+        "usym_rva": "0x41EB5B",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 117,
+          "usym_record_index": 149095,
+          "usym_rva": "0x41EB5B"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41EB30",
+          "end_rva": "0x41EF04",
+          "length": 980
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140904,
+        "name": "TryGetDiagnostics",
+        "usym_rva": "0x41E78C",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 174,
+          "usym_record_index": 149002,
+          "usym_rva": "0x41E78C"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E6A0",
+          "end_rva": "0x41E9D2",
+          "length": 818
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140905,
+        "name": "CanProvide",
+        "usym_rva": "0x41E9E6",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 179,
+          "usym_record_index": 149060,
+          "usym_rva": "0x41E9E6"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E9E0",
+          "end_rva": "0x41EA83",
+          "length": 163
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140906,
+        "name": "Release",
+        "usym_rva": "0x41EA90",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 208,
+          "usym_record_index": 149072,
+          "usym_rva": "0x41EA90"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41EA90",
+          "end_rva": "0x41EAA4",
+          "length": 20
+        }
+      },
+      {
+        "type": "FM.Lattice.StyleSheetLocalResourceProvider",
+        "method_index": 140907,
+        "name": "DestroyLoadedFont",
+        "usym_rva": "0x41EA96",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/StyleSheetLocalResourceProvider.cs",
+          "line": 215,
+          "usym_record_index": 149073,
+          "usym_rva": "0x41EA96"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41EA90",
+          "end_rva": "0x41EAA4",
+          "length": 20
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.ConfinedSkinResolver",
+        "method_index": 142492,
+        "name": "Create",
+        "usym_rva": "0x194F8B4",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 22,
+          "usym_record_index": 2496694,
+          "usym_rva": "0x194F8B4"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F870",
+          "end_rva": "0x194F8CA",
+          "length": 90
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.ConfinedSkinResolver",
+        "method_index": 142493,
+        "name": "TryConfinePath",
+        "usym_rva": "0x194F990",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 87,
+          "usym_record_index": 2496720,
+          "usym_rva": "0x194F990"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F990",
+          "end_rva": "0x194FB15",
+          "length": 389
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.ConfinedSkinResolver",
+        "method_index": 142494,
+        "name": "IsWithin",
+        "usym_rva": "0x194F9A5",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 93,
+          "usym_record_index": 2496721,
+          "usym_rva": "0x194F9A5"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F990",
+          "end_rva": "0x194FB15",
+          "length": 389
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142497,
+        "name": ".ctor",
+        "usym_rva": "0x19503E0",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 38,
+          "usym_record_index": 2496933,
+          "usym_rva": "0x19503E0"
+        },
+        "runtime_function": {
+          "begin_rva": "0x19503E0",
+          "end_rva": "0x195040A",
+          "length": 42
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142498,
+        "name": "Load",
+        "usym_rva": "0x1950290",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 62,
+          "usym_record_index": 2496907,
+          "usym_rva": "0x1950290"
+        },
+        "runtime_function": {
+          "begin_rva": "0x1950290",
+          "end_rva": "0x19503D9",
+          "length": 329
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142499,
+        "name": "LoadTexture",
+        "usym_rva": "0x19501D0",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 90,
+          "usym_record_index": 2496892,
+          "usym_rva": "0x19501D0"
+        },
+        "runtime_function": {
+          "begin_rva": "0x19501D0",
+          "end_rva": "0x195028A",
+          "length": 186
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142500,
+        "name": "LoadFont",
+        "usym_rva": "0x194FE10",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 113,
+          "usym_record_index": 2496817,
+          "usym_rva": "0x194FE10"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194FE10",
+          "end_rva": "0x19500C9",
+          "length": 697
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142501,
+        "name": "ChainToFamilyOriginal",
+        "usym_rva": "0x194FE23",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 123,
+          "usym_record_index": 2496818,
+          "usym_rva": "0x194FE23"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194FE10",
+          "end_rva": "0x19500C9",
+          "length": 697
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142502,
+        "name": "DestroyTexture",
+        "usym_rva": "0x19500D9",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 149,
+          "usym_record_index": 2496861,
+          "usym_rva": "0x19500D9"
+        },
+        "runtime_function": {
+          "begin_rva": "0x19500D0",
+          "end_rva": "0x19500FD",
+          "length": 45
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142503,
+        "name": "IsSupportedImage",
+        "usym_rva": "0x1950100",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 163,
+          "usym_record_index": 2496868,
+          "usym_rva": "0x1950100"
+        },
+        "runtime_function": {
+          "begin_rva": "0x1950100",
+          "end_rva": "0x1950152",
+          "length": 82
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.FileSkinAssetLoader",
+        "method_index": 142504,
+        "name": "IsSupportedFont",
+        "usym_rva": "0x1950109",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 169,
+          "usym_record_index": 2496869,
+          "usym_rva": "0x1950109"
+        },
+        "runtime_function": {
+          "begin_rva": "0x1950100",
+          "end_rva": "0x1950152",
+          "length": 82
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.SIStylesheetParser",
+        "method_index": 142507,
+        "name": "get_Errors",
+        "usym_rva": "0x1950A80",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 24,
+          "usym_record_index": 2497113,
+          "usym_rva": "0x1950A80"
+        },
+        "runtime_function": {
+          "begin_rva": "0x1950A80",
+          "end_rva": "0x1950B2E",
+          "length": 174
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.SIStylesheetParser",
+        "method_index": 142508,
+        "name": ".ctor",
+        "usym_rva": "0x1950A20",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 43,
+          "usym_record_index": 2497099,
+          "usym_rva": "0x1950A20"
+        },
+        "runtime_function": {
+          "begin_rva": "0x1950A20",
+          "end_rva": "0x1950A78",
+          "length": 88
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.SIStylesheetParser",
+        "method_index": 142509,
+        "name": "Parse",
+        "usym_rva": "0x19509B0",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 48,
+          "usym_record_index": 2497080,
+          "usym_rva": "0x19509B0"
+        },
+        "runtime_function": {
+          "begin_rva": "0x19509B0",
+          "end_rva": "0x1950A1C",
+          "length": 108
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.SIStylesheetParser",
+        "method_index": 142510,
+        "name": "HandleError",
+        "usym_rva": "0x194FD90",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 54,
+          "usym_record_index": 2496801,
+          "usym_rva": "0x194FD90"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194FD90",
+          "end_rva": "0x194FE10",
+          "length": 128
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.UssAssetResolver",
+        "method_index": 142511,
+        "name": ".ctor",
+        "usym_rva": "0x194F8E5",
+        "usym_source": {
+          "source_file": "<no-source>",
+          "line": 1,
+          "usym_record_index": 2496700,
+          "usym_rva": "0x194F8E5"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F8CA",
+          "end_rva": "0x194F966",
+          "length": 156
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.UssAssetResolver",
+        "method_index": 142512,
+        "name": "Invoke",
+        "usym_rva": "0x1951332",
+        "usym_source": {
+          "source_file": "<no-source>",
+          "line": 1,
+          "usym_record_index": 2497324,
+          "usym_rva": "0x1951332"
+        },
+        "runtime_function": {
+          "begin_rva": "0x19510C0",
+          "end_rva": "0x195183A",
+          "length": 1914
+        }
+      }
+    ]
+  },
+  "sandbox_and_reload": {
+    "resolver_methods": [
+      {
+        "type": "SI.Lattice.uss.ConfinedSkinResolver",
+        "method_index": 142492,
+        "name": "Create",
+        "usym_rva": "0x194F8B4",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 22,
+          "usym_record_index": 2496694,
+          "usym_rva": "0x194F8B4"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F870",
+          "end_rva": "0x194F8CA",
+          "length": 90
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.ConfinedSkinResolver",
+        "method_index": 142493,
+        "name": "TryConfinePath",
+        "usym_rva": "0x194F990",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 87,
+          "usym_record_index": 2496720,
+          "usym_rva": "0x194F990"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F990",
+          "end_rva": "0x194FB15",
+          "length": 389
+        }
+      },
+      {
+        "type": "SI.Lattice.uss.ConfinedSkinResolver",
+        "method_index": 142494,
+        "name": "IsWithin",
+        "usym_rva": "0x194F9A5",
+        "usym_source": {
+          "source_file": "<BYOG_PATH>",
+          "line": 93,
+          "usym_record_index": 2496721,
+          "usym_rva": "0x194F9A5"
+        },
+        "runtime_function": {
+          "begin_rva": "0x194F990",
+          "end_rva": "0x194FB15",
+          "length": 389
+        }
+      }
+    ],
+    "reload_methods": [
+      {
+        "type": "FM.Lattice.SkinReloadInput",
+        "method_index": 140895,
+        "name": ".ctor",
+        "usym_rva": "0x41E390",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+          "line": 31,
+          "usym_record_index": 148913,
+          "usym_rva": "0x41E390"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E390",
+          "end_rva": "0x41E3E2",
+          "length": 82
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinReloadInput",
+        "method_index": 140896,
+        "name": "Initialise",
+        "usym_rva": "0x41E394",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+          "line": 35,
+          "usym_record_index": 148914,
+          "usym_rva": "0x41E394"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E390",
+          "end_rva": "0x41E3E2",
+          "length": 82
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinReloadInput",
+        "method_index": 140897,
+        "name": "OnReloadPerformed",
+        "usym_rva": "0x41E544",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+          "line": 53,
+          "usym_record_index": 148949,
+          "usym_rva": "0x41E544"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41E540",
+          "end_rva": "0x41E57E",
+          "length": 62
+        }
+      }
+    ],
+    "catalog_methods": [
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140882,
+        "name": ".ctor",
+        "usym_rva": "0x41D340",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 44,
+          "usym_record_index": 148485,
+          "usym_rva": "0x41D340"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41D310",
+          "end_rva": "0x41D3D0",
+          "length": 192
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140883,
+        "name": "get_Skins",
+        "usym_rva": "0x41C69D",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 57,
+          "usym_record_index": 148176,
+          "usym_rva": "0x41C69D"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41C610",
+          "end_rva": "0x41CC43",
+          "length": 1587
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140884,
+        "name": "Resolve",
+        "usym_rva": "0x41C6AD",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 70,
+          "usym_record_index": 148177,
+          "usym_rva": "0x41C6AD"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41C610",
+          "end_rva": "0x41CC43",
+          "length": 1587
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140885,
+        "name": "Rescan",
+        "usym_rva": "0x41DA60",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 114,
+          "usym_record_index": 148695,
+          "usym_rva": "0x41DA60"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41DA60",
+          "end_rva": "0x41DEF3",
+          "length": 1171
+        }
+      },
+      {
+        "type": "FM.Lattice.SkinCatalog",
+        "method_index": 140886,
+        "name": "CollectSkin",
+        "usym_rva": "0x41DA89",
+        "usym_source": {
+          "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+          "line": 118,
+          "usym_record_index": 148698,
+          "usym_rva": "0x41DA89"
+        },
+        "runtime_function": {
+          "begin_rva": "0x41DA60",
+          "end_rva": "0x41DEF3",
+          "length": 1171
+        }
+      }
+    ],
+    "machine_code_evidence": {
+      "skin_catalog_rescan": {
+        "function_start_rva": "0x41DA60",
+        "function_end_rva": "0x41DEF3",
+        "method_labels": [
+          "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+          "FM.Lattice.SkinCatalog::CollectSkin [method#140886]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x41DAB4",
+            "target_rva": "0x1E1E80",
+            "kind": "call",
+            "instruction_bytes": "e8c743dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAC6",
+            "target_rva": "0x162BFB0",
+            "kind": "call",
+            "instruction_bytes": "e8e5e42001",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x162BFB0",
+              "end_rva": "0x162C10C"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAD3",
+            "target_rva": "0x161A760",
+            "kind": "call",
+            "instruction_bytes": "e888cc1f01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161A760",
+              "end_rva": "0x161A7DF"
+            },
+            "target_managed_candidates": [
+              "System.IO.File::Exists [method#37015]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAE5",
+            "target_rva": "0x161B810",
+            "kind": "call",
+            "instruction_bytes": "e826dd1f01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161B810",
+              "end_rva": "0x161B869"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DAF8",
+            "target_rva": "0x41E2F0",
+            "kind": "call",
+            "instruction_bytes": "e8f3070000",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41E2F0",
+              "end_rva": "0x41E382"
+            },
+            "target_managed_candidates": [
+              "<>c::<Rescan>b__12_0 [method#140893]",
+              "FM.Lattice.SkinManifest::TryParse [method#140894]"
+            ],
+            "graph_target_node": "fn_0041E2F0_0041E382"
+          },
+          {
+            "instruction_rva": "0x41DB38",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e86342dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DB4D",
+            "target_rva": "0xE81D50",
+            "kind": "call",
+            "instruction_bytes": "e8fe41a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xE81D50",
+              "end_rva": "0xE81E02"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DB77",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e82442dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DB8C",
+            "target_rva": "0xE81D50",
+            "kind": "call",
+            "instruction_bytes": "e8bf41a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xE81D50",
+              "end_rva": "0xE81E02"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DBE6",
+            "target_rva": "0x194FB20",
+            "kind": "call",
+            "instruction_bytes": "e8351f5301",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x194FB20",
+              "end_rva": "0x194FD89"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DBFA",
+            "target_rva": "0x161A760",
+            "kind": "call",
+            "instruction_bytes": "e861cb1f01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161A760",
+              "end_rva": "0x161A7DF"
+            },
+            "target_managed_candidates": [
+              "System.IO.File::Exists [method#37015]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DC2A",
+            "target_rva": "0x152FC60",
+            "kind": "call",
+            "instruction_bytes": "e831201101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FC60",
+              "end_rva": "0x152FF1F"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DC48",
+            "target_rva": "0x1535C00",
+            "kind": "call",
+            "instruction_bytes": "e8b37f1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1535C00",
+              "end_rva": "0x1535C3B"
+            },
+            "target_managed_candidates": [
+              "System.String::System.IConvertible.ToType [method#26472]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DC63",
+            "target_rva": "0x41D8C0",
+            "kind": "call",
+            "instruction_bytes": "e858fcffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41D8C0",
+              "end_rva": "0x41D8F2"
+            },
+            "target_managed_candidates": [
+              "TrackingSkinAssetLoader::DestroyLoaded [method#140912]",
+              "LoadedSheetAssets::.ctor [method#140913]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCA1",
+            "target_rva": "0xE83620",
+            "kind": "call",
+            "instruction_bytes": "e87a59a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xE83620",
+              "end_rva": "0xE836CE"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCA6",
+            "target_rva": "0x41DCCB",
+            "kind": "jmp",
+            "instruction_bytes": "eb23",
+            "relative_offset": 1,
+            "relative_size": 1,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DCC6",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e85532dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCD8",
+            "target_rva": "0x2B83B0",
+            "kind": "call",
+            "instruction_bytes": "e8d3a6e9ff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DCE1",
+            "target_rva": "0x41DBB3",
+            "kind": "jmp",
+            "instruction_bytes": "e9cdfeffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DCF2",
+            "target_rva": "0x1E0FA0",
+            "kind": "call",
+            "instruction_bytes": "e8a932dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD12",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e80932dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD36",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8e531dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD4A",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8d131dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD5A",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8c131dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD6E",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8ad31dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD78",
+            "target_rva": "0x152F9F0",
+            "kind": "call",
+            "instruction_bytes": "e8731c1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152F9F0",
+              "end_rva": "0x152FBD7"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26482]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DD82",
+            "target_rva": "0x20C0120",
+            "kind": "call",
+            "instruction_bytes": "e89923ca01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20C0120",
+              "end_rva": "0x20C0176"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DDAE",
+            "target_rva": "0xE83520",
+            "kind": "call",
+            "instruction_bytes": "e86d57a600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DDCA",
+            "target_rva": "0x1533FC0",
+            "kind": "call",
+            "instruction_bytes": "e8f1611101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1533FC0",
+              "end_rva": "0x1534026"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DDE9",
+            "target_rva": "0x41DE00",
+            "kind": "jmp",
+            "instruction_bytes": "eb15",
+            "relative_offset": 1,
+            "relative_size": 1,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DE1D",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e87e3fdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE30",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8eb30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE40",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8db30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE50",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8cb30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE8B",
+            "target_rva": "0xED5D90",
+            "kind": "call",
+            "instruction_bytes": "e8007fab00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xED5D90",
+              "end_rva": "0xED5E33"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DE90",
+            "target_rva": "0x41DD87",
+            "kind": "jmp",
+            "instruction_bytes": "e9f2feffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DEAC",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e86f30dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DEB1",
+            "target_rva": "0x41DD87",
+            "kind": "jmp",
+            "instruction_bytes": "e9d1feffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DEDD",
+            "target_rva": "0x152FC60",
+            "kind": "call",
+            "instruction_bytes": "e87e1d1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FC60",
+              "end_rva": "0x152FF1F"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DEE2",
+            "target_rva": "0x41DD7D",
+            "kind": "jmp",
+            "instruction_bytes": "e996feffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41DA60",
+              "end_rva": "0x41DEF3"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.SkinCatalog::Rescan [method#140885]",
+              "FM.Lattice.SkinCatalog::CollectSkin [method#140886]",
+              "Skin::.ctor [method#140890]"
+            ],
+            "graph_target_node": "fn_0041DA60_0041DEF3"
+          },
+          {
+            "instruction_rva": "0x41DEE7",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8043fdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41DEED",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8fe3edcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x41DAA2",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0dc76bf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x41DAB9",
+            "target_rva": "0x33A15F0",
+            "instruction_bytes": "488b15303bf802",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x339F9F0",
+            "raw_qword_le": "0x00000000A000EB89"
+          },
+          {
+            "instruction_rva": "0x41DB2E",
+            "target_rva": "0x33AA358",
+            "instruction_bytes": "488b0d23c8f802",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33A8758",
+            "raw_qword_le": "0x00000000200079A1"
+          },
+          {
+            "instruction_rva": "0x41DB3D",
+            "target_rva": "0x331EF60",
+            "instruction_bytes": "4c8b051c14f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D360",
+            "raw_qword_le": "0x00000000C0038CE3"
+          },
+          {
+            "instruction_rva": "0x41DB70",
+            "target_rva": "0x339BC80",
+            "instruction_bytes": "488b0d09e1f702",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x339A080",
+            "ascii_cstring": "Av"
+          },
+          {
+            "instruction_rva": "0x41DB7C",
+            "target_rva": "0x336C398",
+            "instruction_bytes": "4c8b0515e8f402",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x336A798",
+            "raw_qword_le": "0x00000000C007671B"
+          },
+          {
+            "instruction_rva": "0x41DC1A",
+            "target_rva": "0x334DCD0",
+            "instruction_bytes": "488b15af00f302",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334C0D0",
+            "raw_qword_le": "0x00000000A0000AC5"
+          },
+          {
+            "instruction_rva": "0x41DC6C",
+            "target_rva": "0x331F058",
+            "instruction_bytes": "4c8b05e513f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D458",
+            "raw_qword_le": "0x00000000C0038CE5"
+          },
+          {
+            "instruction_rva": "0x41DCCB",
+            "target_rva": "0x336C488",
+            "instruction_bytes": "4c8b05b6e7f402",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x336A888",
+            "raw_qword_le": "0x00000000C007671D"
+          },
+          {
+            "instruction_rva": "0x41DCE6",
+            "target_rva": "0x335D998",
+            "instruction_bytes": "488b0dabfcf302",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x335BD98",
+            "raw_qword_le": "0x000000002000B615"
+          },
+          {
+            "instruction_rva": "0x41DD03",
+            "target_rva": "0x33290E0",
+            "instruction_bytes": "488b15d6b3f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33274E0",
+            "raw_qword_le": "0x00000000A000B093"
+          },
+          {
+            "instruction_rva": "0x41DD3B",
+            "target_rva": "0x3323998",
+            "instruction_bytes": "488b15565cf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321D98",
+            "raw_qword_le": "0x00000000A000052B"
+          },
+          {
+            "instruction_rva": "0x41DD5F",
+            "target_rva": "0x33213F0",
+            "instruction_bytes": "488b158a36f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331F7F0",
+            "raw_qword_le": "0x00000000A00004D9"
+          },
+          {
+            "instruction_rva": "0x41DDA1",
+            "target_rva": "0x331F148",
+            "instruction_bytes": "4c8b05a013f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D548",
+            "raw_qword_le": "0x00000000C0038CE9"
+          },
+          {
+            "instruction_rva": "0x41DE13",
+            "target_rva": "0x331F198",
+            "instruction_bytes": "488b0d7e13f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x331D598",
+            "raw_qword_le": "0x0000000020019C43"
+          },
+          {
+            "instruction_rva": "0x41DE62",
+            "target_rva": "0x3323BF8",
+            "instruction_bytes": "4c8b058f5df002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321FF8",
+            "raw_qword_le": "0x00000000C0076DDD"
+          },
+          {
+            "instruction_rva": "0x41DEC9",
+            "target_rva": "0x3323B80",
+            "instruction_bytes": "4c8b05b05cf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321F80",
+            "raw_qword_le": "0x00000000A000052F"
+          },
+          {
+            "instruction_rva": "0x41DED3",
+            "target_rva": "0x33290E0",
+            "instruction_bytes": "488b0d06b2f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33274E0",
+            "raw_qword_le": "0x00000000A000B093"
+          }
+        ]
+      },
+      "skin_manifest_try_parse": {
+        "function_start_rva": "0x41E2F0",
+        "function_end_rva": "0x41E382",
+        "method_labels": [
+          "FM.Lattice.SkinManifest::TryParse [method#140894]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x41E304",
+            "target_rva": "0xBC9CA0",
+            "kind": "call",
+            "instruction_bytes": "e897b97a00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xBC9CA0",
+              "end_rva": "0xBC9D28"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E312",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8092cdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E31E",
+            "target_rva": "0x41E376",
+            "kind": "jmp",
+            "instruction_bytes": "eb56",
+            "relative_offset": 1,
+            "relative_size": 1,
+            "target_function": {
+              "begin_rva": "0x41E2F0",
+              "end_rva": "0x41E382"
+            },
+            "target_managed_candidates": [
+              "<>c::<Rescan>b__12_0 [method#140893]",
+              "FM.Lattice.SkinManifest::TryParse [method#140894]"
+            ],
+            "graph_target_node": "fn_0041E2F0_0041E382"
+          },
+          {
+            "instruction_rva": "0x41E344",
+            "target_rva": "0x1E1BC0",
+            "kind": "call",
+            "instruction_bytes": "e87738dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E352",
+            "target_rva": "0x152FFD0",
+            "kind": "call",
+            "instruction_bytes": "e8791c1101",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FFD0",
+              "end_rva": "0x1530006"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26478]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E35C",
+            "target_rva": "0x20C0120",
+            "kind": "call",
+            "instruction_bytes": "e8bf1dca01",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20C0120",
+              "end_rva": "0x20C0176"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E36F",
+            "target_rva": "0x1E0F20",
+            "kind": "call",
+            "instruction_bytes": "e8ac2bdcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E37C",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e86f3adcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x41E2FD",
+            "target_rva": "0x3327720",
+            "instruction_bytes": "488b151c94f002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3325B20",
+            "raw_qword_le": "0x00000000C0079655"
+          },
+          {
+            "instruction_rva": "0x41E33D",
+            "target_rva": "0x3328FE8",
+            "instruction_bytes": "488d0da4acf002",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33273E8",
+            "raw_qword_le": "0x00000000A000B091"
+          }
+        ]
+      },
+      "confined_skin_resolver": {
+        "function_start_rva": "0x194F990",
+        "function_end_rva": "0x194FB15",
+        "method_labels": [
+          "SI.Lattice.uss.ConfinedSkinResolver::TryConfinePath [method#142493]",
+          "SI.Lattice.uss.ConfinedSkinResolver::IsWithin [method#142494]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x194F9B8",
+            "target_rva": "0x1E0FA0",
+            "kind": "call",
+            "instruction_bytes": "e8e31589fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194F9D0",
+            "target_rva": "0x1E1E80",
+            "kind": "call",
+            "instruction_bytes": "e8ab2489fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA1C",
+            "target_rva": "0x1537D40",
+            "kind": "call",
+            "instruction_bytes": "e81f83beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1537D40",
+              "end_rva": "0x1537D7A"
+            },
+            "target_managed_candidates": [
+              "System.String::TrimEnd [method#26537]",
+              "System.String::TrimEnd [method#26538]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA43",
+            "target_rva": "0x15E5E80",
+            "kind": "call",
+            "instruction_bytes": "e83864c9ff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA51",
+            "target_rva": "0x152FFD0",
+            "kind": "call",
+            "instruction_bytes": "e87a05beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FFD0",
+              "end_rva": "0x1530006"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26478]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FA65",
+            "target_rva": "0x1E0FA0",
+            "kind": "call",
+            "instruction_bytes": "e8361589fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAAD",
+            "target_rva": "0x1537D40",
+            "kind": "call",
+            "instruction_bytes": "e88e82beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1537D40",
+              "end_rva": "0x1537D7A"
+            },
+            "target_managed_candidates": [
+              "System.String::TrimEnd [method#26537]",
+              "System.String::TrimEnd [method#26538]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAD3",
+            "target_rva": "0x15E5E80",
+            "kind": "call",
+            "instruction_bytes": "e8a863c9ff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAE1",
+            "target_rva": "0x152FFD0",
+            "kind": "call",
+            "instruction_bytes": "e8ea04beff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152FFD0",
+              "end_rva": "0x1530006"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26478]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FAFA",
+            "target_rva": "0x1537510",
+            "kind": "call",
+            "instruction_bytes": "e8117abeff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1537510",
+              "end_rva": "0x15376A0"
+            },
+            "target_managed_candidates": [
+              "System.String::StartsWith [method#26419]",
+              "System.String::StartsWith [method#26420]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x194FB0F",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8dc2289fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x194F9A5",
+            "target_rva": "0x3350800",
+            "instruction_bytes": "488b0d540ea001",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334EC00",
+            "raw_qword_le": "0x000000002000B109"
+          },
+          {
+            "instruction_rva": "0x194F9BD",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0dac4c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194F9D5",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0d944c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194F9F4",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b05754c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FA21",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0d484c9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FA56",
+            "target_rva": "0x3350800",
+            "instruction_bytes": "488b0da30da001",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334EC00",
+            "raw_qword_le": "0x000000002000B109"
+          },
+          {
+            "instruction_rva": "0x194FA73",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0df64b9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FA89",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0de04b9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x194FAB2",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0db74b9d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          }
+        ]
+      },
+      "file_skin_asset_loader_load": {
+        "function_start_rva": "0x1950290",
+        "function_end_rva": "0x19503D9",
+        "method_labels": [
+          "SI.Lattice.uss.FileSkinAssetLoader::Load [method#142498]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x19502A9",
+            "target_rva": "0x161B5C0",
+            "kind": "call",
+            "instruction_bytes": "e812b3ccff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x161B5C0",
+              "end_rva": "0x161B7A6"
+            },
+            "target_managed_candidates": [
+              "System.IO.File::WriteAllText [method#37025]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502B8",
+            "target_rva": "0x1E1DA0",
+            "kind": "call",
+            "instruction_bytes": "e8e31a89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502CE",
+            "target_rva": "0x20EF150",
+            "kind": "call",
+            "instruction_bytes": "e87dee7900",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20EF150",
+              "end_rva": "0x20EF188"
+            },
+            "target_managed_candidates": [
+              "UnityEngine.Texture2D::.ctor [method#71448]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502E3",
+            "target_rva": "0x1E1E80",
+            "kind": "call",
+            "instruction_bytes": "e8981b89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502ED",
+            "target_rva": "0x162CA10",
+            "kind": "call",
+            "instruction_bytes": "e81ec7cdff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x162CA10",
+              "end_rva": "0x162CB78"
+            },
+            "target_managed_candidates": [
+              "System.IO.Path::GetFileName [method#37373]",
+              "System.IO.Path::GetFileNameWithoutExtension [method#37374]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19502FB",
+            "target_rva": "0x21115E0",
+            "kind": "call",
+            "instruction_bytes": "e8e0127c00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950309",
+            "target_rva": "0x2144BD0",
+            "kind": "call",
+            "instruction_bytes": "e8c2487f00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x2144BD0",
+              "end_rva": "0x2144C99"
+            },
+            "target_managed_candidates": [
+              "UnityEngine.ImageConversion::LoadImage [method#143194]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950314",
+            "target_rva": "0x20B7B90",
+            "kind": "call",
+            "instruction_bytes": "e877787600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950322",
+            "target_rva": "0x2110230",
+            "kind": "call",
+            "instruction_bytes": "e809ff7b00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950339",
+            "target_rva": "0x2110290",
+            "kind": "call",
+            "instruction_bytes": "e852ff7b00",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950387",
+            "target_rva": "0x1E1BC0",
+            "kind": "call",
+            "instruction_bytes": "e8341889fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950396",
+            "target_rva": "0x1E1BC0",
+            "kind": "call",
+            "instruction_bytes": "e8251889fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": null,
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19503B2",
+            "target_rva": "0x152F8F0",
+            "kind": "call",
+            "instruction_bytes": "e839f5bdff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x152F8F0",
+              "end_rva": "0x152F954"
+            },
+            "target_managed_candidates": [
+              "System.String::Concat [method#26480]",
+              "System.String::Concat [method#26481]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19503BC",
+            "target_rva": "0x20C0120",
+            "kind": "call",
+            "instruction_bytes": "e85ffd7600",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x20C0120",
+              "end_rva": "0x20C0176"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x19503D3",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e8181a89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x19502B1",
+            "target_rva": "0x3389928",
+            "instruction_bytes": "488b0d7096a301",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3387D28",
+            "raw_qword_le": "0x000000002001473F"
+          },
+          {
+            "instruction_rva": "0x19502D3",
+            "target_rva": "0x3324670",
+            "instruction_bytes": "488b0d96439d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3322A70",
+            "raw_qword_le": "0x0000000020011F41"
+          },
+          {
+            "instruction_rva": "0x1950380",
+            "target_rva": "0x33237D8",
+            "instruction_bytes": "488d0d51349d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3321BD8",
+            "raw_qword_le": "0x00000000A0000527"
+          },
+          {
+            "instruction_rva": "0x195038F",
+            "target_rva": "0x332A4C8",
+            "instruction_bytes": "488d0d32a19d01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x33288C8",
+            "raw_qword_le": "0x00000000A000B0BD"
+          }
+        ]
+      },
+      "supported_asset_predicates": {
+        "function_start_rva": "0x1950100",
+        "function_end_rva": "0x1950152",
+        "method_labels": [
+          "SI.Lattice.uss.FileSkinAssetLoader::IsSupportedImage [method#142503]",
+          "SI.Lattice.uss.FileSkinAssetLoader::IsSupportedFont [method#142504]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x195011E",
+            "target_rva": "0x1532010",
+            "kind": "call",
+            "instruction_bytes": "e8ed1ebeff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1532010",
+              "end_rva": "0x15321A4"
+            },
+            "target_managed_candidates": [
+              "System.String::Equals [method#26410]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x1950147",
+            "target_rva": "0x1532010",
+            "kind": "jmp",
+            "instruction_bytes": "e9c41ebeff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1532010",
+              "end_rva": "0x15321A4"
+            },
+            "target_managed_candidates": [
+              "System.String::Equals [method#26410]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x195014C",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e89f1c89fe",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x195010E",
+            "target_rva": "0x334D470",
+            "instruction_bytes": "488b155bd39f01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334B870",
+            "raw_qword_le": "0x00000000A0000AB3"
+          },
+          {
+            "instruction_rva": "0x195012F",
+            "target_rva": "0x334DA18",
+            "instruction_bytes": "488b15e2d89f01",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x334BE18",
+            "raw_qword_le": "0x00000000A0000ABF"
+          }
+        ]
+      },
+      "skin_reload_callback": {
+        "function_start_rva": "0x41E540",
+        "function_end_rva": "0x41E57E",
+        "method_labels": [
+          "FM.Lattice.SkinReloadInput::OnReloadPerformed [method#140897]"
+        ],
+        "direct_calls_and_jumps": [
+          {
+            "instruction_rva": "0x41E559",
+            "target_rva": "0xBAB1B0",
+            "kind": "call",
+            "instruction_bytes": "e852cc7800",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0xBAB1B0",
+              "end_rva": "0xBAB1FC"
+            },
+            "target_managed_candidates": [
+              "SI.Core.GameSubsystems::TryGet [method#113855]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E56E",
+            "target_rva": "0x41D4B0",
+            "kind": "call",
+            "instruction_bytes": "e83defffff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x41D4B0",
+              "end_rva": "0x41D51D"
+            },
+            "target_managed_candidates": [
+              "FM.Lattice.LatticeSubsystem::.ctor [method#140877]",
+              "FM.Lattice.LatticeSubsystem::<Initialise>b__27_1 [method#140878]"
+            ],
+            "graph_target_node": null
+          },
+          {
+            "instruction_rva": "0x41E578",
+            "target_rva": "0x1E1DF0",
+            "kind": "call",
+            "instruction_bytes": "e87338dcff",
+            "relative_offset": 1,
+            "relative_size": 4,
+            "target_function": {
+              "begin_rva": "0x1E1DF0",
+              "end_rva": "0x1E1DFA"
+            },
+            "target_managed_candidates": [],
+            "graph_target_node": null
+          }
+        ],
+        "rip_relative_references": [
+          {
+            "instruction_rva": "0x41E544",
+            "target_rva": "0x3347758",
+            "instruction_bytes": "488b150d92f202",
+            "displacement_offset": 3,
+            "displacement_size": 4,
+            "section": ".data",
+            "file_offset": "0x3345B58",
+            "raw_qword_le": "0x00000000C0079399"
+          }
+        ]
+      },
+      "starts_with_comparison_immediate": {
+        "instruction_rva": "0x194FAEE",
+        "instruction_bytes": "41B805000000",
+        "decoded": "mov r8d, 5; immediately precedes System.String.StartsWith at 0x194FAFA"
+      }
+    },
+    "path_rule_status": "TryConfinePath trims both strings with String.TrimEnd(char[]), appends a separator, then calls System.String.StartsWith with r8d=5. This is an ordinal-ignore-case prefix comparison for the StringComparison overload; the helper itself shows no GetFullPath/realpath call. Canonicalization, symlink handling, and caller-side normalization remain unproven."
+  },
+  "upstream_crosscheck": {
+    "T16_source_paths": [
+      "./SI.VisualScripting.Generator/SI.VisualScripting.Generator.NodeGenerator/VisualFunctionLibrary_AssetReferenceToID_string_UnityEngine_AddressableAssets_AssetReference.gen.cs",
+      "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinCatalog.cs",
+      "<BYOG_PATH> Unity/Assets/Scripts/Game/Lattice/SkinReloadInput.cs",
+      "<BYOG_PATH> Unity/Assets/Scripts/Graphics/CharacterBuilder/AssetRegistry/ManagerSkinTextureRegistry.cs",
+      "<BYOG_PATH> Unity/Assets/Scripts/UI/ScriptableObjects/TileLayouts/GridCompositionValidatorGameSkin.cs",
+      "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/Addressables.cs",
+      "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/AddressablesImpl.cs",
+      "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/Initialization/AddressablesRuntimeProperties.cs",
+      "<BYOG_PATH> Unity/SI.VisualScripting.Generator/SI.VisualScripting.Generator.NodeGenerator/DatabaseObjectImageHelpers_ConvertDynamicReferenceToAddressableID.gen.cs",
+      "<BYOG_PATH> Unity/SI.VisualScripting.Generator/SI.VisualScripting.Generator.NodeGenerator/DatabaseObjectImageHelpers_ConvertObjectIDToAddressableID.gen.cs",
+      "<BYOG_PATH>",
+      "<BYOG_PATH>",
+      "<BYOG_PATH>",
+      "<BYOG_PATH>",
+      "<BYOG_PATH>"
+    ],
+    "T16_caveat": {
+      "supported_by_direct_evidence": [
+        "Shipped simulation user_folder template paths for editor data, games, matches and a languages example are explicit local data layout evidence.",
+        "Skin-specific filesystem loading hooks and stylesheet processors are present by type/method/source-path names; this is not proof every asset type is replaceable.",
+        "UI bundles (styles, visual tree assets, fonts, icons, backgrounds) are shipped under Addressables; arbitrary replacement through user folders is not established by these records."
+      ],
+      "not_proven": [
+        "generic skins/graphics/panels/tactics user-folder path probing",
+        "arbitrary Addressables catalog precedence",
+        "a complete runtime search order",
+        "whether a specific UI asset can be replaced without a bundle"
+      ]
+    }
+  },
+  "function_graph_ref": "match_tactics_callgraph.json -> static_callgraph.nodes",
+  "selected_method_count": 806,
+  "selected_unique_function_count": 351
+}

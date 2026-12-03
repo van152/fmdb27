@@ -1,0 +1,1709 @@
+{
+  "format": "FM27_BTA_packed_word_semantics",
+  "schema_version": 1,
+  "source": {
+    "archive": "shared/data/simatch.fmf",
+    "member": "simatch/physics/ball/ball_physics_22_0_5_0.bta",
+    "sha256": "d3e9510f8b84fb04a2714a8a8659d7fcd9e60ddbb9693d9e8c91c6b26a83b745",
+    "size_bytes": 3277236
+  },
+  "confirmed_wire_formula": "word = (high << k) | low; low = word & ((1<<k)-1); high = word >> k; integers are decoded from the serialized little-endian u32",
+  "boundary_method": "k is maximal among the tested low-bit widths that strictly increase for every adjacent pair within every serialized row; k+1 has at least one descent or tie",
+  "table_count": 7,
+  "total_words": 791071,
+  "tables": [
+    {
+      "table_index": 0,
+      "header_offset": 8,
+      "rows_span": [
+        39,
+        1609459
+      ],
+      "axis_footer_span": [
+        1609459,
+        1609495
+      ],
+      "row_count": 50000,
+      "word_count": 389855,
+      "row_length_distribution": {
+        "0": 519,
+        "1": 6,
+        "2": 13,
+        "3": 23,
+        "4": 189,
+        "5": 536,
+        "6": 1055,
+        "7": 1284,
+        "8": 46375
+      },
+      "axes_abc": [
+        {
+          "lower": 0.0,
+          "upper_exclusive": 1.0,
+          "step": 0.10000000149011612,
+          "samples": 10
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.5,
+          "step": 0.10000000149011612,
+          "samples": 25
+        },
+        {
+          "lower": 5.0,
+          "upper_exclusive": 45.0,
+          "step": 0.20000000298023224,
+          "samples": 200
+        }
+      ],
+      "row_limit": 8,
+      "unknown_u16": 2760,
+      "bitfield": {
+        "field_split": {
+          "low_bits": 26,
+          "high_bits": 6,
+          "maximal_strict_low_field": true,
+          "at_width": {
+            "adjacent_pairs": 340374,
+            "descending": 0,
+            "equal": 0,
+            "strictly_increasing": true
+          },
+          "at_width_plus_one": {
+            "adjacent_pairs": 340374,
+            "descending": 57012,
+            "equal": 0,
+            "strictly_increasing": false
+          }
+        },
+        "low_range": [
+          5529669,
+          65396927
+        ],
+        "high_range": [
+          0,
+          8
+        ],
+        "low_unique": 47835,
+        "high_unique": 9,
+        "low_normalized_fraction_range": [
+          0.08239848911762238,
+          0.974490150809288
+        ],
+        "high_normalized_fraction_range": [
+          0.0,
+          0.125
+        ],
+        "high_value_unique": 9,
+        "high_value_top20": [
+          {
+            "value": 1,
+            "count": 142188
+          },
+          {
+            "value": 2,
+            "count": 106976
+          },
+          {
+            "value": 0,
+            "count": 64827
+          },
+          {
+            "value": 3,
+            "count": 41171
+          },
+          {
+            "value": 4,
+            "count": 25426
+          },
+          {
+            "value": 5,
+            "count": 7081
+          },
+          {
+            "value": 6,
+            "count": 1913
+          },
+          {
+            "value": 7,
+            "count": 222
+          },
+          {
+            "value": 8,
+            "count": 51
+          }
+        ],
+        "within_row_curve_shape_test": {
+          "eligible_rows_n_ge_5": 47273,
+          "median_linear_R2_high_vs_low": 0.3464893394576015,
+          "median_quadratic_R2_high_vs_low": 0.4630933817887013,
+          "median_quadratic_minus_linear_R2": 0.0538682969976535,
+          "negative_quadratic_curvature_rows": 23225,
+          "negative_curvature_fraction": 0.49129524252744694,
+          "high_component_nondecreasing_rows": 282,
+          "high_component_nondecreasing_fraction": 0.005965350199902693,
+          "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+        },
+        "C_axis_inverse_square_test": {
+          "assumed_serialization_order": "C-fastest row-major (not proven)",
+          "fixed_A_B_curves": 250,
+          "median_corr_abs_curvature_vs_C_inverse_square": -0.05080184704638454,
+          "fraction_positive_inverse_square_corr": 0.228,
+          "median_corr_abs_curvature_vs_C": 0.023574116605289748,
+          "verdict": "not validated as a projectile-speed law; near-zero correlation is not a physical-unit fit"
+        },
+        "word_examples": [
+          {
+            "serialized_row_index": 0,
+            "word_u32_hex": [
+              "0x05155c80",
+              "0x0154e085",
+              "0x0195248a",
+              "0x0214a856",
+              "0x0294dc61",
+              "0x03149c6d",
+              "0x0394a0b8",
+              "0x03e4a0bf"
+            ],
+            "low_values": [
+              18177152,
+              22339717,
+              26551434,
+              34908246,
+              43310177,
+              51682413,
+              60072120,
+              65315007
+            ],
+            "high_values": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "serialized_row_index": 1,
+            "word_u32_hex": [
+              "0x05162880",
+              "0x0155a885",
+              "0x01959c8a",
+              "0x02152096",
+              "0x029528a1",
+              "0x0314e0ad",
+              "0x0394e0b8",
+              "0x03e4e0bf"
+            ],
+            "low_values": [
+              18229376,
+              22390917,
+              26582154,
+              34939030,
+              43329697,
+              51699885,
+              60088504,
+              65331391
+            ],
+            "high_values": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "serialized_row_index": 2,
+            "word_u32_hex": [
+              "0x05166480",
+              "0x01561c45",
+              "0x0195e08a",
+              "0x02156096",
+              "0x02952062",
+              "0x031520ad",
+              "0x039528b8",
+              "0x03e520bf"
+            ],
+            "low_values": [
+              18244736,
+              22420549,
+              26599562,
+              34955414,
+              43327586,
+              51716269,
+              60106936,
+              65347775
+            ],
+            "high_values": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "serialized_row_index": 3,
+            "word_u32_hex": [
+              "0x0516a480",
+              "0x01566045",
+              "0x0195e08b",
+              "0x0215a096",
+              "0x02956462",
+              "0x0315646d",
+              "0x039568b8",
+              "0x03e560bf"
+            ],
+            "low_values": [
+              18261120,
+              22437957,
+              26599563,
+              34971798,
+              43344994,
+              51733613,
+              60123320,
+              65364159
+            ],
+            "high_values": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "table_index": 1,
+      "header_offset": 1609495,
+      "rows_span": [
+        1609526,
+        1628276
+      ],
+      "axis_footer_span": [
+        1628276,
+        1628312
+      ],
+      "row_count": 18750,
+      "word_count": 0,
+      "row_length_distribution": {
+        "0": 18750
+      },
+      "axes_abc": [
+        {
+          "lower": 1.5,
+          "upper_exclusive": 2.5,
+          "step": 0.10000000149011612,
+          "samples": 10
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.5,
+          "step": 0.10000000149011612,
+          "samples": 25
+        },
+        {
+          "lower": 3.0,
+          "upper_exclusive": 18.0,
+          "step": 0.20000000298023224,
+          "samples": 75
+        }
+      ],
+      "row_limit": 8,
+      "unknown_u16": 2635,
+      "bitfield": {
+        "field_split": null,
+        "reason": "no packed words; bit boundary and physical meaning are undefined"
+      }
+    },
+    {
+      "table_index": 2,
+      "header_offset": 1628312,
+      "rows_span": [
+        1628343,
+        2105483
+      ],
+      "axis_footer_span": [
+        2105483,
+        2105519
+      ],
+      "row_count": 12000,
+      "word_count": 116285,
+      "row_length_distribution": {
+        "0": 107,
+        "1": 45,
+        "2": 44,
+        "3": 60,
+        "4": 62,
+        "5": 63,
+        "6": 76,
+        "7": 75,
+        "8": 87,
+        "9": 78,
+        "10": 11303
+      },
+      "axes_abc": [
+        {
+          "lower": 0.0,
+          "upper_exclusive": 1.0,
+          "step": 0.20000000298023224,
+          "samples": 5
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.4000000953674316,
+          "step": 0.20000000298023224,
+          "samples": 12
+        },
+        {
+          "lower": 10.0,
+          "upper_exclusive": 60.0,
+          "step": 0.25,
+          "samples": 200
+        }
+      ],
+      "row_limit": 10,
+      "unknown_u16": 1480,
+      "bitfield": {
+        "field_split": {
+          "low_bits": 20,
+          "high_bits": 12,
+          "maximal_strict_low_field": true,
+          "at_width": {
+            "adjacent_pairs": 104392,
+            "descending": 0,
+            "equal": 0,
+            "strictly_increasing": true
+          },
+          "at_width_plus_one": {
+            "adjacent_pairs": 104392,
+            "descending": 26419,
+            "equal": 0,
+            "strictly_increasing": false
+          }
+        },
+        "low_range": [
+          579852,
+          1042368
+        ],
+        "high_range": [
+          11,
+          4042
+        ],
+        "low_unique": 14905,
+        "high_unique": 757,
+        "low_normalized_fraction_range": [
+          0.5529899597167969,
+          0.99407958984375
+        ],
+        "high_normalized_fraction_range": [
+          0.002685546875,
+          0.98681640625
+        ],
+        "high_value_unique": 757,
+        "high_value_top20": [
+          {
+            "value": 974,
+            "count": 759
+          },
+          {
+            "value": 656,
+            "count": 723
+          },
+          {
+            "value": 655,
+            "count": 698
+          },
+          {
+            "value": 1038,
+            "count": 683
+          },
+          {
+            "value": 910,
+            "count": 682
+          },
+          {
+            "value": 1302,
+            "count": 666
+          },
+          {
+            "value": 1427,
+            "count": 651
+          },
+          {
+            "value": 913,
+            "count": 648
+          },
+          {
+            "value": 1046,
+            "count": 647
+          },
+          {
+            "value": 1364,
+            "count": 644
+          },
+          {
+            "value": 1296,
+            "count": 636
+          },
+          {
+            "value": 975,
+            "count": 634
+          },
+          {
+            "value": 1428,
+            "count": 623
+          },
+          {
+            "value": 977,
+            "count": 617
+          },
+          {
+            "value": 911,
+            "count": 607
+          },
+          {
+            "value": 912,
+            "count": 591
+          },
+          {
+            "value": 1176,
+            "count": 589
+          },
+          {
+            "value": 1358,
+            "count": 588
+          },
+          {
+            "value": 1102,
+            "count": 582
+          },
+          {
+            "value": 849,
+            "count": 581
+          }
+        ],
+        "within_row_curve_shape_test": {
+          "eligible_rows_n_ge_5": 11682,
+          "median_linear_R2_high_vs_low": 0.14010236523044278,
+          "median_quadratic_R2_high_vs_low": 0.39007747712625035,
+          "median_quadratic_minus_linear_R2": 0.0985629896365609,
+          "negative_quadratic_curvature_rows": 7987,
+          "negative_curvature_fraction": 0.6837014209895566,
+          "high_component_nondecreasing_rows": 9,
+          "high_component_nondecreasing_fraction": 0.0007704160246533128,
+          "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+        },
+        "C_axis_inverse_square_test": {
+          "assumed_serialization_order": "C-fastest row-major (not proven)",
+          "fixed_A_B_curves": 60,
+          "median_corr_abs_curvature_vs_C_inverse_square": 0.02638370202090984,
+          "fraction_positive_inverse_square_corr": 0.6333333333333333,
+          "median_corr_abs_curvature_vs_C": -0.02208567421351275,
+          "verdict": "not validated as a projectile-speed law; near-zero correlation is not a physical-unit fit"
+        },
+        "word_examples": [
+          {
+            "serialized_row_index": 2,
+            "word_u32_hex": [
+              "0x2508da40"
+            ],
+            "low_values": [
+              580160
+            ],
+            "high_values": [
+              592
+            ]
+          },
+          {
+            "serialized_row_index": 3,
+            "word_u32_hex": [
+              "0x2108da01",
+              "0x24f91a40"
+            ],
+            "low_values": [
+              580097,
+              596544
+            ],
+            "high_values": [
+              528,
+              591
+            ]
+          },
+          {
+            "serialized_row_index": 4,
+            "word_u32_hex": [
+              "0x2108da41",
+              "0x24f91a40",
+              "0x2cf95a80"
+            ],
+            "low_values": [
+              580161,
+              596544,
+              612992
+            ],
+            "high_values": [
+              528,
+              591,
+              719
+            ]
+          },
+          {
+            "serialized_row_index": 5,
+            "word_u32_hex": [
+              "0x2118da42",
+              "0x21091e41",
+              "0x28f96280",
+              "0x28f99a40"
+            ],
+            "low_values": [
+              580162,
+              597569,
+              615040,
+              629312
+            ],
+            "high_values": [
+              529,
+              528,
+              655,
+              655
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "table_index": 3,
+      "header_offset": 2105519,
+      "rows_span": [
+        2105550,
+        2108550
+      ],
+      "axis_footer_span": [
+        2108550,
+        2108586
+      ],
+      "row_count": 3000,
+      "word_count": 0,
+      "row_length_distribution": {
+        "0": 3000
+      },
+      "axes_abc": [
+        {
+          "lower": 1.5,
+          "upper_exclusive": 2.5,
+          "step": 0.20000000298023224,
+          "samples": 5
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.4000000953674316,
+          "step": 0.20000000298023224,
+          "samples": 12
+        },
+        {
+          "lower": 3.0,
+          "upper_exclusive": 18.0,
+          "step": 0.30000001192092896,
+          "samples": 50
+        }
+      ],
+      "row_limit": 10,
+      "unknown_u16": 1330,
+      "bitfield": {
+        "field_split": null,
+        "reason": "no packed words; bit boundary and physical meaning are undefined"
+      }
+    },
+    {
+      "table_index": 4,
+      "header_offset": 2108586,
+      "rows_span": [
+        2108617,
+        2954242
+      ],
+      "axis_footer_span": [
+        2954242,
+        2954278
+      ],
+      "row_count": 20625,
+      "word_count": 206250,
+      "row_length_distribution": {
+        "10": 20625
+      },
+      "axes_abc": [
+        {
+          "lower": 0.0,
+          "upper_exclusive": 0.5,
+          "step": 0.10000000149011612,
+          "samples": 5
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.5,
+          "step": 0.10000000149011612,
+          "samples": 25
+        },
+        {
+          "lower": 12.0,
+          "upper_exclusive": 45.0,
+          "step": 0.20000000298023224,
+          "samples": 165
+        }
+      ],
+      "row_limit": 10,
+      "unknown_u16": 1445,
+      "bitfield": {
+        "field_split": {
+          "low_bits": 10,
+          "high_bits": 22,
+          "maximal_strict_low_field": true,
+          "at_width": {
+            "adjacent_pairs": 185625,
+            "descending": 0,
+            "equal": 0,
+            "strictly_increasing": true
+          },
+          "at_width_plus_one": {
+            "adjacent_pairs": 185625,
+            "descending": 43134,
+            "equal": 0,
+            "strictly_increasing": false
+          }
+        },
+        "low_range": [
+          136,
+          1022
+        ],
+        "high_range": [
+          88456,
+          3494614
+        ],
+        "low_unique": 497,
+        "high_unique": 16107,
+        "low_normalized_fraction_range": [
+          0.1328125,
+          0.998046875
+        ],
+        "high_normalized_fraction_range": [
+          0.021089553833007812,
+          0.8331809043884277
+        ],
+        "high_value_unique": 16107,
+        "high_value_top20": [
+          {
+            "value": 353941,
+            "count": 121
+          },
+          {
+            "value": 290313,
+            "count": 115
+          },
+          {
+            "value": 290357,
+            "count": 112
+          },
+          {
+            "value": 354857,
+            "count": 112
+          },
+          {
+            "value": 225813,
+            "count": 103
+          },
+          {
+            "value": 290373,
+            "count": 102
+          },
+          {
+            "value": 353910,
+            "count": 102
+          },
+          {
+            "value": 354826,
+            "count": 97
+          },
+          {
+            "value": 619000,
+            "count": 90
+          },
+          {
+            "value": 488890,
+            "count": 89
+          },
+          {
+            "value": 353925,
+            "count": 88
+          },
+          {
+            "value": 353940,
+            "count": 87
+          },
+          {
+            "value": 423413,
+            "count": 86
+          },
+          {
+            "value": 290328,
+            "count": 86
+          },
+          {
+            "value": 422407,
+            "count": 85
+          },
+          {
+            "value": 225767,
+            "count": 85
+          },
+          {
+            "value": 225769,
+            "count": 85
+          },
+          {
+            "value": 290343,
+            "count": 85
+          },
+          {
+            "value": 554472,
+            "count": 84
+          },
+          {
+            "value": 290358,
+            "count": 84
+          }
+        ],
+        "within_row_curve_shape_test": {
+          "eligible_rows_n_ge_5": 20625,
+          "median_linear_R2_high_vs_low": 0.9890831937482333,
+          "median_quadratic_R2_high_vs_low": 0.9919257986796999,
+          "median_quadratic_minus_linear_R2": 0.0017781186960525996,
+          "negative_quadratic_curvature_rows": 14443,
+          "negative_curvature_fraction": 0.7002666666666667,
+          "high_component_nondecreasing_rows": 16847,
+          "high_component_nondecreasing_fraction": 0.8168242424242425,
+          "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+        },
+        "C_axis_inverse_square_test": {
+          "assumed_serialization_order": "C-fastest row-major (not proven)",
+          "fixed_A_B_curves": 125,
+          "median_corr_abs_curvature_vs_C_inverse_square": -0.023873730873743493,
+          "fraction_positive_inverse_square_corr": 0.4,
+          "median_corr_abs_curvature_vs_C": 0.027065335028862193,
+          "verdict": "not validated as a projectile-speed law; near-zero correlation is not a physical-unit fit"
+        },
+        "word_examples": [
+          {
+            "serialized_row_index": 0,
+            "word_u32_hex": [
+              "0x0595e88e",
+              "0x0d95e90e",
+              "0x0d95e94e",
+              "0x1195e98e",
+              "0x15961e0e",
+              "0x1d86924d",
+              "0x1d865e8d",
+              "0x2195e70f",
+              "0x29961f8f",
+              "0x29961fcf"
+            ],
+            "low_values": [
+              142,
+              270,
+              334,
+              398,
+              526,
+              589,
+              653,
+              783,
+              911,
+              975
+            ],
+            "high_values": [
+              91514,
+              222586,
+              222586,
+              288122,
+              353671,
+              483748,
+              483735,
+              550265,
+              681351,
+              681351
+            ]
+          },
+          {
+            "serialized_row_index": 1,
+            "word_u32_hex": [
+              "0x05965c8e",
+              "0x0d96910e",
+              "0x0d96914e",
+              "0x1196598f",
+              "0x1596920e",
+              "0x19965a4f",
+              "0x1d965a8f",
+              "0x25965b0e",
+              "0x29965b8f",
+              "0x2d965bce"
+            ],
+            "low_values": [
+              142,
+              270,
+              334,
+              399,
+              526,
+              591,
+              655,
+              782,
+              911,
+              974
+            ],
+            "high_values": [
+              91543,
+              222628,
+              222628,
+              288150,
+              353700,
+              419222,
+              484758,
+              615830,
+              681366,
+              746902
+            ]
+          },
+          {
+            "serialized_row_index": 2,
+            "word_u32_hex": [
+              "0x05b5e891",
+              "0x09b5e911",
+              "0x0db61d51",
+              "0x0db61d92",
+              "0x15a69210",
+              "0x15b5e652",
+              "0x1da65a90",
+              "0x21a62310",
+              "0x25a5eb90",
+              "0x29a623d0"
+            ],
+            "low_values": [
+              145,
+              273,
+              337,
+              402,
+              528,
+              594,
+              656,
+              784,
+              912,
+              976
+            ],
+            "high_values": [
+              93562,
+              159098,
+              224647,
+              224647,
+              354724,
+              355705,
+              485782,
+              551304,
+              616826,
+              682376
+            ]
+          },
+          {
+            "serialized_row_index": 3,
+            "word_u32_hex": [
+              "0x05c65093",
+              "0x09c65113",
+              "0x0dd5e155",
+              "0x0dc5e992",
+              "0x15c61e13",
+              "0x15c65253",
+              "0x19c5ea93",
+              "0x1dc65713",
+              "0x21c65393",
+              "0x25c5ebd3"
+            ],
+            "low_values": [
+              147,
+              275,
+              341,
+              402,
+              531,
+              595,
+              659,
+              787,
+              915,
+              979
+            ],
+            "high_values": [
+              94612,
+              160148,
+              226680,
+              225658,
+              356743,
+              356756,
+              422266,
+              487829,
+              553364,
+              618874
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "table_index": 5,
+      "header_offset": 2954278,
+      "rows_span": [
+        2954309,
+        3257073
+      ],
+      "axis_footer_span": [
+        3257073,
+        3257109
+      ],
+      "row_count": 7500,
+      "word_count": 73816,
+      "row_length_distribution": {
+        "6": 10,
+        "7": 145,
+        "8": 235,
+        "9": 239,
+        "10": 6871
+      },
+      "axes_abc": [
+        {
+          "lower": 0.0,
+          "upper_exclusive": 0.10000000149011612,
+          "step": 0.05000000074505806,
+          "samples": 2
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.5,
+          "step": 0.10000000149011612,
+          "samples": 25
+        },
+        {
+          "lower": 15.0,
+          "upper_exclusive": 60.0,
+          "step": 0.30000001192092896,
+          "samples": 150
+        }
+      ],
+      "row_limit": 10,
+      "unknown_u16": 662,
+      "bitfield": {
+        "field_split": {
+          "low_bits": 14,
+          "high_bits": 18,
+          "maximal_strict_low_field": true,
+          "at_width": {
+            "adjacent_pairs": 66316,
+            "descending": 0,
+            "equal": 0,
+            "strictly_increasing": true
+          },
+          "at_width_plus_one": {
+            "adjacent_pairs": 66316,
+            "descending": 16364,
+            "equal": 0,
+            "strictly_increasing": false
+          }
+        },
+        "low_range": [
+          73,
+          15997
+        ],
+        "high_range": [
+          5090,
+          189607
+        ],
+        "low_unique": 5941,
+        "high_unique": 4622,
+        "low_normalized_fraction_range": [
+          0.00445556640625,
+          0.97637939453125
+        ],
+        "high_normalized_fraction_range": [
+          0.01941680908203125,
+          0.7232933044433594
+        ],
+        "high_value_unique": 4622,
+        "high_value_top20": [
+          {
+            "value": 13603,
+            "count": 144
+          },
+          {
+            "value": 17699,
+            "count": 129
+          },
+          {
+            "value": 13795,
+            "count": 128
+          },
+          {
+            "value": 13539,
+            "count": 124
+          },
+          {
+            "value": 13731,
+            "count": 124
+          },
+          {
+            "value": 17763,
+            "count": 122
+          },
+          {
+            "value": 13859,
+            "count": 122
+          },
+          {
+            "value": 34148,
+            "count": 117
+          },
+          {
+            "value": 13987,
+            "count": 113
+          },
+          {
+            "value": 13860,
+            "count": 111
+          },
+          {
+            "value": 34147,
+            "count": 109
+          },
+          {
+            "value": 17827,
+            "count": 107
+          },
+          {
+            "value": 9955,
+            "count": 106
+          },
+          {
+            "value": 29923,
+            "count": 106
+          },
+          {
+            "value": 13475,
+            "count": 105
+          },
+          {
+            "value": 34083,
+            "count": 103
+          },
+          {
+            "value": 30180,
+            "count": 103
+          },
+          {
+            "value": 9891,
+            "count": 102
+          },
+          {
+            "value": 34020,
+            "count": 101
+          },
+          {
+            "value": 54500,
+            "count": 99
+          }
+        ],
+        "within_row_curve_shape_test": {
+          "eligible_rows_n_ge_5": 7500,
+          "median_linear_R2_high_vs_low": 0.15579468429395932,
+          "median_quadratic_R2_high_vs_low": 0.286309835747891,
+          "median_quadratic_minus_linear_R2": 0.05433537534443034,
+          "negative_quadratic_curvature_rows": 3505,
+          "negative_curvature_fraction": 0.4673333333333333,
+          "high_component_nondecreasing_rows": 0,
+          "high_component_nondecreasing_fraction": 0.0,
+          "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+        },
+        "C_axis_inverse_square_test": {
+          "assumed_serialization_order": "C-fastest row-major (not proven)",
+          "fixed_A_B_curves": 50,
+          "median_corr_abs_curvature_vs_C_inverse_square": -0.008771777530979621,
+          "fraction_positive_inverse_square_corr": 0.4,
+          "median_corr_abs_curvature_vs_C": 0.021496544250333635,
+          "verdict": "not validated as a projectile-speed law; near-zero correlation is not a physical-unit fit"
+        },
+        "word_examples": [
+          {
+            "serialized_row_index": 0,
+            "word_u32_hex": [
+              "0x114900c9",
+              "0x0938c888",
+              "0x19290d46",
+              "0x05291046",
+              "0x2d18da05",
+              "0x25092183",
+              "0x1108e8c2",
+              "0x110830c3",
+              "0x30f879c1",
+              "0x18f7fd01"
+            ],
+            "low_values": [
+              201,
+              2184,
+              3398,
+              4166,
+              6661,
+              8579,
+              10434,
+              12483,
+              14785,
+              15617
+            ],
+            "high_values": [
+              17700,
+              9443,
+              25764,
+              5284,
+              46179,
+              37924,
+              17443,
+              17440,
+              50145,
+              25567
+            ]
+          },
+          {
+            "serialized_row_index": 1,
+            "word_u32_hex": [
+              "0x1548c10a",
+              "0x15390907",
+              "0x0538cc47",
+              "0x05385048",
+              "0x3d099a43",
+              "0x2d0921c3",
+              "0x0d08a883",
+              "0x40f93241",
+              "0x0d07f882",
+              "0x1cf87d00"
+            ],
+            "low_values": [
+              266,
+              2311,
+              3143,
+              4168,
+              6723,
+              8643,
+              10371,
+              12865,
+              14466,
+              15616
+            ],
+            "high_values": [
+              21795,
+              21732,
+              5347,
+              5345,
+              62502,
+              46116,
+              13346,
+              66532,
+              13343,
+              29665
+            ]
+          },
+          {
+            "serialized_row_index": 2,
+            "word_u32_hex": [
+              "0x05490049",
+              "0x15390908",
+              "0x15290d07",
+              "0x252911c6",
+              "0x25191985",
+              "0x2d0921c3",
+              "0x1108e8c3",
+              "0x1508b0c2",
+              "0x28f87981",
+              "0x38f87e01"
+            ],
+            "low_values": [
+              73,
+              2312,
+              3335,
+              4550,
+              6533,
+              8643,
+              10435,
+              12482,
+              14721,
+              15873
+            ],
+            "high_values": [
+              5412,
+              21732,
+              21668,
+              38052,
+              37988,
+              46116,
+              17443,
+              21538,
+              41953,
+              58337
+            ]
+          },
+          {
+            "serialized_row_index": 3,
+            "word_u32_hex": [
+              "0x1158810b",
+              "0x0548884a",
+              "0x09390c87",
+              "0x252911c6",
+              "0x2d191a05",
+              "0x0518a045",
+              "0x0508e843",
+              "0x110870c3",
+              "0x0d083882",
+              "0x40f87e41"
+            ],
+            "low_values": [
+              267,
+              2122,
+              3207,
+              4550,
+              6661,
+              8261,
+              10307,
+              12483,
+              14466,
+              15937
+            ],
+            "high_values": [
+              17762,
+              5410,
+              9444,
+              38052,
+              46180,
+              5218,
+              5155,
+              17441,
+              13344,
+              66529
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "table_index": 6,
+      "header_offset": 3257109,
+      "rows_span": [
+        3257140,
+        3277200
+      ],
+      "axis_footer_span": [
+        3277200,
+        3277236
+      ],
+      "row_count": 600,
+      "word_count": 4865,
+      "row_length_distribution": {
+        "0": 83,
+        "1": 5,
+        "2": 1,
+        "4": 3,
+        "5": 9,
+        "6": 10,
+        "7": 25,
+        "8": 22,
+        "9": 30,
+        "10": 412
+      },
+      "axes_abc": [
+        {
+          "lower": 0.0,
+          "upper_exclusive": 1.0,
+          "step": 0.20000000298023224,
+          "samples": 5
+        },
+        {
+          "lower": 0.0,
+          "upper_exclusive": 2.4000000953674316,
+          "step": 0.20000000298023224,
+          "samples": 12
+        },
+        {
+          "lower": 60.0,
+          "upper_exclusive": 70.0,
+          "step": 1.0,
+          "samples": 10
+        }
+      ],
+      "row_limit": 10,
+      "unknown_u16": 1290,
+      "bitfield": {
+        "field_split": {
+          "low_bits": 20,
+          "high_bits": 12,
+          "maximal_strict_low_field": true,
+          "at_width": {
+            "adjacent_pairs": 4348,
+            "descending": 0,
+            "equal": 0,
+            "strictly_increasing": true
+          },
+          "at_width_plus_one": {
+            "adjacent_pairs": 4348,
+            "descending": 1118,
+            "equal": 0,
+            "strictly_increasing": false
+          }
+        },
+        "low_range": [
+          425087,
+          671092
+        ],
+        "high_range": [
+          217,
+          1746
+        ],
+        "low_unique": 500,
+        "high_unique": 81,
+        "low_normalized_fraction_range": [
+          0.4053945541381836,
+          0.6400032043457031
+        ],
+        "high_normalized_fraction_range": [
+          0.052978515625,
+          0.42626953125
+        ],
+        "high_value_unique": 81,
+        "high_value_top20": [
+          {
+            "value": 854,
+            "count": 288
+          },
+          {
+            "value": 596,
+            "count": 241
+          },
+          {
+            "value": 597,
+            "count": 220
+          },
+          {
+            "value": 791,
+            "count": 213
+          },
+          {
+            "value": 659,
+            "count": 205
+          },
+          {
+            "value": 916,
+            "count": 162
+          },
+          {
+            "value": 1110,
+            "count": 156
+          },
+          {
+            "value": 979,
+            "count": 145
+          },
+          {
+            "value": 339,
+            "count": 143
+          },
+          {
+            "value": 535,
+            "count": 130
+          },
+          {
+            "value": 792,
+            "count": 129
+          },
+          {
+            "value": 1236,
+            "count": 126
+          },
+          {
+            "value": 853,
+            "count": 125
+          },
+          {
+            "value": 1173,
+            "count": 116
+          },
+          {
+            "value": 1047,
+            "count": 113
+          },
+          {
+            "value": 985,
+            "count": 112
+          },
+          {
+            "value": 277,
+            "count": 110
+          },
+          {
+            "value": 534,
+            "count": 100
+          },
+          {
+            "value": 917,
+            "count": 95
+          },
+          {
+            "value": 278,
+            "count": 95
+          }
+        ],
+        "within_row_curve_shape_test": {
+          "eligible_rows_n_ge_5": 508,
+          "median_linear_R2_high_vs_low": 0.5305744838240403,
+          "median_quadratic_R2_high_vs_low": 0.7507728802322589,
+          "median_quadratic_minus_linear_R2": 0.1982106440022443,
+          "negative_quadratic_curvature_rows": 504,
+          "negative_curvature_fraction": 0.9921259842519685,
+          "high_component_nondecreasing_rows": 7,
+          "high_component_nondecreasing_fraction": 0.013779527559055118,
+          "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+        },
+        "C_axis_inverse_square_test": {
+          "assumed_serialization_order": "C-fastest row-major (not proven)",
+          "fixed_A_B_curves": 54,
+          "median_corr_abs_curvature_vs_C_inverse_square": 0.10457550901020926,
+          "fraction_positive_inverse_square_corr": 0.5555555555555556,
+          "median_corr_abs_curvature_vs_C": -0.10848229191514437,
+          "verdict": "not validated as a projectile-speed law; near-zero correlation is not a physical-unit fit"
+        },
+        "word_examples": [
+          {
+            "serialized_row_index": 0,
+            "word_u32_hex": [
+              "0x2da67cfe",
+              "0x39a6f93e",
+              "0x3d97393d",
+              "0x39a7753e",
+              "0x39a7f13e",
+              "0x3d88713c",
+              "0x4568f539",
+              "0x45697138",
+              "0x4949f534",
+              "0x552a3d32"
+            ],
+            "low_values": [
+              425214,
+              457022,
+              473405,
+              488766,
+              520510,
+              553276,
+              587065,
+              618808,
+              652596,
+              671026
+            ],
+            "high_values": [
+              730,
+              922,
+              985,
+              922,
+              922,
+              984,
+              1110,
+              1110,
+              1172,
+              1362
+            ]
+          },
+          {
+            "serialized_row_index": 1,
+            "word_u32_hex": [
+              "0x29a67cfe",
+              "0x39a6f93e",
+              "0x39b7353f",
+              "0x55777d77",
+              "0x5177f979",
+              "0x59687977",
+              "0x5d58f977",
+              "0x5d597578",
+              "0x6539f974",
+              "0x652a3974"
+            ],
+            "low_values": [
+              425214,
+              457022,
+              472383,
+              490871,
+              522617,
+              555383,
+              588151,
+              619896,
+              653684,
+              670068
+            ],
+            "high_values": [
+              666,
+              922,
+              923,
+              1367,
+              1303,
+              1430,
+              1493,
+              1493,
+              1619,
+              1618
+            ]
+          },
+          {
+            "serialized_row_index": 2,
+            "word_u32_hex": [
+              "0x29a67cfe",
+              "0x3d86fd3b",
+              "0x3d97393d",
+              "0x39a7753e",
+              "0x5967fd77",
+              "0x55687977",
+              "0x5568f577",
+              "0x61497975",
+              "0x6539f974",
+              "0x416a293e"
+            ],
+            "low_values": [
+              425214,
+              458043,
+              473405,
+              488766,
+              523639,
+              555383,
+              587127,
+              620917,
+              653684,
+              665918
+            ],
+            "high_values": [
+              666,
+              984,
+              985,
+              922,
+              1430,
+              1366,
+              1366,
+              1556,
+              1619,
+              1046
+            ]
+          },
+          {
+            "serialized_row_index": 3,
+            "word_u32_hex": [
+              "0x29a67cfe",
+              "0x3d96fd3c",
+              "0x3d97393d",
+              "0x51777d79",
+              "0x5967fd77",
+              "0x5d587d75",
+              "0x3d88ed3f",
+              "0x65397d72",
+              "0x6929fd73",
+              "0x455a2d3c"
+            ],
+            "low_values": [
+              425214,
+              458044,
+              473405,
+              490873,
+              523639,
+              556405,
+              585023,
+              621938,
+              654707,
+              666940
+            ],
+            "high_values": [
+              666,
+              985,
+              985,
+              1303,
+              1430,
+              1493,
+              984,
+              1619,
+              1682,
+              1109
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "physics_hypotheses": [
+    {
+      "candidate": "low field is a trajectory-ordered coordinate or monotonic lookup ordinate",
+      "confidence": "high_confidence",
+      "evidence": "tables 0/2/4/5/6 have 340,374/104,392/185,625/66,316/4,348 adjacent pairs strictly increasing at maximal k=26/20/10/14/20.",
+      "limit": "the ordered integer's unit and axis association are not labeled"
+    },
+    {
+      "candidate": "table 6 high-vs-low is a projectile-like curved coordinate pair",
+      "confidence": "hypothesis",
+      "evidence": {
+        "eligible_rows_n_ge_5": 508,
+        "median_linear_R2_high_vs_low": 0.5305744838240403,
+        "median_quadratic_R2_high_vs_low": 0.7507728802322589,
+        "median_quadratic_minus_linear_R2": 0.1982106440022443,
+        "negative_quadratic_curvature_rows": 504,
+        "negative_curvature_fraction": 0.9921259842519685,
+        "high_component_nondecreasing_rows": 7,
+        "high_component_nondecreasing_fraction": 0.013779527559055118,
+        "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+      },
+      "limit": "curvature magnitude does not track C^-2 under the unverified C-fastest assumption; no calibrated spatial units"
+    },
+    {
+      "candidate": "table 4 upper field is a projectile height coordinate",
+      "confidence": "rejected_as_primary_model",
+      "evidence": {
+        "eligible_rows_n_ge_5": 20625,
+        "median_linear_R2_high_vs_low": 0.9890831937482333,
+        "median_quadratic_R2_high_vs_low": 0.9919257986796999,
+        "median_quadratic_minus_linear_R2": 0.0017781186960525996,
+        "negative_quadratic_curvature_rows": 14443,
+        "negative_curvature_fraction": 0.7002666666666667,
+        "high_component_nondecreasing_rows": 16847,
+        "high_component_nondecreasing_fraction": 0.8168242424242425,
+        "interpretation": "shape diagnostic only; component scale, axes and physical units are uncalibrated"
+      },
+      "limit": "upper field is nondecreasing in most rows and quadratic fitting barely improves the already near-linear fit"
+    },
+    {
+      "candidate": "C axis is initial speed in m/s and outputs follow a single vacuum ballistic model",
+      "confidence": "hypothesis_not_confirmed",
+      "evidence": "per fixed-A/B curvature versus C^-2 correlations are near zero for the tested populated tables; A/B meanings and serialized axis order are unknown.",
+      "limit": "no independent speed, angle, position or gravity calibration exists in the seven tables or simatch physics config.xml"
+    }
+  ],
+  "axis_order": {
+    "status": "unresolved",
+    "note": "header/footer provide axis ranges and steps but not which axis varies fastest in the row stream"
+  },
+  "empty_tables": [
+    1,
+    3
+  ]
+}

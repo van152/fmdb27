@@ -1,0 +1,826 @@
+{
+  "task": "T21B",
+  "evidence_mode": "offline_static_only",
+  "dll": {
+    "path": "<BYOG_PATH> Manager 27\\fm_Data\\Plugins\\x86_64\\game_plugin.dll",
+    "size_bytes": 406938072,
+    "functions": 144876,
+    "runtime_function_entries": 144876,
+    "sections": [
+      {
+        "name": ".xtext",
+        "rva": "0x1000",
+        "raw_size": 79908864,
+        "virtual_size": 79908864
+      },
+      {
+        "name": ".text",
+        "rva": "0x4c36000",
+        "raw_size": 12263424,
+        "virtual_size": 12263424
+      },
+      {
+        "name": ".xdata",
+        "rva": "0x57e8000",
+        "raw_size": 536064,
+        "virtual_size": 1024000
+      },
+      {
+        "name": ".sdata",
+        "rva": "0x58e2000",
+        "raw_size": 1740800,
+        "virtual_size": 1740800
+      },
+      {
+        "name": ".rsrc",
+        "rva": "0x5a8b000",
+        "raw_size": 512,
+        "virtual_size": 53248
+      },
+      {
+        "name": ".data2",
+        "rva": "0x5a98000",
+        "raw_size": 4096,
+        "virtual_size": 4096
+      },
+      {
+        "name": ".sxdata",
+        "rva": "0x5a99000",
+        "raw_size": 335872,
+        "virtual_size": 335872
+      },
+      {
+        "name": ".tls$",
+        "rva": "0x5aeb000",
+        "raw_size": 308760064,
+        "virtual_size": 308759664
+      },
+      {
+        "name": ".text1",
+        "rva": "0x18160000",
+        "raw_size": 64512,
+        "virtual_size": 64187
+      },
+      {
+        "name": ".bss",
+        "rva": "0x18170000",
+        "raw_size": 1024,
+        "virtual_size": 920
+      },
+      {
+        "name": ".shared",
+        "rva": "0x18171000",
+        "raw_size": 19456,
+        "virtual_size": 19256
+      },
+      {
+        "name": ".xcode",
+        "rva": "0x18176000",
+        "raw_size": 1738752,
+        "virtual_size": 1738512
+      },
+      {
+        "name": ".idata",
+        "rva": "0x1831f000",
+        "raw_size": 1548800,
+        "virtual_size": 1548600
+      }
+    ]
+  },
+  "record": {
+    "function": "0x0172F5E0",
+    "bounds": [
+      "0x172f5e0",
+      "0x172fbd6"
+    ],
+    "fields": {
+      "player_id": {
+        "offset": "[object + sign_extend(*(int32*)(*(ptr*)(object+0x8)+0x4)) + 0x14]",
+        "type": "32-bit integer / dword read",
+        "evidence": [
+          {
+            "rva": "0x0172F66B",
+            "instruction": "mov r14d,[rbx+rax+14h]"
+          },
+          {
+            "rva": "0x0172F667",
+            "instruction": "movsxd rax,[rax+4]"
+          }
+        ]
+      },
+      "individual_focus": {
+        "offset": "object+0x198 -> pointed record+0x6",
+        "type": "signed int8",
+        "evidence": [
+          {
+            "rva": "0x0172F600",
+            "instruction": "mov rax,[rcx+198h]"
+          },
+          {
+            "rva": "0x0172F60C",
+            "instruction": "movsx r12d,byte ptr [rax+6]"
+          }
+        ]
+      },
+      "club_training_intensity": {
+        "offset": "object+0x1F3",
+        "type": "signed int8",
+        "evidence": [
+          {
+            "rva": "0x0172F8A9",
+            "instruction": "movsx r14d,byte ptr [rbx+1F3h]"
+          }
+        ]
+      },
+      "national_training_intensity": {
+        "offset": "object+0x1FD",
+        "type": "signed int8",
+        "evidence": [
+          {
+            "rva": "0x0172F96A",
+            "instruction": "movsx ebx,byte ptr [rbx+1FDh]"
+          }
+        ]
+      }
+    }
+  },
+  "session_ids": {
+    "function": "0x016F25A0",
+    "bounds": [
+      "0x16f25a0",
+      "0x16f376f"
+    ],
+    "count": 62,
+    "name_to_id": {
+      "Build Up": 1,
+      "Chance Creation": 2,
+      "In Possession Shape": 3,
+      "Line of Engagement": 4,
+      "Pressing Intensity": 5,
+      "Pressing Trap": 6,
+      "Out Of Possession Shape": 7,
+      "Tactical Understanding IP": 8,
+      "Tactical Understanding OOP": 9,
+      "Tactical Understanding": 10,
+      "Press Avoidance": 100,
+      "Ball Progression": 101,
+      "Final Third": 102,
+      "Defensive Block": 103,
+      "Defensive Positioning": 104,
+      "Defensive Engagement": 105,
+      "Corners": 106,
+      "Free Kicks": 107,
+      "Penalties": 108,
+      "Match Preparation": 109,
+      "Individual Development": 200,
+      "Attacking Ball Work": 201,
+      "Defensive Ball Work": 202,
+      "Possession Ball Work": 203,
+      "Attacking - Balanced": 220,
+      "Attacking - Patient": 221,
+      "Attacking - Direct": 222,
+      "Attacking - Wings": 223,
+      "Defending - Balanced": 224,
+      "Defending - Engaged": 225,
+      "Defending - Disengaged": 226,
+      "Defending - Wide": 227,
+      "Theory - Attacking Shadow Play": 228,
+      "Theory - Defensive Shadow Play": 229,
+      "Technical - Chance Creation": 230,
+      "Technical - Chance Conversion": 231,
+      "Technical - Ball Retention": 232,
+      "Technical - Ground Defence": 233,
+      "Technical - Aerial Defence": 234,
+      "Transition - Restrict": 235,
+      "Transition - Press": 236,
+      "Transition - Progress": 237,
+      "GK - Balanced": 238,
+      "GK - Shot Stopping": 239,
+      "GK - Handling": 240,
+      "GK - One On Ones": 241,
+      "GK - Distribution": 242,
+      "Set Pieces - Delivery": 243,
+      "Set Pieces - Penalties": 244,
+      "Rest": 300,
+      "Recovery": 301,
+      "Light Conditioning": 302,
+      "Conditioning": 303,
+      "Heavy Conditioning": 304,
+      "Rest (IM)": 320,
+      "Recovery (IM)": 321,
+      "Light Conditioning (IM)": 322,
+      "Team Bonding": 400,
+      "Community Outreach": 401,
+      "Travel": 402,
+      "Match": 500,
+      "Not Available": 600
+    }
+  },
+  "training_record_callers": {
+    "entry": "0x0172F5E0",
+    "mutators": [
+      {
+        "rva": "0x0171B140",
+        "call_site": "0x0171B273",
+        "role": "写训练记录字段后调用记录序列化"
+      },
+      {
+        "rva": "0x0171B2B0",
+        "call_site": "0x0171B3E6",
+        "role": "写训练记录字段后调用记录序列化"
+      },
+      {
+        "rva": "0x0171C470",
+        "call_site": "0x0171C5CF",
+        "role": "更新训练状态后调用记录序列化"
+      },
+      {
+        "rva": "0x0172FD30",
+        "call_site": "0x0172FDC9",
+        "role": "遍历/更新玩家训练记录后调用记录序列化"
+      },
+      {
+        "rva": "0x03F32720",
+        "call_site": "0x03F3284B",
+        "role": "更新训练记录集合后调用记录序列化"
+      }
+    ],
+    "direct_caller_xref_sources": "work/q.py callers 0x0172F5E0"
+  },
+  "course_id_flow": {
+    "id_parser": "0x016F25A0",
+    "direct_callers": [
+      "0x016ECDE0",
+      "0x016EF880"
+    ],
+    "schedule_template_reader": "0x016EF880",
+    "session_data_reader": "0x016ECDE0",
+    "manager_patch_dispatcher": "0x0174A5A0",
+    "individual_oop_initializer": "0x0170FE50"
+  },
+  "weight_search": {
+    "status": "未定位",
+    "array": null,
+    "examined_functions": [
+      "0x016F25A0",
+      "0x016EF880",
+      "0x016ECDE0",
+      "0x0174A5A0",
+      "0x0170FE50"
+    ],
+    "function_bounds": {
+      "0x016F25A0": [
+        "0x16f25a0",
+        "0x16f376f"
+      ],
+      "0x016EF880": [
+        "0x16ef880",
+        "0x16f2517"
+      ],
+      "0x016ECDE0": [
+        "0x16ecde0",
+        "0x16eef37"
+      ],
+      "0x0174A5A0": [
+        "0x174a5a0",
+        "0x174a8e1"
+      ],
+      "0x0170FE50": [
+        "0x170fe50",
+        "0x170ffaf"
+      ]
+    },
+    "indexed_float_ops_in_examined_functions": [],
+    "note": "未证明存在按训练课程 ID 索引的浮点权重表；该项是调用链定向检查，不是对整个 DLL 所有 4 亿字节做穷尽反汇编。"
+  },
+  "growth_formula": {
+    "status": "未定位",
+    "note": "未找到能与课程 ID 对应的权重表，因此 coaching quality / potential / age 的乘算链未定位。"
+  },
+  "jsb_alignment": {
+    "path": "tracks/t01_jsb_core/samples/data__game_simulation__training.fmf/training/training_sessions.jsb",
+    "sha256": "9f99d3db032fb12b0dfc6f50cbb389e3ce6e449f4344e317a576c611ac3f7c6c",
+    "byte_length": 18878,
+    "semantic_node_count": 2042,
+    "flat_semantic_record_count": 1215,
+    "data_array_count": 59,
+    "data_array_count_token_offset": "0xc",
+    "name_count": 59,
+    "category_count": 59,
+    "field_value_counts": {
+      "attacking": 30,
+      "category": 59,
+      "condition": 59,
+      "data_array": 1,
+      "defensive": 30,
+      "fatigue": 59,
+      "goalkeeping": 30,
+      "happiness": 59,
+      "ignores_category_limits": 55,
+      "injuries": 59,
+      "max_sessions_per_week": 59,
+      "midfield": 30,
+      "name": 59,
+      "sharpness": 59
+    },
+    "matched_count": 58,
+    "match_rate_of_jsb_names": 0.9830508474576272,
+    "match_rate_of_dll_ids": 0.9354838709677419,
+    "unmatched_jsb_names": [
+      "Passing Style"
+    ],
+    "dll_ids_missing_from_jsb": [
+      "Match Preparation",
+      "Tactical Understanding",
+      "Tactical Understanding IP",
+      "Tactical Understanding OOP"
+    ],
+    "category_stats": {
+      "Tactical Understanding": {
+        "records": 8,
+        "matched_records": 7,
+        "unmatched_names": [
+          "Passing Style"
+        ],
+        "dll_ids_in_jsb_order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ids_ascending_in_category": true,
+        "id_segment_counts": {
+          "1-10": 7
+        }
+      },
+      "Match Preparation": {
+        "records": 9,
+        "matched_records": 9,
+        "unmatched_names": [],
+        "dll_ids_in_jsb_order": [
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108
+        ],
+        "ids_ascending_in_category": true,
+        "id_segment_counts": {
+          "100-109": 9
+        }
+      },
+      "Footballing Development": {
+        "records": 29,
+        "matched_records": 29,
+        "unmatched_names": [],
+        "dll_ids_in_jsb_order": [
+          200,
+          201,
+          202,
+          203,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244
+        ],
+        "ids_ascending_in_category": true,
+        "id_segment_counts": {
+          "200-203": 4,
+          "220-244": 25
+        }
+      },
+      "Physical & Recovery": {
+        "records": 9,
+        "matched_records": 9,
+        "unmatched_names": [],
+        "dll_ids_in_jsb_order": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          320,
+          321,
+          322,
+          600
+        ],
+        "ids_ascending_in_category": true,
+        "id_segment_counts": {
+          "300-304": 5,
+          "320-322": 3,
+          "600": 1
+        }
+      },
+      "Extra-Curricular": {
+        "records": 3,
+        "matched_records": 3,
+        "unmatched_names": [],
+        "dll_ids_in_jsb_order": [
+          400,
+          401,
+          402
+        ],
+        "ids_ascending_in_category": true,
+        "id_segment_counts": {
+          "400-402": 3
+        }
+      },
+      "Match": {
+        "records": 1,
+        "matched_records": 1,
+        "unmatched_names": [],
+        "dll_ids_in_jsb_order": [
+          500
+        ],
+        "ids_ascending_in_category": true,
+        "id_segment_counts": {
+          "500": 1
+        }
+      }
+    },
+    "sessions": [
+      {
+        "jsb_index": 0,
+        "name": "Passing Style",
+        "category": "Tactical Understanding",
+        "dll_id": null
+      },
+      {
+        "jsb_index": 1,
+        "name": "Build Up",
+        "category": "Tactical Understanding",
+        "dll_id": 1
+      },
+      {
+        "jsb_index": 2,
+        "name": "Chance Creation",
+        "category": "Tactical Understanding",
+        "dll_id": 2
+      },
+      {
+        "jsb_index": 3,
+        "name": "In Possession Shape",
+        "category": "Tactical Understanding",
+        "dll_id": 3
+      },
+      {
+        "jsb_index": 4,
+        "name": "Line of Engagement",
+        "category": "Tactical Understanding",
+        "dll_id": 4
+      },
+      {
+        "jsb_index": 5,
+        "name": "Pressing Intensity",
+        "category": "Tactical Understanding",
+        "dll_id": 5
+      },
+      {
+        "jsb_index": 6,
+        "name": "Pressing Trap",
+        "category": "Tactical Understanding",
+        "dll_id": 6
+      },
+      {
+        "jsb_index": 7,
+        "name": "Out Of Possession Shape",
+        "category": "Tactical Understanding",
+        "dll_id": 7
+      },
+      {
+        "jsb_index": 8,
+        "name": "Press Avoidance",
+        "category": "Match Preparation",
+        "dll_id": 100
+      },
+      {
+        "jsb_index": 9,
+        "name": "Ball Progression",
+        "category": "Match Preparation",
+        "dll_id": 101
+      },
+      {
+        "jsb_index": 10,
+        "name": "Final Third",
+        "category": "Match Preparation",
+        "dll_id": 102
+      },
+      {
+        "jsb_index": 11,
+        "name": "Defensive Block",
+        "category": "Match Preparation",
+        "dll_id": 103
+      },
+      {
+        "jsb_index": 12,
+        "name": "Defensive Positioning",
+        "category": "Match Preparation",
+        "dll_id": 104
+      },
+      {
+        "jsb_index": 13,
+        "name": "Defensive Engagement",
+        "category": "Match Preparation",
+        "dll_id": 105
+      },
+      {
+        "jsb_index": 14,
+        "name": "Corners",
+        "category": "Match Preparation",
+        "dll_id": 106
+      },
+      {
+        "jsb_index": 15,
+        "name": "Free Kicks",
+        "category": "Match Preparation",
+        "dll_id": 107
+      },
+      {
+        "jsb_index": 16,
+        "name": "Penalties",
+        "category": "Match Preparation",
+        "dll_id": 108
+      },
+      {
+        "jsb_index": 17,
+        "name": "Individual Development",
+        "category": "Footballing Development",
+        "dll_id": 200
+      },
+      {
+        "jsb_index": 18,
+        "name": "Attacking Ball Work",
+        "category": "Footballing Development",
+        "dll_id": 201
+      },
+      {
+        "jsb_index": 19,
+        "name": "Defensive Ball Work",
+        "category": "Footballing Development",
+        "dll_id": 202
+      },
+      {
+        "jsb_index": 20,
+        "name": "Possession Ball Work",
+        "category": "Footballing Development",
+        "dll_id": 203
+      },
+      {
+        "jsb_index": 21,
+        "name": "Attacking - Balanced",
+        "category": "Footballing Development",
+        "dll_id": 220
+      },
+      {
+        "jsb_index": 22,
+        "name": "Attacking - Patient",
+        "category": "Footballing Development",
+        "dll_id": 221
+      },
+      {
+        "jsb_index": 23,
+        "name": "Attacking - Direct",
+        "category": "Footballing Development",
+        "dll_id": 222
+      },
+      {
+        "jsb_index": 24,
+        "name": "Attacking - Wings",
+        "category": "Footballing Development",
+        "dll_id": 223
+      },
+      {
+        "jsb_index": 25,
+        "name": "Defending - Balanced",
+        "category": "Footballing Development",
+        "dll_id": 224
+      },
+      {
+        "jsb_index": 26,
+        "name": "Defending - Engaged",
+        "category": "Footballing Development",
+        "dll_id": 225
+      },
+      {
+        "jsb_index": 27,
+        "name": "Defending - Disengaged",
+        "category": "Footballing Development",
+        "dll_id": 226
+      },
+      {
+        "jsb_index": 28,
+        "name": "Defending - Wide",
+        "category": "Footballing Development",
+        "dll_id": 227
+      },
+      {
+        "jsb_index": 29,
+        "name": "Theory - Attacking Shadow Play",
+        "category": "Footballing Development",
+        "dll_id": 228
+      },
+      {
+        "jsb_index": 30,
+        "name": "Theory - Defensive Shadow Play",
+        "category": "Footballing Development",
+        "dll_id": 229
+      },
+      {
+        "jsb_index": 31,
+        "name": "Technical - Chance Creation",
+        "category": "Footballing Development",
+        "dll_id": 230
+      },
+      {
+        "jsb_index": 32,
+        "name": "Technical - Chance Conversion",
+        "category": "Footballing Development",
+        "dll_id": 231
+      },
+      {
+        "jsb_index": 33,
+        "name": "Technical - Ball Retention",
+        "category": "Footballing Development",
+        "dll_id": 232
+      },
+      {
+        "jsb_index": 34,
+        "name": "Technical - Ground Defence",
+        "category": "Footballing Development",
+        "dll_id": 233
+      },
+      {
+        "jsb_index": 35,
+        "name": "Technical - Aerial Defence",
+        "category": "Footballing Development",
+        "dll_id": 234
+      },
+      {
+        "jsb_index": 36,
+        "name": "Transition - Restrict",
+        "category": "Footballing Development",
+        "dll_id": 235
+      },
+      {
+        "jsb_index": 37,
+        "name": "Transition - Press",
+        "category": "Footballing Development",
+        "dll_id": 236
+      },
+      {
+        "jsb_index": 38,
+        "name": "Transition - Progress",
+        "category": "Footballing Development",
+        "dll_id": 237
+      },
+      {
+        "jsb_index": 39,
+        "name": "GK - Balanced",
+        "category": "Footballing Development",
+        "dll_id": 238
+      },
+      {
+        "jsb_index": 40,
+        "name": "GK - Shot Stopping",
+        "category": "Footballing Development",
+        "dll_id": 239
+      },
+      {
+        "jsb_index": 41,
+        "name": "GK - Handling",
+        "category": "Footballing Development",
+        "dll_id": 240
+      },
+      {
+        "jsb_index": 42,
+        "name": "GK - One On Ones",
+        "category": "Footballing Development",
+        "dll_id": 241
+      },
+      {
+        "jsb_index": 43,
+        "name": "GK - Distribution",
+        "category": "Footballing Development",
+        "dll_id": 242
+      },
+      {
+        "jsb_index": 44,
+        "name": "Set Pieces - Delivery",
+        "category": "Footballing Development",
+        "dll_id": 243
+      },
+      {
+        "jsb_index": 45,
+        "name": "Set Pieces - Penalties",
+        "category": "Footballing Development",
+        "dll_id": 244
+      },
+      {
+        "jsb_index": 46,
+        "name": "Rest",
+        "category": "Physical & Recovery",
+        "dll_id": 300
+      },
+      {
+        "jsb_index": 47,
+        "name": "Recovery",
+        "category": "Physical & Recovery",
+        "dll_id": 301
+      },
+      {
+        "jsb_index": 48,
+        "name": "Light Conditioning",
+        "category": "Physical & Recovery",
+        "dll_id": 302
+      },
+      {
+        "jsb_index": 49,
+        "name": "Conditioning",
+        "category": "Physical & Recovery",
+        "dll_id": 303
+      },
+      {
+        "jsb_index": 50,
+        "name": "Heavy Conditioning",
+        "category": "Physical & Recovery",
+        "dll_id": 304
+      },
+      {
+        "jsb_index": 51,
+        "name": "Rest (IM)",
+        "category": "Physical & Recovery",
+        "dll_id": 320
+      },
+      {
+        "jsb_index": 52,
+        "name": "Recovery (IM)",
+        "category": "Physical & Recovery",
+        "dll_id": 321
+      },
+      {
+        "jsb_index": 53,
+        "name": "Light Conditioning (IM)",
+        "category": "Physical & Recovery",
+        "dll_id": 322
+      },
+      {
+        "jsb_index": 54,
+        "name": "Team Bonding",
+        "category": "Extra-Curricular",
+        "dll_id": 400
+      },
+      {
+        "jsb_index": 55,
+        "name": "Community Outreach",
+        "category": "Extra-Curricular",
+        "dll_id": 401
+      },
+      {
+        "jsb_index": 56,
+        "name": "Travel",
+        "category": "Extra-Curricular",
+        "dll_id": 402
+      },
+      {
+        "jsb_index": 57,
+        "name": "Match",
+        "category": "Match",
+        "dll_id": 500
+      },
+      {
+        "jsb_index": 58,
+        "name": "Not Available",
+        "category": "Physical & Recovery",
+        "dll_id": 600
+      }
+    ]
+  }
+}

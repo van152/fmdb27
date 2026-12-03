@@ -1,0 +1,86 @@
+{
+ "records": [
+  {
+   "path": [
+    "root",
+    "Match Preparation",
+    "MAX_DAYS_TO_CONSIDER"
+   ],
+   "value": 14
+  },
+  {
+   "path": [
+    "MAX_SESSION_TYPES"
+   ],
+   "value": 9
+  },
+  {
+   "path": [
+    "MIN_SESSIONS_FOR_AI"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "Position Training",
+    "MAX_DAYS_WITHOUT_MATCH_FOR_MATCH_POSITION_TRAINING"
+   ],
+   "value": 28
+  },
+  {
+   "path": [
+    "Schedule Selection",
+    "FM_MIN_UNFAVOURED_SCHEDULE_SCORE"
+   ],
+   "value": 50
+  },
+  {
+   "path": [
+    "FM_PERCENTAGE_CHANCE_USE_TACTICAL_STYLE"
+   ],
+   "value": 33
+  },
+  {
+   "path": [
+    "FMC_PERCENTAGE_CHANCE_USE_TACTICAL_STYLE"
+   ],
+   "value": 33
+  },
+  {
+   "path": [
+    "MAX_DAYS_BEFORE_TOURNAMENT_FOR_PRE_TOURNAMENT_CAMP"
+   ],
+   "value": 14
+  },
+  {
+   "path": [
+    "MIN_MATCHES_FOR_CONGESTED_SCHEDULE"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "PERCENTAGE_THRESHOLD_EARLY_PRE_SEASON"
+   ],
+   "value": 33
+  },
+  {
+   "path": [
+    "PERCENTAGE_THRESHOLD_MID_PRE_SEASON"
+   ],
+   "value": 66
+  },
+  {
+   "path": [
+    "THRESHOLD_HIGH_TACTICAL_EFFECTIVENESS"
+   ],
+   "value": 80
+  },
+  {
+   "path": [
+    "THRESHOLD_MODERATE_TACTICAL_EFFECTIVENESS"
+   ],
+   "value": 66
+  }
+ ]
+}

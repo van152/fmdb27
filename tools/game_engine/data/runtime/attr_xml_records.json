@@ -1,0 +1,1162 @@
+[
+ {
+  "field": "Natt",
+  "tid": 230042,
+  "name": "Attacking",
+  "cat": "",
+  "ige": true,
+  "off": 1082634
+ },
+ {
+  "field": "Ndep",
+  "tid": 319523,
+  "name": "Defensive Line",
+  "cat": "",
+  "ige": true,
+  "off": 1082993
+ },
+ {
+  "field": "Ndir",
+  "tid": 230030,
+  "name": "Directness",
+  "cat": "",
+  "ige": true,
+  "off": 1083757
+ },
+ {
+  "field": "Ndal",
+  "tid": 293296,
+  "name": "Dirtiness Allowance",
+  "cat": "",
+  "ige": true,
+  "off": 1084120
+ },
+ {
+  "field": "Nflx",
+  "tid": 230032,
+  "name": "Flexibility",
+  "cat": "",
+  "ige": true,
+  "off": 1084486
+ },
+ {
+  "field": "Npre",
+  "tid": 534818,
+  "name": "Trigger Press",
+  "cat": "",
+  "ige": true,
+  "off": 1084846
+ },
+ {
+  "field": "Ntem",
+  "tid": 230057,
+  "name": "Tempo",
+  "cat": "",
+  "ige": true,
+  "off": 1085358
+ },
+ {
+  "field": "Nwid",
+  "tid": 230060,
+  "name": "Width",
+  "cat": "",
+  "ige": true,
+  "off": 1085704
+ },
+ {
+  "field": "Nbpl",
+  "tid": 293298,
+  "name": "Buying Players",
+  "cat": "",
+  "ige": true,
+  "off": 1086059
+ },
+ {
+  "field": "Nhat",
+  "tid": 293299,
+  "name": "Hardness of Training",
+  "cat": "",
+  "ige": true,
+  "off": 1086429
+ },
+ {
+  "field": "Nmig",
+  "tid": 293300,
+  "name": "Mind Games",
+  "cat": "",
+  "ige": true,
+  "off": 1086795
+ },
+ {
+  "field": "Nrot",
+  "tid": 293301,
+  "name": "Squad Rotation",
+  "cat": "",
+  "ige": true,
+  "off": 1087155
+ },
+ {
+  "field": "Nbus",
+  "tid": 230028,
+  "name": "Business",
+  "cat": "",
+  "ige": true,
+  "off": 1087513
+ },
+ {
+  "field": "Nint",
+  "tid": 230033,
+  "name": "Interference",
+  "cat": "",
+  "ige": true,
+  "off": 1087869
+ },
+ {
+  "field": "Nres",
+  "tid": 230039,
+  "name": "Resources",
+  "cat": "",
+  "ige": true,
+  "off": 1088226
+ },
+ {
+  "field": "Npat",
+  "tid": 230038,
+  "name": "Patience",
+  "cat": "",
+  "ige": true,
+  "off": 1088579
+ },
+ {
+  "field": "Ncha",
+  "tid": 229305,
+  "name": "Attacking",
+  "cat": "",
+  "ige": true,
+  "off": 1089299
+ },
+ {
+  "field": "Nchd",
+  "tid": 248606,
+  "name": "Defending",
+  "cat": "",
+  "ige": true,
+  "off": 1089691
+ },
+ {
+  "field": "Nchf",
+  "tid": 258723,
+  "name": "Fitness",
+  "cat": "",
+  "ige": true,
+  "off": 1090106
+ },
+ {
+  "field": "Npgs",
+  "tid": 337927,
+  "name": "Goalkeeping",
+  "cat": "",
+  "ige": true,
+  "off": 1090522
+ },
+ {
+  "field": "Nchm",
+  "tid": 468153,
+  "name": "Possession",
+  "cat": "",
+  "ige": true,
+  "off": 1090934
+ },
+ {
+  "field": "Ncsp",
+  "tid": 585677,
+  "name": "Set Pieces",
+  "cat": "",
+  "ige": true,
+  "off": 1091352
+ },
+ {
+  "field": "Ncta",
+  "tid": 338138,
+  "name": "Tactical",
+  "cat": "",
+  "ige": true,
+  "off": 1091893
+ },
+ {
+  "field": "Ncte",
+  "tid": 248612,
+  "name": "Technical",
+  "cat": "",
+  "ige": true,
+  "off": 1092300
+ },
+ {
+  "field": "Npwy",
+  "tid": 227939,
+  "name": "Working With Youngsters",
+  "cat": "",
+  "ige": true,
+  "off": 1092722
+ },
+ {
+  "field": "Npad",
+  "tid": 227943,
+  "name": "Adaptability",
+  "cat": "",
+  "ige": true,
+  "off": 1093096
+ },
+ {
+  "field": "Npld",
+  "tid": 637301,
+  "name": "Authority",
+  "cat": "",
+  "ige": true,
+  "off": 1093456
+ },
+ {
+  "field": "Npde",
+  "tid": 227803,
+  "name": "Determination",
+  "cat": "",
+  "ige": true,
+  "off": 1093950
+ },
+ {
+  "field": "Npmm",
+  "tid": 534820,
+  "name": "People Management",
+  "cat": "",
+  "ige": true,
+  "off": 1094672
+ },
+ {
+  "field": "Npja",
+  "tid": 227945,
+  "name": "Judging Player Ability",
+  "cat": "",
+  "ige": true,
+  "off": 1095232
+ },
+ {
+  "field": "Npjp",
+  "tid": 227947,
+  "name": "Judging Player Potential",
+  "cat": "",
+  "ige": true,
+  "off": 1095614
+ },
+ {
+  "field": "Npjs",
+  "tid": 482628,
+  "name": "Judging Staff Ability",
+  "cat": "",
+  "ige": true,
+  "off": 1095995
+ },
+ {
+  "field": "Nneg",
+  "tid": 492104,
+  "name": "Negotiating",
+  "cat": "",
+  "ige": true,
+  "off": 1096507
+ },
+ {
+  "field": "Nptk",
+  "tid": 227937,
+  "name": "Tactical Knowledge",
+  "cat": "",
+  "ige": true,
+  "off": 1097045
+ },
+ {
+  "field": "Npjd",
+  "tid": 513327,
+  "name": "Analysing Data",
+  "cat": "",
+  "ige": true,
+  "off": 1097413
+ },
+ {
+  "field": "Npph",
+  "tid": 227935,
+  "name": "Physiotherapy",
+  "cat": "",
+  "ige": true,
+  "off": 1097943
+ },
+ {
+  "field": "NpIM",
+  "tid": 447683,
+  "name": "Sports Science",
+  "cat": "",
+  "ige": true,
+  "off": 1098306
+ },
+ {
+  "field": "PDag",
+  "tid": 227772,
+  "name": "Aggression",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1366958
+ },
+ {
+  "field": "PDan",
+  "tid": 227776,
+  "name": "Anticipation",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1367285
+ },
+ {
+  "field": "PDbr",
+  "tid": 227782,
+  "name": "Bravery",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1367609
+ },
+ {
+  "field": "PDcp",
+  "tid": 227914,
+  "name": "Composure",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1367930
+ },
+ {
+  "field": "PDcc",
+  "tid": 227916,
+  "name": "Concentration",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1368257
+ },
+ {
+  "field": "PDcy",
+  "tid": 230006,
+  "name": "Consistency",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1368586
+ },
+ {
+  "field": "PDvs",
+  "tid": 230023,
+  "name": "Vision",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1368908
+ },
+ {
+  "field": "PDdc",
+  "tid": 227801,
+  "name": "Decisions",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1369228
+ },
+ {
+  "field": "PDde",
+  "tid": 227803,
+  "name": "Determination",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1369555
+ },
+ {
+  "field": "PDdt",
+  "tid": 230007,
+  "name": "Dirtiness",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1369882
+ },
+ {
+  "field": "PDfl",
+  "tid": 227812,
+  "name": "Flair",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1370201
+ },
+ {
+  "field": "PDim",
+  "tid": 230008,
+  "name": "Important Matches",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1370528
+ },
+ {
+  "field": "PDld",
+  "tid": 230010,
+  "name": "Leadership",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1370859
+ },
+ {
+  "field": "PDmv",
+  "tid": 230021,
+  "name": "Movement",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1371186
+ },
+ {
+  "field": "PDpt",
+  "tid": 227886,
+  "name": "Positioning",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1371510
+ },
+ {
+  "field": "PDtm",
+  "tid": 293447,
+  "name": "Team Work",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1371835
+ },
+ {
+  "field": "PDwr",
+  "tid": 227912,
+  "name": "Work Rate",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1372158
+ },
+ {
+  "field": "PDac",
+  "tid": 227769,
+  "name": "Acceleration",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1372484
+ },
+ {
+  "field": "PDal",
+  "tid": 227774,
+  "name": "Agility",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1372808
+ },
+ {
+  "field": "PDbl",
+  "tid": 227780,
+  "name": "Balance",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1373127
+ },
+ {
+  "field": "PDij",
+  "tid": 230009,
+  "name": "Injury Proneness",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1373455
+ },
+ {
+  "field": "PDjm",
+  "tid": 349773,
+  "name": "Jumping Reach",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1373783
+ },
+ {
+  "field": "PDnf",
+  "tid": 227830,
+  "name": "Natural Fitness",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1374637
+ },
+ {
+  "field": "PDpc",
+  "tid": 227879,
+  "name": "Pace",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1374961
+ },
+ {
+  "field": "PDsm",
+  "tid": 227898,
+  "name": "Stamina",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1375277
+ },
+ {
+  "field": "PDst",
+  "tid": 227900,
+  "name": "Strength",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1375597
+ },
+ {
+  "field": "valu",
+  "tid": 227806,
+  "name": "Value",
+  "cat": "",
+  "ige": false,
+  "off": 1376750
+ },
+ {
+  "field": "valu",
+  "tid": 227806,
+  "name": "Value",
+  "cat": "",
+  "ige": false,
+  "off": 1384657
+ },
+ {
+  "field": "PDcs",
+  "tid": 227896,
+  "name": "Corners",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1389212
+ },
+ {
+  "field": "PDcr",
+  "tid": 227798,
+  "name": "Crossing",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1389532
+ },
+ {
+  "field": "PDdr",
+  "tid": 227805,
+  "name": "Dribbling",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1389854
+ },
+ {
+  "field": "PDfn",
+  "tid": 227810,
+  "name": "Finishing",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1390177
+ },
+ {
+  "field": "PDft",
+  "tid": 227894,
+  "name": "First Touch",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1390502
+ },
+ {
+  "field": "PDfk",
+  "tid": 227892,
+  "name": "Free Kicks",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1390828
+ },
+ {
+  "field": "PDhd",
+  "tid": 227818,
+  "name": "Heading",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1391150
+ },
+ {
+  "field": "PDls",
+  "tid": 227834,
+  "name": "Long Shots",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1391472
+ },
+ {
+  "field": "PDlt",
+  "tid": 227836,
+  "name": "Long Throws",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1391798
+ },
+ {
+  "field": "PDmr",
+  "tid": 227838,
+  "name": "Marking",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1392121
+ },
+ {
+  "field": "PDps",
+  "tid": 227881,
+  "name": "Passing",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1392440
+ },
+ {
+  "field": "PDpn",
+  "tid": 227883,
+  "name": "Penalty Taking",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1392766
+ },
+ {
+  "field": "PDtk",
+  "tid": 227902,
+  "name": "Tackling",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1393093
+ },
+ {
+  "field": "PDtc",
+  "tid": 227904,
+  "name": "Technique",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1393415
+ },
+ {
+  "field": "PDvt",
+  "tid": 230011,
+  "name": "Versatility",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1393740
+ },
+ {
+  "field": "PDae",
+  "tid": 227767,
+  "name": "Aerial Ability",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1394070
+ },
+ {
+  "field": "PDca",
+  "tid": 230025,
+  "name": "Command Of Area",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1394767
+ },
+ {
+  "field": "PDcm",
+  "tid": 227791,
+  "name": "Communication",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1395100
+ },
+ {
+  "field": "PDec",
+  "tid": 227808,
+  "name": "Eccentricity",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1395430
+ },
+ {
+  "field": "PDhn",
+  "tid": 227816,
+  "name": "Handling",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1395755
+ },
+ {
+  "field": "PDkc",
+  "tid": 227832,
+  "name": "Kicking",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1396075
+ },
+ {
+  "field": "PDoo",
+  "tid": 227861,
+  "name": "One On Ones",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1396398
+ },
+ {
+  "field": "PDrf",
+  "tid": 227888,
+  "name": "Reflexes",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1396722
+ },
+ {
+  "field": "PDro",
+  "tid": 492101,
+  "name": "Rushing Out (Tendency)",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1397055
+ },
+ {
+  "field": "PDtp",
+  "tid": 248664,
+  "name": "Tendency To Punch",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1397728
+ },
+ {
+  "field": "PDth",
+  "tid": 227906,
+  "name": "Throwing",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1398058
+ },
+ {
+  "field": "PDlf",
+  "tid": 230000,
+  "name": "Left Foot",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1398380
+ },
+ {
+  "field": "PDri",
+  "tid": 230001,
+  "name": "Right Foot",
+  "cat": "Player Attributes",
+  "ige": false,
+  "off": 1398704
+ },
+ {
+  "field": "Pacc",
+  "tid": 227769,
+  "name": "Acceleration",
+  "cat": "",
+  "ige": true,
+  "off": 1440720
+ },
+ {
+  "field": "Pagi",
+  "tid": 227774,
+  "name": "Agility",
+  "cat": "",
+  "ige": true,
+  "off": 1441077
+ },
+ {
+  "field": "Pbal",
+  "tid": 248653,
+  "name": "Balance",
+  "cat": "",
+  "ige": true,
+  "off": 1441425
+ },
+ {
+  "field": "Pipr",
+  "tid": 230009,
+  "name": "Injury Proneness",
+  "cat": "",
+  "ige": true,
+  "off": 1441811
+ },
+ {
+  "field": "Pjum",
+  "tid": 349773,
+  "name": "Jumping Reach",
+  "cat": "",
+  "ige": true,
+  "off": 1442174
+ },
+ {
+  "field": "Pnft",
+  "tid": 227830,
+  "name": "Natural Fitness",
+  "cat": "",
+  "ige": true,
+  "off": 1442696
+ },
+ {
+  "field": "Ppac",
+  "tid": 227879,
+  "name": "Pace",
+  "cat": "",
+  "ige": true,
+  "off": 1443049
+ },
+ {
+  "field": "Psta",
+  "tid": 227898,
+  "name": "Stamina",
+  "cat": "",
+  "ige": true,
+  "off": 1443394
+ },
+ {
+  "field": "Pstr",
+  "tid": 227900,
+  "name": "Strength",
+  "cat": "",
+  "ige": true,
+  "off": 1443743
+ },
+ {
+  "field": "Pagg",
+  "tid": 227772,
+  "name": "Aggression",
+  "cat": "",
+  "ige": true,
+  "off": 1444095
+ },
+ {
+  "field": "Pant",
+  "tid": 227776,
+  "name": "Anticipation",
+  "cat": "",
+  "ige": true,
+  "off": 1444451
+ },
+ {
+  "field": "Pbra",
+  "tid": 227782,
+  "name": "Bravery",
+  "cat": "",
+  "ige": true,
+  "off": 1444804
+ },
+ {
+  "field": "Pcmp",
+  "tid": 227914,
+  "name": "Composure",
+  "cat": "",
+  "ige": true,
+  "off": 1445154
+ },
+ {
+  "field": "Pcnt",
+  "tid": 227916,
+  "name": "Concentration",
+  "cat": "",
+  "ige": true,
+  "off": 1445510
+ },
+ {
+  "field": "Pdec",
+  "tid": 227801,
+  "name": "Decisions",
+  "cat": "",
+  "ige": true,
+  "off": 1445866
+ },
+ {
+  "field": "Pdet",
+  "tid": 227803,
+  "name": "Determination",
+  "cat": "",
+  "ige": true,
+  "off": 1446222
+ },
+ {
+  "field": "Pfla",
+  "tid": 227812,
+  "name": "Flair",
+  "cat": "",
+  "ige": true,
+  "off": 1446574
+ },
+ {
+  "field": "Pinf",
+  "tid": 230010,
+  "name": "Leadership",
+  "cat": "",
+  "ige": true,
+  "off": 1446923
+ },
+ {
+  "field": "Potb",
+  "tid": 227877,
+  "name": "Off The Ball",
+  "cat": "",
+  "ige": true,
+  "off": 1447279
+ },
+ {
+  "field": "Ppsn",
+  "tid": 227886,
+  "name": "Positioning",
+  "cat": "",
+  "ige": true,
+  "off": 1447639
+ },
+ {
+  "field": "Ptwr",
+  "tid": 227910,
+  "name": "Teamwork",
+  "cat": "",
+  "ige": true,
+  "off": 1447992
+ },
+ {
+  "field": "Pcre",
+  "tid": 230023,
+  "name": "Vision",
+  "cat": "",
+  "ige": true,
+  "off": 1448340
+ },
+ {
+  "field": "Pwkr",
+  "tid": 227912,
+  "name": "Work Rate",
+  "cat": "",
+  "ige": true,
+  "off": 1448689
+ },
+ {
+  "field": "PCON",
+  "tid": 230006,
+  "name": "Consistency",
+  "cat": "",
+  "ige": true,
+  "off": 1449043
+ },
+ {
+  "field": "Pdir",
+  "tid": 230007,
+  "name": "Dirtiness",
+  "cat": "",
+  "ige": true,
+  "off": 1449397
+ },
+ {
+  "field": "Pimp",
+  "tid": 230008,
+  "name": "Important Matches",
+  "cat": "",
+  "ige": true,
+  "off": 1449757
+ },
+ {
+  "field": "Pcor",
+  "tid": 227896,
+  "name": "Corners",
+  "cat": "",
+  "ige": true,
+  "off": 1450115
+ },
+ {
+  "field": "Pcro",
+  "tid": 227798,
+  "name": "Crossing",
+  "cat": "",
+  "ige": true,
+  "off": 1450467
+ },
+ {
+  "field": "Pdri",
+  "tid": 227805,
+  "name": "Dribbling",
+  "cat": "",
+  "ige": true,
+  "off": 1450818
+ },
+ {
+  "field": "Pfin",
+  "tid": 227810,
+  "name": "Finishing",
+  "cat": "",
+  "ige": true,
+  "off": 1451170
+ },
+ {
+  "field": "Pfrs",
+  "tid": 227894,
+  "name": "First Touch",
+  "cat": "",
+  "ige": true,
+  "off": 1451524
+ },
+ {
+  "field": "Pfrk",
+  "tid": 227892,
+  "name": "Free Kicks",
+  "cat": "",
+  "ige": true,
+  "off": 1451879
+ },
+ {
+  "field": "Phea",
+  "tid": 227818,
+  "name": "Heading",
+  "cat": "",
+  "ige": true,
+  "off": 1452230
+ },
+ {
+  "field": "Plsh",
+  "tid": 227834,
+  "name": "Long Shots",
+  "cat": "",
+  "ige": true,
+  "off": 1452581
+ },
+ {
+  "field": "Plth",
+  "tid": 227836,
+  "name": "Long Throws",
+  "cat": "",
+  "ige": true,
+  "off": 1452936
+ },
+ {
+  "field": "Pmar",
+  "tid": 227838,
+  "name": "Marking",
+  "cat": "",
+  "ige": true,
+  "off": 1453288
+ },
+ {
+  "field": "Ppas",
+  "tid": 227881,
+  "name": "Passing",
+  "cat": "",
+  "ige": true,
+  "off": 1453636
+ },
+ {
+  "field": "Ppen",
+  "tid": 227883,
+  "name": "Penalty Taking",
+  "cat": "",
+  "ige": true,
+  "off": 1453991
+ },
+ {
+  "field": "Ptac",
+  "tid": 227902,
+  "name": "Tackling",
+  "cat": "",
+  "ige": true,
+  "off": 1454347
+ },
+ {
+  "field": "Ptec",
+  "tid": 227904,
+  "name": "Technique",
+  "cat": "",
+  "ige": true,
+  "off": 1454698
+ },
+ {
+  "field": "Paab",
+  "tid": 388017,
+  "name": "Aerial Reach",
+  "cat": "",
+  "ige": true,
+  "off": 1455056
+ },
+ {
+  "field": "Pcoa",
+  "tid": 230025,
+  "name": "Command Of Area",
+  "cat": "",
+  "ige": true,
+  "off": 1455461
+ },
+ {
+  "field": "Pcom",
+  "tid": 227791,
+  "name": "Communication",
+  "cat": "",
+  "ige": true,
+  "off": 1455823
+ },
+ {
+  "field": "Pecc",
+  "tid": 227808,
+  "name": "Eccentricity",
+  "cat": "",
+  "ige": true,
+  "off": 1456182
+ },
+ {
+  "field": "Phan",
+  "tid": 227816,
+  "name": "Handling",
+  "cat": "",
+  "ige": true,
+  "off": 1456536
+ },
+ {
+  "field": "Pkic",
+  "tid": 227832,
+  "name": "Kicking",
+  "cat": "",
+  "ige": true,
+  "off": 1456885
+ },
+ {
+  "field": "Pooo",
+  "tid": 227861,
+  "name": "One On Ones",
+  "cat": "",
+  "ige": true,
+  "off": 1457237
+ },
+ {
+  "field": "Pttp",
+  "tid": 492103,
+  "name": "Punching (Tendency)",
+  "cat": "",
+  "ige": true,
+  "off": 1457599
+ },
+ {
+  "field": "Pref",
+  "tid": 227888,
+  "name": "Reflexes",
+  "cat": "",
+  "ige": true,
+  "off": 1458302
+ },
+ {
+  "field": "Prou",
+  "tid": 492101,
+  "name": "Rushing Out (Tendency)",
+  "cat": "",
+  "ige": true,
+  "off": 1458655
+ },
+ {
+  "field": "Pthr",
+  "tid": 227906,
+  "name": "Throwing",
+  "cat": "",
+  "ige": true,
+  "off": 1459348
+ },
+ {
+  "field": "Pver",
+  "tid": 230011,
+  "name": "Versatility",
+  "cat": "",
+  "ige": true,
+  "off": 1459701
+ }
+]

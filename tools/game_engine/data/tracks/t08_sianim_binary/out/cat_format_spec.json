@@ -1,0 +1,111 @@
+{
+  "format": "FM27 sianim CAT (observed subset)",
+  "confidence": "8-byte file header 在 4 个 CAT 中一致；pack.cat 末尾路径名块可完整提取；其余 CAT 主体仍为 opaque binary。",
+  "header": [
+    {
+      "offset": 0,
+      "size": 4,
+      "type": "bytes",
+      "hex": "43 41 54 00",
+      "ascii": "CAT\\0"
+    },
+    {
+      "offset": 4,
+      "size": 4,
+      "type": "u32",
+      "endianness": "little",
+      "observed_value": 38,
+      "hex": "26 00 00 00"
+    },
+    {
+      "offset": 8,
+      "size": "remaining bytes",
+      "type": "opaque body",
+      "note": "未识别出经验证的完整 clip directory、数据块压缩或动画轨道解码结构。"
+    }
+  ],
+  "recognized_path_catalog": {
+    "file": "pack.cat",
+    "range": "由 NUL 分隔的可打印 ASCII 路径名连续区间；边界与每个名称逐项验证。",
+    "name_count": 5820,
+    "root_counts": {
+      "STABcutscene": 1,
+      "cutscene": 876,
+      "female": 1607,
+      "game": 44,
+      "male": 3292
+    },
+    "trailer": {
+      "offset": 29805689,
+      "u32_le": 419732,
+      "distance_from_name_block_bytes": 4
+    },
+    "meaning": "识别到的资源路径目录；不等同于已解码 CAT clip 条目计数。"
+  },
+  "file_observations": {
+    "locomotion_female.cat": {
+      "file_size": 29717081,
+      "magic_hex": "43 41 54 00",
+      "version": 38,
+      "status": "header_parsed_body_opaque",
+      "decoded_clip_count": null,
+      "path_catalog_count": null,
+      "path_catalog_root_counts": null,
+      "path_catalog_start": null,
+      "path_catalog_end_exclusive": null,
+      "path_catalog_trailer": null
+    },
+    "locomotion_male.cat": {
+      "file_size": 35442004,
+      "magic_hex": "43 41 54 00",
+      "version": 38,
+      "status": "header_parsed_body_opaque",
+      "decoded_clip_count": null,
+      "path_catalog_count": null,
+      "path_catalog_root_counts": null,
+      "path_catalog_start": null,
+      "path_catalog_end_exclusive": null,
+      "path_catalog_trailer": null
+    },
+    "locomotion_official.cat": {
+      "file_size": 3026725,
+      "magic_hex": "43 41 54 00",
+      "version": 38,
+      "status": "header_parsed_body_opaque",
+      "decoded_clip_count": null,
+      "path_catalog_count": null,
+      "path_catalog_root_counts": null,
+      "path_catalog_start": null,
+      "path_catalog_end_exclusive": null,
+      "path_catalog_trailer": null
+    },
+    "pack.cat": {
+      "file_size": 29805693,
+      "magic_hex": "43 41 54 00",
+      "version": 38,
+      "status": "header_parsed_body_opaque",
+      "decoded_clip_count": null,
+      "path_catalog_count": 5820,
+      "path_catalog_root_counts": {
+        "STABcutscene": 1,
+        "cutscene": 876,
+        "female": 1607,
+        "game": 44,
+        "male": 3292
+      },
+      "path_catalog_start": 29385961,
+      "path_catalog_end_exclusive": 29805689,
+      "path_catalog_trailer": {
+        "offset": 29805689,
+        "u32_le": 419732,
+        "distance_from_name_block_bytes": 4
+      }
+    }
+  },
+  "unresolved": [
+    "male/female/official/pack CAT 的实际动画 clip 数量与边界。",
+    "时长、帧率、骨骼数、轨道类型及骨架映射。",
+    "压缩/量化算法与解压参数。",
+    "pack.cat 路径名与三个 locomotion AMD/CAT 文件之间的逐项索引关系。"
+  ]
+}

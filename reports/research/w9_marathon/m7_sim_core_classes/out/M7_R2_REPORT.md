@@ -1,0 +1,57 @@
+# M7 第2轮：INJURY / CONDITION / FITNESS / MORALE 静态反汇编证据
+
+- Binary: `game_plugin.dll` (read-only)
+- SHA-256: `f79b0a3413dd0e3f461b0afbc3ff397003f4a26d7525a30717428de6a8b91196`
+- 命中类：167；候选 seed 函数：63；展开并反汇编函数：586；已捕获浮点常量引用：0
+
+## 核心实体
+
+- `.?AV?$MANUAL_SINGLETON@VMORALE_MANAGER@@@sicore@@` TD `0x57B6DC0`；vftable `0x4D8DD40`；slots `0xA99630`；constructor candidate RVA `0xA62680, 0xA99630, 0x2522080, 0x25220C0`
+- `.?AVMORALE_MANAGER@@` TD `0x57E8C80`；vftable `0x4F10728, 0x4F10738`；slots `0x2522080, 0x25220C0, 0x24C2590`；constructor candidate RVA `0xA62680, 0xA62680`
+- `.?AVINJURY_MANAGER@@` TD `0x57F0730`；vftable `0x4FCE8B8, 0x4FCE8C8`；slots `0x2EEF5F0, 0x2EEF620`；constructor candidate RVA `0x2EB29D0, 0x2EB29D0`
+- `.?AV?$MANUAL_SINGLETON@VINJURY_MANAGER@@@sicore@@` TD `0x57F0760`；vftable `0x4FCEC10`；slots `0x2EF2B10`；constructor candidate RVA `0x2EB29D0, 0x2EB36C0, 0x2EF2B10`
+- `.?AVPITCH_CONDITION_MANAGER@@` TD `0x57F80B0`；vftable `0x502A6B0`；slots `0x35D5920`；constructor candidate RVA `0xA62680`
+- `.?AV?$MANUAL_SINGLETON@VPITCH_CONDITION_MANAGER@@@sicore@@` TD `0x57F80E0`；vftable `0x502A760`；slots `0x35D5950`；constructor candidate RVA `0x35D5920, 0x35D5950`
+
+## 当前代码级结论
+
+- 伤病触发条件：**unknown / 未证实**。
+- 伤病恢复天数：**unknown / 未找到能证明恢复日数计算的控制流与数据流**。
+- 体能与士气更新算式：**unknown / 类名、配置键和流程标签仅表明领域关联，不等于更新算法**。
+- M5 识别到的 `INJURY_MANAGER` / `MORALE_MANAGER` 虚表槽很少，且其中可能是析构/生命周期槽；不能把它们等同于主要模拟逻辑。
+
+## 伪代码状态
+
+目前不能负责任地给出伤病触发、恢复天数或士气/体能数值更新的行为伪代码。将线性反汇编机械转成算法会超出证据。JSON 保留所选函数完整指令、精确 RVA、直接调用、incoming/outgoing O4 边、M5 字符串引用及可识别的浮点常量引用，供下一步按候选数据流判读。
+
+## 重要候选标签
+
+- `0x4D8D720` `/GAME/GAME_SETUP/VERIFYING_STARTING_MATCH_FITNESS`
+- `0x4DDE279` `club_morale`
+- `0x4F10838` `/GAME/MORALE/UPDATING_UNHAPPY_PLAYER_COUNTS`
+- `0x4F10864` `/GAME/MORALE/UPDATING_CLUB_MORALE`
+- `0x4F10886` `/GAME/MORALE/UPDATING_MORALE_BASED_UPON_CLUB_SITUATION`
+- `0x4F108BD` `/GAME/MORALE/UPDATING_PLAYER_MOTIVATION_OFFSET`
+- `0x4F108EC` `/GAME/MORALE/UPDATING_ALL_PLAYERS`
+- `0x4F1090E` `/GAME/MORALE/UPDATING_PLAYER_MORALE`
+- `0x4F10932` `/GAME/MORALE/UPDATING_PLAYER_INTERNATIONAL_MORALE`
+- `0x4FCE828` `/GAME/INJURIES/FULL_MATCH_INJURY_COUNT`
+- `0x4FCE84F` `/GAME/INJURIES/QUICK_MATCH_INJURY_COUNT`
+- `0x4FCE914` `injury_severity_id`
+- `0x4FCE927` `reoccurring_injury`
+- `0x4FCE93A` `player_injury_susceptibility_id`
+- `0x4FCEA31` `/GAME/INJURIES/MIDNIGHT_UPDATE`
+- `0x4FCEA50` `/GAME/INJURIES/PROCESSING_RECOVERIES`
+- `0x4FCEA75` `/GAME/INJURIES/PROCESSING_RANDOM_INJURIES_FOR_CLUBS_NOT_IN_HUMAN_LEAGUES`
+- `0x4FCEABE` `/GAME/INJURIES/PROCESSING_RANDOM_INJURIES_FOR_CLUBS_IN_HUMAN_LEAGUES`
+- `0x4FCEB03` `/GAME/INJURIES/PROCESSING_MLS_DISABLED_LIST_RECOVERIES`
+- `0x4FCEB3A` `/GAME/INJURIES/PROCESSING_DANGER_DATES`
+- `0x4FCEB61` `/GAME/INJURIES/PROCESSING_PAST_INJURIES`
+- `0x4FCEB89` `FINISHED_MATCH_CONDITION`
+- `0x4FCEBA2` `/GAME/INJURIES/PROCESSING_RECURRING_INJURIES`
+- `0x4FCEBCF` `/GAME/INJURIES/PROCESSING_SOCIAL_MEDIA_INJURY_TRIGGERS`
+- `0x580BF90` `.?AVPLAYER_INJURY_SUSCEPTIBILITY_FILTER_RULE@@`
+
+## 方法与限制
+
+只读读取游戏 DLL；用 M5 RTTI、vtable、constructor、function_string_refs 与 O4 calls/strings 选取函数，再用 Capstone 线性反汇编；没有启动或挂接游戏/编辑器，也没有向外部目录写入。线性指令不构成完整 CFG；间接调用与函数指针可能漏失。详见 JSON 的 limitations。

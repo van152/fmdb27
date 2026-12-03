@@ -1,0 +1,4674 @@
+{
+  "transitions": [
+    {
+      "before": "2300",
+      "after": "2330",
+      "files_added": [
+        "lang_update_db.dat"
+      ],
+      "files_removed": [
+        "lang_db.dat"
+      ],
+      "files_common": 3,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": 89310,
+        "client_db.dat": -134527,
+        "people_db.dat": 88329
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 50750476,
+        "client_db.dat": 48888390,
+        "people_db.dat": 376841834
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 51261008,
+        "client_db.dat": 49124984,
+        "people_db.dat": 379676203
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": 510532,
+        "client_db.dat": 236594,
+        "people_db.dat": 2834369
+      },
+      "family_changes": {},
+      "fmf_member_count_changes": {},
+      "fmf_inner_member_changes": {},
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          237477,
+          237113
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          519842,
+          519372
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          82143,
+          82128
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          237477,
+          237113
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          519842,
+          519372
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          82143,
+          82128
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          3391,
+          3413
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          1440,
+          1460
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          54689,
+          54742
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          46435,
+          46661
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          323,
+          362
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          6928,
+          6964
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          80758,
+          81176
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          2463,
+          2475
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          152,
+          154
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          80758,
+          81176
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          6928,
+          6964
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          2849736,
+          2845368
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          6238116,
+          6232476
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          985728,
+          985548
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          3688835,
+          3688693
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          8351269,
+          8343361
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1565415,
+          1564552
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          244174,
+          245758
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          128875,
+          130762
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          2351649,
+          2353928
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1764552,
+          1773140
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          4221,
+          4728
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          872950,
+          877486
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          6559807,
+          6597371
+        ],
+        "client_db.dat:client_db/table_41.dat": [
+          73145,
+          73152
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          107985,
+          108477
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          24283,
+          24724
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          57633,
+          57845
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          12025480,
+          12217982
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          76844,
+          77548
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          845238,
+          849630
+        ]
+      },
+      "exact_stride_candidate_changes": {},
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {},
+      "shell_len_changes": {},
+      "build_word_before": {
+        "basic_people_db.dat": 3506,
+        "client_db.dat": 3506,
+        "lang_db.dat": 3506,
+        "people_db.dat": 3506
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 3509,
+        "client_db.dat": 3509,
+        "lang_update_db.dat": 3509,
+        "people_db.dat": 3509
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1126,
+          "scanned_bytes": 52592,
+          "scan_limit": 131072,
+          "header_pad_bytes": 8,
+          "record_stride": 51,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 617469,
+          "last_trailer_u32": 617286,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1126,
+          "preceding_u32_checks": 1126,
+          "valid_utf8_names": 1126,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.710479573712256
+        },
+        "after": {
+          "scanned_records": 1141,
+          "scanned_bytes": 53318,
+          "scan_limit": 131072,
+          "header_pad_bytes": 8,
+          "record_stride": 50,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 623126,
+          "last_trailer_u32": 623650,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1141,
+          "preceding_u32_checks": 1141,
+          "valid_utf8_names": 1141,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.732690622261174
+        }
+      }
+    },
+    {
+      "before": "2330",
+      "after": "2340",
+      "files_added": [],
+      "files_removed": [],
+      "files_common": 4,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": -13159,
+        "client_db.dat": 26690,
+        "lang_update_db.dat": -2981470,
+        "people_db.dat": -17534
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 51261008,
+        "client_db.dat": 49124984,
+        "lang_update_db.dat": 11312472,
+        "people_db.dat": 379676203
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 51177794,
+        "client_db.dat": 49180396,
+        "lang_update_db.dat": 2176214,
+        "people_db.dat": 379077188
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": -83214,
+        "client_db.dat": 55412,
+        "lang_update_db.dat": -9136258,
+        "people_db.dat": -599015
+      },
+      "family_changes": {},
+      "fmf_member_count_changes": {},
+      "fmf_inner_member_changes": {},
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          237113,
+          237899
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          519372,
+          520144
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          82128,
+          82297
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          237113,
+          237899
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          519372,
+          520144
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          82128,
+          82297
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          46661,
+          46666
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          362,
+          363
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          81176,
+          81180
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          81176,
+          81180
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_0.dat": [
+          53,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_2.dat": [
+          162,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_23.dat": [
+          276,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_25.dat": [
+          71,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_3.dat": [
+          2827,
+          38
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_35.dat": [
+          888,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_47.dat": [
+          2475,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_6.dat": [
+          114,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_0.dat": [
+          22,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_19.dat": [
+          9,
+          8
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_2.dat": [
+          111,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_21.dat": [
+          491,
+          13
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_23.dat": [
+          45,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_25.dat": [
+          111,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_3.dat": [
+          2404,
+          36
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_35.dat": [
+          296,
+          557
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_47.dat": [
+          2463,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_5.dat": [
+          2,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_6.dat": [
+          30,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_0.dat": [
+          127,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_18.dat": [
+          57,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_2.dat": [
+          263,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_21.dat": [
+          616,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_23.dat": [
+          4,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_25.dat": [
+          363,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_3.dat": [
+          1827,
+          183
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_35.dat": [
+          888,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_47.dat": [
+          592,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_7.dat": [
+          25,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_9.dat": [
+          4,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/1000002person_names.dat": [
+          9,
+          19
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_0.dat": [
+          22,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_2.dat": [
+          162,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_21.dat": [
+          718,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_23.dat": [
+          5,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_25.dat": [
+          64,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_3.dat": [
+          2800,
+          28
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_35.dat": [
+          888,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_47.dat": [
+          2394,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000003person_names.dat": [
+          28,
+          9
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_0.dat": [
+          49,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_2.dat": [
+          162,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_23.dat": [
+          276,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_25.dat": [
+          71,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_3.dat": [
+          4068,
+          41
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_35.dat": [
+          862,
+          25
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_47.dat": [
+          2475,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_6.dat": [
+          114,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/1000004person_names.dat": [
+          0,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_0.dat": [
+          95,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/10_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/10_19.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/10_2.dat": [
+          169,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/10_21.dat": [
+          736,
+          23
+        ],
+        "lang_update_db.dat:lang_update_db/10_23.dat": [
+          9,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/10_25.dat": [
+          183,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/10_3.dat": [
+          3856,
+          58
+        ],
+        "lang_update_db.dat:lang_update_db/10_35.dat": [
+          15,
+          735
+        ],
+        "lang_update_db.dat:lang_update_db/10_47.dat": [
+          2461,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/10_5.dat": [
+          2,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/10_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/10_7.dat": [
+          8,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_0.dat": [
+          65,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_18.dat": [
+          25,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_2.dat": [
+          143,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/11_21.dat": [
+          1649,
+          42
+        ],
+        "lang_update_db.dat:lang_update_db/11_23.dat": [
+          4,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_25.dat": [
+          141,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/11_3.dat": [
+          6781,
+          56
+        ],
+        "lang_update_db.dat:lang_update_db/11_35.dat": [
+          1,
+          722
+        ],
+        "lang_update_db.dat:lang_update_db/11_47.dat": [
+          937,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_7.dat": [
+          5,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/11_9.dat": [
+          1,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12_0.dat": [
+          31,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12_19.dat": [
+          26,
+          25
+        ],
+        "lang_update_db.dat:lang_update_db/12_2.dat": [
+          170,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/12_21.dat": [
+          777,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/12_23.dat": [
+          178,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12_25.dat": [
+          110,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/12_3.dat": [
+          3183,
+          40
+        ],
+        "lang_update_db.dat:lang_update_db/12_35.dat": [
+          9,
+          773
+        ],
+        "lang_update_db.dat:lang_update_db/12_47.dat": [
+          2461,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12_6.dat": [
+          44,
+          58
+        ],
+        "lang_update_db.dat:lang_update_db/12_7.dat": [
+          153,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/12person_names.dat": [
+          27,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/15_0.dat": [
+          59,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/15_18.dat": [
+          35,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/15_19.dat": [
+          7,
+          6
+        ],
+        "lang_update_db.dat:lang_update_db/15_2.dat": [
+          150,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/15_21.dat": [
+          557,
+          36
+        ],
+        "lang_update_db.dat:lang_update_db/15_23.dat": [
+          3,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/15_25.dat": [
+          152,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/15_3.dat": [
+          6756,
+          149
+        ],
+        "lang_update_db.dat:lang_update_db/15_35.dat": [
+          1,
+          484
+        ],
+        "lang_update_db.dat:lang_update_db/15_47.dat": [
+          2200,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/15_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/15_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_0.dat": [
+          3309,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_18.dat": [
+          811,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_2.dat": [
+          162,
+          11271
+        ],
+        "lang_update_db.dat:lang_update_db/16_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/16_23.dat": [
+          231,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_25.dat": [
+          4882,
+          107
+        ],
+        "lang_update_db.dat:lang_update_db/16_3.dat": [
+          2827,
+          38
+        ],
+        "lang_update_db.dat:lang_update_db/16_35.dat": [
+          888,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_47.dat": [
+          2428,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_5.dat": [
+          3,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_6.dat": [
+          71,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/16_7.dat": [
+          56,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/16_9.dat": [
+          52,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17_0.dat": [
+          172,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17_18.dat": [
+          140,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17_2.dat": [
+          233,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/17_21.dat": [
+          812,
+          30
+        ],
+        "lang_update_db.dat:lang_update_db/17_23.dat": [
+          124,
+          123
+        ],
+        "lang_update_db.dat:lang_update_db/17_25.dat": [
+          168,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/17_3.dat": [
+          3369,
+          204
+        ],
+        "lang_update_db.dat:lang_update_db/17_35.dat": [
+          884,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/17_47.dat": [
+          1488,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17_5.dat": [
+          5,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17_7.dat": [
+          42,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/17person_names.dat": [
+          6,
+          9
+        ],
+        "lang_update_db.dat:lang_update_db/18_0.dat": [
+          59,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/18_18.dat": [
+          81,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/18_2.dat": [
+          151,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/18_21.dat": [
+          700,
+          18
+        ],
+        "lang_update_db.dat:lang_update_db/18_23.dat": [
+          3,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/18_25.dat": [
+          247,
+          2
+        ],
+        "lang_update_db.dat:lang_update_db/18_3.dat": [
+          5318,
+          144
+        ],
+        "lang_update_db.dat:lang_update_db/18_35.dat": [
+          2,
+          762
+        ],
+        "lang_update_db.dat:lang_update_db/18_47.dat": [
+          1751,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/18_5.dat": [
+          3,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/18_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/18_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19_0.dat": [
+          67,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19_18.dat": [
+          23,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19_19.dat": [
+          9,
+          10
+        ],
+        "lang_update_db.dat:lang_update_db/19_2.dat": [
+          139,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/19_21.dat": [
+          703,
+          22
+        ],
+        "lang_update_db.dat:lang_update_db/19_23.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19_25.dat": [
+          168,
+          2
+        ],
+        "lang_update_db.dat:lang_update_db/19_3.dat": [
+          2853,
+          39
+        ],
+        "lang_update_db.dat:lang_update_db/19_35.dat": [
+          1,
+          768
+        ],
+        "lang_update_db.dat:lang_update_db/19_47.dat": [
+          2401,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19_7.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/19person_names.dat": [
+          0,
+          11
+        ],
+        "lang_update_db.dat:lang_update_db/21_0.dat": [
+          53,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/21_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/21_2.dat": [
+          138,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/21_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/21_23.dat": [
+          274,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/21_25.dat": [
+          71,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/21_3.dat": [
+          2827,
+          38
+        ],
+        "lang_update_db.dat:lang_update_db/21_35.dat": [
+          1,
+          780
+        ],
+        "lang_update_db.dat:lang_update_db/21_47.dat": [
+          2424,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/21_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/21_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/21person_names.dat": [
+          0,
+          13
+        ],
+        "lang_update_db.dat:lang_update_db/22_0.dat": [
+          26,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/22_18.dat": [
+          26,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/22_2.dat": [
+          191,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/22_21.dat": [
+          720,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/22_23.dat": [
+          83,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/22_25.dat": [
+          104,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/22_3.dat": [
+          2825,
+          43
+        ],
+        "lang_update_db.dat:lang_update_db/22_35.dat": [
+          20,
+          780
+        ],
+        "lang_update_db.dat:lang_update_db/22_47.dat": [
+          2043,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/22_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/22_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_0.dat": [
+          71,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_18.dat": [
+          107,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_19.dat": [
+          8,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/24_2.dat": [
+          92,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/24_21.dat": [
+          495,
+          28
+        ],
+        "lang_update_db.dat:lang_update_db/24_23.dat": [
+          4,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_25.dat": [
+          106,
+          2
+        ],
+        "lang_update_db.dat:lang_update_db/24_3.dat": [
+          28231,
+          47
+        ],
+        "lang_update_db.dat:lang_update_db/24_35.dat": [
+          2,
+          337
+        ],
+        "lang_update_db.dat:lang_update_db/24_47.dat": [
+          1318,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_5.dat": [
+          4,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24_7.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/24person_names.dat": [
+          0,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/25_0.dat": [
+          22,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/25_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/25_2.dat": [
+          157,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/25_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/25_23.dat": [
+          4,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/25_25.dat": [
+          74,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/25_3.dat": [
+          2827,
+          38
+        ],
+        "lang_update_db.dat:lang_update_db/25_35.dat": [
+          884,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/25_47.dat": [
+          2078,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/25_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/25_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_0.dat": [
+          98,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_2.dat": [
+          162,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/30_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/30_23.dat": [
+          19,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_25.dat": [
+          76,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/30_3.dat": [
+          2827,
+          40
+        ],
+        "lang_update_db.dat:lang_update_db/30_35.dat": [
+          0,
+          780
+        ],
+        "lang_update_db.dat:lang_update_db/30_47.dat": [
+          2280,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_5.dat": [
+          1,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/30_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/32_0.dat": [
+          70,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/32_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/32_2.dat": [
+          162,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/32_21.dat": [
+          722,
+          18
+        ],
+        "lang_update_db.dat:lang_update_db/32_23.dat": [
+          3,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/32_25.dat": [
+          97,
+          5
+        ],
+        "lang_update_db.dat:lang_update_db/32_3.dat": [
+          2832,
+          42
+        ],
+        "lang_update_db.dat:lang_update_db/32_35.dat": [
+          3,
+          777
+        ],
+        "lang_update_db.dat:lang_update_db/32_47.dat": [
+          2457,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/32_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/32_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/32_9.dat": [
+          1,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/6_0.dat": [
+          22,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/6_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/6_2.dat": [
+          102,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/6_21.dat": [
+          599,
+          15
+        ],
+        "lang_update_db.dat:lang_update_db/6_23.dat": [
+          55,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/6_25.dat": [
+          78,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/6_3.dat": [
+          2706,
+          45
+        ],
+        "lang_update_db.dat:lang_update_db/6_35.dat": [
+          86,
+          738
+        ],
+        "lang_update_db.dat:lang_update_db/6_47.dat": [
+          1023,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/6_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/6_7.dat": [
+          2,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_0.dat": [
+          83,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_2.dat": [
+          246,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_21.dat": [
+          689,
+          14
+        ],
+        "lang_update_db.dat:lang_update_db/7_23.dat": [
+          28,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_25.dat": [
+          126,
+          3
+        ],
+        "lang_update_db.dat:lang_update_db/7_3.dat": [
+          2828,
+          41
+        ],
+        "lang_update_db.dat:lang_update_db/7_35.dat": [
+          54,
+          773
+        ],
+        "lang_update_db.dat:lang_update_db/7_47.dat": [
+          2251,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_5.dat": [
+          0,
+          2
+        ],
+        "lang_update_db.dat:lang_update_db/7_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_7.dat": [
+          10,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7_9.dat": [
+          1,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/7person_names.dat": [
+          7,
+          5
+        ],
+        "lang_update_db.dat:lang_update_db/8_0.dat": [
+          63,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_18.dat": [
+          24,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_2.dat": [
+          162,
+          1
+        ],
+        "lang_update_db.dat:lang_update_db/8_21.dat": [
+          722,
+          17
+        ],
+        "lang_update_db.dat:lang_update_db/8_23.dat": [
+          276,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_25.dat": [
+          71,
+          4
+        ],
+        "lang_update_db.dat:lang_update_db/8_3.dat": [
+          4068,
+          41
+        ],
+        "lang_update_db.dat:lang_update_db/8_35.dat": [
+          888,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_47.dat": [
+          2475,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_56.dat": [
+          6,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_6.dat": [
+          114,
+          0
+        ],
+        "lang_update_db.dat:lang_update_db/8_7.dat": [
+          2,
+          0
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          2845368,
+          2854800
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          6232476,
+          6241740
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          985548,
+          987576
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          3688693,
+          3700739
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          8343361,
+          8355605
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1564552,
+          1567739
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1773140,
+          1773330
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          4728,
+          4741
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          6597371,
+          6597673
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          57845,
+          57863
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          12217982,
+          12224373
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          77548,
+          77845
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_0.dat": [
+          4859,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_2.dat": [
+          3145,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_23.dat": [
+          9418,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_25.dat": [
+          4836,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_3.dat": [
+          205634,
+          2640
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_35.dat": [
+          6228,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_47.dat": [
+          67315,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_56.dat": [
+          263,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_6.dat": [
+          5221,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_0.dat": [
+          1816,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_19.dat": [
+          829,
+          722
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_2.dat": [
+          2110,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_21.dat": [
+          18501,
+          472
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_23.dat": [
+          1846,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_25.dat": [
+          7078,
+          198
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_3.dat": [
+          173896,
+          2545
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_35.dat": [
+          2084,
+          19579
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_47.dat": [
+          66056,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_5.dat": [
+          318,
+          447
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_56.dat": [
+          251,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_6.dat": [
+          1458,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_0.dat": [
+          9864,
+          2802
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_18.dat": [
+          2908,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_2.dat": [
+          5829,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_21.dat": [
+          25183,
+          786
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_23.dat": [
+          272,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_25.dat": [
+          27805,
+          313
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_3.dat": [
+          157018,
+          17739
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_35.dat": [
+          6889,
+          140
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_47.dat": [
+          18059,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_56.dat": [
+          330,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_7.dat": [
+          753,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_9.dat": [
+          275,
+          207
+        ],
+        "lang_update_db.dat:lang_update_db/1000002person_names.dat": [
+          509975,
+          626175
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_0.dat": [
+          1816,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_2.dat": [
+          3145,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_21.dat": [
+          26877,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_23.dat": [
+          207,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_25.dat": [
+          4352,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_3.dat": [
+          203783,
+          2012
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_35.dat": [
+          6228,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_47.dat": [
+          64940,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_56.dat": [
+          315,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000003person_names.dat": [
+          12430,
+          487
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_0.dat": [
+          4457,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_2.dat": [
+          3145,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_23.dat": [
+          9418,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_25.dat": [
+          4836,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_3.dat": [
+          318603,
+          2983
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_35.dat": [
+          6046,
+          834
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_47.dat": [
+          67315,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_56.dat": [
+          263,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_6.dat": [
+          5221,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/1000004person_names.dat": [
+          12,
+          86
+        ],
+        "lang_update_db.dat:lang_update_db/10_0.dat": [
+          7776,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_19.dat": [
+          800,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_2.dat": [
+          3326,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/10_21.dat": [
+          27535,
+          823
+        ],
+        "lang_update_db.dat:lang_update_db/10_23.dat": [
+          746,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_25.dat": [
+          12164,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/10_3.dat": [
+          278857,
+          4155
+        ],
+        "lang_update_db.dat:lang_update_db/10_35.dat": [
+          514,
+          28917
+        ],
+        "lang_update_db.dat:lang_update_db/10_47.dat": [
+          66853,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_5.dat": [
+          361,
+          671
+        ],
+        "lang_update_db.dat:lang_update_db/10_56.dat": [
+          294,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/10_7.dat": [
+          178,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_0.dat": [
+          4685,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_18.dat": [
+          1221,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_2.dat": [
+          2891,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/11_21.dat": [
+          59839,
+          1379
+        ],
+        "lang_update_db.dat:lang_update_db/11_23.dat": [
+          228,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_25.dat": [
+          8771,
+          226
+        ],
+        "lang_update_db.dat:lang_update_db/11_3.dat": [
+          485323,
+          3986
+        ],
+        "lang_update_db.dat:lang_update_db/11_35.dat": [
+          19,
+          97846
+        ],
+        "lang_update_db.dat:lang_update_db/11_47.dat": [
+          25358,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_56.dat": [
+          298,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_7.dat": [
+          116,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/11_9.dat": [
+          108,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12_0.dat": [
+          4690,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12_19.dat": [
+          24218,
+          23213
+        ],
+        "lang_update_db.dat:lang_update_db/12_2.dat": [
+          4187,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/12_21.dat": [
+          38671,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/12_23.dat": [
+          33555,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12_25.dat": [
+          12876,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/12_3.dat": [
+          292270,
+          2802
+        ],
+        "lang_update_db.dat:lang_update_db/12_35.dat": [
+          854,
+          160901
+        ],
+        "lang_update_db.dat:lang_update_db/12_47.dat": [
+          67055,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12_56.dat": [
+          468,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12_6.dat": [
+          11861,
+          16378
+        ],
+        "lang_update_db.dat:lang_update_db/12_7.dat": [
+          3643,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/12person_names.dat": [
+          12365,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/15_0.dat": [
+          4395,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/15_18.dat": [
+          1769,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/15_19.dat": [
+          627,
+          524
+        ],
+        "lang_update_db.dat:lang_update_db/15_2.dat": [
+          2924,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/15_21.dat": [
+          20479,
+          1097
+        ],
+        "lang_update_db.dat:lang_update_db/15_23.dat": [
+          202,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/15_25.dat": [
+          9893,
+          176
+        ],
+        "lang_update_db.dat:lang_update_db/15_3.dat": [
+          472896,
+          10666
+        ],
+        "lang_update_db.dat:lang_update_db/15_35.dat": [
+          19,
+          17847
+        ],
+        "lang_update_db.dat:lang_update_db/15_47.dat": [
+          60328,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/15_5.dat": [
+          138,
+          141
+        ],
+        "lang_update_db.dat:lang_update_db/15_56.dat": [
+          294,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/15_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_0.dat": [
+          315093,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_18.dat": [
+          59085,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_2.dat": [
+          3145,
+          366203
+        ],
+        "lang_update_db.dat:lang_update_db/16_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/16_23.dat": [
+          17110,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_25.dat": [
+          480729,
+          9349
+        ],
+        "lang_update_db.dat:lang_update_db/16_3.dat": [
+          205634,
+          2640
+        ],
+        "lang_update_db.dat:lang_update_db/16_35.dat": [
+          6228,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_47.dat": [
+          80310,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_5.dat": [
+          302,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_56.dat": [
+          267,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_6.dat": [
+          3576,
+          1821
+        ],
+        "lang_update_db.dat:lang_update_db/16_7.dat": [
+          2180,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/16_9.dat": [
+          4604,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17_0.dat": [
+          13088,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17_18.dat": [
+          7464,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17_2.dat": [
+          5163,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/17_21.dat": [
+          32787,
+          1053
+        ],
+        "lang_update_db.dat:lang_update_db/17_23.dat": [
+          8518,
+          8484
+        ],
+        "lang_update_db.dat:lang_update_db/17_25.dat": [
+          13627,
+          249
+        ],
+        "lang_update_db.dat:lang_update_db/17_3.dat": [
+          264107,
+          19110
+        ],
+        "lang_update_db.dat:lang_update_db/17_35.dat": [
+          6200,
+          122
+        ],
+        "lang_update_db.dat:lang_update_db/17_47.dat": [
+          41279,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17_5.dat": [
+          579,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17_56.dat": [
+          314,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17_7.dat": [
+          1207,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/17person_names.dat": [
+          8127,
+          126
+        ],
+        "lang_update_db.dat:lang_update_db/18_0.dat": [
+          3868,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/18_18.dat": [
+          4113,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/18_2.dat": [
+          3222,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/18_21.dat": [
+          26273,
+          683
+        ],
+        "lang_update_db.dat:lang_update_db/18_23.dat": [
+          199,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/18_25.dat": [
+          16980,
+          123
+        ],
+        "lang_update_db.dat:lang_update_db/18_3.dat": [
+          376920,
+          10283
+        ],
+        "lang_update_db.dat:lang_update_db/18_35.dat": [
+          26,
+          29039
+        ],
+        "lang_update_db.dat:lang_update_db/18_47.dat": [
+          46572,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/18_5.dat": [
+          337,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/18_56.dat": [
+          328,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/18_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19_0.dat": [
+          4521,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19_18.dat": [
+          1239,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19_19.dat": [
+          947,
+          1006
+        ],
+        "lang_update_db.dat:lang_update_db/19_2.dat": [
+          2705,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/19_21.dat": [
+          26328,
+          829
+        ],
+        "lang_update_db.dat:lang_update_db/19_23.dat": [
+          427,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19_25.dat": [
+          11604,
+          146
+        ],
+        "lang_update_db.dat:lang_update_db/19_3.dat": [
+          206553,
+          2721
+        ],
+        "lang_update_db.dat:lang_update_db/19_35.dat": [
+          76,
+          38755
+        ],
+        "lang_update_db.dat:lang_update_db/19_47.dat": [
+          65075,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19_56.dat": [
+          373,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19_7.dat": [
+          145,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/19person_names.dat": [
+          12,
+          206
+        ],
+        "lang_update_db.dat:lang_update_db/21_0.dat": [
+          4859,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/21_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/21_2.dat": [
+          2674,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/21_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/21_23.dat": [
+          18213,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/21_25.dat": [
+          4836,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/21_3.dat": [
+          205634,
+          2640
+        ],
+        "lang_update_db.dat:lang_update_db/21_35.dat": [
+          19,
+          218999
+        ],
+        "lang_update_db.dat:lang_update_db/21_47.dat": [
+          66783,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/21_56.dat": [
+          510,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/21_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/21person_names.dat": [
+          12,
+          162
+        ],
+        "lang_update_db.dat:lang_update_db/22_0.dat": [
+          2082,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/22_18.dat": [
+          1374,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/22_2.dat": [
+          3842,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/22_21.dat": [
+          27026,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/22_23.dat": [
+          4872,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/22_25.dat": [
+          7121,
+          264
+        ],
+        "lang_update_db.dat:lang_update_db/22_3.dat": [
+          204421,
+          2996
+        ],
+        "lang_update_db.dat:lang_update_db/22_35.dat": [
+          152,
+          112974
+        ],
+        "lang_update_db.dat:lang_update_db/22_47.dat": [
+          54132,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/22_56.dat": [
+          315,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/22_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_0.dat": [
+          5463,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_18.dat": [
+          5504,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_19.dat": [
+          774,
+          416
+        ],
+        "lang_update_db.dat:lang_update_db/24_2.dat": [
+          1812,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/24_21.dat": [
+          19496,
+          982
+        ],
+        "lang_update_db.dat:lang_update_db/24_23.dat": [
+          272,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_25.dat": [
+          6651,
+          113
+        ],
+        "lang_update_db.dat:lang_update_db/24_3.dat": [
+          1999281,
+          3349
+        ],
+        "lang_update_db.dat:lang_update_db/24_35.dat": [
+          94,
+          12790
+        ],
+        "lang_update_db.dat:lang_update_db/24_47.dat": [
+          36715,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_5.dat": [
+          639,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_56.dat": [
+          286,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24_7.dat": [
+          148,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/24person_names.dat": [
+          12,
+          133
+        ],
+        "lang_update_db.dat:lang_update_db/25_0.dat": [
+          1816,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/25_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/25_2.dat": [
+          3056,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/25_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/25_23.dat": [
+          264,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/25_25.dat": [
+          5036,
+          175
+        ],
+        "lang_update_db.dat:lang_update_db/25_3.dat": [
+          205634,
+          2640
+        ],
+        "lang_update_db.dat:lang_update_db/25_35.dat": [
+          6200,
+          117
+        ],
+        "lang_update_db.dat:lang_update_db/25_47.dat": [
+          56575,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/25_56.dat": [
+          280,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/25_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_0.dat": [
+          6903,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_2.dat": [
+          3145,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/30_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/30_23.dat": [
+          940,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_25.dat": [
+          5208,
+          55
+        ],
+        "lang_update_db.dat:lang_update_db/30_3.dat": [
+          204571,
+          2794
+        ],
+        "lang_update_db.dat:lang_update_db/30_35.dat": [
+          12,
+          80460
+        ],
+        "lang_update_db.dat:lang_update_db/30_47.dat": [
+          61777,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_5.dat": [
+          193,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_56.dat": [
+          263,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/30_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/32_0.dat": [
+          5087,
+          1561
+        ],
+        "lang_update_db.dat:lang_update_db/32_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/32_2.dat": [
+          3145,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/32_21.dat": [
+          27069,
+          678
+        ],
+        "lang_update_db.dat:lang_update_db/32_23.dat": [
+          183,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/32_25.dat": [
+          6715,
+          309
+        ],
+        "lang_update_db.dat:lang_update_db/32_3.dat": [
+          204951,
+          2937
+        ],
+        "lang_update_db.dat:lang_update_db/32_35.dat": [
+          33,
+          82524
+        ],
+        "lang_update_db.dat:lang_update_db/32_47.dat": [
+          66748,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/32_56.dat": [
+          294,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/32_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/32_9.dat": [
+          103,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/6_0.dat": [
+          1816,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/6_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/6_2.dat": [
+          1946,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/6_21.dat": [
+          22480,
+          546
+        ],
+        "lang_update_db.dat:lang_update_db/6_23.dat": [
+          2142,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/6_25.dat": [
+          5342,
+          198
+        ],
+        "lang_update_db.dat:lang_update_db/6_3.dat": [
+          194615,
+          3195
+        ],
+        "lang_update_db.dat:lang_update_db/6_35.dat": [
+          614,
+          43570
+        ],
+        "lang_update_db.dat:lang_update_db/6_47.dat": [
+          27699,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/6_56.dat": [
+          287,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/6_7.dat": [
+          48,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_0.dat": [
+          6400,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_18.dat": [
+          1334,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_19.dat": [
+          359,
+          352
+        ],
+        "lang_update_db.dat:lang_update_db/7_2.dat": [
+          5416,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_21.dat": [
+          25640,
+          527
+        ],
+        "lang_update_db.dat:lang_update_db/7_23.dat": [
+          1221,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_25.dat": [
+          8184,
+          183
+        ],
+        "lang_update_db.dat:lang_update_db/7_3.dat": [
+          204265,
+          2872
+        ],
+        "lang_update_db.dat:lang_update_db/7_35.dat": [
+          1466,
+          27331
+        ],
+        "lang_update_db.dat:lang_update_db/7_47.dat": [
+          60351,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_5.dat": [
+          12,
+          259
+        ],
+        "lang_update_db.dat:lang_update_db/7_56.dat": [
+          240,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_7.dat": [
+          249,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7_9.dat": [
+          98,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/7person_names.dat": [
+          5137,
+          45
+        ],
+        "lang_update_db.dat:lang_update_db/8_0.dat": [
+          4550,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_18.dat": [
+          1276,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_2.dat": [
+          3145,
+          33
+        ],
+        "lang_update_db.dat:lang_update_db/8_21.dat": [
+          27088,
+          654
+        ],
+        "lang_update_db.dat:lang_update_db/8_23.dat": [
+          9418,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_25.dat": [
+          4836,
+          241
+        ],
+        "lang_update_db.dat:lang_update_db/8_3.dat": [
+          318603,
+          2983
+        ],
+        "lang_update_db.dat:lang_update_db/8_35.dat": [
+          6228,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_47.dat": [
+          67315,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_56.dat": [
+          263,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_6.dat": [
+          5221,
+          12
+        ],
+        "lang_update_db.dat:lang_update_db/8_7.dat": [
+          48,
+          12
+        ]
+      },
+      "exact_stride_candidate_changes": {
+        "lang_update_db.dat:lang_update_db/1000000_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000000_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_0.dat": [
+          82,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_25.dat": [
+          null,
+          62
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_5.dat": [
+          153,
+          145
+        ],
+        "lang_update_db.dat:lang_update_db/1000001_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_23.dat": [
+          65,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_35.dat": [
+          null,
+          32
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_56.dat": [
+          53,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000002_9.dat": [
+          null,
+          65
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_0.dat": [
+          82,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_23.dat": [
+          39,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000003_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/1000004_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/10_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/10_56.dat": [
+          47,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/11_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/11_23.dat": [
+          54,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/11_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/11_9.dat": [
+          96,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/12_19.dat": [
+          931,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/12_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/12_56.dat": [
+          76,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/15_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/15_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/15_5.dat": [
+          126,
+          129
+        ],
+        "lang_update_db.dat:lang_update_db/15_56.dat": [
+          47,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/15_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/16_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/17_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/17_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/18_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/18_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/18_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/19_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/19_25.dat": [
+          69,
+          67
+        ],
+        "lang_update_db.dat:lang_update_db/19_35.dat": [
+          64,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/21_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/21_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/21_56.dat": [
+          83,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/21_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/22_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/22_25.dat": [
+          null,
+          63
+        ],
+        "lang_update_db.dat:lang_update_db/22_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/22_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/24_19.dat": [
+          null,
+          101
+        ],
+        "lang_update_db.dat:lang_update_db/24_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/24_23.dat": [
+          65,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/24_3.dat": [
+          null,
+          71
+        ],
+        "lang_update_db.dat:lang_update_db/24_35.dat": [
+          41,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/25_0.dat": [
+          82,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/25_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/25_23.dat": [
+          63,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/25_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/25_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/30_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/30_25.dat": [
+          null,
+          43
+        ],
+        "lang_update_db.dat:lang_update_db/30_5.dat": [
+          181,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/30_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/32_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/32_21.dat": [
+          null,
+          37
+        ],
+        "lang_update_db.dat:lang_update_db/32_23.dat": [
+          57,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/32_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/32_56.dat": [
+          47,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/32_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/32_9.dat": [
+          91,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/6_0.dat": [
+          82,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/6_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/6_25.dat": [
+          null,
+          62
+        ],
+        "lang_update_db.dat:lang_update_db/6_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/6_7.dat": [
+          18,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/7_25.dat": [
+          null,
+          57
+        ],
+        "lang_update_db.dat:lang_update_db/7_56.dat": [
+          38,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/7_9.dat": [
+          86,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/8_2.dat": [
+          null,
+          21
+        ],
+        "lang_update_db.dat:lang_update_db/8_35.dat": [
+          7,
+          null
+        ],
+        "lang_update_db.dat:lang_update_db/8_7.dat": [
+          18,
+          null
+        ]
+      },
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {},
+      "shell_len_changes": {},
+      "build_word_before": {
+        "basic_people_db.dat": 3509,
+        "client_db.dat": 3509,
+        "lang_update_db.dat": 3509,
+        "people_db.dat": 3509
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 3509,
+        "client_db.dat": 3509,
+        "lang_update_db.dat": 3509,
+        "people_db.dat": 3509
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1141,
+          "scanned_bytes": 53318,
+          "scan_limit": 131072,
+          "header_pad_bytes": 8,
+          "record_stride": 50,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 623126,
+          "last_trailer_u32": 623650,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1141,
+          "preceding_u32_checks": 1141,
+          "valid_utf8_names": 1141,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.732690622261174
+        },
+        "after": {
+          "scanned_records": 1145,
+          "scanned_bytes": 53505,
+          "scan_limit": 131072,
+          "header_pad_bytes": 8,
+          "record_stride": 45,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 622770,
+          "last_trailer_u32": 622919,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1145,
+          "preceding_u32_checks": 1145,
+          "valid_utf8_names": 1145,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.732751091703056
+        }
+      }
+    },
+    {
+      "before": "2340",
+      "after": "2400",
+      "files_added": [
+        "lang_db.dat",
+        "non_pl_hist_dt.dat",
+        "non_pl_hist_id.dat",
+        "non_pl_hist_index.dat",
+        "pl_hist_dt.dat",
+        "pl_hist_id.dat",
+        "pl_hist_index.dat"
+      ],
+      "files_removed": [
+        "lang_update_db.dat"
+      ],
+      "files_common": 3,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": 658541,
+        "client_db.dat": 512584,
+        "people_db.dat": -4627545
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 51177794,
+        "client_db.dat": 49180396,
+        "people_db.dat": 379077188
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 53608060,
+        "client_db.dat": 50937921,
+        "people_db.dat": 395696497
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": 2430266,
+        "client_db.dat": 1757525,
+        "people_db.dat": 16619309
+      },
+      "family_changes": {},
+      "fmf_member_count_changes": {
+        "client_db.dat": [
+          30,
+          31
+        ]
+      },
+      "fmf_inner_member_changes": {
+        "client_db.dat": {
+          "added": [
+            "client_db/table_10.dat"
+          ],
+          "removed": []
+        }
+      },
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          237899,
+          242800
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          520144,
+          536209
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          82297,
+          84458
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          237899,
+          242800
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          520144,
+          536209
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          82297,
+          84458
+        ],
+        "client_db.dat:client_db/simple_vars.dat": [
+          8,
+          524288
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          3413,
+          3520
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          1460,
+          1570
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          54742,
+          56018
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          46666,
+          48158
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          363,
+          426
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          276,
+          278
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          6964,
+          7035
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          81180,
+          83837
+        ],
+        "client_db.dat:client_db/table_35.dat": [
+          888,
+          890
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          2475,
+          2488
+        ],
+        "client_db.dat:client_db/table_6.dat": [
+          114,
+          115
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          154,
+          205
+        ],
+        "client_db.dat:client_db/table_8.dat": [
+          124,
+          126
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          81180,
+          83837
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          276,
+          278
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          6964,
+          7035
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          2854800,
+          2913612
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          6241740,
+          6434520
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          987576,
+          1013508
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          3700739,
+          3787919
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          8355605,
+          8617970
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1567739,
+          1611939
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          245758,
+          271062
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          130762,
+          140416
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          2353928,
+          2408796
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1773330,
+          1830026
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          4741,
+          5560
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          3886,
+          3914
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          877486,
+          893467
+        ],
+        "client_db.dat:client_db/table_27.dat": [
+          43144,
+          43345
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          6597673,
+          6904904
+        ],
+        "client_db.dat:client_db/table_35.dat": [
+          13342,
+          13372
+        ],
+        "client_db.dat:client_db/table_41.dat": [
+          73152,
+          74352
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          108477,
+          109505
+        ],
+        "client_db.dat:client_db/table_6.dat": [
+          1846,
+          1862
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          24724,
+          36445
+        ],
+        "client_db.dat:client_db/table_8.dat": [
+          4675,
+          5248
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          57863,
+          31768
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          12224373,
+          12805910
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          77845,
+          82766
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          3886,
+          3914
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          849630,
+          865327
+        ]
+      },
+      "exact_stride_candidate_changes": {},
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {},
+      "shell_len_changes": {
+        "basic_people_db.dat": [
+          12,
+          8
+        ],
+        "people_db.dat": [
+          12,
+          8
+        ]
+      },
+      "build_word_before": {
+        "basic_people_db.dat": 3509,
+        "client_db.dat": 3509,
+        "lang_update_db.dat": 3509,
+        "people_db.dat": 3509
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 3567,
+        "client_db.dat": 3567,
+        "lang_db.dat": 3567,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 3567,
+        "people_db.dat": 3567,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 3567
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1145,
+          "scanned_bytes": 53505,
+          "scan_limit": 131072,
+          "header_pad_bytes": 8,
+          "record_stride": 45,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 622770,
+          "last_trailer_u32": 622919,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1145,
+          "preceding_u32_checks": 1145,
+          "valid_utf8_names": 1145,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.732751091703056
+        },
+        "after": {
+          "scanned_records": 1192,
+          "scanned_bytes": 55673,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 47,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 651924,
+          "last_trailer_u32": 651999,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1192,
+          "preceding_u32_checks": 1192,
+          "valid_utf8_names": 1192,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.708892617449665
+        }
+      }
+    },
+    {
+      "before": "2400",
+      "after": "2430",
+      "files_added": [
+        "lang_update_db.dat"
+      ],
+      "files_removed": [
+        "lang_db.dat"
+      ],
+      "files_common": 9,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": 126987,
+        "client_db.dat": 153939,
+        "non_pl_hist_dt.dat": 696718,
+        "non_pl_hist_id.dat": 46040,
+        "non_pl_hist_index.dat": 28155,
+        "people_db.dat": 16639,
+        "pl_hist_dt.dat": 1369679,
+        "pl_hist_id.dat": 25960,
+        "pl_hist_index.dat": 16104
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 53608060,
+        "client_db.dat": 50937921,
+        "non_pl_hist_dt.dat": 75627504,
+        "non_pl_hist_id.dat": 5926304,
+        "non_pl_hist_index.dat": 5991172,
+        "people_db.dat": 395696497,
+        "pl_hist_dt.dat": 195303240,
+        "pl_hist_id.dat": 4098688,
+        "pl_hist_index.dat": 4098692
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 54060043,
+        "client_db.dat": 51533322,
+        "non_pl_hist_dt.dat": 77098632,
+        "non_pl_hist_id.dat": 5972344,
+        "non_pl_hist_index.dat": 6037508,
+        "people_db.dat": 400443970,
+        "pl_hist_dt.dat": 198695332,
+        "pl_hist_id.dat": 4124648,
+        "pl_hist_index.dat": 4124652
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": 451983,
+        "client_db.dat": 595401,
+        "non_pl_hist_dt.dat": 1471128,
+        "non_pl_hist_id.dat": 46040,
+        "non_pl_hist_index.dat": 46336,
+        "people_db.dat": 4747473,
+        "pl_hist_dt.dat": 3392092,
+        "pl_hist_id.dat": 25960,
+        "pl_hist_index.dat": 25960
+      },
+      "family_changes": {},
+      "fmf_member_count_changes": {},
+      "fmf_inner_member_changes": {},
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          242800,
+          245981
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          536209,
+          542060
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          84458,
+          85668
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          242800,
+          245981
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          536209,
+          542060
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          84458,
+          85668
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          3520,
+          3545
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          1570,
+          1567
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          56018,
+          56293
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          48158,
+          48413
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          426,
+          449
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          7035,
+          7047
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          83837,
+          84259
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          205,
+          208
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          83837,
+          84259
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          7035,
+          7047
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          2913612,
+          2951784
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          6434520,
+          6504732
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          1013508,
+          1028028
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          3787919,
+          3837439
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          8617970,
+          8713837
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1611939,
+          1636017
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          271062,
+          272987
+        ],
+        "client_db.dat:client_db/table_10.dat": [
+          24818,
+          24732
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          140416,
+          139891
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          2408796,
+          2420621
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1830026,
+          1839716
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          5560,
+          5859
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          893467,
+          894991
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          6904904,
+          6932082
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          36445,
+          36824
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          31768,
+          31956
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          12805910,
+          13053908
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          82766,
+          83927
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          865327,
+          866803
+        ]
+      },
+      "exact_stride_candidate_changes": {},
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {
+        "non_pl_hist_dt.dat": [
+          18464,
+          18823
+        ],
+        "pl_hist_dt.dat": [
+          47682,
+          48510
+        ]
+      },
+      "shell_len_changes": {},
+      "build_word_before": {
+        "basic_people_db.dat": 3567,
+        "client_db.dat": 3567,
+        "lang_db.dat": 3567,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 3567,
+        "people_db.dat": 3567,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 3567
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 3569,
+        "client_db.dat": 3569,
+        "lang_update_db.dat": 3569,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 3569,
+        "people_db.dat": 3569,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 3569
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1192,
+          "scanned_bytes": 55673,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 47,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 651924,
+          "last_trailer_u32": 651999,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1192,
+          "preceding_u32_checks": 1192,
+          "valid_utf8_names": 1192,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.708892617449665
+        },
+        "after": {
+          "scanned_records": 1193,
+          "scanned_bytes": 55740,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 51,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 657483,
+          "last_trailer_u32": 657970,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1193,
+          "preceding_u32_checks": 1193,
+          "valid_utf8_names": 1193,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.725901089689858
+        }
+      }
+    },
+    {
+      "before": "2430",
+      "after": "2600",
+      "files_added": [
+        "lang_db.dat"
+      ],
+      "files_removed": [
+        "lang_update_db.dat"
+      ],
+      "files_common": 9,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": -477129,
+        "client_db.dat": 1915649,
+        "non_pl_hist_dt.dat": 3721190,
+        "non_pl_hist_id.dat": 984312,
+        "non_pl_hist_index.dat": 595117,
+        "people_db.dat": 8122610,
+        "pl_hist_dt.dat": 6926582,
+        "pl_hist_id.dat": 385344,
+        "pl_hist_index.dat": 282536
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 54060043,
+        "client_db.dat": 51533322,
+        "non_pl_hist_dt.dat": 77098632,
+        "non_pl_hist_id.dat": 5972344,
+        "non_pl_hist_index.dat": 6037508,
+        "people_db.dat": 400443970,
+        "pl_hist_dt.dat": 198695332,
+        "pl_hist_id.dat": 4124648,
+        "pl_hist_index.dat": 4124652
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 59560488,
+        "client_db.dat": 59209125,
+        "non_pl_hist_dt.dat": 86049096,
+        "non_pl_hist_id.dat": 6956656,
+        "non_pl_hist_index.dat": 7018900,
+        "people_db.dat": 446746477,
+        "pl_hist_dt.dat": 218984392,
+        "pl_hist_id.dat": 4509992,
+        "pl_hist_index.dat": 4509996
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": 5500445,
+        "client_db.dat": 7675803,
+        "non_pl_hist_dt.dat": 8950464,
+        "non_pl_hist_id.dat": 984312,
+        "non_pl_hist_index.dat": 981392,
+        "people_db.dat": 46302507,
+        "pl_hist_dt.dat": 20289060,
+        "pl_hist_id.dat": 385344,
+        "pl_hist_index.dat": 385344
+      },
+      "family_changes": {},
+      "fmf_member_count_changes": {},
+      "fmf_inner_member_changes": {},
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          245981,
+          292394
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          542060,
+          597675
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          85668,
+          93130
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          245981,
+          292394
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          542060,
+          597675
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          85668,
+          93130
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          3545,
+          3883
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          1567,
+          1687
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          56293,
+          58329
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          48413,
+          50907
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          449,
+          609
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          278,
+          285
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          7047,
+          7947
+        ],
+        "client_db.dat:client_db/table_27.dat": [
+          334,
+          373
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          84259,
+          96045
+        ],
+        "client_db.dat:client_db/table_35.dat": [
+          890,
+          924
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          2488,
+          2523
+        ],
+        "client_db.dat:client_db/table_6.dat": [
+          115,
+          136
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          208,
+          179
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          251,
+          502
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          84259,
+          96045
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          251,
+          502
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          278,
+          285
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          7047,
+          7947
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          2951784,
+          3508740
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          6504732,
+          7172112
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          1028028,
+          1117572
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          3837439,
+          4530954
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          8713837,
+          9616871
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1636017,
+          1781439
+        ],
+        "client_db.dat:client_db/simple_vars.dat": [
+          34,
+          36
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          272987,
+          299013
+        ],
+        "client_db.dat:client_db/table_10.dat": [
+          24732,
+          27864
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          139891,
+          112665
+        ],
+        "client_db.dat:client_db/table_19.dat": [
+          1282,
+          2178
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          2420621,
+          2508169
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1839716,
+          1934488
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          5859,
+          7939
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          3914,
+          4012
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          894991,
+          1009291
+        ],
+        "client_db.dat:client_db/table_27.dat": [
+          43345,
+          48453
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          6932082,
+          7902586
+        ],
+        "client_db.dat:client_db/table_35.dat": [
+          13372,
+          13882
+        ],
+        "client_db.dat:client_db/table_41.dat": [
+          74352,
+          76130
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          109505,
+          110980
+        ],
+        "client_db.dat:client_db/table_6.dat": [
+          1862,
+          2198
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          36824,
+          17947
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          31956,
+          41904
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          13053908,
+          16195888
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          83927,
+          178691
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          3914,
+          4012
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          866803,
+          977503
+        ]
+      },
+      "exact_stride_candidate_changes": {},
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {
+        "non_pl_hist_dt.dat": [
+          18823,
+          21009
+        ],
+        "pl_hist_dt.dat": [
+          48510,
+          53463
+        ]
+      },
+      "shell_len_changes": {
+        "basic_people_db.dat": [
+          8,
+          12
+        ],
+        "client_db.dat": [
+          8,
+          12
+        ],
+        "non_pl_hist_index.dat": [
+          8,
+          12
+        ],
+        "people_db.dat": [
+          8,
+          12
+        ],
+        "pl_hist_index.dat": [
+          8,
+          12
+        ]
+      },
+      "build_word_before": {
+        "basic_people_db.dat": 3569,
+        "client_db.dat": 3569,
+        "lang_update_db.dat": 3569,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 3569,
+        "people_db.dat": 3569,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 3569
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 4000,
+        "client_db.dat": 4000,
+        "lang_db.dat": 4000,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 4000,
+        "people_db.dat": 4000,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 4000
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1193,
+          "scanned_bytes": 55740,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 51,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 657483,
+          "last_trailer_u32": 657970,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1193,
+          "preceding_u32_checks": 1193,
+          "valid_utf8_names": 1193,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.725901089689858
+        },
+        "after": {
+          "scanned_records": 1475,
+          "scanned_bytes": 68722,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 51,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 714853,
+          "last_trailer_u32": 715743,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1475,
+          "preceding_u32_checks": 1475,
+          "valid_utf8_names": 1475,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.593898305084746
+        }
+      }
+    },
+    {
+      "before": "2600",
+      "after": "2620",
+      "files_added": [
+        "lang_update_db.dat"
+      ],
+      "files_removed": [
+        "lang_db.dat"
+      ],
+      "files_common": 9,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": 336990,
+        "client_db.dat": 129550,
+        "non_pl_hist_dt.dat": 8728353,
+        "non_pl_hist_id.dat": -3082182,
+        "non_pl_hist_index.dat": 6813495,
+        "people_db.dat": 928396,
+        "pl_hist_dt.dat": 39007948,
+        "pl_hist_id.dat": -514763,
+        "pl_hist_index.dat": 2898190
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 59560488,
+        "client_db.dat": 59209125,
+        "non_pl_hist_dt.dat": 86049096,
+        "non_pl_hist_id.dat": 6956656,
+        "non_pl_hist_index.dat": 7018900,
+        "people_db.dat": 446746477,
+        "pl_hist_dt.dat": 218984392,
+        "pl_hist_id.dat": 4509992,
+        "pl_hist_index.dat": 4509996
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 60147370,
+        "client_db.dat": 59613224,
+        "non_pl_hist_dt.dat": 127927152,
+        "non_pl_hist_id.dat": 20617640,
+        "non_pl_hist_index.dat": 20679292,
+        "people_db.dat": 451072539,
+        "pl_hist_dt.dat": 360422788,
+        "pl_hist_id.dat": 8352064,
+        "pl_hist_index.dat": 8352068
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": 586882,
+        "client_db.dat": 404099,
+        "non_pl_hist_dt.dat": 41878056,
+        "non_pl_hist_id.dat": 13660984,
+        "non_pl_hist_index.dat": 13660392,
+        "people_db.dat": 4326062,
+        "pl_hist_dt.dat": 141438396,
+        "pl_hist_id.dat": 3842072,
+        "pl_hist_index.dat": 3842072
+      },
+      "family_changes": {
+        "non_pl_hist_id.dat": [
+          "TAD",
+          "TADC"
+        ],
+        "pl_hist_id.dat": [
+          "TAD",
+          "TADC"
+        ]
+      },
+      "fmf_member_count_changes": {},
+      "fmf_inner_member_changes": {},
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          292394,
+          294103
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          597675,
+          599900
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          93130,
+          94088
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          292394,
+          294103
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          597675,
+          599900
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          93130,
+          94088
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          3883,
+          3884
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          1687,
+          1683
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          58329,
+          58349
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          50907,
+          51118
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          609,
+          668
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          285,
+          286
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          7947,
+          7973
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          96045,
+          96343
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          2523,
+          2527
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          179,
+          180
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          96045,
+          96343
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          285,
+          286
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          7947,
+          7973
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          3508740,
+          3529248
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          7172112,
+          7198812
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          1117572,
+          1129068
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          4530954,
+          4557720
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          9616871,
+          9655009
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1781439,
+          1800690
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          299013,
+          299090
+        ],
+        "client_db.dat:client_db/table_10.dat": [
+          27864,
+          27899
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          112665,
+          112457
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          2508169,
+          2509029
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1934488,
+          1942506
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          7939,
+          8706
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          4012,
+          4026
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          1009291,
+          1012593
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          7902586,
+          7926088
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          110980,
+          111144
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          17947,
+          18049
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          41904,
+          41922
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          16195888,
+          16416295
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          178691,
+          179661
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          4012,
+          4026
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          977503,
+          980701
+        ]
+      },
+      "exact_stride_candidate_changes": {},
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {
+        "non_pl_hist_dt.dat": [
+          21009,
+          31233
+        ],
+        "pl_hist_dt.dat": [
+          53463,
+          87994
+        ]
+      },
+      "shell_len_changes": {},
+      "build_word_before": {
+        "basic_people_db.dat": 4000,
+        "client_db.dat": 4000,
+        "lang_db.dat": 4000,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 4000,
+        "people_db.dat": 4000,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 4000
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 4000,
+        "client_db.dat": 4000,
+        "lang_update_db.dat": 4000,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 4000,
+        "people_db.dat": 4000,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 4000
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1475,
+          "scanned_bytes": 68722,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 51,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 714853,
+          "last_trailer_u32": 715743,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1475,
+          "preceding_u32_checks": 1475,
+          "valid_utf8_names": 1475,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.593898305084746
+        },
+        "after": {
+          "scanned_records": 1482,
+          "scanned_bytes": 69081,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 46,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 722292,
+          "last_trailer_u32": 722054,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1482,
+          "preceding_u32_checks": 1482,
+          "valid_utf8_names": 1482,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.616059379217274
+        }
+      }
+    },
+    {
+      "before": "2620",
+      "after": "2700",
+      "files_added": [
+        "lang_db.dat",
+        "lang_db_general.dat",
+        "server_db.dat",
+        "summary.dat"
+      ],
+      "files_removed": [
+        "lang_update_db.dat"
+      ],
+      "files_common": 9,
+      "on_disk_size_delta": {
+        "basic_people_db.dat": -253199,
+        "client_db.dat": 836915,
+        "non_pl_hist_dt.dat": -8659450,
+        "non_pl_hist_id.dat": -2004181,
+        "non_pl_hist_index.dat": -7388513,
+        "people_db.dat": -61156,
+        "pl_hist_dt.dat": -28271921,
+        "pl_hist_id.dat": -1421470,
+        "pl_hist_index.dat": -2422054
+      },
+      "uncompressed_payload_before": {
+        "basic_people_db.dat": 60147370,
+        "client_db.dat": 59613224,
+        "non_pl_hist_dt.dat": 127927152,
+        "non_pl_hist_id.dat": 20617640,
+        "non_pl_hist_index.dat": 20679292,
+        "people_db.dat": 451072539,
+        "pl_hist_dt.dat": 360422788,
+        "pl_hist_id.dat": 8352064,
+        "pl_hist_index.dat": 8352068
+      },
+      "uncompressed_payload_after": {
+        "basic_people_db.dat": 58444216,
+        "client_db.dat": 62993055,
+        "non_pl_hist_dt.dat": 84649080,
+        "non_pl_hist_id.dat": 5912960,
+        "non_pl_hist_index.dat": 5973132,
+        "people_db.dat": 445113621,
+        "pl_hist_dt.dat": 251631556,
+        "pl_hist_id.dat": 5168288,
+        "pl_hist_index.dat": 5168292
+      },
+      "uncompressed_payload_delta": {
+        "basic_people_db.dat": -1703154,
+        "client_db.dat": 3379831,
+        "non_pl_hist_dt.dat": -43278072,
+        "non_pl_hist_id.dat": -14704680,
+        "non_pl_hist_index.dat": -14706160,
+        "people_db.dat": -5958918,
+        "pl_hist_dt.dat": -108791232,
+        "pl_hist_id.dat": -3183776,
+        "pl_hist_index.dat": -3183776
+      },
+      "family_changes": {},
+      "fmf_member_count_changes": {},
+      "fmf_inner_member_changes": {},
+      "inner_declared_count_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          294103,
+          321665
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          599900,
+          644956
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          94088,
+          96549
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          294103,
+          321665
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          599900,
+          644956
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          94088,
+          96549
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          3884,
+          3902
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          1683,
+          1681
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          58349,
+          58475
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          51118,
+          52406
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          668,
+          691
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          286,
+          288
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          7973,
+          8084
+        ],
+        "client_db.dat:client_db/table_27.dat": [
+          373,
+          398
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          96343,
+          100432
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          2527,
+          2532
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          96343,
+          100432
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          286,
+          288
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          7973,
+          8084
+        ]
+      },
+      "inner_payload_size_changes": {
+        "client_db.dat:client_db/name_table_0.dat": [
+          3529248,
+          3859992
+        ],
+        "client_db.dat:client_db/name_table_1.dat": [
+          7198812,
+          7739484
+        ],
+        "client_db.dat:client_db/name_table_2.dat": [
+          1129068,
+          1158600
+        ],
+        "client_db.dat:client_db/name_table_extra_0.dat": [
+          4557720,
+          4998189
+        ],
+        "client_db.dat:client_db/name_table_extra_1.dat": [
+          9655009,
+          10379019
+        ],
+        "client_db.dat:client_db/name_table_extra_2.dat": [
+          1800690,
+          1849984
+        ],
+        "client_db.dat:client_db/simple_vars.dat": [
+          36,
+          44
+        ],
+        "client_db.dat:client_db/table_0.dat": [
+          299090,
+          300476
+        ],
+        "client_db.dat:client_db/table_10.dat": [
+          27899,
+          27822
+        ],
+        "client_db.dat:client_db/table_18.dat": [
+          112457,
+          112322
+        ],
+        "client_db.dat:client_db/table_2.dat": [
+          2509029,
+          2514447
+        ],
+        "client_db.dat:client_db/table_21.dat": [
+          1942506,
+          1991450
+        ],
+        "client_db.dat:client_db/table_22.dat": [
+          8706,
+          9005
+        ],
+        "client_db.dat:client_db/table_23.dat": [
+          4026,
+          4054
+        ],
+        "client_db.dat:client_db/table_25.dat": [
+          1012593,
+          1026690
+        ],
+        "client_db.dat:client_db/table_27.dat": [
+          48453,
+          52085
+        ],
+        "client_db.dat:client_db/table_3.dat": [
+          7926088,
+          8263115
+        ],
+        "client_db.dat:client_db/table_41.dat": [
+          76130,
+          77334
+        ],
+        "client_db.dat:client_db/table_47.dat": [
+          111144,
+          111589
+        ],
+        "client_db.dat:client_db/table_7.dat": [
+          18049,
+          18047
+        ],
+        "client_db.dat:client_db/table_9.dat": [
+          41922,
+          42282
+        ],
+        "client_db.dat:client_db/table_extra_3.dat": [
+          16416295,
+          17205714
+        ],
+        "client_db.dat:client_db/table_extra_9.dat": [
+          179661,
+          229037
+        ],
+        "client_db.dat:client_db/table_for_old_save_23.dat": [
+          4026,
+          4054
+        ],
+        "client_db.dat:client_db/table_for_old_save_25.dat": [
+          980701,
+          994354
+        ]
+      },
+      "exact_stride_candidate_changes": {},
+      "stride_candidate_caveat": "exact arithmetic quotient only; not proof of fixed-width record boundaries",
+      "tadc_frame_count_changes": {
+        "non_pl_hist_dt.dat": [
+          31233,
+          20667
+        ],
+        "non_pl_hist_id.dat": [
+          5034,
+          1444
+        ],
+        "pl_hist_dt.dat": [
+          87994,
+          61434
+        ],
+        "pl_hist_id.dat": [
+          2040,
+          1262
+        ]
+      },
+      "shell_len_changes": {},
+      "build_word_before": {
+        "basic_people_db.dat": 4000,
+        "client_db.dat": 4000,
+        "lang_update_db.dat": 4000,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 4000,
+        "people_db.dat": 4000,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 4000
+      },
+      "build_word_after": {
+        "basic_people_db.dat": 4000,
+        "client_db.dat": 4000,
+        "lang_db.dat": 4000,
+        "lang_db_general.dat": 4000,
+        "non_pl_hist_dt.dat": 3,
+        "non_pl_hist_id.dat": 1,
+        "non_pl_hist_index.dat": 4000,
+        "people_db.dat": 4000,
+        "pl_hist_dt.dat": 3,
+        "pl_hist_id.dat": 1,
+        "pl_hist_index.dat": 4000,
+        "server_db.dat": 4000,
+        "summary.dat": 3
+      },
+      "people_table": {
+        "before": {
+          "scanned_records": 1482,
+          "scanned_bytes": 69081,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 46,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 722292,
+          "last_trailer_u32": 722054,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1482,
+          "preceding_u32_checks": 1482,
+          "valid_utf8_names": 1482,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.616059379217274
+        },
+        "after": {
+          "scanned_records": 1644,
+          "scanned_bytes": 76655,
+          "scan_limit": 32000000,
+          "header_pad_bytes": 10,
+          "record_stride": 54,
+          "record_stride_constant": false,
+          "stride_overhead_min": 33,
+          "stride_overhead_max": 33,
+          "first_trailer_u32": 700659,
+          "last_trailer_u32": 700186,
+          "trailer_u32_strictly_increasing": false,
+          "trailer_u32_unique": true,
+          "marker_bytes": "0500000000",
+          "preceding_u32_matches_trailer": 1644,
+          "preceding_u32_checks": 1644,
+          "valid_utf8_names": 1644,
+          "min_name_len": 0,
+          "max_name_len": 39,
+          "avg_name_len": 13.629562043795621
+        }
+      }
+    }
+  ],
+  "schema_version": 1,
+  "validated_2700_fixed_strides": [
+    {
+      "source_file": "server_db.dat",
+      "member_path": "server_db/table_21.dat",
+      "member_inner_header_hex": "03017461642ea00fb6cc0000",
+      "inner_version_word_u16_at_6": 4000,
+      "declared_count_u32_at_8": 52406,
+      "member_payload_bytes": 9485508,
+      "record_data_relative_offset": 12,
+      "record_stride_bytes": 181,
+      "trailing_bytes_after_stride_records": 10,
+      "trailing_bytes_hex": "770000000001d4a33e77",
+      "ordinal_field_relative_offset": 170,
+      "ordinal_field_value_rule": "u32 at each row equals zero-based row ordinal",
+      "ordinal_matches": 52406,
+      "confidence": "high: count*stride plus verified 10-byte tail; every ordinal checked against source bytes"
+    },
+    {
+      "source_file": "client_db.dat",
+      "member_path": "client_db/table_21.dat",
+      "member_inner_header_hex": "03017461642ea00fb6cc0000",
+      "inner_version_word_u16_at_6": 4000,
+      "declared_count_u32_at_8": 52406,
+      "member_payload_bytes": 1991450,
+      "record_data_relative_offset": 12,
+      "record_stride_bytes": 38,
+      "trailing_bytes_after_stride_records": 10,
+      "trailing_bytes_hex": "770000000001d4a33e77",
+      "ordinal_field_relative_offset": 27,
+      "ordinal_field_value_rule": "u32 at each row equals zero-based row ordinal",
+      "ordinal_matches": 52406,
+      "confidence": "high: count*stride plus verified 10-byte tail; every ordinal checked against source bytes"
+    },
+    {
+      "source_file": "client_db.dat",
+      "member_path": "client_db/table_25.dat",
+      "member_inner_header_hex": "03017461642ea00f941f0000",
+      "inner_version_word_u16_at_6": 4000,
+      "declared_count_u32_at_8": 8084,
+      "member_payload_bytes": 1026690,
+      "record_data_relative_offset": 12,
+      "record_stride_bytes": 127,
+      "trailing_bytes_after_stride_records": 10,
+      "trailing_bytes_hex": "770000000001cc963e77",
+      "ordinal_field_relative_offset": 116,
+      "ordinal_field_value_rule": "u32 at each row equals zero-based row ordinal",
+      "ordinal_matches": 8084,
+      "confidence": "high: count*stride plus verified 10-byte tail; every ordinal checked against source bytes"
+    }
+  ],
+  "stride_candidate_caveat": "inner-header exact quotient is arithmetic only unless a separate per-row invariant is verified",
+  "people_table_scope_note": "bounded leading-prefix sample only; not a full people/person count",
+  "evidence_scope": "local read-only database .dat files and decompressed FMF members"
+}

@@ -1,0 +1,113 @@
+{
+ "records": [
+  {
+   "path": [
+    "data_array"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "considers_limits_per_match",
+    "max_sessions_per_week"
+   ],
+   "value": 9
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "considers_limits_per_match"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 16
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "considers_limits_per_match"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 21
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "considers_limits_per_match"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 21
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Extra-Curricular"
+  },
+  {
+   "path": [
+    "considers_limits_per_match"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "considers_limits_per_match"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  }
+ ]
+}

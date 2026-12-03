@@ -1,0 +1,431 @@
+{
+  "source_directory": "<BYOG_PATH> Manager 27\\shared\\data\\database\\db\\2700\\2700_fm",
+  "clubs": [
+    {
+      "uid": 600,
+      "name": "AFC Bournemouth",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 385,
+      "language_record_payload_offset": 33272,
+      "language_string_fields": [
+        "AFC Bournemouth",
+        "Bournemouth",
+        "BOU",
+        "AFCB",
+        "The Cherries"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 30847,
+          "uid_pair_payload_offset": 30884,
+          "uid_pair_hex": "5802000058020000",
+          "distance_after_name": 22
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        215154,
+        17125004
+      ],
+      "server_same_name_occurrence_count": 2,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    },
+    {
+      "uid": 602,
+      "name": "Arsenal",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 387,
+      "language_record_payload_offset": 33437,
+      "language_string_fields": [
+        "Arsenal",
+        "ARS",
+        "AFC",
+        "The Gunners"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 30993,
+          "uid_pair_payload_offset": 31018,
+          "uid_pair_hex": "5a0200005a020000",
+          "distance_after_name": 18
+        },
+        {
+          "name_payload_offset": 31004,
+          "uid_pair_payload_offset": 31018,
+          "uid_pair_hex": "5a0200005a020000",
+          "distance_after_name": 7
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        217778,
+        217789,
+        892822,
+        892841,
+        1244630,
+        1244650,
+        1296025,
+        1296061
+      ],
+      "server_same_name_occurrence_count": 184,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    },
+    {
+      "uid": 630,
+      "name": "Chelsea",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 415,
+      "language_record_payload_offset": 35797,
+      "language_string_fields": [
+        "Chelsea",
+        "CHE",
+        "CHEL",
+        "The Blues"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 33013,
+          "uid_pair_payload_offset": 33038,
+          "uid_pair_hex": "7602000076020000",
+          "distance_after_name": 18
+        },
+        {
+          "name_payload_offset": 33024,
+          "uid_pair_payload_offset": 33038,
+          "uid_pair_hex": "7602000076020000",
+          "distance_after_name": 7
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        247844,
+        247855,
+        2967089,
+        2967114,
+        3907295,
+        3907312,
+        4081442,
+        4081461
+      ],
+      "server_same_name_occurrence_count": 36,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    },
+    {
+      "uid": 676,
+      "name": "Liverpool",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 460,
+      "language_record_payload_offset": 39527,
+      "language_string_fields": [
+        "Liverpool",
+        "LIV",
+        "LPL",
+        "The Reds"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 36242,
+          "uid_pair_payload_offset": 36271,
+          "uid_pair_hex": "a4020000a4020000",
+          "distance_after_name": 20
+        },
+        {
+          "name_payload_offset": 36255,
+          "uid_pair_payload_offset": 36271,
+          "uid_pair_hex": "a4020000a4020000",
+          "distance_after_name": 7
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        290955,
+        290968,
+        911566,
+        911592,
+        3992256,
+        3992290,
+        4032606,
+        4032634
+      ],
+      "server_same_name_occurrence_count": 57,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    },
+    {
+      "uid": 679,
+      "name": "Manchester City",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 463,
+      "language_record_payload_offset": 39774,
+      "language_string_fields": [
+        "Manchester City",
+        "Man City",
+        "MCI",
+        "MC",
+        "The Cityzens"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 36454,
+          "uid_pair_payload_offset": 36488,
+          "uid_pair_hex": "a7020000a7020000",
+          "distance_after_name": 19
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        295018,
+        5258588,
+        15535010
+      ],
+      "server_same_name_occurrence_count": 3,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    },
+    {
+      "uid": 680,
+      "name": "Manchester United",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 464,
+      "language_record_payload_offset": 39856,
+      "language_string_fields": [
+        "Manchester United",
+        "Man Utd",
+        "MUN",
+        "The Red Devils"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 36527,
+          "uid_pair_payload_offset": 36562,
+          "uid_pair_hex": "a8020000a8020000",
+          "distance_after_name": 18
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        296580,
+        5502105,
+        11859304,
+        11859331,
+        15535629
+      ],
+      "server_same_name_occurrence_count": 5,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    },
+    {
+      "uid": 728,
+      "name": "Tottenham Hotspur",
+      "language_member": "lang_db/8_3.dat",
+      "language_record_ordinal": 512,
+      "language_record_payload_offset": 43931,
+      "language_string_fields": [
+        "Tottenham Hotspur",
+        "Spurs",
+        "TOT",
+        "THFC",
+        "The Lilywhites"
+      ],
+      "client_table_member": "client_db/table_3.dat",
+      "client_name_uid_pair": [
+        {
+          "name_payload_offset": 40009,
+          "uid_pair_payload_offset": 40042,
+          "uid_pair_hex": "d8020000d8020000",
+          "distance_after_name": 16
+        }
+      ],
+      "server_table_member": "server_db/table_3.dat",
+      "server_same_name_payload_offsets": [
+        350979,
+        15536332
+      ],
+      "server_same_name_occurrence_count": 2,
+      "join_confidence": "high: language key equals a repeated u32 UID adjacent to the same name in client table_3; server table also carries the name, but its UID field offset is not established"
+    }
+  ],
+  "competitions": [
+    {
+      "uid": 11,
+      "name": "Premier League",
+      "language_member": "lang_db/8_25.dat",
+      "language_record_ordinal": 7,
+      "language_record_payload_offset": 417,
+      "language_string_fields": [
+        "Premier League",
+        "PL"
+      ],
+      "client_table_member": "client_db/table_25.dat",
+      "client_record_payload_offset": 901,
+      "client_ordinal_field_offset": 1017,
+      "client_ordinal_value": 7,
+      "join_confidence": "high for row-order/key join: all 8,084 language keys map in order to the validated client ordinal field"
+    },
+    {
+      "uid": 1301394,
+      "name": "UEFA Champions League",
+      "language_member": "lang_db/8_25.dat",
+      "language_record_ordinal": 637,
+      "language_record_payload_offset": 41279,
+      "language_string_fields": [
+        "UEFA Champions League",
+        "UCL"
+      ],
+      "client_table_member": "client_db/table_25.dat",
+      "client_record_payload_offset": 80911,
+      "client_ordinal_field_offset": 81027,
+      "client_ordinal_value": 637,
+      "join_confidence": "high for row-order/key join: all 8,084 language keys map in order to the validated client ordinal field"
+    }
+  ],
+  "stadiums": [
+    {
+      "uid": 676,
+      "name": "Anfield",
+      "language_member": "lang_db/8_21.dat",
+      "language_record_ordinal": 67,
+      "language_record_payload_offset": 2070,
+      "language_string_fields": [
+        "Anfield"
+      ],
+      "server_table_member": "server_db/table_21.dat",
+      "server_record_payload_offset": 12139,
+      "server_ordinal_field_offset": 12309,
+      "client_table_member": "client_db/table_21.dat",
+      "client_record_payload_offset": 2558,
+      "client_ordinal_field_offset": 2585,
+      "join_confidence": "high for row-order join: all 52,406 rows pass exact ordinal sequence in both server and client tables"
+    },
+    {
+      "uid": 680,
+      "name": "Old Trafford",
+      "language_member": "lang_db/8_21.dat",
+      "language_record_ordinal": 71,
+      "language_record_payload_offset": 2181,
+      "language_string_fields": [
+        "Old Trafford"
+      ],
+      "server_table_member": "server_db/table_21.dat",
+      "server_record_payload_offset": 12863,
+      "server_ordinal_field_offset": 13033,
+      "client_table_member": "client_db/table_21.dat",
+      "client_record_payload_offset": 2710,
+      "client_ordinal_field_offset": 2737,
+      "join_confidence": "high for row-order join: all 52,406 rows pass exact ordinal sequence in both server and client tables"
+    }
+  ],
+  "nations": [
+    {
+      "uid": 765,
+      "name": "England",
+      "language_member": "lang_db/8_9.dat",
+      "language_record_ordinal": 139,
+      "language_record_payload_offset": 7341,
+      "language_string_fields": [
+        "England",
+        "ENG",
+        "English"
+      ],
+      "client_table_member": "client_db/table_9.dat",
+      "client_repeated_uid_pair_offset": 18494,
+      "client_repeated_uid_pair_hex": "fd020000fd020000",
+      "server_table_row_count": 502,
+      "client_table_row_count": 502,
+      "join_confidence": "high that UID bytes are present twice in client table_9; one-to-one record boundary remains unresolved because entity table declares twice the language-name row count"
+    },
+    {
+      "uid": 219003,
+      "name": "United Kingdom",
+      "language_member": "lang_db/8_9.dat",
+      "language_record_ordinal": 220,
+      "language_record_payload_offset": 11610,
+      "language_string_fields": [
+        "United Kingdom",
+        "UK",
+        "British"
+      ],
+      "client_table_member": "client_db/table_9.dat",
+      "client_repeated_uid_pair_offset": 27881,
+      "client_repeated_uid_pair_hex": "7b5703007b570300",
+      "server_table_row_count": 502,
+      "client_table_row_count": 502,
+      "join_confidence": "high that UID bytes are present twice in client table_9; one-to-one record boundary remains unresolved because entity table declares twice the language-name row count"
+    }
+  ],
+  "people": [
+    {
+      "people_db_person_uid": 701095,
+      "people_db_name_key": 700659,
+      "people_db_name": "Jakub Błaszczykowski",
+      "basic_people_db_uid": 701095,
+      "basic_people_uid_payload_offset": 0,
+      "confidence": "medium-high: exact UID equality and name-record trailer validation; remaining basic_people fields are opaque",
+      "people_db_name_record_offset": 2,
+      "people_db_record_end_offset": 60,
+      "name_key": 700659,
+      "name": "Jakub Błaszczykowski",
+      "birth_date": null,
+      "nationality": null,
+      "gender": null,
+      "unresolved_fields_note": "basic_people row bytes are included as hex; date/nation/gender meanings are not guessed"
+    }
+  ],
+  "history": {
+    "player_history": {
+      "index_space_ordinal": 0,
+      "offset_pair_from_pl_hist_id": [
+        0,
+        704
+      ],
+      "range_length_bytes": 704,
+      "first_detail_unit_offset": 0,
+      "detail_unit_bytes": 44,
+      "detail_unit_hex": "c907c907401b0bffffffffc3000000c30000000200000002000000000100c90701006c0701006c072c000000",
+      "detail_unit_u32_le_words_raw": [
+        130615241,
+        4278917952,
+        3288334335,
+        3271557120,
+        33554432,
+        33554432,
+        0,
+        130613249,
+        124518401,
+        124518401,
+        44
+      ],
+      "person_uid_join": null,
+      "note": "actual history detail bytes; index-to-person semantic join is not asserted"
+    },
+    "non_player_history": {
+      "first_offset_pair": [
+        0,
+        0
+      ],
+      "detail_unit_bytes": 24,
+      "detail_unit_hex": "160300009f008207f500830701006c0710050004ffffffff",
+      "detail_unit_u32_le_words_raw": [
+        790,
+        125960351,
+        126025973,
+        124518401,
+        67110160,
+        4294967295
+      ],
+      "note": "actual non-player history detail bytes; field semantics remain opaque"
+    }
+  },
+  "verification_summary": {
+    "all_top_level_dat_files_parsed": 13,
+    "all_fmf_members_decompressed_and_size_checked": true,
+    "lang_table_21_exact_rows": 52406,
+    "lang_table_25_exact_rows": 8084,
+    "lang_table_9_exact_rows": 251,
+    "lang_table_3_selected_rows": 100429,
+    "lang_table_3_declared_rows": 100432
+  }
+}

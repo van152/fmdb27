@@ -1,0 +1,1249 @@
+{
+  "format": "FM27 JSB (Sports Interactive binary JSON) - SEMANTICALLY DECODED",
+  "decoder_status": "COMPLETE: 295/295 files fully parsed; no raw_bytes/opaque fallback; decode->encode diff=0",
+  "codec": {
+    "decode": "jsb_codec.decode_jsb(data) -> list[Node] (semantic tokens)",
+    "plain_json": "jsb_codec.to_plain_json(nodes) -> {records:[{path,value|array_count}]}",
+    "nested_json": "jsb_codec.to_nested_json(nodes) -> dict/list",
+    "encode": "jsb_codec.encode_jsb(nodes) -> bytes (exact); Node.set_value() enables legal modification"
+  },
+  "tag_encoding_rules": {
+    "0x00": "bool false",
+    "0x01": "bool true",
+    "0x02 + i32le": "32-bit signed integer",
+    "0x04 + f32le": "32-bit float (vs inline string by ASCII disambiguation)",
+    "0x05 + i64le": "64-bit signed integer",
+    "0x07 + f64le": "64-bit float",
+    "0x08 + u32le length + bytes": "long string value",
+    "0x09 / 0x0a + u32le count": "array of key/value objects",
+    "0x?8 (hi>=1)": "inline string value, length = hi-1",
+    "0x?9 (hi>=1)": "inline-count array / u8-length string / named key (context disambiguated)",
+    "0x?1 / 0x?2 / 0x?7 (hi>=1)": "small signed integer, value = hi-8",
+    "0x?a (hi>=2) + u8 len + name": "named key",
+    "0x01..0x7f + bytes": "inline string key, length = byte value"
+  },
+  "observed_node_kinds": {
+    "key": 63764,
+    "int32": 23045,
+    "smallint": 16356,
+    "float64": 15733,
+    "str_inline": 13590,
+    "str32": 9677,
+    "array": 9266,
+    "array32": 289,
+    "int64": 85,
+    "bool": 60,
+    "float32": 5
+  },
+  "observed_high_nibbles": {
+    "0x0": 85121,
+    "0x1": 10019,
+    "0x2": 1704,
+    "0x3": 15325,
+    "0x4": 3297,
+    "0x5": 5728,
+    "0x6": 1040,
+    "0x7": 3352,
+    "0x8": 14237,
+    "0x9": 3044,
+    "0xa": 887,
+    "0xb": 2096,
+    "0xc": 1721,
+    "0xd": 1017,
+    "0xe": 1942,
+    "0xf": 1340
+  },
+  "observed_tag_bytes_top40": [
+    [
+      "0x02",
+      23045
+    ],
+    [
+      "0x08",
+      21795
+    ],
+    [
+      "0x07",
+      16208
+    ],
+    [
+      "0x82",
+      7986
+    ],
+    [
+      "0x3a",
+      7255
+    ],
+    [
+      "0x05",
+      7209
+    ],
+    [
+      "0x04",
+      7137
+    ],
+    [
+      "0x39",
+      6879
+    ],
+    [
+      "0x09",
+      4334
+    ],
+    [
+      "0x5a",
+      3904
+    ],
+    [
+      "0x03",
+      3522
+    ],
+    [
+      "0x8a",
+      3521
+    ],
+    [
+      "0x11",
+      3477
+    ],
+    [
+      "0x10",
+      3439
+    ],
+    [
+      "0x88",
+      2563
+    ],
+    [
+      "0x17",
+      1937
+    ],
+    [
+      "0x92",
+      1868
+    ],
+    [
+      "0x78",
+      1863
+    ],
+    [
+      "0xe8",
+      1687
+    ],
+    [
+      "0x58",
+      1538
+    ],
+    [
+      "0x4a",
+      1529
+    ],
+    [
+      "0x49",
+      1378
+    ],
+    [
+      "0x72",
+      1314
+    ],
+    [
+      "0x98",
+      1091
+    ],
+    [
+      "0xf8",
+      1044
+    ],
+    [
+      "0xb8",
+      963
+    ],
+    [
+      "0xc8",
+      921
+    ],
+    [
+      "0x68",
+      834
+    ],
+    [
+      "0xc2",
+      794
+    ],
+    [
+      "0xd8",
+      671
+    ],
+    [
+      "0xb9",
+      631
+    ],
+    [
+      "0x06",
+      590
+    ],
+    [
+      "0xa2",
+      470
+    ],
+    [
+      "0xb2",
+      441
+    ],
+    [
+      "0x36",
+      429
+    ],
+    [
+      "0xa8",
+      409
+    ],
+    [
+      "0xd2",
+      344
+    ],
+    [
+      "0x0d",
+      309
+    ],
+    [
+      "0xf2",
+      296
+    ],
+    [
+      "0x19",
+      261
+    ]
+  ],
+  "raw_byte_histogram": [
+    {
+      "byte": "0x00",
+      "occurrences": 109710
+    },
+    {
+      "byte": "0x01",
+      "occurrences": 1571
+    },
+    {
+      "byte": "0x02",
+      "occurrences": 23637
+    },
+    {
+      "byte": "0x03",
+      "occurrences": 6751
+    },
+    {
+      "byte": "0x04",
+      "occurrences": 14679
+    },
+    {
+      "byte": "0x05",
+      "occurrences": 8973
+    },
+    {
+      "byte": "0x06",
+      "occurrences": 1074
+    },
+    {
+      "byte": "0x07",
+      "occurrences": 16704
+    },
+    {
+      "byte": "0x08",
+      "occurrences": 23342
+    },
+    {
+      "byte": "0x09",
+      "occurrences": 4990
+    },
+    {
+      "byte": "0x0a",
+      "occurrences": 1525
+    },
+    {
+      "byte": "0x0b",
+      "occurrences": 1129
+    },
+    {
+      "byte": "0x0c",
+      "occurrences": 898
+    },
+    {
+      "byte": "0x0d",
+      "occurrences": 1054
+    },
+    {
+      "byte": "0x0e",
+      "occurrences": 4570
+    },
+    {
+      "byte": "0x0f",
+      "occurrences": 2422
+    },
+    {
+      "byte": "0x10",
+      "occurrences": 5507
+    },
+    {
+      "byte": "0x11",
+      "occurrences": 6067
+    },
+    {
+      "byte": "0x12",
+      "occurrences": 1212
+    },
+    {
+      "byte": "0x13",
+      "occurrences": 1198
+    },
+    {
+      "byte": "0x14",
+      "occurrences": 2584
+    },
+    {
+      "byte": "0x15",
+      "occurrences": 754
+    },
+    {
+      "byte": "0x16",
+      "occurrences": 678
+    },
+    {
+      "byte": "0x17",
+      "occurrences": 2461
+    },
+    {
+      "byte": "0x18",
+      "occurrences": 733
+    },
+    {
+      "byte": "0x19",
+      "occurrences": 1272
+    },
+    {
+      "byte": "0x1a",
+      "occurrences": 886
+    },
+    {
+      "byte": "0x1b",
+      "occurrences": 927
+    },
+    {
+      "byte": "0x1c",
+      "occurrences": 583
+    },
+    {
+      "byte": "0x1d",
+      "occurrences": 561
+    },
+    {
+      "byte": "0x1e",
+      "occurrences": 920
+    },
+    {
+      "byte": "0x1f",
+      "occurrences": 425
+    },
+    {
+      "byte": "0x20",
+      "occurrences": 15042
+    },
+    {
+      "byte": "0x21",
+      "occurrences": 607
+    },
+    {
+      "byte": "0x22",
+      "occurrences": 777
+    },
+    {
+      "byte": "0x23",
+      "occurrences": 742
+    },
+    {
+      "byte": "0x24",
+      "occurrences": 866
+    },
+    {
+      "byte": "0x25",
+      "occurrences": 875
+    },
+    {
+      "byte": "0x26",
+      "occurrences": 901
+    },
+    {
+      "byte": "0x27",
+      "occurrences": 814
+    },
+    {
+      "byte": "0x28",
+      "occurrences": 1669
+    },
+    {
+      "byte": "0x29",
+      "occurrences": 1585
+    },
+    {
+      "byte": "0x2a",
+      "occurrences": 1050
+    },
+    {
+      "byte": "0x2b",
+      "occurrences": 833
+    },
+    {
+      "byte": "0x2c",
+      "occurrences": 905
+    },
+    {
+      "byte": "0x2d",
+      "occurrences": 1115
+    },
+    {
+      "byte": "0x2e",
+      "occurrences": 468
+    },
+    {
+      "byte": "0x2f",
+      "occurrences": 656
+    },
+    {
+      "byte": "0x30",
+      "occurrences": 865
+    },
+    {
+      "byte": "0x31",
+      "occurrences": 1727
+    },
+    {
+      "byte": "0x32",
+      "occurrences": 1930
+    },
+    {
+      "byte": "0x33",
+      "occurrences": 508
+    },
+    {
+      "byte": "0x34",
+      "occurrences": 485
+    },
+    {
+      "byte": "0x35",
+      "occurrences": 480
+    },
+    {
+      "byte": "0x36",
+      "occurrences": 770
+    },
+    {
+      "byte": "0x37",
+      "occurrences": 325
+    },
+    {
+      "byte": "0x38",
+      "occurrences": 786
+    },
+    {
+      "byte": "0x39",
+      "occurrences": 7258
+    },
+    {
+      "byte": "0x3a",
+      "occurrences": 7888
+    },
+    {
+      "byte": "0x3b",
+      "occurrences": 355
+    },
+    {
+      "byte": "0x3c",
+      "occurrences": 354
+    },
+    {
+      "byte": "0x3d",
+      "occurrences": 893
+    },
+    {
+      "byte": "0x3e",
+      "occurrences": 329
+    },
+    {
+      "byte": "0x3f",
+      "occurrences": 8960
+    },
+    {
+      "byte": "0x40",
+      "occurrences": 7466
+    },
+    {
+      "byte": "0x41",
+      "occurrences": 12765
+    },
+    {
+      "byte": "0x42",
+      "occurrences": 3322
+    },
+    {
+      "byte": "0x43",
+      "occurrences": 8306
+    },
+    {
+      "byte": "0x44",
+      "occurrences": 4778
+    },
+    {
+      "byte": "0x45",
+      "occurrences": 13184
+    },
+    {
+      "byte": "0x46",
+      "occurrences": 3013
+    },
+    {
+      "byte": "0x47",
+      "occurrences": 5475
+    },
+    {
+      "byte": "0x48",
+      "occurrences": 2467
+    },
+    {
+      "byte": "0x49",
+      "occurrences": 11384
+    },
+    {
+      "byte": "0x4a",
+      "occurrences": 2027
+    },
+    {
+      "byte": "0x4b",
+      "occurrences": 1265
+    },
+    {
+      "byte": "0x4c",
+      "occurrences": 7046
+    },
+    {
+      "byte": "0x4d",
+      "occurrences": 10547
+    },
+    {
+      "byte": "0x4e",
+      "occurrences": 9279
+    },
+    {
+      "byte": "0x4f",
+      "occurrences": 9393
+    },
+    {
+      "byte": "0x50",
+      "occurrences": 12647
+    },
+    {
+      "byte": "0x51",
+      "occurrences": 528
+    },
+    {
+      "byte": "0x52",
+      "occurrences": 11019
+    },
+    {
+      "byte": "0x53",
+      "occurrences": 11543
+    },
+    {
+      "byte": "0x54",
+      "occurrences": 11281
+    },
+    {
+      "byte": "0x55",
+      "occurrences": 3770
+    },
+    {
+      "byte": "0x56",
+      "occurrences": 1050
+    },
+    {
+      "byte": "0x57",
+      "occurrences": 3132
+    },
+    {
+      "byte": "0x58",
+      "occurrences": 2132
+    },
+    {
+      "byte": "0x59",
+      "occurrences": 3160
+    },
+    {
+      "byte": "0x5a",
+      "occurrences": 4299
+    },
+    {
+      "byte": "0x5b",
+      "occurrences": 315
+    },
+    {
+      "byte": "0x5c",
+      "occurrences": 754
+    },
+    {
+      "byte": "0x5d",
+      "occurrences": 318
+    },
+    {
+      "byte": "0x5e",
+      "occurrences": 601
+    },
+    {
+      "byte": "0x5f",
+      "occurrences": 47953
+    },
+    {
+      "byte": "0x60",
+      "occurrences": 328
+    },
+    {
+      "byte": "0x61",
+      "occurrences": 64175
+    },
+    {
+      "byte": "0x62",
+      "occurrences": 15841
+    },
+    {
+      "byte": "0x63",
+      "occurrences": 17506
+    },
+    {
+      "byte": "0x64",
+      "occurrences": 32707
+    },
+    {
+      "byte": "0x65",
+      "occurrences": 85653
+    },
+    {
+      "byte": "0x66",
+      "occurrences": 8249
+    },
+    {
+      "byte": "0x67",
+      "occurrences": 8971
+    },
+    {
+      "byte": "0x68",
+      "occurrences": 6923
+    },
+    {
+      "byte": "0x69",
+      "occurrences": 78812
+    },
+    {
+      "byte": "0x6a",
+      "occurrences": 742
+    },
+    {
+      "byte": "0x6b",
+      "occurrences": 4367
+    },
+    {
+      "byte": "0x6c",
+      "occurrences": 29281
+    },
+    {
+      "byte": "0x6d",
+      "occurrences": 20290
+    },
+    {
+      "byte": "0x6e",
+      "occurrences": 61180
+    },
+    {
+      "byte": "0x6f",
+      "occurrences": 54388
+    },
+    {
+      "byte": "0x70",
+      "occurrences": 20181
+    },
+    {
+      "byte": "0x71",
+      "occurrences": 387
+    },
+    {
+      "byte": "0x72",
+      "occurrences": 34530
+    },
+    {
+      "byte": "0x73",
+      "occurrences": 49494
+    },
+    {
+      "byte": "0x74",
+      "occurrences": 67989
+    },
+    {
+      "byte": "0x75",
+      "occurrences": 18997
+    },
+    {
+      "byte": "0x76",
+      "occurrences": 15844
+    },
+    {
+      "byte": "0x77",
+      "occurrences": 15505
+    },
+    {
+      "byte": "0x78",
+      "occurrences": 7252
+    },
+    {
+      "byte": "0x79",
+      "occurrences": 14201
+    },
+    {
+      "byte": "0x7a",
+      "occurrences": 588
+    },
+    {
+      "byte": "0x7b",
+      "occurrences": 348
+    },
+    {
+      "byte": "0x7c",
+      "occurrences": 304
+    },
+    {
+      "byte": "0x7d",
+      "occurrences": 267
+    },
+    {
+      "byte": "0x7e",
+      "occurrences": 336
+    },
+    {
+      "byte": "0x7f",
+      "occurrences": 247
+    },
+    {
+      "byte": "0x80",
+      "occurrences": 567
+    },
+    {
+      "byte": "0x81",
+      "occurrences": 1493
+    },
+    {
+      "byte": "0x82",
+      "occurrences": 9414
+    },
+    {
+      "byte": "0x83",
+      "occurrences": 297
+    },
+    {
+      "byte": "0x84",
+      "occurrences": 313
+    },
+    {
+      "byte": "0x85",
+      "occurrences": 351
+    },
+    {
+      "byte": "0x86",
+      "occurrences": 298
+    },
+    {
+      "byte": "0x87",
+      "occurrences": 320
+    },
+    {
+      "byte": "0x88",
+      "occurrences": 2912
+    },
+    {
+      "byte": "0x89",
+      "occurrences": 460
+    },
+    {
+      "byte": "0x8a",
+      "occurrences": 3828
+    },
+    {
+      "byte": "0x8b",
+      "occurrences": 289
+    },
+    {
+      "byte": "0x8c",
+      "occurrences": 307
+    },
+    {
+      "byte": "0x8d",
+      "occurrences": 310
+    },
+    {
+      "byte": "0x8e",
+      "occurrences": 321
+    },
+    {
+      "byte": "0x8f",
+      "occurrences": 781
+    },
+    {
+      "byte": "0x90",
+      "occurrences": 424
+    },
+    {
+      "byte": "0x91",
+      "occurrences": 335
+    },
+    {
+      "byte": "0x92",
+      "occurrences": 2185
+    },
+    {
+      "byte": "0x93",
+      "occurrences": 348
+    },
+    {
+      "byte": "0x94",
+      "occurrences": 323
+    },
+    {
+      "byte": "0x95",
+      "occurrences": 332
+    },
+    {
+      "byte": "0x96",
+      "occurrences": 331
+    },
+    {
+      "byte": "0x97",
+      "occurrences": 351
+    },
+    {
+      "byte": "0x98",
+      "occurrences": 1430
+    },
+    {
+      "byte": "0x99",
+      "occurrences": 532
+    },
+    {
+      "byte": "0x9a",
+      "occurrences": 313
+    },
+    {
+      "byte": "0x9b",
+      "occurrences": 303
+    },
+    {
+      "byte": "0x9c",
+      "occurrences": 584
+    },
+    {
+      "byte": "0x9d",
+      "occurrences": 334
+    },
+    {
+      "byte": "0x9e",
+      "occurrences": 333
+    },
+    {
+      "byte": "0x9f",
+      "occurrences": 278
+    },
+    {
+      "byte": "0xa0",
+      "occurrences": 387
+    },
+    {
+      "byte": "0xa1",
+      "occurrences": 364
+    },
+    {
+      "byte": "0xa2",
+      "occurrences": 773
+    },
+    {
+      "byte": "0xa3",
+      "occurrences": 864
+    },
+    {
+      "byte": "0xa4",
+      "occurrences": 345
+    },
+    {
+      "byte": "0xa5",
+      "occurrences": 294
+    },
+    {
+      "byte": "0xa6",
+      "occurrences": 365
+    },
+    {
+      "byte": "0xa7",
+      "occurrences": 379
+    },
+    {
+      "byte": "0xa8",
+      "occurrences": 1203
+    },
+    {
+      "byte": "0xa9",
+      "occurrences": 328
+    },
+    {
+      "byte": "0xaa",
+      "occurrences": 347
+    },
+    {
+      "byte": "0xab",
+      "occurrences": 312
+    },
+    {
+      "byte": "0xac",
+      "occurrences": 372
+    },
+    {
+      "byte": "0xad",
+      "occurrences": 330
+    },
+    {
+      "byte": "0xae",
+      "occurrences": 503
+    },
+    {
+      "byte": "0xaf",
+      "occurrences": 313
+    },
+    {
+      "byte": "0xb0",
+      "occurrences": 384
+    },
+    {
+      "byte": "0xb1",
+      "occurrences": 359
+    },
+    {
+      "byte": "0xb2",
+      "occurrences": 793
+    },
+    {
+      "byte": "0xb3",
+      "occurrences": 392
+    },
+    {
+      "byte": "0xb4",
+      "occurrences": 336
+    },
+    {
+      "byte": "0xb5",
+      "occurrences": 390
+    },
+    {
+      "byte": "0xb6",
+      "occurrences": 348
+    },
+    {
+      "byte": "0xb7",
+      "occurrences": 329
+    },
+    {
+      "byte": "0xb8",
+      "occurrences": 1364
+    },
+    {
+      "byte": "0xb9",
+      "occurrences": 991
+    },
+    {
+      "byte": "0xba",
+      "occurrences": 369
+    },
+    {
+      "byte": "0xbb",
+      "occurrences": 337
+    },
+    {
+      "byte": "0xbc",
+      "occurrences": 353
+    },
+    {
+      "byte": "0xbd",
+      "occurrences": 321
+    },
+    {
+      "byte": "0xbe",
+      "occurrences": 266
+    },
+    {
+      "byte": "0xbf",
+      "occurrences": 338
+    },
+    {
+      "byte": "0xc0",
+      "occurrences": 361
+    },
+    {
+      "byte": "0xc1",
+      "occurrences": 359
+    },
+    {
+      "byte": "0xc2",
+      "occurrences": 1644
+    },
+    {
+      "byte": "0xc3",
+      "occurrences": 327
+    },
+    {
+      "byte": "0xc4",
+      "occurrences": 418
+    },
+    {
+      "byte": "0xc5",
+      "occurrences": 344
+    },
+    {
+      "byte": "0xc6",
+      "occurrences": 371
+    },
+    {
+      "byte": "0xc7",
+      "occurrences": 370
+    },
+    {
+      "byte": "0xc8",
+      "occurrences": 2754
+    },
+    {
+      "byte": "0xc9",
+      "occurrences": 323
+    },
+    {
+      "byte": "0xca",
+      "occurrences": 353
+    },
+    {
+      "byte": "0xcb",
+      "occurrences": 301
+    },
+    {
+      "byte": "0xcc",
+      "occurrences": 321
+    },
+    {
+      "byte": "0xcd",
+      "occurrences": 280
+    },
+    {
+      "byte": "0xce",
+      "occurrences": 504
+    },
+    {
+      "byte": "0xcf",
+      "occurrences": 337
+    },
+    {
+      "byte": "0xd0",
+      "occurrences": 339
+    },
+    {
+      "byte": "0xd1",
+      "occurrences": 394
+    },
+    {
+      "byte": "0xd2",
+      "occurrences": 665
+    },
+    {
+      "byte": "0xd3",
+      "occurrences": 359
+    },
+    {
+      "byte": "0xd4",
+      "occurrences": 555
+    },
+    {
+      "byte": "0xd5",
+      "occurrences": 331
+    },
+    {
+      "byte": "0xd6",
+      "occurrences": 318
+    },
+    {
+      "byte": "0xd7",
+      "occurrences": 828
+    },
+    {
+      "byte": "0xd8",
+      "occurrences": 1048
+    },
+    {
+      "byte": "0xd9",
+      "occurrences": 327
+    },
+    {
+      "byte": "0xda",
+      "occurrences": 327
+    },
+    {
+      "byte": "0xdb",
+      "occurrences": 308
+    },
+    {
+      "byte": "0xdc",
+      "occurrences": 303
+    },
+    {
+      "byte": "0xdd",
+      "occurrences": 330
+    },
+    {
+      "byte": "0xde",
+      "occurrences": 335
+    },
+    {
+      "byte": "0xdf",
+      "occurrences": 355
+    },
+    {
+      "byte": "0xe0",
+      "occurrences": 471
+    },
+    {
+      "byte": "0xe1",
+      "occurrences": 524
+    },
+    {
+      "byte": "0xe2",
+      "occurrences": 675
+    },
+    {
+      "byte": "0xe3",
+      "occurrences": 440
+    },
+    {
+      "byte": "0xe4",
+      "occurrences": 449
+    },
+    {
+      "byte": "0xe5",
+      "occurrences": 365
+    },
+    {
+      "byte": "0xe6",
+      "occurrences": 362
+    },
+    {
+      "byte": "0xe7",
+      "occurrences": 366
+    },
+    {
+      "byte": "0xe8",
+      "occurrences": 2078
+    },
+    {
+      "byte": "0xe9",
+      "occurrences": 381
+    },
+    {
+      "byte": "0xea",
+      "occurrences": 336
+    },
+    {
+      "byte": "0xeb",
+      "occurrences": 454
+    },
+    {
+      "byte": "0xec",
+      "occurrences": 595
+    },
+    {
+      "byte": "0xed",
+      "occurrences": 337
+    },
+    {
+      "byte": "0xee",
+      "occurrences": 402
+    },
+    {
+      "byte": "0xef",
+      "occurrences": 356
+    },
+    {
+      "byte": "0xf0",
+      "occurrences": 408
+    },
+    {
+      "byte": "0xf1",
+      "occurrences": 559
+    },
+    {
+      "byte": "0xf2",
+      "occurrences": 697
+    },
+    {
+      "byte": "0xf3",
+      "occurrences": 495
+    },
+    {
+      "byte": "0xf4",
+      "occurrences": 590
+    },
+    {
+      "byte": "0xf5",
+      "occurrences": 945
+    },
+    {
+      "byte": "0xf6",
+      "occurrences": 509
+    },
+    {
+      "byte": "0xf7",
+      "occurrences": 505
+    },
+    {
+      "byte": "0xf8",
+      "occurrences": 1668
+    },
+    {
+      "byte": "0xf9",
+      "occurrences": 391
+    },
+    {
+      "byte": "0xfa",
+      "occurrences": 374
+    },
+    {
+      "byte": "0xfb",
+      "occurrences": 364
+    },
+    {
+      "byte": "0xfc",
+      "occurrences": 414
+    },
+    {
+      "byte": "0xfd",
+      "occurrences": 434
+    },
+    {
+      "byte": "0xfe",
+      "occurrences": 659
+    },
+    {
+      "byte": "0xff",
+      "occurrences": 8964
+    }
+  ],
+  "boundary_cases": {
+    "min_file_bytes": 38,
+    "max_file_bytes": 625403,
+    "empty_files": 0
+  }
+}

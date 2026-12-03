@@ -1,0 +1,1258 @@
+{
+ "array_offset": 8,
+ "array_len": 69,
+ "width": 1,
+ "index_space": "attribute id 0x00..0x44（直接下标，非 ID-0x0F 偏移）",
+ "evidence": "0x140EE32A2 `mov r8d,45h` 后 call 序列化，目标 = 记录+8（0x140EE329F `add rdx,8`）；0x140EE30F3..0x140EE311B 为 0x45 字节结构拷贝（4×movups [8..0x48) + `mov rcx,[rax+45h]`/`mov [rbx+45h],rcx` 覆盖尾部，区间 [8, 0x4D) = 0x45 字节）；0x140EE2EE2 `mov [rdi+rax+8],bl`（rax = movsx 属性槽，rdi = new(0x50) 对象）即 u8 数组位于对象 +8，元素宽度 1、直接按属性 ID 下标。",
+ "record_object_alloc": "operator new(0x50) @0x140EE2F3C（0x50 >= 0x44+8）",
+ "access_sites": [
+  {
+   "kind": "byte_store_id_plus_8",
+   "va": "0x140ee2ee2",
+   "text": "mov [rdi+rax+8],bl",
+   "snip": [
+    "000140EE2ECE  740e                     je short 0000000140EE2EDEh",
+    "000140EE2ED0  488b01                   mov rax,[rcx]",
+    "000140EE2ED3  ba01000000               mov edx,1",
+    "000140EE2ED8  ff10                     call qword ptr [rax]",
+    "000140EE2EDA  488b7e20                 mov rdi,[rsi+20h]",
+    "000140EE2EDE  400fb6c5                 movzx eax,bpl",
+    "000140EE2EE2  885c0708                 mov [rdi+rax+8],bl   <<<",
+    "000140EE2EE6  e951fcffff               jmp 0000000140EE2B3Ch",
+    "000140EE2EEB  cc                       int3",
+    "000140EE2EEC  cc                       int3"
+   ]
+  },
+  {
+   "kind": "byte_store_id_plus_8",
+   "va": "0x140ee3017",
+   "text": "mov [rax+rcx+8],bl",
+   "snip": [
+    "000140EE3000  ba01000000               mov edx,1",
+    "000140EE3005  ff10                     call qword ptr [rax]",
+    "000140EE3007  488b07                   mov rax,[rdi]",
+    "000140EE300A  4e8974ed00               mov [rbp+r13*8],r14",
+    "000140EE300F  4a8b04e8                 mov rax,[rax+r13*8]",
+    "000140EE3013  480fbece                 movsx rcx,sil",
+    "000140EE3017  885c0808                 mov [rax+rcx+8],bl   <<<",
+    "000140EE301B  488b4c2430               mov rcx,[rsp+30h]",
+    "000140EE3020  4831e1                   xor rcx,rsp",
+    "000140EE3023  483b0d16ac1201           cmp rcx,[14200DC40h]"
+   ]
+  },
+  {
+   "kind": "byte_array_0x50_clamped_2_20",
+   "va": "0x140ee6817",
+   "text": "mov [rsi+rax+50h],cl",
+   "snip": [
+    "000140EE67F0  48634008                 movsxd rax,[rax+8]",
+    "000140EE67F4  498b4e08                 mov rcx,[r14+8]",
+    "000140EE67F8  48634908                 movsxd rcx,[rcx+8]",
+    "000140EE67FC  418b4c0e50               mov ecx,[r14+rcx+50h]",
+    "000140EE6801  80f902                   cmp cl,2",
+    "000140EE6804  ba01000000               mov edx,1",
+    "000140EE6809  0f4dd1                   cmovge edx,ecx",
+    "000140EE680C  80fa14                   cmp dl,14h",
+    "000140EE680F  b914000000               mov ecx,14h",
+    "000140EE6814  0f4cca                   cmovl ecx,edx",
+    "000140EE6817  884c0650                 mov [rsi+rax+50h],cl   <<<",
+    "000140EE681B  418b8664020000           mov eax,[r14+264h]",
+    "000140EE6822  31c9                     xor ecx,ecx",
+    "000140EE6824  6685c0                   test ax,ax"
+   ]
+  },
+  {
+   "kind": "byte_array_0x50_clamped_2_20",
+   "va": "0x140ee8776",
+   "text": "mov [rsi+rax+50h],cl",
+   "snip": [
+    "000140EE874D  4889d1                   mov rcx,rdx",
+    "000140EE8750  48c1e93b                 shr rcx,3Bh",
+    "000140EE8754  41d3c8                   ror r8d,cl",
+    "000140EE8757  490fafd7                 imul rdx,r15",
+    "000140EE875B  48039748020000           add rdx,[rdi+248h]",
+    "000140EE8762  48899740020000           mov [rdi+240h],rdx",
+    "000140EE8769  4d01c0                   add r8,r8",
+    "000140EE876C  4b8d0c80                 lea rcx,[r8+r8*4]",
+    "000140EE8770  48c1e920                 shr rcx,20h",
+    "000140EE8774  fec1                     inc cl",
+    "000140EE8776  884c0650                 mov [rsi+rax+50h],cl   <<<",
+    "000140EE877A  4c8dbe48010000           lea r15,[rsi+148h]",
+    "000140EE8781  488d9e50010000           lea rbx,[rsi+150h]",
+    "000140EE8788  0f57f6                   xorps xmm6,xmm6"
+   ]
+  }
+ ],
+ "capa": {
+  "ca_off": "0x264",
+  "pa_off": "0x266",
+  "ca_max_off": "0x26A",
+  "pa_max_off": "0x26B",
+  "cap": 200,
+  "sites": [
+   {
+    "kind": "cmp200_ca",
+    "va": "0x140ee682d",
+    "text": "cmp eax,0C8h",
+    "snip": [
+     "000140EE681B  418b8664020000           mov eax,[r14+264h]",
+     "000140EE6822  31c9                     xor ecx,ecx",
+     "000140EE6824  6685c0                   test ax,ax",
+     "000140EE6827  0f4fc8                   cmovg ecx,eax",
+     "000140EE682A  0fbfc1                   movsx eax,cx",
+     "000140EE682D  3dc8000000               cmp eax,0C8h   <<<",
+     "000140EE6832  b8c8000000               mov eax,0C8h",
+     "000140EE6837  0f4cc1                   cmovl eax,ecx",
+     "000140EE683A  66898664020000           mov [rsi+264h],ax"
+    ]
+   },
+   {
+    "kind": "store_ca",
+    "va": "0x140ee683a",
+    "text": "mov [rsi+264h],ax",
+    "snip": [
+     "000140EE6827  0f4fc8                   cmovg ecx,eax",
+     "000140EE682A  0fbfc1                   movsx eax,cx",
+     "000140EE682D  3dc8000000               cmp eax,0C8h",
+     "000140EE6832  b8c8000000               mov eax,0C8h",
+     "000140EE6837  0f4cc1                   cmovl eax,ecx",
+     "000140EE683A  66898664020000           mov [rsi+264h],ax   <<<",
+     "000140EE6841  0fb68e6a020000           movzx ecx,byte ptr [rsi+26Ah]",
+     "000140EE6848  38c1                     cmp cl,al",
+     "000140EE684A  0f47c1                   cmova eax,ecx"
+    ]
+   },
+   {
+    "kind": "store_ca_max",
+    "va": "0x140ee684d",
+    "text": "mov [rsi+26Ah],al",
+    "snip": [
+     "000140EE6837  0f4cc1                   cmovl eax,ecx",
+     "000140EE683A  66898664020000           mov [rsi+264h],ax",
+     "000140EE6841  0fb68e6a020000           movzx ecx,byte ptr [rsi+26Ah]",
+     "000140EE6848  38c1                     cmp cl,al",
+     "000140EE684A  0f47c1                   cmova eax,ecx",
+     "000140EE684D  88866a020000             mov [rsi+26Ah],al   <<<",
+     "000140EE6853  41f686ee01000040         test byte ptr [r14+1EEh],40h",
+     "000140EE685B  0f85b9000000             jne 0000000140EE691Ah",
+     "000140EE6861  410fb68675020000         movzx eax,byte ptr [r14+275h]"
+    ]
+   },
+   {
+    "kind": "cmp200_pa",
+    "va": "0x140ee686c",
+    "text": "cmp ecx,0C8h",
+    "snip": [
+     "000140EE684D  88866a020000             mov [rsi+26Ah],al",
+     "000140EE6853  41f686ee01000040         test byte ptr [r14+1EEh],40h",
+     "000140EE685B  0f85b9000000             jne 0000000140EE691Ah",
+     "000140EE6861  410fb68675020000         movzx eax,byte ptr [r14+275h]",
+     "000140EE6869  0fb7c8                   movzx ecx,ax",
+     "000140EE686C  81f9c8000000             cmp ecx,0C8h   <<<",
+     "000140EE6872  b9c8000000               mov ecx,0C8h",
+     "000140EE6877  0f42c8                   cmovb ecx,eax",
+     "000140EE687A  66898e66020000           mov [rsi+266h],cx"
+    ]
+   },
+   {
+    "kind": "store_pa",
+    "va": "0x140ee687a",
+    "text": "mov [rsi+266h],cx",
+    "snip": [
+     "000140EE6861  410fb68675020000         movzx eax,byte ptr [r14+275h]",
+     "000140EE6869  0fb7c8                   movzx ecx,ax",
+     "000140EE686C  81f9c8000000             cmp ecx,0C8h",
+     "000140EE6872  b9c8000000               mov ecx,0C8h",
+     "000140EE6877  0f42c8                   cmovb ecx,eax",
+     "000140EE687A  66898e66020000           mov [rsi+266h],cx   <<<",
+     "000140EE6881  0fb6866b020000           movzx eax,byte ptr [rsi+26Bh]",
+     "000140EE6888  38c8                     cmp al,cl",
+     "000140EE688A  0f47c8                   cmova ecx,eax"
+    ]
+   },
+   {
+    "kind": "store_pa_max",
+    "va": "0x140ee688d",
+    "text": "mov [rsi+26Bh],cl",
+    "snip": [
+     "000140EE6877  0f42c8                   cmovb ecx,eax",
+     "000140EE687A  66898e66020000           mov [rsi+266h],cx",
+     "000140EE6881  0fb6866b020000           movzx eax,byte ptr [rsi+26Bh]",
+     "000140EE6888  38c8                     cmp al,cl",
+     "000140EE688A  0f47c8                   cmova ecx,eax",
+     "000140EE688D  888e6b020000             mov [rsi+26Bh],cl   <<<",
+     "000140EE6893  66410f108650010000       movupd xmm0,[r14+150h]",
+     "000140EE689C  410f108e60010000         movups xmm1,[r14+160h]",
+     "000140EE68A4  410f109670010000         movups xmm2,[r14+170h]"
+    ]
+   },
+   {
+    "kind": "ca_scale",
+    "va": "0x140ee6993",
+    "text": "mulss xmm0,[141CE1AF0h]",
+    "snip": [
+     "000140EE6977  38c3                     cmp bl,al",
+     "000140EE6979  0f8de2feffff             jge 0000000140EE6861h",
+     "000140EE697F  410fb78666020000         movzx eax,word ptr [r14+266h]",
+     "000140EE6987  410fbf8e64020000         movsx ecx,word ptr [r14+264h]",
+     "000140EE698F  f30f2ac1                 cvtsi2ss xmm0,ecx",
+     "000140EE6993  f30f590555b1df00         mulss xmm0,[141CE1AF0h]   <<<",
+     "000140EE699B  f30f2cc8                 cvttss2si ecx,xmm0",
+     "000140EE699F  6639c8                   cmp ax,cx",
+     "000140EE69A2  0f4cc8                   cmovl ecx,eax"
+    ]
+   }
+  ]
+ },
+ "name_to_id": {
+  "func_rva": "0xee1750",
+  "count": 51,
+  "id_min": "0xf",
+  "id_max": "0x44",
+  "gaps": [
+   "0x27",
+   "0x28",
+   "0x42"
+  ],
+  "pairs": [
+   {
+    "name": "Acceleration",
+    "str_rva": "0x1d4125c",
+    "id": 49,
+    "name_instr_va": "0x140ee1797",
+    "id_instr_va": "0x140ee17ba"
+   },
+   {
+    "name": "Agility",
+    "str_rva": "0x1d41269",
+    "id": 61,
+    "name_instr_va": "0x140ee17dd",
+    "id_instr_va": "0x140ee1800"
+   },
+   {
+    "name": "Balance",
+    "str_rva": "0x1d41271",
+    "id": 57,
+    "name_instr_va": "0x140ee1823",
+    "id_instr_va": "0x140ee1846"
+   },
+   {
+    "name": "Injury Proneness",
+    "str_rva": "0x1d41279",
+    "id": 63,
+    "name_instr_va": "0x140ee1869",
+    "id_instr_va": "0x140ee187b"
+   },
+   {
+    "name": "Jumping Reach",
+    "str_rva": "0x1d4129b",
+    "id": 54,
+    "name_instr_va": "0x140ee18f0",
+    "id_instr_va": "0x140ee1902"
+   },
+   {
+    "name": "Natural Fitness",
+    "str_rva": "0x1d412b7",
+    "id": 65,
+    "name_instr_va": "0x140ee1977",
+    "id_instr_va": "0x140ee1989"
+   },
+   {
+    "name": "Pace",
+    "str_rva": "0x1d412d7",
+    "id": 53,
+    "name_instr_va": "0x140ee19fe",
+    "id_instr_va": "0x140ee1a21"
+   },
+   {
+    "name": "Stamina",
+    "str_rva": "0x1d412dc",
+    "id": 52,
+    "name_instr_va": "0x140ee1a44",
+    "id_instr_va": "0x140ee1a67"
+   },
+   {
+    "name": "Strength",
+    "str_rva": "0x1d412e4",
+    "id": 51,
+    "name_instr_va": "0x140ee1a8a",
+    "id_instr_va": "0x140ee1aad"
+   },
+   {
+    "name": "Corners",
+    "str_rva": "0x1d412ed",
+    "id": 42,
+    "name_instr_va": "0x140ee1ad0",
+    "id_instr_va": "0x140ee1af3"
+   },
+   {
+    "name": "Crossing",
+    "str_rva": "0x1d412f5",
+    "id": 15,
+    "name_instr_va": "0x140ee1b16",
+    "id_instr_va": "0x140ee1b39"
+   },
+   {
+    "name": "Dribbling",
+    "str_rva": "0x1d412fe",
+    "id": 16,
+    "name_instr_va": "0x140ee1b5c",
+    "id_instr_va": "0x140ee1b7f"
+   },
+   {
+    "name": "Finishing",
+    "str_rva": "0x1d41308",
+    "id": 17,
+    "name_instr_va": "0x140ee1ba2",
+    "id_instr_va": "0x140ee1bc5"
+   },
+   {
+    "name": "First Touch",
+    "str_rva": "0x1d41312",
+    "id": 37,
+    "name_instr_va": "0x140ee1be8",
+    "id_instr_va": "0x140ee1bfa"
+   },
+   {
+    "name": "Free Kicks",
+    "str_rva": "0x1d4132a",
+    "id": 50,
+    "name_instr_va": "0x140ee1c6f",
+    "id_instr_va": "0x140ee1c81"
+   },
+   {
+    "name": "Heading",
+    "str_rva": "0x1d41340",
+    "id": 18,
+    "name_instr_va": "0x140ee1cf6",
+    "id_instr_va": "0x140ee1d19"
+   },
+   {
+    "name": "Long Shots",
+    "str_rva": "0x1d41348",
+    "id": 19,
+    "name_instr_va": "0x140ee1d3c",
+    "id_instr_va": "0x140ee1d4e"
+   },
+   {
+    "name": "Long Throws",
+    "str_rva": "0x1d4135e",
+    "id": 45,
+    "name_instr_va": "0x140ee1dc3",
+    "id_instr_va": "0x140ee1dd5"
+   },
+   {
+    "name": "Marking",
+    "str_rva": "0x1d41376",
+    "id": 20,
+    "name_instr_va": "0x140ee1e4a",
+    "id_instr_va": "0x140ee1e6d"
+   },
+   {
+    "name": "Passing",
+    "str_rva": "0x1d4137e",
+    "id": 22,
+    "name_instr_va": "0x140ee1e90",
+    "id_instr_va": "0x140ee1eb3"
+   },
+   {
+    "name": "Penalty Taking",
+    "str_rva": "0x1d41386",
+    "id": 23,
+    "name_instr_va": "0x140ee1ed6",
+    "id_instr_va": "0x140ee1ee8"
+   },
+   {
+    "name": "Tackling",
+    "str_rva": "0x1d4139f",
+    "id": 24,
+    "name_instr_va": "0x140ee1f5d",
+    "id_instr_va": "0x140ee1f80"
+   },
+   {
+    "name": "Technique",
+    "str_rva": "0x1d413a8",
+    "id": 38,
+    "name_instr_va": "0x140ee1fa3",
+    "id_instr_va": "0x140ee1fc6"
+   },
+   {
+    "name": "Versatility",
+    "str_rva": "0x1d413b2",
+    "id": 64,
+    "name_instr_va": "0x140ee1fe9",
+    "id_instr_va": "0x140ee200c"
+   },
+   {
+    "name": "Aggression",
+    "str_rva": "0x1d413be",
+    "id": 60,
+    "name_instr_va": "0x140ee202f",
+    "id_instr_va": "0x140ee2052"
+   },
+   {
+    "name": "Anticipation",
+    "str_rva": "0x1d413c9",
+    "id": 32,
+    "name_instr_va": "0x140ee2075",
+    "id_instr_va": "0x140ee2098"
+   },
+   {
+    "name": "Bravery",
+    "str_rva": "0x1d413d6",
+    "id": 58,
+    "name_instr_va": "0x140ee20bb",
+    "id_instr_va": "0x140ee20de"
+   },
+   {
+    "name": "Composure",
+    "str_rva": "0x1d413de",
+    "id": 67,
+    "name_instr_va": "0x140ee2101",
+    "id_instr_va": "0x140ee2124"
+   },
+   {
+    "name": "Concentration",
+    "str_rva": "0x1d413e8",
+    "id": 68,
+    "name_instr_va": "0x140ee2147",
+    "id_instr_va": "0x140ee216a"
+   },
+   {
+    "name": "Consistency",
+    "str_rva": "0x1d413f6",
+    "id": 59,
+    "name_instr_va": "0x140ee218d",
+    "id_instr_va": "0x140ee21b0"
+   },
+   {
+    "name": "Decisions",
+    "str_rva": "0x1d41402",
+    "id": 33,
+    "name_instr_va": "0x140ee21d3",
+    "id_instr_va": "0x140ee21f6"
+   },
+   {
+    "name": "Dirtiness",
+    "str_rva": "0x1d4140c",
+    "id": 56,
+    "name_instr_va": "0x140ee2219",
+    "id_instr_va": "0x140ee223c"
+   },
+   {
+    "name": "Flair",
+    "str_rva": "0x1d41416",
+    "id": 41,
+    "name_instr_va": "0x140ee225f",
+    "id_instr_va": "0x140ee2282"
+   },
+   {
+    "name": "Important Matches",
+    "str_rva": "0x1d4141c",
+    "id": 62,
+    "name_instr_va": "0x140ee22a5",
+    "id_instr_va": "0x140ee22b7"
+   },
+   {
+    "name": "Leadership",
+    "str_rva": "0x1d41440",
+    "id": 55,
+    "name_instr_va": "0x140ee232c",
+    "id_instr_va": "0x140ee234f"
+   },
+   {
+    "name": "Movement",
+    "str_rva": "0x1d4144b",
+    "id": 21,
+    "name_instr_va": "0x140ee2372",
+    "id_instr_va": "0x140ee2395"
+   },
+   {
+    "name": "Positioning",
+    "str_rva": "0x1d41454",
+    "id": 35,
+    "name_instr_va": "0x140ee23b8",
+    "id_instr_va": "0x140ee23db"
+   },
+   {
+    "name": "Team Work",
+    "str_rva": "0x1d41460",
+    "id": 43,
+    "name_instr_va": "0x140ee23fe",
+    "id_instr_va": "0x140ee2410"
+   },
+   {
+    "name": "Vision",
+    "str_rva": "0x1d41474",
+    "id": 25,
+    "name_instr_va": "0x140ee2485",
+    "id_instr_va": "0x140ee24a8"
+   },
+   {
+    "name": "Work Rate",
+    "str_rva": "0x1d4147b",
+    "id": 44,
+    "name_instr_va": "0x140ee24cb",
+    "id_instr_va": "0x140ee24dd"
+   },
+   {
+    "name": "Aerial Reach",
+    "str_rva": "0x1d4148f",
+    "id": 27,
+    "name_instr_va": "0x140ee2552",
+    "id_instr_va": "0x140ee2564"
+   },
+   {
+    "name": "Command Of Area",
+    "str_rva": "0x1d414e1",
+    "id": 28,
+    "name_instr_va": "0x140ee265d",
+    "id_instr_va": "0x140ee266f"
+   },
+   {
+    "name": "Communication",
+    "str_rva": "0x1d41501",
+    "id": 29,
+    "name_instr_va": "0x140ee26e4",
+    "id_instr_va": "0x140ee2707"
+   },
+   {
+    "name": "GK Eccentricity",
+    "str_rva": "0x1d4150f",
+    "id": 46,
+    "name_instr_va": "0x140ee272a",
+    "id_instr_va": "0x140ee273c"
+   },
+   {
+    "name": "Handling",
+    "str_rva": "0x1d4152c",
+    "id": 26,
+    "name_instr_va": "0x140ee27b1",
+    "id_instr_va": "0x140ee27d4"
+   },
+   {
+    "name": "Kicking",
+    "str_rva": "0x1d41535",
+    "id": 30,
+    "name_instr_va": "0x140ee27f7",
+    "id_instr_va": "0x140ee281a"
+   },
+   {
+    "name": "One On Ones",
+    "str_rva": "0x1d4153d",
+    "id": 34,
+    "name_instr_va": "0x140ee283d",
+    "id_instr_va": "0x140ee284f"
+   },
+   {
+    "name": "Reflexes",
+    "str_rva": "0x1d41555",
+    "id": 36,
+    "name_instr_va": "0x140ee28c4",
+    "id_instr_va": "0x140ee28e7"
+   },
+   {
+    "name": "Rushing Out",
+    "str_rva": "0x1d4155e",
+    "id": 47,
+    "name_instr_va": "0x140ee290a",
+    "id_instr_va": "0x140ee291c"
+   },
+   {
+    "name": "Tendency To Punch",
+    "str_rva": "0x1d41576",
+    "id": 48,
+    "name_instr_va": "0x140ee2991",
+    "id_instr_va": "0x140ee29a3"
+   },
+   {
+    "name": "Throwing",
+    "str_rva": "0x1d4159a",
+    "id": 31,
+    "name_instr_va": "0x140ee2a14",
+    "id_instr_va": "0x140ee2a2e"
+   }
+  ],
+  "spot": {
+   "Acceleration": "0x31",
+   "Pace": "0x35",
+   "Strength": "0x33",
+   "Crossing": "0x0f",
+   "Concentration": "0x44",
+   "Flair": "0x29",
+   "Throwing": "0x1f"
+  }
+ },
+ "other_id_space": {
+  "func_rva": "0x103dcf0",
+  "count": 95,
+  "pairs": [
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5ab80",
+    "id": 1,
+    "name_instr_va": "0x14103df0f",
+    "id_instr_va": "0x14103e228"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5a73f",
+    "id": 1,
+    "name_instr_va": "0x14103e610",
+    "id_instr_va": "0x14103e6a4"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5ae8e",
+    "id": 1,
+    "name_instr_va": "0x14103e7ea",
+    "id_instr_va": "0x14103e831"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5ae5d",
+    "id": 1,
+    "name_instr_va": "0x14103e8bc",
+    "id_instr_va": "0x14103e96e"
+   },
+   {
+    "name": "AN BE REMOVED NOW",
+    "str_rva": "0x1d5b14c",
+    "id": 1,
+    "name_instr_va": "0x14103eb45",
+    "id_instr_va": "0x14103eceb"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5af6b",
+    "id": 1,
+    "name_instr_va": "0x14103f796",
+    "id_instr_va": "0x14103f94d"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5b06a",
+    "id": 1,
+    "name_instr_va": "0x14103f9d9",
+    "id_instr_va": "0x14103fa32"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5af0c",
+    "id": 1,
+    "name_instr_va": "0x14103fb20",
+    "id_instr_va": "0x14103fb39"
+   },
+   {
+    "name": "n must be 1 or more",
+    "str_rva": "0x1d5b02c",
+    "id": 16,
+    "name_instr_va": "0x14104086d",
+    "id_instr_va": "0x141040a62"
+   },
+   {
+    "name": "NEW_GK",
+    "str_rva": "0x1d415d4",
+    "id": 255,
+    "name_instr_va": "0x14104174a",
+    "id_instr_va": "0x141041ade"
+   },
+   {
+    "name": " before the current start year",
+    "str_rva": "0x1d5a952",
+    "id": 1,
+    "name_instr_va": "0x14104307b",
+    "id_instr_va": "0x141043490"
+   },
+   {
+    "name": "bank",
+    "str_rva": "0x1d5b757",
+    "id": 1,
+    "name_instr_va": "0x141043b49",
+    "id_instr_va": "0x141043b61"
+   },
+   {
+    "name": "chairman",
+    "str_rva": "0x1d5b75c",
+    "id": 2,
+    "name_instr_va": "0x141043b74",
+    "id_instr_va": "0x141043b90"
+   },
+   {
+    "name": "director",
+    "str_rva": "0x1d5b765",
+    "id": 12,
+    "name_instr_va": "0x141043ba3",
+    "id_instr_va": "0x141043bbf"
+   },
+   {
+    "name": "cva",
+    "str_rva": "0x1d5b76e",
+    "id": 3,
+    "name_instr_va": "0x141043bd2",
+    "id_instr_va": "0x141043bee"
+   },
+   {
+    "name": "pfa",
+    "str_rva": "0x1d5b772",
+    "id": 4,
+    "name_instr_va": "0x141043c01",
+    "id_instr_va": "0x141043c1d"
+   },
+   {
+    "name": "trust",
+    "str_rva": "0x1d5b776",
+    "id": 1,
+    "name_instr_va": "0x141043c57",
+    "id_instr_va": "0x141044424"
+   },
+   {
+    "name": "FEMALE",
+    "str_rva": "0x1d5b015",
+    "id": 1,
+    "name_instr_va": "0x1410445c9",
+    "id_instr_va": "0x14104471d"
+   },
+   {
+    "name": "INTERNATIONAL",
+    "str_rva": "0x1d5a833",
+    "id": 255,
+    "name_instr_va": "0x141045722",
+    "id_instr_va": "0x141045739"
+   },
+   {
+    "name": "link already exists",
+    "str_rva": "0x1d5ac90",
+    "id": 17,
+    "name_instr_va": "0x141045ce2",
+    "id_instr_va": "0x141045e2f"
+   },
+   {
+    "name": "find new stadium",
+    "str_rva": "0x1d5abb6",
+    "id": 4,
+    "name_instr_va": "0x1410469ec",
+    "id_instr_va": "0x141046a14"
+   },
+   {
+    "name": "ew FM start year",
+    "str_rva": "0x1d5a921",
+    "id": 11,
+    "name_instr_va": "0x141047398",
+    "id_instr_va": "0x141047877"
+   },
+   {
+    "name": "Could not find person",
+    "str_rva": "0x1d5a8eb",
+    "id": 1,
+    "name_instr_va": "0x141047941",
+    "id_instr_va": "0x141047a48"
+   },
+   {
+    "name": "N BE REMOVED NOW",
+    "str_rva": "0x1d5b0f7",
+    "id": 1,
+    "name_instr_va": "0x141047bae",
+    "id_instr_va": "0x141047c7b"
+   },
+   {
+    "name": "Business",
+    "str_rva": "0x1d5b274",
+    "id": 1,
+    "name_instr_va": "0x141047c9e",
+    "id_instr_va": "0x141047cc9"
+   },
+   {
+    "name": "tions/extinct flags",
+    "str_rva": "0x1d5a8a2",
+    "id": 24,
+    "name_instr_va": "0x141047dd4",
+    "id_instr_va": "0x14104808c"
+   },
+   {
+    "name": "Forced Out Wage",
+    "str_rva": "0x1d5bf6c",
+    "id": 24,
+    "name_instr_va": "0x1410491e9",
+    "id_instr_va": "0x14104934b"
+   },
+   {
+    "name": "Dislike Teammate",
+    "str_rva": "0x1d5bf7c",
+    "id": 255,
+    "name_instr_va": "0x141049574",
+    "id_instr_va": "0x14104996f"
+   },
+   {
+    "name": "s been set for more than 20 matches",
+    "str_rva": "0x1d5a7bf",
+    "id": 255,
+    "name_instr_va": "0x141049a6e",
+    "id_instr_va": "0x141049b1b"
+   },
+   {
+    "name": "INTERNATIONAL",
+    "str_rva": "0x1d5a833",
+    "id": 255,
+    "name_instr_va": "0x141049ced",
+    "id_instr_va": "0x141049d04"
+   },
+   {
+    "name": "Ban type \"[%string#1]\" not found",
+    "str_rva": "0x1d5a841",
+    "id": 1,
+    "name_instr_va": "0x141049d8d",
+    "id_instr_va": "0x141049ea6"
+   },
+   {
+    "name": "Directness",
+    "str_rva": "0x1d5b27d",
+    "id": 3,
+    "name_instr_va": "0x14104a059",
+    "id_instr_va": "0x14104a084"
+   },
+   {
+    "name": "PLAYER_LIAISON_OFFICER",
+    "str_rva": "0x1d5affe",
+    "id": 54,
+    "name_instr_va": "0x14104a453",
+    "id_instr_va": "0x14104a488"
+   },
+   {
+    "name": "Dislike Manager",
+    "str_rva": "0x1d5bf8d",
+    "id": 1,
+    "name_instr_va": "0x14104a652",
+    "id_instr_va": "0x14104a87f"
+   },
+   {
+    "name": "Invalid change type",
+    "str_rva": "0x1d5abda",
+    "id": 3,
+    "name_instr_va": "0x14104aa40",
+    "id_instr_va": "0x14104aa97"
+   },
+   {
+    "name": "CLASH",
+    "str_rva": "0x1d5ad25",
+    "id": 2,
+    "name_instr_va": "0x14104ab96",
+    "id_instr_va": "0x14104abb2"
+   },
+   {
+    "name": "Free Roles",
+    "str_rva": "0x1d5b288",
+    "id": 5,
+    "name_instr_va": "0x14104b00b",
+    "id_instr_va": "0x14104b036"
+   },
+   {
+    "name": "ng#1]\" not found",
+    "str_rva": "0x1d5a851",
+    "id": 5,
+    "name_instr_va": "0x14104bdc0",
+    "id_instr_va": "0x14104bf37"
+   },
+   {
+    "name": "Sale Of Player",
+    "str_rva": "0x1d5bf9d",
+    "id": 15,
+    "name_instr_va": "0x14104bf9f",
+    "id_instr_va": "0x14104c00e"
+   },
+   {
+    "name": "Interference",
+    "str_rva": "0x1d5b293",
+    "id": 6,
+    "name_instr_va": "0x14104c53b",
+    "id_instr_va": "0x14104c566"
+   },
+   {
+    "name": "Offer Contract Termination",
+    "str_rva": "0x1d5bfac",
+    "id": 14,
+    "name_instr_va": "0x14104cd03",
+    "id_instr_va": "0x14104d2a4"
+   },
+   {
+    "name": "Marking",
+    "str_rva": "0x1d41376",
+    "id": 7,
+    "name_instr_va": "0x14104d2c7",
+    "id_instr_va": "0x14104d2f2"
+   },
+   {
+    "name": "Too Many Rivals",
+    "str_rva": "0x1d5bfc7",
+    "id": 1,
+    "name_instr_va": "0x14104d3f3",
+    "id_instr_va": "0x14104d4de"
+   },
+   {
+    "name": "DR",
+    "str_rva": "0x1d5b15e",
+    "id": 5,
+    "name_instr_va": "0x14104d6b8",
+    "id_instr_va": "0x14104d83d"
+   },
+   {
+    "name": "Offside",
+    "str_rva": "0x1d5b2a0",
+    "id": 8,
+    "name_instr_va": "0x14104d860",
+    "id_instr_va": "0x14104d88b"
+   },
+   {
+    "name": "International",
+    "str_rva": "0x1d5c186",
+    "id": 100,
+    "name_instr_va": "0x14104d8ca",
+    "id_instr_va": "0x14104d8dd"
+   },
+   {
+    "name": "Patience",
+    "str_rva": "0x1d5b2a8",
+    "id": 9,
+    "name_instr_va": "0x14104dff5",
+    "id_instr_va": "0x14104e020"
+   },
+   {
+    "name": "Pressing",
+    "str_rva": "0x1d5b2b1",
+    "id": 10,
+    "name_instr_va": "0x14104e270",
+    "id_instr_va": "0x14104e29b"
+   },
+   {
+    "name": "Resources",
+    "str_rva": "0x1d5b2ba",
+    "id": 11,
+    "name_instr_va": "0x14104e4a0",
+    "id_instr_va": "0x14104e4cb"
+   },
+   {
+    "name": "Youngsters",
+    "str_rva": "0x1d5b2c4",
+    "id": 12,
+    "name_instr_va": "0x14104e796",
+    "id_instr_va": "0x14104e7c1"
+   },
+   {
+    "name": "Determination",
+    "str_rva": "0x1d4d92a",
+    "id": 13,
+    "name_instr_va": "0x14104ee18",
+    "id_instr_va": "0x14104ee43"
+   },
+   {
+    "name": "Buying Players",
+    "str_rva": "0x1d498f4",
+    "id": 14,
+    "name_instr_va": "0x14104efc0",
+    "id_instr_va": "0x14104efeb"
+   },
+   {
+    "name": "Mind Games",
+    "str_rva": "0x1d49903",
+    "id": 15,
+    "name_instr_va": "0x14104f109",
+    "id_instr_va": "0x14104f134"
+   },
+   {
+    "name": "Eccentricity",
+    "str_rva": "0x1d4151f",
+    "id": 48,
+    "name_instr_va": "0x14104f252",
+    "id_instr_va": "0x14104f27d"
+   },
+   {
+    "name": "Negotiating",
+    "str_rva": "0x1d49a0b",
+    "id": 49,
+    "name_instr_va": "0x14104f39b",
+    "id_instr_va": "0x14104f3c6"
+   },
+   {
+    "name": "Sitting Back",
+    "str_rva": "0x1d4990e",
+    "id": 16,
+    "name_instr_va": "0x14104f4e4",
+    "id_instr_va": "0x14104f50f"
+   },
+   {
+    "name": "Play Maker",
+    "str_rva": "0x1d5b2cf",
+    "id": 17,
+    "name_instr_va": "0x14104f62d",
+    "id_instr_va": "0x14104f658"
+   },
+   {
+    "name": "KEY_PLAYER",
+    "str_rva": "0x1d5b18f",
+    "id": 9,
+    "name_instr_va": "0x14104f7ac",
+    "id_instr_va": "0x14104f7d6"
+   },
+   {
+    "name": "FIRST_TEAM",
+    "str_rva": "0x1d5b19a",
+    "id": 8,
+    "name_instr_va": "0x14104f7f9",
+    "id_instr_va": "0x14104f820"
+   },
+   {
+    "name": "ROTATION",
+    "str_rva": "0x1d5b1a5",
+    "id": 7,
+    "name_instr_va": "0x14104f843",
+    "id_instr_va": "0x14104f86a"
+   },
+   {
+    "name": "FRINGE",
+    "str_rva": "0x1d5b1ae",
+    "id": 6,
+    "name_instr_va": "0x14104f88d",
+    "id_instr_va": "0x14104f8b4"
+   },
+   {
+    "name": "EMERGENCY BACKUP",
+    "str_rva": "0x1d5b1b5",
+    "id": 5,
+    "name_instr_va": "0x14104f8d7",
+    "id_instr_va": "0x14104f8fe"
+   },
+   {
+    "name": "B_CLUB_REGULAR",
+    "str_rva": "0x1d5b1c6",
+    "id": 2,
+    "name_instr_va": "0x14104f921",
+    "id_instr_va": "0x14104f948"
+   },
+   {
+    "name": "TRANSFER",
+    "str_rva": "0x1d58aac",
+    "id": 4,
+    "name_instr_va": "0x14104f9fb",
+    "id_instr_va": "0x14104fa1f"
+   },
+   {
+    "name": "END_OF_CONTRACT",
+    "str_rva": "0x1d5b1e2",
+    "id": 5,
+    "name_instr_va": "0x14104fa42",
+    "id_instr_va": "0x14104fa66"
+   },
+   {
+    "name": "NONE",
+    "str_rva": "0x1d5b1f2",
+    "id": 3,
+    "name_instr_va": "0x14104fac9",
+    "id_instr_va": "0x14104fae3"
+   },
+   {
+    "name": "Use of Subs",
+    "str_rva": "0x1d5b2da",
+    "id": 18,
+    "name_instr_va": "0x14104fdcb",
+    "id_instr_va": "0x14104fdf6"
+   },
+   {
+    "name": "Depth",
+    "str_rva": "0x1d499b2",
+    "id": 19,
+    "name_instr_va": "0x14104febf",
+    "id_instr_va": "0x14104feea"
+   },
+   {
+    "name": "Fluidity",
+    "str_rva": "0x1d499b8",
+    "id": 20,
+    "name_instr_va": "0x141050131",
+    "id_instr_va": "0x141050155"
+   },
+   {
+    "name": "Flexibility",
+    "str_rva": "0x1d499c1",
+    "id": 21,
+    "name_instr_va": "0x1410501c3",
+    "id_instr_va": "0x1410501ee"
+   },
+   {
+    "name": "Public",
+    "str_rva": "0x1d5c0f9",
+    "id": 3,
+    "name_instr_va": "0x14105030c",
+    "id_instr_va": "0x141050333"
+   },
+   {
+    "name": "Listed",
+    "str_rva": "0x1d5c100",
+    "id": 99,
+    "name_instr_va": "0x141050356",
+    "id_instr_va": "0x14105037d"
+   },
+   {
+    "name": "Wont Play",
+    "str_rva": "0x1d5c112",
+    "id": 100,
+    "name_instr_va": "0x1410503df",
+    "id_instr_va": "0x1410503fa"
+   },
+   {
+    "name": "Training Intensity",
+    "str_rva": "0x1d5b2e6",
+    "id": 22,
+    "name_instr_va": "0x141050498",
+    "id_instr_va": "0x1410504bc"
+   },
+   {
+    "name": "Squad Rotation",
+    "str_rva": "0x1d5b2f9",
+    "id": 23,
+    "name_instr_va": "0x141050520",
+    "id_instr_va": "0x141050544"
+   },
+   {
+    "name": "Tempo",
+    "str_rva": "0x1d499e2",
+    "id": 24,
+    "name_instr_va": "0x1410505a8",
+    "id_instr_va": "0x1410505cc"
+   },
+   {
+    "name": "Width",
+    "str_rva": "0x1d499e8",
+    "id": 25,
+    "name_instr_va": "0x141050630",
+    "id_instr_va": "0x141050654"
+   },
+   {
+    "name": "Coaching",
+    "str_rva": "0x1d499ee",
+    "id": 26,
+    "name_instr_va": "0x141050676",
+    "id_instr_va": "0x1410506a1"
+   },
+   {
+    "name": "Coaching Goalkeeping",
+    "str_rva": "0x1d5b308",
+    "id": 27,
+    "name_instr_va": "0x141050bd7",
+    "id_instr_va": "0x141050c02"
+   },
+   {
+    "name": "Coaching Gks Handling",
+    "str_rva": "0x1d5b31d",
+    "id": 41,
+    "name_instr_va": "0x141050e0c",
+    "id_instr_va": "0x141050e37"
+   },
+   {
+    "name": "Coaching Gks Distribution",
+    "str_rva": "0x1d5b333",
+    "id": 42,
+    "name_instr_va": "0x141051041",
+    "id_instr_va": "0x14105106c"
+   },
+   {
+    "name": "Judgement",
+    "str_rva": "0x1d5b34d",
+    "id": 28,
+    "name_instr_va": "0x141051206",
+    "id_instr_va": "0x141051231"
+   },
+   {
+    "name": "Judging Potential",
+    "str_rva": "0x1d5b357",
+    "id": 29,
+    "name_instr_va": "0x1410513e3",
+    "id_instr_va": "0x14105140e"
+   },
+   {
+    "name": "Man Management",
+    "str_rva": "0x1d5b369",
+    "id": 30,
+    "name_instr_va": "0x141051538",
+    "id_instr_va": "0x14105154a"
+   },
+   {
+    "name": "Motivating",
+    "str_rva": "0x1d5b385",
+    "id": 31,
+    "name_instr_va": "0x1410517af",
+    "id_instr_va": "0x1410517da"
+   },
+   {
+    "name": "Physiotherapy",
+    "str_rva": "0x1d5b390",
+    "id": 32,
+    "name_instr_va": "0x141051932",
+    "id_instr_va": "0x14105195d"
+   },
+   {
+    "name": "Sports Science",
+    "str_rva": "0x1d5b39e",
+    "id": 47,
+    "name_instr_va": "0x141051a45",
+    "id_instr_va": "0x141051a70"
+   },
+   {
+    "name": "Coaching Attacking",
+    "str_rva": "0x1d4992e",
+    "id": 34,
+    "name_instr_va": "0x141051b9e",
+    "id_instr_va": "0x141051bc2"
+   },
+   {
+    "name": "Coaching Defending",
+    "str_rva": "0x1d49941",
+    "id": 35,
+    "name_instr_va": "0x141051be4",
+    "id_instr_va": "0x141051c08"
+   },
+   {
+    "name": "Coaching Fitness",
+    "str_rva": "0x1d49954",
+    "id": 36,
+    "name_instr_va": "0x141051c2a",
+    "id_instr_va": "0x141051c4e"
+   },
+   {
+    "name": "Coaching Possession",
+    "str_rva": "0x1d49965",
+    "id": 37,
+    "name_instr_va": "0x141051c70",
+    "id_instr_va": "0x141051c94"
+   },
+   {
+    "name": "Coaching Technical",
+    "str_rva": "0x1d4998b",
+    "id": 38,
+    "name_instr_va": "0x141051cb6",
+    "id_instr_va": "0x141051cda"
+   },
+   {
+    "name": "Coaching Tactical",
+    "str_rva": "0x1d49979",
+    "id": 39,
+    "name_instr_va": "0x141051cfc",
+    "id_instr_va": "0x141051d20"
+   },
+   {
+    "name": "Analysing Data",
+    "str_rva": "0x1d5b3ad",
+    "id": 44,
+    "name_instr_va": "0x141051d42",
+    "id_instr_va": "0x141051d66"
+   },
+   {
+    "name": "te '[%string#1]'",
+    "str_rva": "0x1d5b3ed",
+    "id": 50,
+    "name_instr_va": "0x141051e06",
+    "id_instr_va": "0x141051ef8"
+   }
+  ],
+  "note": "Determination=0x0D 属另一套枚举（低于 0x0F），与 51 条显示名表不重叠；0x42 可能才是球员属性槽里的 Determination（⚠推测，未证实）"
+ }
+}

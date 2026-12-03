@@ -1,0 +1,74 @@
+{
+  "task": "T23F",
+  "source": "fm.exe PID 35448 (game_plugin.dll base 0x7FFE17200000, v27.0.1); 只读现场扫描，离线快照 runtime/dump_fm 逐字节校验",
+  "clubs": {
+    "record_size": 48,
+    "uid_offset": null,
+    "uid_note": "48 字节字符串表记录内不存 uid；uid 作为 u64 出现在实体记录 +0x20（观察到 Arsenal 680），池槽复用，未完全锁定为俱乐部独占池（⚠推测）",
+    "name_ref": "string_table_inline_sso",
+    "name_offset": 16,
+    "table_base": "0x8232482DD0",
+    "stride": 48,
+    "stride_consistent": true,
+    "name_field_pattern": {"tag_off": 0, "const1_off": 4, "const1_value": 130, "const2_off": 8, "const2_value": 1, "len_off": 12, "name_off": 16, "name_max": 32},
+    "samples": [
+      {"name": "\u683C\u585E\u8DB3\u7403\u5B66\u9662", "record_start": "0x8232482DD0", "name_addr": "0x8232482DE0", "tag": 27, "len": 18, "raw_utf8": "e6a0bce5a19ee8b6b3e79083e5ada6e9"},
+      {"name": "Arsenal FC (TOG)", "record_start": "0x8232482E00", "name_addr": "0x8232482E10", "tag": 25, "len": 16},
+      {"name": "\u52C7\u58EB\u4F53\u80B2\u534F\u4F1A", "record_start": "0x8232482E60", "name_addr": "0x8232482E70", "tag": 27, "len": 18, "raw_utf8": "e58b87e5a3abe4bd93e882b2e58d8fe4bc9a"},
+      {"name": "Tonnerre FC (MLI)", "record_start": "0x8232482E90", "name_addr": "0x8232482EA0", "tag": 26, "len": 17}
+    ],
+    "pointer_refs": 0,
+    "pointer_note": "find_pointers(name_addr) 无命中：名称不以 64 位指针引用，而由表内索引/内联 SSO 定位"
+  },
+  "persons": {
+    "record_size": 32,
+    "uid_offset": null,
+    "uid_note": "person_uid 701095：u64 扫描全进程仅 1 命中（索引表项 @ 0x82D99E4378 slot0）；u32 扫描的其余命中为同一条目的重叠读取、另一索引表 (0x21F82492BC0) 及代码/blob 即数，不构成 person 对象内联 uid 字段；person 对象未按 uid 直接定位（⚠推测：经索引表/句柄索引）",
+    "name_ref": "name_table_index",
+    "name_offset": 0,
+    "name_table": {"record_size": 32, "name_off": 0, "const_off": 20, "const_value": 130, "pool_sample": "0x82304F7070..0x82304F7750 (56 rows, stride 32)"},
+    "samples": [
+      {"name": "Jakub", "name_addr": "0x82303D1930", "u32_plus_20": "0x82"},
+      {"name": "Haaland", "name_addr": "0x82304F7310", "u32_plus_20": "0x82"}
+    ]
+  },
+  "entity_records": {
+    "base": "0x803026D498",
+    "record_size": 688,
+    "uid_offset": 32,
+    "uid_width": 8,
+    "class_ptr_offset": 40,
+    "class_ptr": "0x8030281C88",
+    "note": "固定步长实体记录：u64 id @ +0x20，共享类指针 @ +0x28；前 8 槽 uid 均为 680 (Arsenal)（⚠推测：该池按 club_id 分组或槽复用，uid 偏移已证实，池语义未完全锁定）",
+    "samples": [
+      {"slot": 0, "addr": "0x803026D498", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 1, "addr": "0x803026D748", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 2, "addr": "0x803026D9F8", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 3, "addr": "0x803026DCA8", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 4, "addr": "0x803026DF58", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 5, "addr": "0x803026E208", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 6, "addr": "0x803026E4B8", "uid": 680, "class_ptr": "0x8030281C88"},
+      {"slot": 7, "addr": "0x803026E768", "uid": 680, "class_ptr": "0x8030281C88"}
+    ]
+  },
+  "index_tables": [
+    {
+      "desc": "person uid index table [u32 id][u32 0][u64 ptr], stride 16",
+      "base": "0x82D99E4378",
+      "stride": 16,
+      "sample_slot0": {"id": 701095, "ptr": "0x7FFE1CA2C188"},
+      "note": "id 701095 (B\u0142aszczykowski) 可直接读出；ptr 为哨兵 0x7FFE1CA2C188"
+    },
+    {
+      "desc": "person key->ptr index table [u64 key][u64 ptr], stride 16",
+      "base": "0x82DA7A6A08",
+      "stride": 16,
+      "note": "key 700659 (Jakub name_key) 可见；部分项 ptr 为真实对象指针（0x82DA594370 等），其余为哨兵"
+    }
+  ],
+  "file_vs_runtime": [
+    {"field": "uid", "file_offset": 0, "file_width": 4, "runtime_offset": 32, "runtime_width": 8, "same": false, "note": "文件层 (T17)：uid 为 u32 @ 记录 +0 (basic_people_uid_payload_offset=0)；运行时：u64 @ 实体记录 +0x20，偏移与宽度均不同"},
+    {"field": "name", "file_offset": null, "runtime_offset": 16, "same": false, "note": "文件层：lang_db 关键字 ordinal，经语言表间接查表；运行时：字符串表内联 SSO，表内记录偏移 +16，非 64 位指针"},
+    {"field": "id_space", "file_offset": null, "runtime_offset": null, "same": false, "note": "文件层俱乐部 uid 600/602/630/676/679/680/728 等；运行时同类实体记录步长 0x2B0，名称通过字符串表索引而非直接内联于对象"}
+  ]
+}

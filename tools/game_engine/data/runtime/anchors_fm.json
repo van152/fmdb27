@@ -1,0 +1,462 @@
+{
+ "pid": 35448,
+ "task": "T23A",
+ "ts": 1796203655.8,
+ "modules": {
+  "fm.exe": {
+   "base": "0x7FF614F00000",
+   "size": 684032,
+   "size_mb": 0.7,
+   "path": "<BYOG_PATH> Manager 27 v27.0.1\\fm.exe"
+  },
+  "game_plugin.dll": {
+   "base": "0x7FFE17200000",
+   "size": 399216640,
+   "size_mb": 399.2,
+   "path": "<BYOG_PATH> Manager 27 v27.0.1\\fm_Data\\Plugins\\x86_64\\game_plugin.dll"
+  },
+  "GameAssembly.dll": {
+   "base": "0x7FFE38FB0000",
+   "size": 62345216,
+   "size_mb": 62.3,
+   "path": "<BYOG_PATH> Manager 27 v27.0.1\\GameAssembly.dll"
+  },
+  "UnityPlayer.dll": {
+   "base": "0x7FFE7C210000",
+   "size": 37900288,
+   "size_mb": 37.9,
+   "path": "<BYOG_PATH> Manager 27 v27.0.1\\UnityPlayer.dll"
+  }
+ },
+ "module_count": 111,
+ "pe_sections": [
+  {
+   "name": ".data",
+   "va": 4096,
+   "vsize": 79544320,
+   "rawsize": 79544320,
+   "chars": "0x60000020",
+   "exec": true
+  },
+  {
+   "name": ".rodata",
+   "va": 79548416,
+   "vsize": 12251136,
+   "rawsize": 12251136,
+   "chars": "0x40000040",
+   "exec": false
+  },
+  {
+   "name": ".xpdata",
+   "va": 91799552,
+   "vsize": 1019904,
+   "rawsize": 532992,
+   "chars": "0xc0000040",
+   "exec": false
+  },
+  {
+   "name": ".debug$P",
+   "va": 92819456,
+   "vsize": 1736704,
+   "rawsize": 1736704,
+   "chars": "0x40000040",
+   "exec": false
+  },
+  {
+   "name": ".00cfg",
+   "va": 94556160,
+   "vsize": 53248,
+   "rawsize": 512,
+   "chars": "0xc0000040",
+   "exec": false
+  },
+  {
+   "name": ".sdata",
+   "va": 94609408,
+   "vsize": 4096,
+   "rawsize": 4096,
+   "chars": "0x40000040",
+   "exec": false
+  },
+  {
+   "name": ".debug",
+   "va": 94613504,
+   "vsize": 335872,
+   "rawsize": 335872,
+   "chars": "0x42000040",
+   "exec": false
+  },
+  {
+   "name": ".ecode",
+   "va": 94949376,
+   "vsize": 300898028,
+   "rawsize": 300898304,
+   "chars": "0xe0000020",
+   "exec": true
+  },
+  {
+   "name": ".xtls",
+   "va": 395849728,
+   "vsize": 63899,
+   "rawsize": 64000,
+   "chars": "0x40000020",
+   "exec": false
+  },
+  {
+   "name": ".tls",
+   "va": 395915264,
+   "vsize": 848,
+   "rawsize": 1024,
+   "chars": "0xc0000020",
+   "exec": false
+  },
+  {
+   "name": ".xdata",
+   "va": 395919360,
+   "vsize": 19080,
+   "rawsize": 19456,
+   "chars": "0x40000040",
+   "exec": false
+  },
+  {
+   "name": ".xtext",
+   "va": 395939840,
+   "vsize": 1734600,
+   "rawsize": 1734656,
+   "chars": "0x40000040",
+   "exec": false
+  },
+  {
+   "name": ".reloc",
+   "va": 397676544,
+   "vsize": 1537408,
+   "rawsize": 1537536,
+   "chars": "0x42000040",
+   "exec": false
+  }
+ ],
+ "plugin": {
+  "base": "0x7FFE17200000",
+  "size": 399216640,
+  "size_mb": 399.2,
+  "rva_space": "0x17CB9000",
+  "on_disk_image": {
+   "path": "<BYOG_PATH>/fm_Data/Plugins/x86_64/game_plugin.dll",
+   "size": 398661632
+  }
+ },
+ "rva_check": {
+  "0x35E12C0": {
+   "va": "0x7FFE1A7E12C0",
+   "rva": "0x35E12C0",
+   "prologue": "48 89 54 24 10 55 41 57 41 56 41 55 41 54 56 57",
+   "what": "T21 attr name/value pair builder",
+   "verdict": "code",
+   "why": "executable section .data; instruction sweep from 0x35E0C50 lands exactly",
+   "section": ".data",
+   "section_exec": true,
+   "first_byte": "0x48",
+   "ascii_ratio": 0.875,
+   "probe": {
+    "lands_on_rva": true,
+    "prev_boundary_rva": "0x35E12C0",
+    "offset_inside_insn": 0,
+    "containing_insn_rva": null,
+    "containing_insn_len": null,
+    "insns": 430,
+    "start_rva": "0x35E0C50",
+    "boundary_evidence": "sweep from int3 pad at 0x35E0C50 lands exactly on rva"
+   },
+   "image_check": {
+    "match": true,
+    "image_section": ".data",
+    "image_bytes": "48 89 54 24 10 55 41 57 41 56 41 55 41 54 56 57",
+    "source": "on-disk v27.0.1 image"
+   },
+   "evidence": "image-derived; VA = recorded base + rva",
+   "ascii_preview": "HT$\u0010UAWAVAUATVW"
+  },
+  "0x16F25A0": {
+   "va": "0x7FFE188F25A0",
+   "rva": "0x16F25A0",
+   "prologue": "d0 73 dd 49 8b 11 48 85 d2 74 28 48 89 ce 48 8b",
+   "what": "T21 'training course name->id table'",
+   "verdict": "code-mid-instruction",
+   "why": "executable section .data; rva is +3 byte(s) inside the instruction at 0x16F259D",
+   "section": ".data",
+   "section_exec": true,
+   "first_byte": "0xd0",
+   "ascii_ratio": 0.438,
+   "probe": {
+    "lands_on_rva": false,
+    "prev_boundary_rva": "0x16F259D",
+    "offset_inside_insn": 3,
+    "containing_insn_rva": "0x16F259D",
+    "containing_insn_len": 4,
+    "insns": 32,
+    "start_rva": "0x16F2530",
+    "boundary_evidence": "nearest int3 pad at 0x16F2530 sweeps past rva at +3 into the instruction there, so rva is inside an instruction"
+   },
+   "image_check": {
+    "match": true,
+    "image_section": ".data",
+    "image_bytes": "d0 73 dd 49 8b 11 48 85 d2 74 28 48 89 ce 48 8b",
+    "source": "on-disk v27.0.1 image"
+   },
+   "evidence": "image-derived; VA = recorded base + rva",
+   "ascii_preview": "ÐsÝI\u0011HÒt(HÎH"
+  },
+  "0x4C2C810": {
+   "va": "0x7FFE1BE2C810",
+   "rva": "0x4C2C810",
+   "prologue": "00 00 00 00 40 00 00 00 d8 c7 c2 04 00 00 00 00",
+   "what": "T21 CA registry table",
+   "verdict": "data",
+   "why": "non-executable section .rodata",
+   "section": ".rodata",
+   "section_exec": false,
+   "first_byte": "0x00",
+   "ascii_ratio": 0.75,
+   "probe": null,
+   "image_check": {
+    "match": true,
+    "image_section": ".rodata",
+    "image_bytes": "00 00 00 00 40 00 00 00 d8 c7 c2 04 00 00 00 00",
+    "source": "on-disk v27.0.1 image"
+   },
+   "evidence": "image-derived; VA = recorded base + rva",
+   "ascii_preview": "....@...ØÇÂ\u0004...."
+  }
+ },
+ "pools": {
+  "attr_names": "0x7FFE1C03BF07",
+  "training": "0x7FFE1C02E955",
+  "db_names": "0x82304F7310",
+  "runtime_fmpedia": "0x80D7750667"
+ },
+ "pools_detail": {
+  "attr_names": {
+   "string": "Determination",
+   "addr": "0x7FFE1C03BF07",
+   "rva": "0x4E3BF07",
+   "block_start": "0x7FFE1C03BF07",
+   "block_rva": "0x4E3BF07",
+   "block_len": 245,
+   "name_count": 7,
+   "training_names_matched": 0,
+   "training_id_range": null,
+   "attribute_names_matched": 1,
+   "attribute_id_range": [
+    "0x37",
+    "0x37"
+   ],
+   "names_head": [
+    "Punching (Tendency)",
+    "Mar",
+    "1v1",
+    "Dec",
+    "Determination",
+    "Leadership"
+   ],
+   "names_tail": [
+    "Mar",
+    "1v1",
+    "Dec",
+    "Determination",
+    "Leadership",
+    "baaPaocPmocPccePnahPcikPferPuorPpttPrhtPoooPorcPirdPnifPaehPhslPhtlPramPsapPnepPkrfPcatPcetPsrfProcPggaPtnaParbPercPcedPtedPalfPfniPbtoPnspPrwtPrkwPpmcPtncPccaPigaPlabPcapPatsPrtsPmujPtfnP"
+   ]
+  },
+  "training": {
+   "string": "Build Up",
+   "addr": "0x7FFE1C02E955",
+   "rva": "0x4E2E955",
+   "block_start": "0x7FFE1C02E955",
+   "block_rva": "0x4E2E955",
+   "block_len": 1773,
+   "name_count": 113,
+   "training_names_matched": 62,
+   "training_id_range": [
+    1,
+    600
+   ],
+   "attribute_names_matched": 41,
+   "attribute_id_range": [
+    "0x0F",
+    "0x44"
+   ],
+   "names_head": [
+    "Passing Style",
+    "Build Up",
+    "Chance Creation",
+    "In Possession Shape",
+    "Line of Engagement",
+    "Pressing Intensity"
+   ],
+   "names_tail": [
+    "Tackling",
+    "Teamwork",
+    "Technique",
+    "Throwing",
+    "Vision",
+    "Work Rate"
+   ]
+  },
+  "shared_block": false,
+  "runtime_nodes": {
+   "sample_hits": [
+    "0x80D76FD580",
+    "0x80D76FD700",
+    "0x80D76FDAE0",
+    "0x80D76FDC00"
+   ],
+   "attr_names_entry": "0x80D7750650",
+   "attr_names": "0x80D7750667",
+   "pattern": "FMPediaSectionEntry_<n>_<display name>\\0 (std::string SSO node)",
+   "note": "FMPedia/help text nodes; NOT the attr name->id table"
+  },
+  "tactical_string_sites": [
+   "0x82D9B3A480",
+   "0x82D9B3A630",
+   "0x82D9B3A6F0",
+   "0x82D9B3A7E0"
+  ]
+ },
+ "db_hits": {
+  "Haaland": [
+   "0x82304F7310",
+   "0x82CC0E0630",
+   "0x82CC1456D6",
+   "0x82CC161D54",
+   "0x82CD3B577D"
+  ],
+  "Arsenal": [
+   "0x8232482E10",
+   "0x82324FF63A",
+   "0x82327BD403",
+   "0x82327D7BF0",
+   "0x82327EEAD0",
+   "0x82327F5130",
+   "0x82327FC650",
+   "0x823281F143"
+  ],
+  "Premier League": [
+   "0x80F1B5558C",
+   "0x8228D3556F",
+   "0x8228D36048",
+   "0x8228D3AD88",
+   "0x8228D3B928",
+   "0x82292BBD50",
+   "0x82292BBE70",
+   "0x82A30C059B"
+  ]
+ },
+ "db_hit_counts": {
+  "Haaland": 5,
+  "Arsenal": 19,
+  "Premier League": 13
+ },
+ "db_evidence": {
+  "Haaland": {
+   "addr": "0x82304F7310",
+   "ascii": "Haaland",
+   "raw32": "48 61 61 6c 61 6e 64 00 00 00 00 00 00 00 00 00 0f 00 00 00 82 00 00 00 07 00 00 00 06 00 00 00"
+  },
+  "Arsenal": {
+   "addr": "0x8232482E10",
+   "ascii": "Arsenal FC (TOG)",
+   "raw32": "41 72 73 65 6e 61 6c 20 46 43 20 28 54 4f 47 29 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"
+  },
+  "Premier League": {
+   "addr": "0x80F1B5558C",
+   "ascii": "Premier League",
+   "raw32": "50 72 65 6d 69 65 72 20 4c 65 61 67 75 65 00 00 14 38 00 f7 05 6b 79 20 42 65 74 20 43 68 61 6d"
+  }
+ },
+ "db_name_pool": {
+  "start": "0x82304F7070",
+  "end": "0x82304F7750",
+  "rows": 56,
+  "stride": 32,
+  "index_of_target": 21,
+  "first": "Tendayi",
+  "last": "Joelinton",
+  "row_hex": "48 61 61 6c 61 6e 64 00 00 00 00 00 00 00 00 00 0f 00 00 00 82 00 00 00 07 00 00 00 06 00 00 00",
+  "row_fields": {
+   "name": "Haaland",
+   "u64_0x10": 558345748495,
+   "u32_0x18": 7,
+   "u32_0x1c": 6
+  }
+ },
+ "regions": {
+  "private_mb": 3195.4,
+  "mapped_mb": 158.4,
+  "image_mb": 701.8,
+  "count": 2724
+ },
+ "region_detail": {
+  "count": 2724,
+  "private_mb": 3195.4,
+  "mapped_mb": 158.4,
+  "image_mb": 701.8,
+  "private_bytes": 3195449344,
+  "mapped_bytes": 158367744,
+  "image_bytes": 701841408,
+  "total_mb": 4055.7,
+  "count_by_type": {
+   "private": 1229,
+   "mapped": 58,
+   "image": 1437
+  },
+  "top5": [
+   {
+    "base": "0x8030000000",
+    "size": 201326592,
+    "size_mb": 201.3,
+    "type": "private",
+    "protect": "0x4"
+   },
+   {
+    "base": "0x828DD90000",
+    "size": 134217728,
+    "size_mb": 134.2,
+    "type": "private",
+    "protect": "0x404"
+   },
+   {
+    "base": "0x7FFE27C42000",
+    "size": 108240896,
+    "size_mb": 108.2,
+    "type": "image",
+    "protect": "0x80"
+   },
+   {
+    "base": "0x80D4000000",
+    "size": 100663296,
+    "size_mb": 100.7,
+    "type": "private",
+    "protect": "0x4"
+   },
+   {
+    "base": "0x21FE48B0000",
+    "size": 87609344,
+    "size_mb": 87.6,
+    "type": "mapped",
+    "protect": "0x2"
+   }
+  ]
+ },
+ "notes": [
+  "T21 label for rva 0x016F25A0 ('training course name->id table') does not hold: the address is code-mid-instruction (section .data), inside function 0x016F2530. The real 62-entry course-name list is the image string block at 0x7FFE1C02E955.",
+  "game_plugin .data (rva 0x1000..0x4BDD000) is mapped EXECUTE_READ and holds code, so code/data cannot be decided from page protection on this build; section semantics + instruction-boundary sweeps are used instead.",
+  "T21 RVAs came from the OLD image (406,938,072 B, section .xtext); the live module is the v27.0.1 image (398,661,632 B, sections .data/.ecode). Section layout and every anchor byte were re-verified against the v27.0.1 image."
+ ],
+ "dump": {
+  "dir": "runtime/dump_fm",
+  "status": "missing",
+  "skipped_image": true,
+  "note": "snapshot not present; regenerate while fm.exe runs via scripts/t23a_runtime.py or scripts/t23a_watch_dump.py"
+ },
+ "verified_against": "on-disk v27.0.1 image (structure) + live fm.exe pid 35448 (module bases, regions, db string hits)"
+}

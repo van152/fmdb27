@@ -1,0 +1,81 @@
+{
+  "count": 701095,
+  "row_count_header": 701095,
+  "count_matches_header": true,
+  "by_ptype": {
+    "1": 171034,
+    "2": 517459,
+    "4": 6917,
+    "3": 4041,
+    "5": 1644
+  },
+  "widths": {
+    "1": 84,
+    "2": 84,
+    "3": 84,
+    "4": 34,
+    "5": 22
+  },
+  "layouts": {
+    "1": "full",
+    "2": "full",
+    "3": "full",
+    "4": "official",
+    "5": "retired_name_strings"
+  },
+  "desync": [
+    {
+      "off": 58444207,
+      "byte": 0,
+      "next": 0
+    }
+  ],
+  "desync_count": 1,
+  "bytes_consumed": 58444207,
+  "file_size": 58444216,
+  "trailing_bytes": 9,
+  "trailing_hex": "00 00 00 00 01 0f bf 54 77",
+  "ordinal_equals_index": 701095,
+  "ordinal_equals_index_ratio": 1.0,
+  "uid_unique": 701095,
+  "ca_pa_rows": 692534,
+  "ca_le_pa_ratio": 0.98245,
+  "ca_le_200_ratio": 1.0,
+  "ca_min": 0,
+  "ca_max": 192,
+  "ca_zero": 61241,
+  "pa_gt_200": {
+    "65531": 28890,
+    "65491": 24147,
+    "65481": 22363,
+    "65532": 21750,
+    "65530": 20247,
+    "65501": 14824,
+    "65533": 12829,
+    "65471": 10426,
+    "65511": 6169,
+    "65529": 5837,
+    "65534": 3986,
+    "65461": 2459,
+    "65521": 1239,
+    "65528": 966,
+    "65535": 843,
+    "65451": 323,
+    "65527": 110,
+    "65441": 27,
+    "65526": 7
+  },
+  "pa_gt_200_total": 177442,
+  "seconds": 2.26,
+  "source": "runtime\\db\\basic_people.plain",
+  "method": "sequential walk from off=5; width selected per person_type via score of (0x11 marker alignment) x (duplicate u32 pair at record tail) for w in 16..118; header row_count 701095 alone disambiguates the rest",
+  "evidence": {
+    "payload_header": "u32 row_count @0 = 701095, reserved u8 @4 = 0",
+    "first_row_hex": "a7 b2 0a 00 00 11 01 83 00 00 00 f5 02 00 00 a4 6e 00 00 c6",
+    "tail_trailer": "00 00 00 00 01 0f bf 54 77",
+    "ptype4_sample_off": 65525,
+    "ptype4_uid_at_+30": 5330,
+    "ptype5_sample_off": 58436001,
+    "ordinal_proof": "ordinal field equals record index for 701095/701095 rows"
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "dll": {
+    "path": "<BYOG_PATH> Manager 27\\fm_Data\\Plugins\\x86_64\\game_plugin.dll",
+    "size": 406938072,
+    "image_base": "0x180000000",
+    "runtime_function_entries": 144876
+  },
+  "initializer": {
+    "rva": "0x4c2c810",
+    "end_rva": "0x4c2d2cb",
+    "size": 2747,
+    "direct_string_reference_count": 34,
+    "direct_string_references": [
+      {
+        "rva": "0x4c2c825",
+        "string_rva": "0x50e0e98",
+        "text": "qme_stat_relevant_attribute_data"
+      },
+      {
+        "rva": "0x4c2c838",
+        "string_rva": "0x50e0eb9",
+        "text": "qme_distribution_data"
+      },
+      {
+        "rva": "0x4c2c844",
+        "string_rva": "0x4e168ba",
+        "text": "values"
+      },
+      {
+        "rva": "0x4c2c857",
+        "string_rva": "0x50e0ecf",
+        "text": "relevant_attributes"
+      },
+      {
+        "rva": "0x4c2c86a",
+        "string_rva": "0x4e8d18e",
+        "text": "possession"
+      },
+      {
+        "rva": "0x4c2c87d",
+        "string_rva": "0x50e0ee3",
+        "text": "team_shots"
+      },
+      {
+        "rva": "0x4c2c890",
+        "string_rva": "0x50e0eee",
+        "text": "opposition_shots"
+      },
+      {
+        "rva": "0x4c2c8a3",
+        "string_rva": "0x50e0eff",
+        "text": "team_goals"
+      },
+      {
+        "rva": "0x4c2c8b6",
+        "string_rva": "0x50e0f0a",
+        "text": "opposition_goals"
+      },
+      {
+        "rva": "0x4c2c8c9",
+        "string_rva": "0x4df8c2c",
+        "text": "position"
+      },
+      {
+        "rva": "0x4c2c8dc",
+        "string_rva": "0x50e0f1b",
+        "text": "current_ability"
+      },
+      {
+        "rva": "0x4c2c8ef",
+        "string_rva": "0x50e0f2b",
+        "text": "minutes_played"
+      },
+      {
+        "rva": "0x4c2c902",
+        "string_rva": "0x50e0f3a",
+        "text": "stat_type"
+      },
+      {
+        "rva": "0x4c2c915",
+        "string_rva": "0x50e0f44",
+        "text": "stat_value"
+      },
+      {
+        "rva": "0x4c2c928",
+        "string_rva": "0x50e0f4f",
+        "text": "attribute_score"
+      },
+      {
+        "rva": "0x4c2c93b",
+        "string_rva": "0x50e0f5f",
+        "text": "attribute_window"
+      },
+      {
+        "rva": "0x4c2c94e",
+        "string_rva": "0x50e0f70",
+        "text": "ability_window"
+      },
+      {
+        "rva": "0x4c2c961",
+        "string_rva": "0x50e0f7f",
+        "text": "distribution_type"
+      },
+      {
+        "rva": "0x4c2c974",
+        "string_rva": "0x50e0f91",
+        "text": "mean"
+      },
+      {
+        "rva": "0x4c2c987",
+        "string_rva": "0x50e0f96",
+        "text": "variance"
+      },
+      {
+        "rva": "0x4c2c9be",
+        "string_rva": "0x4f7eaaf",
+        "text": "goalkeeper"
+      },
+      {
+        "rva": "0x4c2ca29",
+        "string_rva": "0x4f7eaba",
+        "text": "defender_right"
+      },
+      {
+        "rva": "0x4c2caa3",
+        "string_rva": "0x4f7eac9",
+        "text": "defender_left"
+      },
+      {
+        "rva": "0x4c2cb1d",
+        "string_rva": "0x4f7ead7",
+        "text": "defender_centre"
+      },
+      {
+        "rva": "0x4c2cb8d",
+        "string_rva": "0x4f7eae7",
+        "text": "wingback_right"
+      },
+      {
+        "rva": "0x4c2cbfd",
+        "string_rva": "0x4f7eaf6",
+        "text": "wingback_left"
+      },
+      {
+        "rva": "0x4c2cc72",
+        "string_rva": "0x50e0f9f",
+        "text": "defensive_midfielder"
+      },
+      {
+        "rva": "0x4c2ccf7",
+        "string_rva": "0x4f7eb20",
+        "text": "midfielder_right"
+      },
+      {
+        "rva": "0x4c2cd76",
+        "string_rva": "0x4f7eb31",
+        "text": "midfielder_left"
+      },
+      {
+        "rva": "0x4c2cdfe",
+        "string_rva": "0x4f7eb41",
+        "text": "midfielder_centre"
+      },
+      {
+        "rva": "0x4c2ce87",
+        "string_rva": "0x4f7eb53",
+        "text": "attacking_midfielder_right"
+      },
+      {
+        "rva": "0x4c2cf10",
+        "string_rva": "0x4f7eb6e",
+        "text": "attacking_midfielder_left"
+      },
+      {
+        "rva": "0x4c2cf99",
+        "string_rva": "0x4f7eb88",
+        "text": "attacking_midfielder_centre"
+      },
+      {
+        "rva": "0x4c2d018",
+        "string_rva": "0x4f7eba4",
+        "text": "attacker_centre"
+      }
+    ],
+    "callee_counts": {
+      "0xfab60": 27,
+      "0x12c9f0": 14,
+      "0x3585850": 18,
+      "0x35d1c80": 2,
+      "0x4997ec0": 1,
+      "0x4c0f290": 14,
+      "0x4c198f0": 1
+    },
+    "position_entries": [
+      {
+        "name": "goalkeeper",
+        "string_rva": "0x4c2c9be",
+        "ascii_length": 10,
+        "allocator_call_rva": "0x4c2c9ac",
+        "allocator_selector": 10,
+        "encoded_length_qword_high_dword": 10,
+        "tree_key": 1,
+        "insert_call_rva": "0x4c2d073"
+      },
+      {
+        "name": "defender_right",
+        "string_rva": "0x4c2ca29",
+        "ascii_length": 14,
+        "allocator_call_rva": "0x4c2ca08",
+        "allocator_selector": 14,
+        "encoded_length_qword_high_dword": 14,
+        "tree_key": 4,
+        "insert_call_rva": "0x4c2d080"
+      },
+      {
+        "name": "defender_left",
+        "string_rva": "0x4c2caa3",
+        "ascii_length": 13,
+        "allocator_call_rva": "0x4c2ca82",
+        "allocator_selector": 13,
+        "encoded_length_qword_high_dword": 13,
+        "tree_key": 8,
+        "insert_call_rva": "0x4c2d08d"
+      },
+      {
+        "name": "defender_centre",
+        "string_rva": "0x4c2cb1d",
+        "ascii_length": 15,
+        "allocator_call_rva": "0x4c2cafc",
+        "allocator_selector": 15,
+        "encoded_length_qword_high_dword": 15,
+        "tree_key": 16,
+        "insert_call_rva": "0x4c2d09a"
+      },
+      {
+        "name": "wingback_right",
+        "string_rva": "0x4c2cb8d",
+        "ascii_length": 14,
+        "allocator_call_rva": "0x4c2cb76",
+        "allocator_selector": 14,
+        "encoded_length_qword_high_dword": null,
+        "tree_key": 32,
+        "insert_call_rva": "0x4c2d0a7"
+      },
+      {
+        "name": "wingback_left",
+        "string_rva": "0x4c2cbfd",
+        "ascii_length": 13,
+        "allocator_call_rva": "0x4c2cbe6",
+        "allocator_selector": 13,
+        "encoded_length_qword_high_dword": null,
+        "tree_key": 64,
+        "insert_call_rva": "0x4c2d0b4"
+      },
+      {
+        "name": "defensive_midfielder",
+        "string_rva": "0x4c2cc72",
+        "ascii_length": 20,
+        "allocator_call_rva": "0x4c2cc5c",
+        "allocator_selector": 20,
+        "encoded_length_qword_high_dword": 20,
+        "tree_key": 128,
+        "insert_call_rva": "0x4c2d0c4"
+      },
+      {
+        "name": "midfielder_right",
+        "string_rva": "0x4c2ccf7",
+        "ascii_length": 16,
+        "allocator_call_rva": "0x4c2cce1",
+        "allocator_selector": 16,
+        "encoded_length_qword_high_dword": 16,
+        "tree_key": 256,
+        "insert_call_rva": "0x4c2d0d4"
+      },
+      {
+        "name": "midfielder_left",
+        "string_rva": "0x4c2cd76",
+        "ascii_length": 15,
+        "allocator_call_rva": "0x4c2cd5f",
+        "allocator_selector": 15,
+        "encoded_length_qword_high_dword": null,
+        "tree_key": 512,
+        "insert_call_rva": "0x4c2d0e4"
+      },
+      {
+        "name": "midfielder_centre",
+        "string_rva": "0x4c2cdfe",
+        "ascii_length": 17,
+        "allocator_call_rva": "0x4c2cdde",
+        "allocator_selector": 17,
+        "encoded_length_qword_high_dword": 17,
+        "tree_key": 1024,
+        "insert_call_rva": "0x4c2d0f4"
+      },
+      {
+        "name": "attacking_midfielder_right",
+        "string_rva": "0x4c2ce87",
+        "ascii_length": 26,
+        "allocator_call_rva": "0x4c2ce66",
+        "allocator_selector": 26,
+        "encoded_length_qword_high_dword": 26,
+        "tree_key": 2048,
+        "insert_call_rva": "0x4c2d104"
+      },
+      {
+        "name": "attacking_midfielder_left",
+        "string_rva": "0x4c2cf10",
+        "ascii_length": 25,
+        "allocator_call_rva": "0x4c2ceef",
+        "allocator_selector": 25,
+        "encoded_length_qword_high_dword": 25,
+        "tree_key": 4096,
+        "insert_call_rva": "0x4c2d114"
+      },
+      {
+        "name": "attacking_midfielder_centre",
+        "string_rva": "0x4c2cf99",
+        "ascii_length": 27,
+        "allocator_call_rva": "0x4c2cf78",
+        "allocator_selector": 27,
+        "encoded_length_qword_high_dword": 27,
+        "tree_key": 8192,
+        "insert_call_rva": "0x4c2d124"
+      },
+      {
+        "name": "attacker_centre",
+        "string_rva": "0x4c2d018",
+        "ascii_length": 15,
+        "allocator_call_rva": "0x4c2d001",
+        "allocator_selector": 15,
+        "encoded_length_qword_high_dword": null,
+        "tree_key": 16384,
+        "insert_call_rva": "0x4c2d134"
+      }
+    ],
+    "float_arithmetic_count": 0
+  },
+  "attribute_score_slot": {
+    "rva": "0x58dbef0",
+    "direct_rip_reference_count": 1,
+    "references": [
+      {
+        "function": "0x4c2c810",
+        "site": "0x4c2c934"
+      }
+    ],
+    "scope": {
+      "instructions_decoded": 18904048,
+      "functions_skipped": 3
+    },
+    "meaning": "仅排除已扫描函数中的直接 RIP 相对引用；不排除经别名/指针/运行时表访问。"
+  },
+  "use_current_ability_filter": {
+    "rva": "0x12b1090",
+    "strings": [
+      {
+        "rva": "0x12b1d76",
+        "text": "domestic_average_rating"
+      },
+      {
+        "rva": "0x12b1d92",
+        "text": "use_potential"
+      },
+      {
+        "rva": "0x12b1db1",
+        "text": "use_current_ability"
+      },
+      {
+        "rva": "0x12b1dd0",
+        "text": "ignore_condition"
+      },
+      {
+        "rva": "0x12b1eef",
+        "text": "make sure type can be recognised by code at top of function"
+      },
+      {
+        "rva": "0x12b2129",
+        "text": "make sure type can be recognised by code at top of function"
+      }
+    ],
+    "direct_caller_function_count": 5
+  },
+  "editor_schema": {
+    "archive_path": "<BYOG_PATH> Manager 27\\shared\\data\\editor.fmf",
+    "archive_size": 206656,
+    "archive_sha256": "4008c82b17ef3c270d7f0959affb431073dc94aa89043a8e90c75beb45f80baf",
+    "member_count": 106,
+    "player_xml": {
+      "size": 121825,
+      "sha256": "727fd637f192a51bf8ccf62c6dde898d2c57f3e5137a984640dd6148770d29fa",
+      "fields": [
+        {
+          "field": "PCAB",
+          "name": "Current Ability",
+          "type": "integer",
+          "min": "0",
+          "max": "200",
+          "default": null,
+          "todo": false,
+          "member_offset": 464
+        },
+        {
+          "field": "PPAB",
+          "name": "Potential Ability",
+          "type": "integer",
+          "min": "-100",
+          "max": "200",
+          "default": "0",
+          "todo": false,
+          "member_offset": 2719
+        },
+        {
+          "field": "PkCA",
+          "name": "Peak Current Ability[COMMENT: AREA: Editor; SUB-AREA: Player profile, field showing highest CA ever for a player; FR: 24896; TONE: Formal; CHARLIMIT: None]",
+          "type": "integer",
+          "min": "1",
+          "max": "200",
+          "default": "100",
+          "todo": false,
+          "member_offset": 6214
+        },
+        {
+          "field": "PkPA",
+          "name": "Peak Potential Ability[COMMENT: AREA: Editor; SUB-AREA: Player profile, field showing highest CA ever for a player; FR: 24896; TONE: Formal; CHARLIMIT: None]",
+          "type": "integer",
+          "min": "1",
+          "max": "200",
+          "default": "100",
+          "todo": false,
+          "member_offset": 6921
+        }
+      ],
+      "attribute_list": {
+        "field": "PATL",
+        "nested_field_count": 21,
+        "fields": [
+          {
+            "field": "name",
+            "type": "string",
+            "name": "Attribute[COMMENT:team report, Attribute name]",
+            "hint": null,
+            "debug_only": false
+          },
+          {
+            "field": "valu",
+            "type": "attribute",
+            "name": "Value",
+            "hint": null,
+            "debug_only": false
+          },
+          {
+            "field": "weig",
+            "type": "real",
+            "name": "Weighting[COMMENT: AREA: Editor; SUB-AREA: Player attributes table, weighting column; TONE: Formal; CHARLIMIT: None]",
+            "hint": "How much this attribute contributes to a player's Current Ability[COMMENT: AREA: Editor; SUB-AREA: Player attributes table, weighting column hint; TONE: Formal; CHARLIMIT: None]",
+            "debug_only": false
+          },
+          {
+            "field": "WeGK",
+            "type": "string",
+            "name": "Weighting - GK",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeDL",
+            "type": "string",
+            "name": "Weighting - DL",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeDR",
+            "type": "string",
+            "name": "Weighting - DR",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeDC",
+            "type": "string",
+            "name": "Weighting - DC",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WWBL",
+            "type": "string",
+            "name": "Weighting - WBL",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WWBR",
+            "type": "string",
+            "name": "Weighting - WBR",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WDMC",
+            "type": "string",
+            "name": "Weighting - DMC",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeML",
+            "type": "string",
+            "name": "Weighting - ML",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeMR",
+            "type": "string",
+            "name": "Weighting - MR",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeMC",
+            "type": "string",
+            "name": "Weighting - MC",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WAML",
+            "type": "string",
+            "name": "Weighting - AML",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WAMR",
+            "type": "string",
+            "name": "Weighting - AMR",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WAMC",
+            "type": "string",
+            "name": "Weighting - AMC",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "WeST",
+            "type": "string",
+            "name": "Weighting - ST",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "cont",
+            "type": "string",
+            "name": "Controlled Attribute[COMMENT: AREA: Editor; SUB-AREA: Player attributes table, controlled attribute column; TONE: Formal; CHARLIMIT: None]",
+            "hint": "A recalculated attribute based on his Current Ability[COMMENT: AREA: Editor; SUB-AREA: Player attributes table, controlled attribute column hint; TONE: Formal; CHARLIMIT: None]",
+            "debug_only": false
+          },
+          {
+            "field": "cond",
+            "type": "string",
+            "name": "New Controlled Attribute",
+            "hint": null,
+            "debug_only": true
+          },
+          {
+            "field": "exco",
+            "type": "string",
+            "name": "Controlled Attribute (1-100)",
+            "hint": null,
+            "debug_only": false
+          },
+          {
+            "field": "excd",
+            "type": "string",
+            "name": "New Controlled Attribute (1-100)",
+            "hint": null,
+            "debug_only": true
+          }
+        ]
+      }
+    },
+    "non_player_xml": {
+      "size": 98910,
+      "sha256": "e28936a8a7b8a51adc1a6447d6215a23580061bc91b1f85ae21242b57bf4cfa8",
+      "fields": [
+        {
+          "field": "Ncra",
+          "name": "Current Ability",
+          "type": "integer",
+          "min": "0",
+          "max": "200",
+          "default": null,
+          "todo": true,
+          "member_offset": 2530
+        },
+        {
+          "field": "Npta",
+          "name": "Potential Ability",
+          "type": "integer",
+          "min": "-10",
+          "max": "200",
+          "default": null,
+          "todo": true,
+          "member_offset": 3004
+        }
+      ]
+    },
+    "notes": [
+      "XML 给出字段标识/类型/范围，不等于记录级解码或公式证据。",
+      "PATL 的 weig 是 real、只读；14 个位置权重字段是 debug_only string，XML 不含其数值。"
+    ]
+  },
+  "database_crosscheck": {
+    "T17_report": "tracks/t17_db2700_records/out/REPORT.md",
+    "finding": "T17 明确 basic_people_db 属性块仍是原始 hex，未赋 CA/PA 字段语义；T12 也未给人员 CA/PA 记录级解码。"
+  },
+  "limits": [
+    "未定位 CA/PA 计算公式、属性权重数值表或星级映射。",
+    "位置名称注册函数中的 0xA/0xE 等与字符串字节长度一致，不构成位置 ID 证据；tree_key 与对象编码语义未解。"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "task": "T22F",
+  "target": "<BYOG_PATH>",
+  "image_base": "0x140000000",
+  "image_size": "0x32DF000",
+  "strings": {
+    "Crossing": "0x1d412f5",
+    "Determination": "0x1d4d92a",
+    "Concentration": "0x1d413e8"
+  },
+  "string_sections": {
+    "Crossing": ".udata",
+    "Determination": ".udata",
+    "Concentration": ".udata"
+  },
+  "xrefs": [],
+  "xref_search": {
+    "code_section_scanned": ".sdata (entry 0x26E20E0) + .text1",
+    "methods": [
+      "lea reg,[rip+disp] direct target == string RVA",
+      "lea reg,[rip+disp] -> data ptr var -> string RVA/absVA",
+      "movabs r64, imm64 == string absVA/RVA"
+    ],
+    "result": "no direct code xref to these strings found inside editor.exe (may be referenced from another loaded module)",
+    "note": "task assumed .rdata/.text; actual binary stores strings in .udata and code in .sdata/.text1"
+  }
+}

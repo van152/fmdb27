@@ -1,0 +1,178 @@
+{
+ "ok": true,
+ "checks": [
+  {
+   "check": "PE32+ x86-64",
+   "ok": true,
+   "detail": "0x8664"
+  },
+  {
+   "check": "13 sections",
+   "ok": true,
+   "detail": 13
+  },
+  {
+   "check": "当前样本节区最大熵约 7.2334（仅描述统计）",
+   "ok": true,
+   "detail": 7.2334
+  },
+  {
+   "check": "可执行节中两种 x64 指令前缀字节模式共命中 >1 万次",
+   "ok": true,
+   "detail": 662899
+  },
+  {
+   "check": "RUNTIME_FUNCTION 条目 = 144876",
+   "ok": true,
+   "detail": 144876
+  },
+  {
+   "check": "异常目录全部区间满足 RVA 范围约束",
+   "ok": true,
+   "detail": 144876
+  },
+  {
+   "check": "字符串 >= 600000",
+   "ok": true,
+   "detail": 1086003
+  },
+  {
+   "check": "名称->ID 条数一致",
+   "ok": true,
+   "detail": "57 vs 57"
+  },
+  {
+   "check": "属性 Acceleration = 0x31",
+   "ok": true,
+   "detail": 49
+  },
+  {
+   "check": "属性 Technique = 0x26",
+   "ok": true,
+   "detail": 38
+  },
+  {
+   "check": "属性 Dirtiness = 0x38",
+   "ok": true,
+   "detail": 56
+  },
+  {
+   "check": "属性 Consistency = 0x3B",
+   "ok": true,
+   "detail": 59
+  },
+  {
+   "check": "属性 Important Matches = 0x3E",
+   "ok": true,
+   "detail": 62
+  },
+  {
+   "check": "属性 Injury Proneness = 0x3F",
+   "ok": true,
+   "detail": 63
+  },
+  {
+   "check": "属性 Versatility = 0x40",
+   "ok": true,
+   "detail": 64
+  },
+  {
+   "check": "属性 Pace = 0x35",
+   "ok": true,
+   "detail": 53
+  },
+  {
+   "check": "属性 Natural Fitness = 0x41",
+   "ok": true,
+   "detail": 65
+  },
+  {
+   "check": "属性 Movement = 0x15",
+   "ok": true,
+   "detail": 21
+  },
+  {
+   "check": "可见+隐藏属性 ID 段 = 0x0F..0x44",
+   "ok": true,
+   "detail": [
+    "0x0F",
+    "0x44"
+   ]
+  },
+  {
+   "check": "位置 ID 段含 D RL/DM C/AM RL",
+   "ok": true,
+   "detail": [
+    "D RL",
+    "DM C",
+    "M RL",
+    "AM RL",
+    "AM C",
+    "WB RL"
+   ]
+  },
+  {
+   "check": "训练课程 ID 条数一致",
+   "ok": true,
+   "detail": "62 vs 62"
+  },
+  {
+   "check": "训练课程 Tactical Understanding = 10",
+   "ok": true,
+   "detail": 10
+  },
+  {
+   "check": "训练课程 Recovery = 301",
+   "ok": true,
+   "detail": 301
+  },
+  {
+   "check": "训练课程 Heavy Conditioning = 304",
+   "ok": true,
+   "detail": 304
+  },
+  {
+   "check": "训练课程 Match = 500",
+   "ok": true,
+   "detail": 500
+  },
+  {
+   "check": "训练课程 GK - Shot Stopping = 239",
+   "ok": true,
+   "detail": 239
+  },
+  {
+   "check": "训练课程 Attacking - Balanced = 220",
+   "ok": true,
+   "detail": 220
+  },
+  {
+   "check": "训练课程 Penalties = 108",
+   "ok": true,
+   "detail": 108
+  },
+  {
+   "check": "训练课程 600 = Not Available / N/A",
+   "ok": true,
+   "detail": [
+    600,
+    null
+   ]
+  },
+  {
+   "check": "绝对构建路径 >= 150",
+   "ok": true,
+   "detail": 195
+  },
+  {
+   "check": "构建路径绝大多数含 fm27-native",
+   "ok": true,
+   "detail": "176/195"
+  },
+  {
+   "check": "TRAINING_MANAGER_* 补丁名 >= 8",
+   "ok": true,
+   "detail": 8
+  }
+ ]
+}

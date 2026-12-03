@@ -1,0 +1,216 @@
+{
+ "dll": "<BYOG_PATH> Manager 27\\fm_Data\\Plugins\\x86_64\\game_plugin.dll",
+ "size": 406938072,
+ "image_base": "0x180000000",
+ "size_of_image": "0x1849a000",
+ "entry_rva": "0xfa8ef00",
+ "timestamp": 1795119010,
+ "sections": [
+  {
+   "name": ".xtext",
+   "va": 4096,
+   "vsize": 79908864,
+   "rawsize": 79908864,
+   "rawptr": 1024,
+   "chars": 1610612768,
+   "entropy": 6.6184
+  },
+  {
+   "name": ".text",
+   "va": 79912960,
+   "vsize": 12263424,
+   "rawsize": 12263424,
+   "rawptr": 79909888,
+   "chars": 1073741888,
+   "entropy": 6.3143
+  },
+  {
+   "name": ".xdata",
+   "va": 92176384,
+   "vsize": 1024000,
+   "rawsize": 536064,
+   "rawptr": 92173312,
+   "chars": 3221225536,
+   "entropy": 4.7095
+  },
+  {
+   "name": ".sdata",
+   "va": 93200384,
+   "vsize": 1740800,
+   "rawsize": 1740800,
+   "rawptr": 92709376,
+   "chars": 1073741888,
+   "entropy": 0.0006
+  },
+  {
+   "name": ".rsrc",
+   "va": 94941184,
+   "vsize": 53248,
+   "rawsize": 512,
+   "rawptr": 94450176,
+   "chars": 3221225536,
+   "entropy": -0.0
+  },
+  {
+   "name": ".data2",
+   "va": 94994432,
+   "vsize": 4096,
+   "rawsize": 4096,
+   "rawptr": 94450688,
+   "chars": 1073741888,
+   "entropy": 3.6491
+  },
+  {
+   "name": ".sxdata",
+   "va": 94998528,
+   "vsize": 335872,
+   "rawsize": 335872,
+   "rawptr": 94454784,
+   "chars": 1107296320,
+   "entropy": 5.4822
+  },
+  {
+   "name": ".tls$",
+   "va": 95334400,
+   "vsize": 308759664,
+   "rawsize": 308760064,
+   "rawptr": 94790656,
+   "chars": 3758096416,
+   "entropy": 6.6906
+  },
+  {
+   "name": ".text1",
+   "va": 404094976,
+   "vsize": 64187,
+   "rawsize": 64512,
+   "rawptr": 403550720,
+   "chars": 1073741856,
+   "entropy": 1.5282
+  },
+  {
+   "name": ".bss",
+   "va": 404160512,
+   "vsize": 920,
+   "rawsize": 1024,
+   "rawptr": 403615232,
+   "chars": 3221225504,
+   "entropy": 3.2794
+  },
+  {
+   "name": ".shared",
+   "va": 404164608,
+   "vsize": 19256,
+   "rawsize": 19456,
+   "rawptr": 403616256,
+   "chars": 1073741888,
+   "entropy": 5.0732
+  },
+  {
+   "name": ".xcode",
+   "va": 404185088,
+   "vsize": 1738512,
+   "rawsize": 1738752,
+   "rawptr": 403635712,
+   "chars": 1073741888,
+   "entropy": 7.2334
+  },
+  {
+   "name": ".idata",
+   "va": 405925888,
+   "vsize": 1548600,
+   "rawsize": 1548800,
+   "rawptr": 405374464,
+   "chars": 1107296320,
+   "entropy": 6.663
+  }
+ ],
+ "data_dirs": [
+  {
+   "index": 0,
+   "rva": "0x18171040",
+   "size": 19080
+  },
+  {
+   "index": 1,
+   "rva": "0x1816e870",
+   "size": 960
+  },
+  {
+   "index": 2,
+   "rva": "0x5a98000",
+   "size": 2848
+  },
+  {
+   "index": 3,
+   "rva": "0x18176000",
+   "size": 1738512
+  },
+  {
+   "index": 4,
+   "rva": "0x18412800",
+   "size": 14808
+  },
+  {
+   "index": 5,
+   "rva": "0x1831f000",
+   "size": 1548600
+  },
+  {
+   "index": 6,
+   "rva": "0x52c408c",
+   "size": 28
+  },
+  {
+   "index": 7,
+   "rva": "0x0",
+   "size": 0
+  },
+  {
+   "index": 8,
+   "rva": "0x0",
+   "size": 0
+  },
+  {
+   "index": 9,
+   "rva": "0x52c2898",
+   "size": 40
+  },
+  {
+   "index": 10,
+   "rva": "0x4dd9500",
+   "size": 320
+  },
+  {
+   "index": 11,
+   "rva": "0x0",
+   "size": 0
+  },
+  {
+   "index": 12,
+   "rva": "0x52cd8a0",
+   "size": 5888
+  },
+  {
+   "index": 13,
+   "rva": "0x0",
+   "size": 0
+  },
+  {
+   "index": 14,
+   "rva": "0x0",
+   "size": 0
+  },
+  {
+   "index": 15,
+   "rva": "0x0",
+   "size": 0
+  }
+ ],
+ "runtime_function_table": {
+  "rva": "0x18176000",
+  "size": 1738512,
+  "entries": 144876,
+  "functions": 144876
+ },
+ "max_section_entropy": 7.2334
+}

@@ -1,0 +1,3390 @@
+{
+  "generated_utc": "2026-11-30T14:34:27.176736+00:00",
+  "source_root": "<BYOG_PATH> Manager 27\\fm_Data",
+  "method": "pure offline v22 SerializedFile header/table parsing; TypeTree-stripped objects reported as raw strings+sha256",
+  "globalgamemanagers": {
+    "source": "<BYOG_PATH> Manager 27\\fm_Data\\globalgamemanagers",
+    "file_sha256": "4c5eb8feb6be09672dc6df8bd0e394f3244d781608a0b7f3696ca6e639e7c1ed",
+    "summary": {
+      "version": 22,
+      "unity_version": "6000.3.18f1-custom",
+      "target_platform": 19,
+      "type_tree_enabled": false,
+      "endian": "little",
+      "type_count": 19,
+      "object_count": 19,
+      "object_class_counts": {
+        "129": 1,
+        "13": 1,
+        "78": 1,
+        "11": 1,
+        "94": 1,
+        "116": 1,
+        "30": 1,
+        "5": 1,
+        "98": 1,
+        "55": 1,
+        "141": 1,
+        "47": 1,
+        "147": 1,
+        "126": 1,
+        "19": 1,
+        "300": 1,
+        "1403656975": 1,
+        "937362698": 1,
+        "655991488": 1
+      },
+      "script_type_count": 0,
+      "external_count": 5,
+      "reference_type_count": 0,
+      "data_offset": 1232,
+      "metadata_size": 1172,
+      "file_size": 390196,
+      "metadata_end": 1220,
+      "object_table_offset": 520,
+      "object_table_end": 976,
+      "metadata_consumed": 1172,
+      "metadata_trailing": "",
+      "source": "<BYOG_PATH> Manager 27\\fm_Data\\globalgamemanagers"
+    },
+    "types": [
+      {
+        "class_id": 129,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "936fd1913a4f0b5da2ce7cadb0ce9666",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 13,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "592e035c5fc203d9bbeebadbc7948718",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 78,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "9b7c87bc5656cf7d6483e54efc925864",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 11,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "45f602d148cd4b0d30572ae2b8b50999",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 94,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "567731d208d81a268e016746dbcd46c0",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 116,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "14797036b80748dd759b736b9b4d17e1",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 30,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "53b5f22312b4845018c5a7fa4251de6b",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 5,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "feafa5e435152ad7d5551a5ca79b01fe",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 98,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "643e11867d6e720ee84a107eb84644bd",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 55,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "cc5ef375517d6b26d9c98b7fdb25d689",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 141,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "02314bcbe46e3457c4f1db6ac46237b8",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 47,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "0ec23efa0e85e55443f83d05d29d5788",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 147,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "0d9d880e077f33c76fc2c99bd629a50a",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 126,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "3f94c2f4da895f0eb5e94def3e57f3f5",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 19,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "bb5027f57f1f180ffb33ab4d5774b7e4",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 300,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "e338a255460201b5f5fe96544385bb31",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 1403656975,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "6732968092ba7dfba8a0b019df3daadd",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 937362698,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "43bc0ecf354e80611cb3d579b98181c2",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      },
+      {
+        "class_id": 655991488,
+        "stripped": false,
+        "script_type_index": -1,
+        "script_id": null,
+        "old_type_hash": "d05423c09374d13148ad96a936f00f3b",
+        "node_count": 0,
+        "tree_root": null,
+        "type_dependencies": [],
+        "class_name": null,
+        "namespace": null,
+        "assembly_name": null
+      }
+    ],
+    "script_types": [],
+    "externals": [
+      {
+        "temp_empty": "",
+        "guid": "00000000000000000000000000000000",
+        "type": 0,
+        "path": "globalgamemanagers.assets"
+      },
+      {
+        "temp_empty": "",
+        "guid": "00000000000000000e00000000000000",
+        "type": 0,
+        "path": "Library/unity default resources"
+      },
+      {
+        "temp_empty": "",
+        "guid": "00000000000000000f00000000000000",
+        "type": 0,
+        "path": "Resources/unity_builtin_extra"
+      },
+      {
+        "temp_empty": "",
+        "guid": "00000000000000000000000000000000",
+        "type": 0,
+        "path": "resources.assets"
+      },
+      {
+        "temp_empty": "",
+        "guid": "00000000000000000000000000000000",
+        "type": 0,
+        "path": "sharedassets0.assets"
+      }
+    ],
+    "objects": [
+      {
+        "index": 0,
+        "path_id": 1,
+        "byte_start": 0,
+        "byte_size": 1104,
+        "type_index": 0,
+        "class_id": 129,
+        "file_offset": 1232,
+        "sha256": "5ddf4aaa72ae78a84a77da6c80d33f473eff9137d3a2d3c5cd99253ed5a571bb",
+        "unity_class_name": "PlayerSettings",
+        "printable_strings": [
+          "Sports Interactive",
+          "Football Manager 27",
+          "Iu>)>",
+          "PitchPerformanceMaps",
+          "ManagerMaps",
+          "MG_LicenseData",
+          "GoalNetMaps",
+          "LicensedCutsceneMaps",
+          "public.app-category.games",
+          "27.1.1.2511875",
+          "Standalone-High",
+          "Standalone-Balanced",
+          "Standalone-Low",
+          "Standalone-VeryLow",
+          "Standalone-Custom"
+        ]
+      },
+      {
+        "index": 1,
+        "path_id": 2,
+        "byte_start": 1104,
+        "byte_size": 2556,
+        "type_index": 1,
+        "class_id": 13,
+        "file_offset": 2336,
+        "sha256": "b82c3301ef59e033002dee7d84d6a61ecf06005297412ff8133d17fb7ea1efdf",
+        "unity_class_name": "InputManager",
+        "printable_strings": [
+          "Horizontal",
+          "left",
+          "right",
+          "Vertical",
+          "down",
+          "Fire1",
+          "left ctrl",
+          "mouse 0",
+          "Fire2",
+          "left alt",
+          "mouse 1",
+          "Fire3",
+          "left shift",
+          "mouse 2",
+          "Jump",
+          "space",
+          "Mouse X",
+          "Mouse Y",
+          "Mouse ScrollWheel",
+          "Horizontal",
+          "Vertical",
+          "Fire1",
+          "joystick button 0",
+          "Fire2",
+          "joystick button 1",
+          "Fire3",
+          "joystick button 2",
+          "Jump",
+          "joystick button 3",
+          "Submit",
+          "return",
+          "joystick button 0",
+          "Submit",
+          "enter",
+          "Cancel",
+          "escape",
+          "joystick button 1",
+          "Enable Debug Button 1",
+          "left ctrl",
+          "joystick button 8",
+          "Enable Debug Button 2",
+          "backspace",
+          "joystick button 9",
+          "Debug Reset",
+          "left alt",
+          "joystick button 1",
+          "Debug Next",
+          "page down",
+          "joystick button 5",
+          "Debug Previous",
+          "page up",
+          "joystick button 4",
+          "Debug Validate",
+          "return",
+          "joystick button 0",
+          "Debug Persistent",
+          "right shift",
+          "joystick button 2",
+          "Debug Multiplier",
+          "left shift",
+          "joystick button 3",
+          "Debug Horizontal",
+          "left",
+          "right",
+          "Debug Vertical",
+          "down",
+          "Debug Vertical",
+          "down",
+          "Debug Horizontal",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "index": 2,
+        "path_id": 3,
+        "byte_start": 3664,
+        "byte_size": 680,
+        "type_index": 2,
+        "class_id": 78,
+        "file_offset": 4896,
+        "sha256": "68b729097f4cd0b1d10a9af625f51f2688c5ca633bc0769e12d742dba728306e",
+        "unity_class_name": "TagManager",
+        "printable_strings": [
+          "StadiumSeat",
+          "PropSpawner",
+          "ManagerRoot",
+          "Hair",
+          "HairCap",
+          "HairAccessory",
+          "Outfit",
+          "Skin",
+          "Recolorable",
+          "Beard",
+          "BeardCap",
+          "OutfitSecondary",
+          "OutfitTertiary",
+          "Environment",
+          "Default",
+          "TransparentFX",
+          "Ignore Raycast",
+          "Water",
+          "Lights",
+          "Field",
+          "Environment",
+          "MatchCharacterClick",
+          "ManagerOverlay",
+          "Character",
+          "Portrait",
+          "Default",
+          "Default",
+          "ReceivesDecals",
+          "LightIsolation",
+          "LightIsolation2",
+          "LightIsolation3",
+          "LightIsolation4",
+          "NoPostEffects",
+          "PitchShadows",
+          "FillLight",
+          "MatchBall"
+        ]
+      },
+      {
+        "index": 3,
+        "path_id": 4,
+        "byte_start": 4352,
+        "byte_size": 60,
+        "type_index": 3,
+        "class_id": 11,
+        "file_offset": 5584,
+        "sha256": "ac6c05e07f51b272b075f01fbfeff012ff42e228e8ba44209bc44e3df4b9e270",
+        "unity_class_name": "BuildSettings",
+        "printable_strings": []
+      },
+      {
+        "index": 4,
+        "path_id": 5,
+        "byte_start": 4416,
+        "byte_size": 15145,
+        "type_index": 4,
+        "class_id": 94,
+        "file_offset": 5648,
+        "sha256": "b358fe676fd6eb865677f0920a0a5af3c088bcee09c1599eae53a82ebb34ef08",
+        "unity_class_name": "GraphicsSettings",
+        "printable_strings": [
+          "Hidden/InternalErrorShader",
+          "Hidden/InternalClear",
+          "Hidden/Internal-Colored",
+          "Hidden/Internal-Loading",
+          "GUI/Text Shader",
+          "Hidden/FrameDebuggerRenderTargetDisplay",
+          "Legacy Shaders/Diffuse Fast",
+          "Legacy Shaders/Bumped Diffuse",
+          "Legacy Shaders/Specular",
+          "Legacy Shaders/Bumped Specular",
+          "Legacy Shaders/Diffuse Detail",
+          "Legacy Shaders/VertexLit",
+          "Legacy Shaders/Diffuse",
+          "Legacy Shaders/Parallax Diffuse",
+          "Legacy Shaders/Parallax Specular",
+          "Legacy Shaders/Self-Illumin/Diffuse",
+          "Legacy Shaders/Self-Illumin/Bumped Diffuse",
+          "Legacy Shaders/Self-Illumin/Specular",
+          "Legacy Shaders/Self-Illumin/Bumped Specular",
+          "Legacy Shaders/Self-Illumin/VertexLit",
+          "Legacy Shaders/Self-Illumin/Parallax Diffuse",
+          "Legacy Shaders/Self-Illumin/Parallax Specular",
+          "Hidden/Internal-StencilWrite",
+          "Legacy Shaders/Reflective/Diffuse",
+          "Legacy Shaders/Reflective/Bumped Diffuse",
+          "Legacy Shaders/Reflective/Specular",
+          "Legacy Shaders/Reflective/Bumped Specular",
+          "Legacy Shaders/Reflective/VertexLit",
+          "Legacy Shaders/Reflective/Bumped Unlit",
+          "Legacy Shaders/Reflective/Bumped VertexLit",
+          "Legacy Shaders/Reflective/Parallax Diffuse",
+          "Legacy Shaders/Reflective/Parallax Specular",
+          "Legacy Shaders/Transparent/Diffuse",
+          "Legacy Shaders/Transparent/Bumped Diffuse",
+          "Legacy Shaders/Transparent/Specular",
+          "Legacy Shaders/Transparent/Bumped Specular",
+          "Legacy Shaders/Transparent/VertexLit",
+          "Legacy Shaders/Transparent/Parallax Diffuse",
+          "Legacy Shaders/Transparent/Parallax Specular",
+          "Legacy Shaders/Lightmapped/VertexLit",
+          "Legacy Shaders/Lightmapped/Diffuse",
+          "Legacy Shaders/Lightmapped/Bumped Diffuse",
+          "Legacy Shaders/Lightmapped/Specular",
+          "Legacy Shaders/Lightmapped/Bumped Specular",
+          "Standard (Specular setup)",
+          "Standard",
+          "Autodesk Interactive",
+          "Legacy Shaders/Transparent/Cutout/VertexLit",
+          "Legacy Shaders/Transparent/Cutout/Diffuse",
+          "Legacy Shaders/Transparent/Cutout/Bumped Diffuse",
+          "Legacy Shaders/Transparent/Cutout/Specular",
+          "Legacy Shaders/Transparent/Cutout/Bumped Specular",
+          "Hidden/Internal-DepthNormalsTexture",
+          "Hidden/Internal-ScreenSpaceShadows",
+          "Hidden/Internal-CombineDepthNormals",
+          "Hidden/BlitCopy",
+          "Hidden/BlitCopyDepth",
+          "Hidden/ConvertTexture",
+          "Hidden/Internal-DeferredShading",
+          "Hidden/Internal-DeferredReflections",
+          "Hidden/Internal-MotionVectors",
+          "Legacy Shaders/Decal",
+          "FX/Flare",
+          "Hidden/Internal-Flare",
+          "Skybox/Cubemap",
+          "Skybox/6 Sided",
+          "Hidden/Internal-Halo",
+          "Skybox/Procedural",
+          "Hidden/BlitCopyWithDepth",
+          "Skybox/Panoramic",
+          "Hidden/BlitToDepth",
+          "Hidden/BlitToDepth_MSAA",
+          "Hidden/BlitCopyHDRTonemap",
+          "Hidden/BlitCopyHDRTonemappedToHDRTonemap",
+          "Hidden/Internal-DebugPattern",
+          "Hidden/BlitCopyHDRTonemappedToSDR",
+          "Legacy Shaders/Particles/Additive",
+          "Legacy Shaders/Particles/~Additive-Multiply",
+          "Legacy Shaders/Particles/Additive (Soft)",
+          "Legacy Shaders/Particles/Alpha Blended",
+          "Legacy Shaders/Particles/Multiply",
+          "Legacy Shaders/Particles/Multiply (Double)",
+          "Legacy Shaders/Particles/Alpha Blended Premultiply",
+          "Legacy Shaders/Particles/VertexLit Blended",
+          "Legacy Shaders/Particles/Anim Alpha Blended",
+          "Particles/Standard Surface",
+          "Particles/Standard Unlit",
+          "Hidden/Internal-GUITextureClip",
+          "Hidden/Internal-GUITextureClipText",
+          "Hidden/Internal-GUITexture",
+          "Hidden/Internal-GUITextureBlit",
+          "Hidden/Internal-GUIRoundedRect",
+          "Hidden/Internal-GUIRoundedRectWithColorPerBorder",
+          "Hidden/Internal-UIRDefault",
+          "Hidden/Internal-UIRAtlasBlitCopy",
+          "Hidden/Internal-UIE-ColorConversionBlit",
+          "Hidden/Nature/Terrain/Utilities",
+          "Hidden/TerrainEngine/Details/Vertexlit",
+          "Hidden/TerrainEngine/Details/WavingDoublePass",
+          "Hidden/TerrainEngine/Details/BillboardWavingDoublePass",
+          "Hidden/TerrainEngine/Splatmap/Diffuse-AddPass",
+          "Hidden/TerrainEngine/Splatmap/Diffuse-Base",
+          "Nature/Terrain/Diffuse",
+          "Hidden/TerrainEngine/Splatmap/Diffuse-BaseGen",
+          "Hidden/TerrainEngine/BillboardTree",
+          "Hidden/Nature/Tree Soft Occlusion Bark Rendertex",
+          "Nature/Tree Soft Occlusion Bark",
+          "Hidden/Nature/Tree Soft Occlusion Leaves Rendertex",
+          "Nature/Tree Soft Occlusion Leaves",
+          "Legacy Shaders/Transparent/Cutout/Soft Edge Unlit",
+          "Hidden/TerrainEngine/CameraFacingBillboardTree",
+          "Nature/Tree Creator Bark",
+          "Nature/Tree Creator Leaves",
+          "Hidden/Nature/Tree Creator Bark Rendertex",
+          "Hidden/Nature/Tree Creator Leaves Rendertex",
+          "Hidden/Nature/Tree Creator Bark Optimized",
+          "Hidden/Nature/Tree Creator Leaves Optimized",
+          "Nature/Tree Creator Leaves Fast",
+          "Hidden/Nature/Tree Creator Leaves Fast Optimized",
+          "Hidden/Nature/Tree Creator Albedo Rendertex"
+        ]
+      },
+      {
+        "index": 5,
+        "path_id": 6,
+        "byte_start": 19568,
+        "byte_size": 265528,
+        "type_index": 5,
+        "class_id": 116,
+        "file_offset": 20800,
+        "sha256": "4140e6807a03e56fc8c669619b2805a532fb43c47eab7665c804668558e67b2c",
+        "unity_class_name": "ShaderManager",
+        "printable_strings": [
+          "13z3",
+          "_fxl",
+          "KDH`",
+          "XXqW",
+          "4?/r",
+          "$4H<'",
+          "l\\K3",
+          "h[orL",
+          "Q8%EQ",
+          "&6)K",
+          "+O0U",
+          "J~HQ",
+          "+]]P",
+          "jH\"!w),2",
+          "v)R)",
+          "cNB-~",
+          "O\"-k",
+          "#pVz",
+          "?_D\\",
+          "T-Dq",
+          "6p<-",
+          "L]G!e",
+          "^>|$m",
+          "?QYz",
+          "q61P{",
+          "g51m",
+          "o 2S",
+          "&+@%",
+          "er/@",
+          "Tc)=",
+          "TA-G",
+          "\\*8_",
+          "K#+o/",
+          "wUtr",
+          "PJvt",
+          "-]:5h_",
+          "gv0<Bjk",
+          "3tyDO*[",
+          "d^Ib",
+          ")MG(",
+          "/9t::",
+          "xNXW",
+          "#\"jB",
+          "uw*k",
+          "Hy_m",
+          "wR[K",
+          "!w/Y",
+          "6<\"+8",
+          "fv/H",
+          ">~E`ou",
+          "qBU:",
+          "#hf]",
+          "A+;h\\",
+          "d.j'",
+          "8:;@",
+          "xhO=pv",
+          "85Gi",
+          "'!#`",
+          "!yaQ",
+          "&U>G",
+          "bY(f~",
+          "\"UWoQ",
+          "lgPrd",
+          ".)V[",
+          "h]X?",
+          "Y>n[",
+          "IjSu",
+          "?:r`",
+          "L3Nh",
+          "nmvb",
+          "?V;p#",
+          "Xr4J]s[",
+          "s/lQ",
+          "h cVU",
+          " GH<",
+          ")E>2]",
+          "ZkYkvB",
+          "z\\/Gp",
+          ")F/~",
+          "b9Oo",
+          "(hK&cD",
+          "Z)W26p0",
+          "\\]7o",
+          ",)w'",
+          "Pppm",
+          "k\\#O]V",
+          "D.hVJ}",
+          "{~D(",
+          "Y/A`",
+          "\\vW3H",
+          "CEci",
+          "H17hh",
+          "RnrHi",
+          "ogh1",
+          "821{",
+          "_*!]-",
+          "&$K@8",
+          "L!F+",
+          "KmMF",
+          "[}Fcqk",
+          "}5-R#",
+          "AOW}",
+          ";/m/",
+          "  h=",
+          "Z.jD",
+          "n?/=",
+          "5]&#",
+          "kAoEG%",
+          "n!4jb",
+          "X.7UV",
+          "rD0%",
+          "\\prg[;",
+          "`&P5T",
+          "jwaP",
+          "D!R)a",
+          "3\\LC",
+          "38kF",
+          "Mhl}",
+          "kY,8yZ",
+          "RaNX"
+        ]
+      },
+      {
+        "index": 6,
+        "path_id": 7,
+        "byte_start": 285104,
+        "byte_size": 952,
+        "type_index": 6,
+        "class_id": 30,
+        "file_offset": 286336,
+        "sha256": "8395ef1b4b6f08d0c4539f16fd6ba63a7a2a34e091153fd25dfa948f91ed90ff",
+        "unity_class_name": "Physics2DSettings",
+        "printable_strings": []
+      },
+      {
+        "index": 7,
+        "path_id": 8,
+        "byte_start": 286064,
+        "byte_size": 28,
+        "type_index": 7,
+        "class_id": 5,
+        "file_offset": 287296,
+        "sha256": "51a4297f9aa71c3e2658568d43179d0035b09634295ccd7985e04405cabfd85d",
+        "unity_class_name": "CameraSettings",
+        "printable_strings": []
+      },
+      {
+        "index": 8,
+        "path_id": 9,
+        "byte_start": 286096,
+        "byte_size": 0,
+        "type_index": 8,
+        "class_id": 98,
+        "file_offset": 287328,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "unity_class_name": "AudioManager",
+        "printable_strings": []
+      },
+      {
+        "index": 9,
+        "path_id": 10,
+        "byte_start": 286096,
+        "byte_size": 292,
+        "type_index": 9,
+        "class_id": 55,
+        "file_offset": 287328,
+        "sha256": "483b4dc3526489c343ff8aacc26165029ebeb04fefc7cd705502f37341cf8388",
+        "unity_class_name": "UnityConnectSettings",
+        "printable_strings": []
+      },
+      {
+        "index": 10,
+        "path_id": 11,
+        "byte_start": 286400,
+        "byte_size": 184,
+        "type_index": 10,
+        "class_id": 141,
+        "file_offset": 287632,
+        "sha256": "fcab518b8faae44eee0867320e446c6e0523f1b6f22eb0bccb3c0bec4bd1fc82",
+        "unity_class_name": "BuildTargetSettings",
+        "printable_strings": [
+          "Assets/Scenes/Production/BootToInit.unity",
+          "BacktraceCrashpadWindows",
+          "6000.3.18f1-custom",
+          "a888cc857b202c3004e0b20ef31ed6cbe3b6ac7a"
+        ]
+      },
+      {
+        "index": 11,
+        "path_id": 12,
+        "byte_start": 286592,
+        "byte_size": 1388,
+        "type_index": 11,
+        "class_id": 47,
+        "file_offset": 287824,
+        "sha256": "9d9854abae800e218e88e4b773f6bc119a0b5464c98d9fef6672b973366d35a3",
+        "unity_class_name": "QualitySettings",
+        "printable_strings": [
+          "Standalone-High",
+          "Standalone-Balanced",
+          "Standalone-Low",
+          "Standalone-VeryLow",
+          "Standalone-Custom",
+          "MG_LicenseData",
+          "ManagerMaps",
+          "PitchPerformanceMaps",
+          "LicensedCutsceneMaps",
+          "GoalNetMaps"
+        ]
+      },
+      {
+        "index": 12,
+        "path_id": 13,
+        "byte_start": 287984,
+        "byte_size": 100132,
+        "type_index": 12,
+        "class_id": 147,
+        "file_offset": 289216,
+        "sha256": "1a25f99887d53c9e9b7b511e5a8f90cd05ceace2e6b2b9478370fd506c6175e0",
+        "unity_class_name": "ResourceManager",
+        "printable_strings": [
+          "debuguicanvas",
+          "debuguipersistentcanvas",
+          "firstlooksettings",
+          "gadsmepreferences",
+          "materials/collider",
+          "materials/edgepicker",
+          "materials/facepicker",
+          "materials/invisibleface",
+          "materials/nodraw",
+          "materials/probuilderdefault",
+          "materials/trigger",
+          "materials/vertexpicker",
+          "performancetestruninfo",
+          "performancetestrunsettings",
+          "radiantgi/bluenoisegi128rgb",
+          "radiantgi/capturecamera",
+          "radiantgi/noisetex",
+          "radiantgi/radiantgi",
+          "radiantgi/radiantgi_blends",
+          "radiantgi/radiantgi_common",
+          "radiantgi/radiantgi_nfo",
+          "radiantgi/radiantgi_probing",
+          "radiantgi/radiantgi_raycast",
+          "radiantgi/radiantgi_rsm",
+          "radiantgi/radiantgi_tacum",
+          "radiantgi/radiantgi_upscale",
+          "radiantgi/radiantgi_widekernelfilter",
+          "radiantgi/radiantgicapture",
+          "radiantgi/radiantgicapture_normals",
+          "radiantgi/radiantgicapture_worldpos",
+          "radiantgi/radiantgidepthonly",
+          "radiantgi/radiantgidepthonly_include",
+          "radiantgi/radiantgiorganiclight",
+          "radiantgi/radiantgiorganiclightpass",
+          "shaders/beautifyaa",
+          "shaders/beautifyacesfitted",
+          "shaders/beautifyagx",
+          "shaders/beautifycaberration",
+          "shaders/beautifycolortemp",
+          "shaders/beautifycommon",
+          "shaders/beautifycore",
+          "shaders/beautifycore",
+          "shaders/beautifydistortion",
+          "shaders/beautifyppsdof",
+          "shaders/beautifyppsea",
+          "shaders/beautifyppsfilmgrain",
+          "shaders/beautifyppslum",
+          "shaders/beautifyppsoutline",
+          "shaders/beautifyppssf",
+          "shaders/depthonly",
+          "shaders/depthonly_include",
+          "shaders/depthonlyalphatest",
+          "shaders/depthonlyalphatest_include",
+          "shaders/depthonlywithobjectid",
+          "shaders/depthonlywithobjectid_include",
+          "shaders/depthonlywithobjectidalphatest",
+          "shaders/depthonlywithobjectidalphatest_include",
+          "ssr/bluenoisessr64",
+          "ssr/depthonly",
+          "ssr/depthonly_include",
+          "ssr/excludereflections",
+          "ssr/ssr",
+          "ssr/ssr_blends",
+          "ssr/ssr_blur",
+          "ssr/ssr_common",
+          "ssr/ssr_gbuf_pass",
+          "ssr/ssr_solve",
+          "ssr/ssr_surface_pass",
+          "ssr/ssr_tacum",
+          "ssr/unlitsothisisnotstripped",
+          "textures/bluenoise",
+          "textures/flarenoise",
+          "textures/gridbox_default",
+          "textures/lensdirt",
+          "umbra/shaders/common",
+          "umbra/shaders/contactshadows",
+          "umbra/shaders/shadowblur",
+          "umbra/shaders/shadowcast",
+          "umbra/shaders/transparent receiver/shadowfunctions",
+          "umbra/shaders/transparent receiver/shadowreceivertransparent",
+          "umbra/shaders/transparent receiver/shadowreceivertransparent",
+          "umbra/shaders/transparent receiver/transparent floor",
+          "umbra/shaders/umbrascreenspaceshadows",
+          "umbra/textures/noisetex"
+        ]
+      },
+      {
+        "index": 13,
+        "path_id": 14,
+        "byte_start": 388128,
+        "byte_size": 372,
+        "type_index": 13,
+        "class_id": 126,
+        "file_offset": 389360,
+        "sha256": "591c4f26ce501cc8f5434b77b021aa0e335d927723cdbcf1e07d40b7d9acf648",
+        "unity_class_name": "NavMeshProjectSettings",
+        "printable_strings": [
+          "Walkable",
+          "Not Walkable",
+          "Jump",
+          "Humanoid"
+        ]
+      },
+      {
+        "index": 14,
+        "path_id": 15,
+        "byte_start": 388512,
+        "byte_size": 308,
+        "type_index": 14,
+        "class_id": 19,
+        "file_offset": 389744,
+        "sha256": "0c3a6167769672666bfb302b36ad6a7cf9b9a71538667cd69cc215e2005daabc",
+        "unity_class_name": "PhysicsManager",
+        "printable_strings": []
+      },
+      {
+        "index": 15,
+        "path_id": 17,
+        "byte_start": 388832,
+        "byte_size": 0,
+        "type_index": 15,
+        "class_id": 300,
+        "file_offset": 390064,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "unity_class_name": "GridSettings",
+        "printable_strings": []
+      },
+      {
+        "index": 16,
+        "path_id": 19,
+        "byte_start": 388832,
+        "byte_size": 0,
+        "type_index": 16,
+        "class_id": 1403656975,
+        "file_offset": 390064,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "unity_class_name": "ClusterInputManager",
+        "printable_strings": []
+      },
+      {
+        "index": 17,
+        "path_id": 20,
+        "byte_start": 388832,
+        "byte_size": 116,
+        "type_index": 17,
+        "class_id": 937362698,
+        "file_offset": 390064,
+        "sha256": "b94e2a53a138a23e73f9609f29acd9b9ca2589b515a86f22f9b6a59e8e5bf223",
+        "unity_class_name": "VFXManager",
+        "printable_strings": []
+      },
+      {
+        "index": 18,
+        "path_id": 21,
+        "byte_start": 388960,
+        "byte_size": 4,
+        "type_index": 18,
+        "class_id": 655991488,
+        "file_offset": 390192,
+        "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178",
+        "unity_class_name": "XRSettings",
+        "printable_strings": []
+      }
+    ]
+  },
+  "globalgamemanagers_assets": {
+    "source": "<BYOG_PATH> Manager 27\\fm_Data\\globalgamemanagers.assets",
+    "file_sha256": "02bb6e66da032f42fd6dc6f5ed39aea39d432468b986d954a0dcffe3b8de595e",
+    "summary": {
+      "version": 22,
+      "unity_version": "6000.3.18f1-custom",
+      "target_platform": 19,
+      "type_tree_enabled": false,
+      "endian": "little",
+      "type_count": 50,
+      "object_count": 6007,
+      "object_class_counts": {
+        "150": 1,
+        "21": 1,
+        "28": 51,
+        "43": 1,
+        "48": 66,
+        "72": 18,
+        "115": 5790,
+        "213": 2,
+        "114": 77
+      },
+      "script_type_count": 42,
+      "external_count": 2,
+      "reference_type_count": 17,
+      "data_offset": 147360,
+      "metadata_size": 147308,
+      "file_size": 1878296,
+      "metadata_end": 147356,
+      "object_table_offset": 1904,
+      "object_table_end": 146072,
+      "metadata_consumed": 147308,
+      "metadata_trailing": "",
+      "source": "<BYOG_PATH> Manager 27\\fm_Data\\globalgamemanagers.assets"
+    },
+    "object_count": 6007,
+    "selected_named_objects": [
+      {
+        "index": 2,
+        "path_id": 3,
+        "byte_start": 677216,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 824576,
+        "sha256": "acb65e950a272d63b62ca9fa4d968fb69e0187669835b08321760892917de500",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_9",
+        "printable_strings": [
+          "LDR_LLL1_9",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 3,
+        "path_id": 4,
+        "byte_start": 677376,
+        "byte_size": 168,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 824736,
+        "sha256": "fccbcd718e78b989a8153bfc28496f604e6347b7ac8c3042e498fc1273f862d7",
+        "unity_class_name": "Texture2D",
+        "first_string": "sports-interactive-logo",
+        "printable_strings": [
+          "sports-interactive-logo",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 4,
+        "path_id": 5,
+        "byte_start": 677552,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 824912,
+        "sha256": "81f19eb2940ff50aaa15b9a609a82fe29f859192b5ae7e571a6c5f8dbb06f70f",
+        "unity_class_name": "Texture2D",
+        "first_string": "Medium01",
+        "printable_strings": [
+          "Medium01",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 5,
+        "path_id": 6,
+        "byte_start": 677712,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 825072,
+        "sha256": "8b36387a718fbf4aa85c4a4fba882121dcba7f189750b732928923bb17d0d96a",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_23",
+        "printable_strings": [
+          "LDR_LLL1_23",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 6,
+        "path_id": 7,
+        "byte_start": 677872,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 825232,
+        "sha256": "e2c9f04f60ee20fbe5540be8bbeff4673d664dba6d7c5244dfcd14e5ee6c568a",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_2",
+        "printable_strings": [
+          "LDR_LLL1_2",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 7,
+        "path_id": 8,
+        "byte_start": 678032,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 825392,
+        "sha256": "f06043b80ca7855fadba4e5a49c37d0ff8205beff80dcd26f6fed5a32b8dbf19",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_17",
+        "printable_strings": [
+          "LDR_LLL1_17",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 8,
+        "path_id": 9,
+        "byte_start": 678192,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 825552,
+        "sha256": "511f5cb2d61b4df68ca9dc71edbf7f7ff518f7bcc62f7fce270fc4c3d8617ffa",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_31",
+        "printable_strings": [
+          "LDR_LLL1_31",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 9,
+        "path_id": 10,
+        "byte_start": 678352,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 825712,
+        "sha256": "0b0d418e64a00f8ddbcb358c4581bccfb6e994414a3a567ad57ab6b7fd5898f3",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_25",
+        "printable_strings": [
+          "LDR_LLL1_25",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 10,
+        "path_id": 11,
+        "byte_start": 678512,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 825872,
+        "sha256": "778512827b3cc8b48d11806c9dee28e7d7663ccc88397b046d8753d7445b1a99",
+        "unity_class_name": "Texture2D",
+        "first_string": "DebugFont",
+        "printable_strings": [
+          "DebugFont",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 11,
+        "path_id": 12,
+        "byte_start": 678672,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826032,
+        "sha256": "31d85e1fd1624749426dbca8d33a9d4c4784412add7505f79607b9bf89213842",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_4",
+        "printable_strings": [
+          "LDR_LLL1_4",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 12,
+        "path_id": 13,
+        "byte_start": 678832,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826192,
+        "sha256": "7988cc3f42e59c1f33c2544c02a7ac321607e1e22059a9dfb5d071e4ddc4fc70",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_6",
+        "printable_strings": [
+          "LDR_LLL1_6",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 13,
+        "path_id": 14,
+        "byte_start": 678992,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826352,
+        "sha256": "c83790ff60ed711d65f605238ba9978b2b8970690d883a4e909a91cb0ed4b65c",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_14",
+        "printable_strings": [
+          "LDR_LLL1_14",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 14,
+        "path_id": 15,
+        "byte_start": 679152,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826512,
+        "sha256": "ccc217c25513aa58bed58c56532cb7b621f27806ce1c5f7b1753d14046c97d17",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_15",
+        "printable_strings": [
+          "LDR_LLL1_15",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 15,
+        "path_id": 16,
+        "byte_start": 679312,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826672,
+        "sha256": "4c8a6a44aac3bb3b236cf586ff062758d27f021cc427a5dac16b08e20c0b97f1",
+        "unity_class_name": "Texture2D",
+        "first_string": "Medium05",
+        "printable_strings": [
+          "Medium05",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 16,
+        "path_id": 17,
+        "byte_start": 679472,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826832,
+        "sha256": "7fa1df7f866a8e07f36248462f8c46465a14c6ad09dec808cd6301a0d13fb249",
+        "unity_class_name": "Texture2D",
+        "first_string": "SearchTex",
+        "printable_strings": [
+          "SearchTex",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 17,
+        "path_id": 18,
+        "byte_start": 679632,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 826992,
+        "sha256": "902f8a7c0c8490869502192c7b56dc104015b7e0e3d72b38fb622575bd9bf93e",
+        "unity_class_name": "Texture2D",
+        "first_string": "Large02",
+        "printable_strings": [
+          "Large02",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 18,
+        "path_id": 19,
+        "byte_start": 679792,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 827152,
+        "sha256": "9506da48114b51c1b7197478bcc41e602708d37446d2ea823fc5c2fa33d07c12",
+        "unity_class_name": "Texture2D",
+        "first_string": "Thin01",
+        "printable_strings": [
+          "Thin01",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 19,
+        "path_id": 20,
+        "byte_start": 679952,
+        "byte_size": 172,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 827312,
+        "sha256": "eff696bdc7a42943ca440a2cbd82c483c0201ea9d23afbb98679344b14386486",
+        "unity_class_name": "Texture2D",
+        "first_string": "ProbeVolumeNumbersDisplayTex",
+        "printable_strings": [
+          "ProbeVolumeNumbersDisplayTex",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 20,
+        "path_id": 21,
+        "byte_start": 680128,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 827488,
+        "sha256": "a8e329b467ea1eec42d9967e5c294272acd020b7cbdf866eb8d119c9518eafc2",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_3",
+        "printable_strings": [
+          "LDR_LLL1_3",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 21,
+        "path_id": 22,
+        "byte_start": 680288,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 827648,
+        "sha256": "9dd2bdebd281236c765009b8e59456c5189c754bfb8623a62ba80fa566597cde",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_0",
+        "printable_strings": [
+          "LDR_LLL1_0",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 22,
+        "path_id": 23,
+        "byte_start": 680448,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 827808,
+        "sha256": "70b0620c269654ed9e156f05636ea070830b9a69edc9d1ca88aa5df932965700",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_30",
+        "printable_strings": [
+          "LDR_LLL1_30",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 23,
+        "path_id": 24,
+        "byte_start": 680608,
+        "byte_size": 4220,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 827968,
+        "sha256": "61c16df74900d5f685b128ffc7c4408a9a2a7d7fa24a6096629316ce6e11c2a0",
+        "unity_class_name": "Texture2D",
+        "first_string": "pointer_1x",
+        "printable_strings": [
+          "pointer_1x",
+          "o(-:",
+          "oeir",
+          "oeir",
+          "oeir",
+          "oeir",
+          "peir",
+          "oeir",
+          "peir",
+          "oeir",
+          "peir",
+          "oeir",
+          "oeir",
+          "oeir",
+          "peir",
+          "oeir",
+          "oeir",
+          "oeir",
+          "o)-:"
+        ]
+      },
+      {
+        "index": 24,
+        "path_id": 25,
+        "byte_start": 684832,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 832192,
+        "sha256": "9796d479cb6cb0140bfa9d871682b88143341c5db3cb3c89e8899213319242e9",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_10",
+        "printable_strings": [
+          "LDR_LLL1_10",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 25,
+        "path_id": 26,
+        "byte_start": 684992,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 832352,
+        "sha256": "5fe03b49ab9d96572b39ca3d29eab66da97a7ad34094fa5fdd93aa830aa716a3",
+        "unity_class_name": "Texture2D",
+        "first_string": "Medium03",
+        "printable_strings": [
+          "Medium03",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 26,
+        "path_id": 27,
+        "byte_start": 685152,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 832512,
+        "sha256": "94083306436bd76994c12800cbef4cd3a84db18fe3bc5d1766d0acd2cfa85ec9",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_16",
+        "printable_strings": [
+          "LDR_LLL1_16",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 27,
+        "path_id": 28,
+        "byte_start": 685312,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 832672,
+        "sha256": "beefbe883d87197e5bc9539e37aafb6fe21e3676699d13fb9f00fa82362ccd13",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_24",
+        "printable_strings": [
+          "LDR_LLL1_24",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 28,
+        "path_id": 29,
+        "byte_start": 685472,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 832832,
+        "sha256": "8d4efaccde94d6b4f12e291f808e1f27c72e16cdd7de09ddda1e886f4983a6ee",
+        "unity_class_name": "Texture2D",
+        "first_string": "Medium06",
+        "printable_strings": [
+          "Medium06",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 29,
+        "path_id": 30,
+        "byte_start": 685632,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 832992,
+        "sha256": "55398f30126db5d22f97b2de2316f1313be786f52bc9ae5435616ad42e25a171",
+        "unity_class_name": "Texture2D",
+        "first_string": "Medium04",
+        "printable_strings": [
+          "Medium04",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 30,
+        "path_id": 31,
+        "byte_start": 685792,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 833152,
+        "sha256": "daeb963f7c0af4215263ac006550ca613ed3e06a0a80d409829f5762fd66a802",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_12",
+        "printable_strings": [
+          "LDR_LLL1_12",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 31,
+        "path_id": 32,
+        "byte_start": 685952,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 833312,
+        "sha256": "971809498b9efff22c0f8fdc6514c9ffcbb8f86b85b45ed8628e3d178ee2d710",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_7",
+        "printable_strings": [
+          "LDR_LLL1_7",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 32,
+        "path_id": 33,
+        "byte_start": 686112,
+        "byte_size": 168,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 833472,
+        "sha256": "72f05f8778c9f8f112072b1ba7870db459aac4c2a46edd96cde71025658ec499",
+        "unity_class_name": "Texture2D",
+        "first_string": "football_manager_logo",
+        "printable_strings": [
+          "football_manager_logo",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 33,
+        "path_id": 34,
+        "byte_start": 686288,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 833648,
+        "sha256": "1699b47f84914d07dec9ab365c42d6ad29346904919afe2ad2ddf6aee7593b44",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_27",
+        "printable_strings": [
+          "LDR_LLL1_27",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 34,
+        "path_id": 35,
+        "byte_start": 686448,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 833808,
+        "sha256": "941a359ba7991cef33e3ae32d4b1549a0c2bc9ec8bad374fce29c4f0b97ef531",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_20",
+        "printable_strings": [
+          "LDR_LLL1_20",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 35,
+        "path_id": 36,
+        "byte_start": 686608,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 833968,
+        "sha256": "47a70196e095b5f8cf9bb07d7ecdb349c7914e4d0c20f72134ff5e6efcd4581c",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_26",
+        "printable_strings": [
+          "LDR_LLL1_26",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 36,
+        "path_id": 37,
+        "byte_start": 686768,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 834128,
+        "sha256": "8ffe2fbbfb3edf027f6fd112b22848bcb91471959e5b6ca04ca2bd5d0e146920",
+        "unity_class_name": "Texture2D",
+        "first_string": "AreaTex",
+        "printable_strings": [
+          "AreaTex",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 37,
+        "path_id": 38,
+        "byte_start": 686928,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 834288,
+        "sha256": "cd59bdab537875b554943bb7c64290252e2c6a30b8dcf0d12af3f6811915c824",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_18",
+        "printable_strings": [
+          "LDR_LLL1_18",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 38,
+        "path_id": 39,
+        "byte_start": 687088,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 834448,
+        "sha256": "b01c855bf238ff527362ed05b3e349ec29315c978ca613c485e1a00cce21e4a0",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_19",
+        "printable_strings": [
+          "LDR_LLL1_19",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 39,
+        "path_id": 40,
+        "byte_start": 687248,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 834608,
+        "sha256": "6dccb56b544296587ad178a651bda4e9da54ec98b6bb9dfa295eeed38c3386af",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_1",
+        "printable_strings": [
+          "LDR_LLL1_1",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 40,
+        "path_id": 41,
+        "byte_start": 687408,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 834768,
+        "sha256": "1e592ebd57353633ec2ade0f395bb27471aa3c2c77e25890f0ccdd0c00002844",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_13",
+        "printable_strings": [
+          "LDR_LLL1_13",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 41,
+        "path_id": 42,
+        "byte_start": 687568,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 834928,
+        "sha256": "aea17c9b966eab11a7145067018ee34d236dbe375020625df398b6a1beb4539a",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_21",
+        "printable_strings": [
+          "LDR_LLL1_21",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 42,
+        "path_id": 43,
+        "byte_start": 687728,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 835088,
+        "sha256": "0a444271896222ee5a735a12565ccb1cdfd84841a8c749858f5ed7c4395b3133",
+        "unity_class_name": "Texture2D",
+        "first_string": "Thin02",
+        "printable_strings": [
+          "Thin02",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 43,
+        "path_id": 44,
+        "byte_start": 687888,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 835248,
+        "sha256": "360302e628a4c14b474199dbaad540b46f775d2c51952cc33ddc6d75defccd39",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_0",
+        "printable_strings": [
+          "LDR_LLL1_0",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 44,
+        "path_id": 45,
+        "byte_start": 688048,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 835408,
+        "sha256": "3804e517a71b056cc4599e64f0c274d58a8f4d9d0edb24a55f70481901043292",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_5",
+        "printable_strings": [
+          "LDR_LLL1_5",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 45,
+        "path_id": 46,
+        "byte_start": 688208,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 835568,
+        "sha256": "990cf616a469e62d98f96c5f6dc07ea7f8453f668c14a262abac2247140260f0",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_8",
+        "printable_strings": [
+          "LDR_LLL1_8",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 46,
+        "path_id": 47,
+        "byte_start": 688368,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 835728,
+        "sha256": "acf04691d339dea2ec95957910bbc72340f3af5053853327fc0fb14ea91d8a7f",
+        "unity_class_name": "Texture2D",
+        "first_string": "Medium02",
+        "printable_strings": [
+          "Medium02",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 47,
+        "path_id": 48,
+        "byte_start": 688528,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 835888,
+        "sha256": "d6600730c0d1b0c1f3ec040311d048fe864834df191c1ecacc606fc7456d18bc",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_22",
+        "printable_strings": [
+          "LDR_LLL1_22",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 48,
+        "path_id": 49,
+        "byte_start": 688688,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 836048,
+        "sha256": "2f887eb669afeb04d2093a0ba7aed04c522614c8a72b5700414ce23e167e4b38",
+        "unity_class_name": "Texture2D",
+        "first_string": "BayerMatrix",
+        "printable_strings": [
+          "BayerMatrix",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 49,
+        "path_id": 50,
+        "byte_start": 688848,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 836208,
+        "sha256": "8feecbb1e1dcf4d04102f723b4d5de989ca2540ad9402ecb7fdd5232f28344ad",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_29",
+        "printable_strings": [
+          "LDR_LLL1_29",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 50,
+        "path_id": 51,
+        "byte_start": 689008,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 836368,
+        "sha256": "3075521899cde5dbc3941f7fa38e560b7daa640e99ff252995d08c9281a7d73c",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_11",
+        "printable_strings": [
+          "LDR_LLL1_11",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 51,
+        "path_id": 52,
+        "byte_start": 689168,
+        "byte_size": 152,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 836528,
+        "sha256": "1d034c3951df8111f2c266a95c64043d00cf89ea2bc16fee1032e4b05650e424",
+        "unity_class_name": "Texture2D",
+        "first_string": "Large01",
+        "printable_strings": [
+          "Large01",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 52,
+        "path_id": 53,
+        "byte_start": 689328,
+        "byte_size": 156,
+        "type_index": 3,
+        "class_id": 28,
+        "file_offset": 836688,
+        "sha256": "474ec31ee2e1117aa5044fc4c3fb6d7e5098598e06fa8695c471042771d1058e",
+        "unity_class_name": "Texture2D",
+        "first_string": "LDR_LLL1_28",
+        "printable_strings": [
+          "LDR_LLL1_28",
+          "globalgamemanagers.assets.resS"
+        ]
+      },
+      {
+        "index": 5928,
+        "path_id": 5929,
+        "byte_start": 1703392,
+        "byte_size": 5184,
+        "type_index": 7,
+        "class_id": 213,
+        "file_offset": 1850752,
+        "sha256": "5051a0be4cd111f5d8c701356ac66a7c3781dc614b74ff78ea7bd4481dcbca29",
+        "unity_class_name": "Sprite",
+        "first_string": "sports-interactive-logo",
+        "printable_strings": [
+          "sports-interactive-logo",
+          "*f-3",
+          "fff?",
+          "h@)\\",
+          "h@ff",
+          "Ga@{",
+          "33S@q=",
+          "Q@)\\",
+          "(L@33#",
+          "I@ff&",
+          "+@ffF",
+          "?q=j",
+          "?)\\o",
+          "?q=j@",
+          "?33s@",
+          "Q8?=",
+          ">q=z@",
+          "q=z@",
+          "33s@",
+          "q=j@",
+          "33S@",
+          "p}@R",
+          "zt@)\\",
+          "33s@",
+          "33s@="
+        ]
+      },
+      {
+        "index": 5929,
+        "path_id": 5930,
+        "byte_start": 1708576,
+        "byte_size": 1648,
+        "type_index": 7,
+        "class_id": 213,
+        "file_offset": 1855936,
+        "sha256": "92d2faf11d772f5fa603d56855887b7d59e209fc633044cb80fa71660362b13f",
+        "unity_class_name": "Sprite",
+        "first_string": "football_manager_logo",
+        "printable_strings": [
+          "football_manager_logo",
+          "z@fff?",
+          "q=j@",
+          "i@)\\",
+          "^@ff",
+          "ffV@",
+          "W@q=J",
+          "ffV@",
+          ")\\O@",
+          "QH@\\",
+          ")\\O@",
+          "ffF@",
+          "ffF@)\\",
+          "(<@=",
+          ":@q="
+        ]
+      },
+      {
+        "index": 5930,
+        "path_id": 5931,
+        "byte_start": 1710224,
+        "byte_size": 120,
+        "type_index": 8,
+        "class_id": 114,
+        "file_offset": 1857584,
+        "sha256": "e3adb96e43c51d251e01eb6dd660dc62fc9e8f57081ae36b60a99282e6a81b5c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Tonemapping",
+        "printable_strings": [
+          "Tonemapping"
+        ]
+      },
+      {
+        "index": 5931,
+        "path_id": 5932,
+        "byte_start": 1710352,
+        "byte_size": 836,
+        "type_index": 9,
+        "class_id": 114,
+        "file_offset": 1857712,
+        "sha256": "11626d19296efee8ae4d5fcde6bd1321e52835433476628e3b1803bcbe80e1c9",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ShinyScreenSpaceRaytracedReflections",
+        "printable_strings": [
+          "ShinyScreenSpaceRaytracedReflections",
+          ">PUU?PU"
+        ]
+      },
+      {
+        "index": 5932,
+        "path_id": 5933,
+        "byte_start": 1711200,
+        "byte_size": 68,
+        "type_index": 10,
+        "class_id": 114,
+        "file_offset": 1858560,
+        "sha256": "9e9273bc69c66836fb19b408015ac0969365d9b6907a0592e306eec879ed5f03",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantShadowMapRenderFeature",
+        "printable_strings": [
+          "RadiantShadowMapRenderFeature"
+        ]
+      },
+      {
+        "index": 5933,
+        "path_id": 5934,
+        "byte_start": 1711280,
+        "byte_size": 68,
+        "type_index": 10,
+        "class_id": 114,
+        "file_offset": 1858640,
+        "sha256": "9e9273bc69c66836fb19b408015ac0969365d9b6907a0592e306eec879ed5f03",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantShadowMapRenderFeature",
+        "printable_strings": [
+          "RadiantShadowMapRenderFeature"
+        ]
+      },
+      {
+        "index": 5934,
+        "path_id": 5935,
+        "byte_start": 1711360,
+        "byte_size": 84,
+        "type_index": 11,
+        "class_id": 114,
+        "file_offset": 1858720,
+        "sha256": "71629b29894e96f4a712450ca1d568143e5212c7c4a7c75d8369690cbb1f115c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UnpremultiplyAlphaRendererFeature",
+        "printable_strings": [
+          "UnpremultiplyAlphaRendererFeature"
+        ]
+      },
+      {
+        "index": 5935,
+        "path_id": 5936,
+        "byte_start": 1711456,
+        "byte_size": 68,
+        "type_index": 12,
+        "class_id": 114,
+        "file_offset": 1858816,
+        "sha256": "1f8adfe56d8a78c60e2652f57984f518e23cc78ff6107c5fb6b27d4686754007",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "PaniniProjection",
+        "printable_strings": [
+          "PaniniProjection"
+        ]
+      },
+      {
+        "index": 5936,
+        "path_id": 5937,
+        "byte_start": 1711536,
+        "byte_size": 88,
+        "type_index": 13,
+        "class_id": 114,
+        "file_offset": 1858896,
+        "sha256": "fb03a46f8fefc0fcc9a102778e89fcd21d8b2bfd99343d29724e84809204e5e3",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RoughnessDebugRenderFeature",
+        "printable_strings": [
+          "RoughnessDebugRenderFeature"
+        ]
+      },
+      {
+        "index": 5937,
+        "path_id": 5938,
+        "byte_start": 1711632,
+        "byte_size": 88,
+        "type_index": 13,
+        "class_id": 114,
+        "file_offset": 1858992,
+        "sha256": "fb03a46f8fefc0fcc9a102778e89fcd21d8b2bfd99343d29724e84809204e5e3",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RoughnessDebugRenderFeature",
+        "printable_strings": [
+          "RoughnessDebugRenderFeature"
+        ]
+      },
+      {
+        "index": 5938,
+        "path_id": 5939,
+        "byte_start": 1711728,
+        "byte_size": 80,
+        "type_index": 14,
+        "class_id": 114,
+        "file_offset": 1859088,
+        "sha256": "6940790836b31e58c5b83fd1999a98b85268c358e1b9a7cf9cd50dd5955192c1",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "MotionBlur",
+        "printable_strings": [
+          "MotionBlur"
+        ]
+      },
+      {
+        "index": 5939,
+        "path_id": 5940,
+        "byte_start": 1711808,
+        "byte_size": 72,
+        "type_index": 15,
+        "class_id": 114,
+        "file_offset": 1859168,
+        "sha256": "1128c58739fa7f94c97e9ff31d2f6ab2e512a651d2bbecec0875fd5269e0cde2",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantRenderFeature",
+        "printable_strings": [
+          "RadiantRenderFeature"
+        ]
+      },
+      {
+        "index": 5940,
+        "path_id": 5941,
+        "byte_start": 1711888,
+        "byte_size": 64,
+        "type_index": 16,
+        "class_id": 114,
+        "file_offset": 1859248,
+        "sha256": "31370e84911a8fdccce3b7efe331c8ea4b1a9fbc539f4187b1b09846c8192452",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "FieldColourCaptureFeature",
+        "printable_strings": [
+          "FieldColourCaptureFeature"
+        ]
+      },
+      {
+        "index": 5941,
+        "path_id": 5942,
+        "byte_start": 1711952,
+        "byte_size": 64,
+        "type_index": 16,
+        "class_id": 114,
+        "file_offset": 1859312,
+        "sha256": "31370e84911a8fdccce3b7efe331c8ea4b1a9fbc539f4187b1b09846c8192452",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "FieldColourCaptureFeature",
+        "printable_strings": [
+          "FieldColourCaptureFeature"
+        ]
+      },
+      {
+        "index": 5942,
+        "path_id": 5943,
+        "byte_start": 1712016,
+        "byte_size": 104,
+        "type_index": 17,
+        "class_id": 114,
+        "file_offset": 1859376,
+        "sha256": "327883acefe9d21e35b8c85189ef3775426d279af7f03663c2719029ae4570b7",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorblindRendererFeature",
+        "printable_strings": [
+          "ColorblindRendererFeature"
+        ]
+      },
+      {
+        "index": 5943,
+        "path_id": 5944,
+        "byte_start": 1712128,
+        "byte_size": 104,
+        "type_index": 17,
+        "class_id": 114,
+        "file_offset": 1859488,
+        "sha256": "327883acefe9d21e35b8c85189ef3775426d279af7f03663c2719029ae4570b7",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorblindRendererFeature",
+        "printable_strings": [
+          "ColorblindRendererFeature"
+        ]
+      },
+      {
+        "index": 5944,
+        "path_id": 5945,
+        "byte_start": 1712240,
+        "byte_size": 88,
+        "type_index": 18,
+        "class_id": 114,
+        "file_offset": 1859600,
+        "sha256": "a768c0689e486fe6d87cf86ec68a448a8a8228764ea28c42ae12ac58edcfcc18",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "FilmGrain",
+        "printable_strings": [
+          "FilmGrain"
+        ]
+      },
+      {
+        "index": 5945,
+        "path_id": 5946,
+        "byte_start": 1712336,
+        "byte_size": 104,
+        "type_index": 19,
+        "class_id": 114,
+        "file_offset": 1859696,
+        "sha256": "379ae1c997f3e5895029bb8c7e05da19d0a2ae905db24c245363d92b023b8463",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorAdjustments",
+        "printable_strings": [
+          "ColorAdjustments"
+        ]
+      },
+      {
+        "index": 5946,
+        "path_id": 5947,
+        "byte_start": 1712448,
+        "byte_size": 112,
+        "type_index": 20,
+        "class_id": 114,
+        "file_offset": 1859808,
+        "sha256": "8e2066180e4990110a42a1ac300743fdce047c8ba4a428926d8e718d4fa533df",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "LiftGammaGain",
+        "printable_strings": [
+          "LiftGammaGain"
+        ]
+      },
+      {
+        "index": 5947,
+        "path_id": 5948,
+        "byte_start": 1712560,
+        "byte_size": 88,
+        "type_index": 13,
+        "class_id": 114,
+        "file_offset": 1859920,
+        "sha256": "fb03a46f8fefc0fcc9a102778e89fcd21d8b2bfd99343d29724e84809204e5e3",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RoughnessDebugRenderFeature",
+        "printable_strings": [
+          "RoughnessDebugRenderFeature"
+        ]
+      },
+      {
+        "index": 5948,
+        "path_id": 5949,
+        "byte_start": 1712656,
+        "byte_size": 88,
+        "type_index": 13,
+        "class_id": 114,
+        "file_offset": 1860016,
+        "sha256": "fb03a46f8fefc0fcc9a102778e89fcd21d8b2bfd99343d29724e84809204e5e3",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RoughnessDebugRenderFeature",
+        "printable_strings": [
+          "RoughnessDebugRenderFeature"
+        ]
+      },
+      {
+        "index": 5949,
+        "path_id": 5950,
+        "byte_start": 1712752,
+        "byte_size": 80,
+        "type_index": 21,
+        "class_id": 114,
+        "file_offset": 1860112,
+        "sha256": "ca7320e987dfc11c0511b615737bf84311437145a3a28dc106de53c565d7605d",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ShinySSRR",
+        "printable_strings": [
+          "ShinySSRR"
+        ]
+      },
+      {
+        "index": 5950,
+        "path_id": 5951,
+        "byte_start": 1712832,
+        "byte_size": 80,
+        "type_index": 21,
+        "class_id": 114,
+        "file_offset": 1860192,
+        "sha256": "ca7320e987dfc11c0511b615737bf84311437145a3a28dc106de53c565d7605d",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ShinySSRR",
+        "printable_strings": [
+          "ShinySSRR"
+        ]
+      },
+      {
+        "index": 5951,
+        "path_id": 5952,
+        "byte_start": 1712912,
+        "byte_size": 396,
+        "type_index": 22,
+        "class_id": 114,
+        "file_offset": 1860272,
+        "sha256": "5a1729cde914dbecc4aa65aac4dc4996a372861288f93beda7df74e46383c62b",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "FullScreenFog",
+        "printable_strings": [
+          "FullScreenFog",
+          "333?"
+        ]
+      },
+      {
+        "index": 5952,
+        "path_id": 5953,
+        "byte_start": 1713312,
+        "byte_size": 68,
+        "type_index": 10,
+        "class_id": 114,
+        "file_offset": 1860672,
+        "sha256": "9e9273bc69c66836fb19b408015ac0969365d9b6907a0592e306eec879ed5f03",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantShadowMapRenderFeature",
+        "printable_strings": [
+          "RadiantShadowMapRenderFeature"
+        ]
+      },
+      {
+        "index": 5953,
+        "path_id": 5954,
+        "byte_start": 1713392,
+        "byte_size": 72,
+        "type_index": 15,
+        "class_id": 114,
+        "file_offset": 1860752,
+        "sha256": "f7997dbe2876112113d5d8b903c2492ecac9d47f931b011667618dc3886b0297",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantRenderFeature",
+        "printable_strings": [
+          "RadiantRenderFeature"
+        ]
+      },
+      {
+        "index": 5954,
+        "path_id": 5955,
+        "byte_start": 1713472,
+        "byte_size": 72,
+        "type_index": 15,
+        "class_id": 114,
+        "file_offset": 1860832,
+        "sha256": "f7997dbe2876112113d5d8b903c2492ecac9d47f931b011667618dc3886b0297",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantRenderFeature",
+        "printable_strings": [
+          "RadiantRenderFeature"
+        ]
+      },
+      {
+        "index": 5955,
+        "path_id": 5956,
+        "byte_start": 1713552,
+        "byte_size": 164,
+        "type_index": 23,
+        "class_id": 114,
+        "file_offset": 1860912,
+        "sha256": "e6ab580aa99d885c2bb9ca6544b22f28d587bbbcbd63f7ad3f79e3ce18c163f6",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Bloom",
+        "printable_strings": [
+          "Bloom",
+          "fff?",
+          "333?"
+        ]
+      },
+      {
+        "index": 5956,
+        "path_id": 5957,
+        "byte_start": 1713728,
+        "byte_size": 96,
+        "type_index": 24,
+        "class_id": 114,
+        "file_offset": 1861088,
+        "sha256": "4823c6c9825b0d4afcfb2483d591871e238c55b5a98a7417d76d21f96140fbda",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "SplitToning",
+        "printable_strings": [
+          "SplitToning"
+        ]
+      },
+      {
+        "index": 5957,
+        "path_id": 5958,
+        "byte_start": 1713824,
+        "byte_size": 100,
+        "type_index": 25,
+        "class_id": 114,
+        "file_offset": 1861184,
+        "sha256": "28d8dc380e6df419d196e2f99a71fc01779d40fe0838d2c25f81a6ba614a2650",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Vignette",
+        "printable_strings": [
+          "Vignette"
+        ]
+      },
+      {
+        "index": 5958,
+        "path_id": 5959,
+        "byte_start": 1713936,
+        "byte_size": 96,
+        "type_index": 26,
+        "class_id": 114,
+        "file_offset": 1861296,
+        "sha256": "60aa74d0384c8045a09d952f095d9b97171a94942271115dd220ce21e822c90a",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "LensDistortion",
+        "printable_strings": [
+          "LensDistortion"
+        ]
+      },
+      {
+        "index": 5959,
+        "path_id": 5960,
+        "byte_start": 1714032,
+        "byte_size": 136,
+        "type_index": 27,
+        "class_id": 114,
+        "file_offset": 1861392,
+        "sha256": "54165b9418b7933f1309f1ccc8fdb7ae188d394f74d6d5230eb189bf4e0cccef",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DepthOfField",
+        "printable_strings": [
+          "DepthOfField"
+        ]
+      },
+      {
+        "index": 5960,
+        "path_id": 5961,
+        "byte_start": 1714176,
+        "byte_size": 2432,
+        "type_index": 28,
+        "class_id": 114,
+        "file_offset": 1861536,
+        "sha256": "538a6a281ce01c37fcb292e1f4a32f04e0d484965363967d9135baf3cdf866b1",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Beautify",
+        "printable_strings": [
+          "Beautify",
+          "333@"
+        ]
+      },
+      {
+        "index": 5961,
+        "path_id": 5962,
+        "byte_start": 1716608,
+        "byte_size": 332,
+        "type_index": 29,
+        "class_id": 114,
+        "file_offset": 1863968,
+        "sha256": "19c11e252501690dcd86cfed80b4969a61c625456085928144015cce1885e63f",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DefaultVolumeProfile",
+        "printable_strings": [
+          "DefaultVolumeProfile"
+        ]
+      },
+      {
+        "index": 5962,
+        "path_id": 5963,
+        "byte_start": 1716944,
+        "byte_size": 484,
+        "type_index": 30,
+        "class_id": 114,
+        "file_offset": 1864304,
+        "sha256": "201455a1d77eef580d3986ca45ae5410595a6427f6b4501a39c329c34c0bb92e",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_Balanced",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_Balanced"
+        ]
+      },
+      {
+        "index": 5963,
+        "path_id": 5964,
+        "byte_start": 1717440,
+        "byte_size": 456,
+        "type_index": 31,
+        "class_id": 114,
+        "file_offset": 1864800,
+        "sha256": "dd18987477028e20ff881ac53a56670d7747a838f72ce6219b830b4c2e73db2e",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_Balanced_Renderer",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_Balanced_Renderer"
+        ]
+      },
+      {
+        "index": 5964,
+        "path_id": 5965,
+        "byte_start": 1717904,
+        "byte_size": 484,
+        "type_index": 30,
+        "class_id": 114,
+        "file_offset": 1865264,
+        "sha256": "fbd8e9ea9bc78392b72ece31e592b51cbba0ea1870ab82a2ff7494cbf37551c0",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_Custom",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_Custom"
+        ]
+      },
+      {
+        "index": 5965,
+        "path_id": 5966,
+        "byte_start": 1718400,
+        "byte_size": 512,
+        "type_index": 31,
+        "class_id": 114,
+        "file_offset": 1865760,
+        "sha256": "a2b4f5931b35a55b4ead4c9e64bedbc94dd337b2ebc018eec70c643c05280928",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_Custom_Renderer",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_Custom_Renderer"
+        ]
+      },
+      {
+        "index": 5966,
+        "path_id": 5967,
+        "byte_start": 1718912,
+        "byte_size": 480,
+        "type_index": 30,
+        "class_id": 114,
+        "file_offset": 1866272,
+        "sha256": "17998398374fe72686999c379f59264ae6385d328d7ff23c09d6648161cc9acb",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_High",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_High"
+        ]
+      },
+      {
+        "index": 5967,
+        "path_id": 5968,
+        "byte_start": 1719392,
+        "byte_size": 512,
+        "type_index": 31,
+        "class_id": 114,
+        "file_offset": 1866752,
+        "sha256": "fb3c5e2aaf206bfc35783c58d07b58d06b609086c24bae18fa4df565a7eeffed",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_High_Renderer",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_High_Renderer"
+        ]
+      },
+      {
+        "index": 5968,
+        "path_id": 5969,
+        "byte_start": 1719904,
+        "byte_size": 480,
+        "type_index": 30,
+        "class_id": 114,
+        "file_offset": 1867264,
+        "sha256": "bd350d5c16753a9434f235c435ed2308b842f9b23889875e2b1c0c2f9daeaa2f",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_Low",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_Low"
+        ]
+      },
+      {
+        "index": 5969,
+        "path_id": 5970,
+        "byte_start": 1720384,
+        "byte_size": 368,
+        "type_index": 31,
+        "class_id": 114,
+        "file_offset": 1867744,
+        "sha256": "56b7801b50ff9f8523e03e416f6f84e218f0753ef96bd1497ff0efd9b89bb68c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_Low_Renderer",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_Low_Renderer"
+        ]
+      },
+      {
+        "index": 5970,
+        "path_id": 5971,
+        "byte_start": 1720752,
+        "byte_size": 484,
+        "type_index": 30,
+        "class_id": 114,
+        "file_offset": 1868112,
+        "sha256": "d2915cb6daf20530a8bad0d83bf54fe72fd84844157d059dd7e3d53860910c56",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_VeryLow",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_VeryLow"
+        ]
+      },
+      {
+        "index": 5971,
+        "path_id": 5972,
+        "byte_start": 1721248,
+        "byte_size": 372,
+        "type_index": 31,
+        "class_id": 114,
+        "file_offset": 1868608,
+        "sha256": "3b09c97be0ae155379419456895c44b45107aa780e6c5f1fd0257ea5429ea006",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineAsset_Standalone_VeryLow_Renderer",
+        "printable_strings": [
+          "UniversalRenderPipelineAsset_Standalone_VeryLow_Renderer"
+        ]
+      },
+      {
+        "index": 5972,
+        "path_id": 5973,
+        "byte_start": 1721632,
+        "byte_size": 3684,
+        "type_index": 32,
+        "class_id": 114,
+        "file_offset": 1868992,
+        "sha256": "984bfa1e3cd62c9342ad99a79df703e5f1f74410ff2ef943a53bf42a8d684dc6",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UniversalRenderPipelineGlobalSettings",
+        "printable_strings": [
+          "UniversalRenderPipelineGlobalSettings",
+          "Default",
+          "ReceivesDecals",
+          "MainStand01",
+          "EndStand01",
+          "CornerStand01",
+          "EnvironmentAssets",
+          "CharacterAssets",
+          "FXAssets",
+          "MainStand02",
+          "EndStand02",
+          "CornerStand02",
+          "CornerStand03",
+          "CornerStand04",
+          "UniversalRenderPipelineRuntimeTerrainShaders",
+          "UnityEngine.Rendering.Universal",
+          "Unity.RenderPipelines.Universal.Runtime",
+          "RenderGraphUtilsResources",
+          "UnityEngine.Rendering.RenderGraphModule.Util\"",
+          "Unity.RenderPipelines.Core.Runtime",
+          "GPUResidentDrawerResources",
+          "UnityEngine.Rendering",
+          "Unity.RenderPipelines.GPUDriven.Runtime",
+          "ProbeVolumeGlobalSettings",
+          "UnityEngine.Rendering",
+          "Unity.RenderPipelines.Core.Runtime",
+          "ProbeVolumeRuntimeResources",
+          "UnityEngine.Rendering",
+          "Unity.RenderPipelines.Core.Runtime",
+          "UniversalRendererResources",
+          "UnityEngine.Rendering.Universal",
+          "Unity.RenderPipelines.Universal.Runtime",
+          "UniversalRenderPipelineDebugShaders",
+          "UnityEngine.Rendering.Universal",
+          "Unity.RenderPipelines.Universal.Runtime",
+          "UniversalRenderPipelineRuntimeShaders",
+          "UnityEngine.Rendering.Universal",
+          "Unity.RenderPipelines.Universal.Runtime",
+          "UniversalRenderPipelineRuntimeTextures",
+          "UnityEngine.Rendering.Universal"
+        ]
+      },
+      {
+        "index": 5973,
+        "path_id": 5974,
+        "byte_start": 1725328,
+        "byte_size": 140,
+        "type_index": 33,
+        "class_id": 114,
+        "file_offset": 1872688,
+        "sha256": "3b90d87a524a433929901e91e7a58ae8d39bff5db3c2ced339d7e88b5b7d1d54",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "InputSystem.inputsettings",
+        "printable_strings": [
+          "InputSystem.inputsettings"
+        ]
+      },
+      {
+        "index": 5974,
+        "path_id": 5975,
+        "byte_start": 1725472,
+        "byte_size": 64,
+        "type_index": 34,
+        "class_id": 114,
+        "file_offset": 1872832,
+        "sha256": "f52bf04d04570ebd2779b6c1841dc85934c853f72d0ca616e5339f22de6bd035",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "CustomRenderingDebuggerSettings",
+        "printable_strings": [
+          "CustomRenderingDebuggerSettings"
+        ]
+      },
+      {
+        "index": 5975,
+        "path_id": 5976,
+        "byte_start": 1725536,
+        "byte_size": 784,
+        "type_index": 35,
+        "class_id": 114,
+        "file_offset": 1872896,
+        "sha256": "e3dbf639ac6159c1b34f127ccd1a0ea544544661840d77ff933420803f2eafab",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "PostProcessData",
+        "printable_strings": [
+          "PostProcessData"
+        ]
+      },
+      {
+        "index": 5976,
+        "path_id": 5977,
+        "byte_start": 1726320,
+        "byte_size": 84,
+        "type_index": 36,
+        "class_id": 114,
+        "file_offset": 1873680,
+        "sha256": "dd47a55993106885c30695426c2595618e210e5a5822871b5e00b624995706a7",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RuntimeResources",
+        "printable_strings": [
+          "RuntimeResources"
+        ]
+      },
+      {
+        "index": 5977,
+        "path_id": 5978,
+        "byte_start": 1726416,
+        "byte_size": 84,
+        "type_index": 11,
+        "class_id": 114,
+        "file_offset": 1873776,
+        "sha256": "71629b29894e96f4a712450ca1d568143e5212c7c4a7c75d8369690cbb1f115c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UnpremultiplyAlphaRendererFeature",
+        "printable_strings": [
+          "UnpremultiplyAlphaRendererFeature"
+        ]
+      },
+      {
+        "index": 5978,
+        "path_id": 5979,
+        "byte_start": 1726512,
+        "byte_size": 156,
+        "type_index": 37,
+        "class_id": 114,
+        "file_offset": 1873872,
+        "sha256": "1251f94de92ef259c7332fe2d982b7de7414f9dd5a364dbce93a8f34fa34bcce",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ShadowsMidtonesHighlights",
+        "printable_strings": [
+          "ShadowsMidtonesHighlights"
+        ]
+      },
+      {
+        "index": 5979,
+        "path_id": 5980,
+        "byte_start": 1726672,
+        "byte_size": 204,
+        "type_index": 38,
+        "class_id": 114,
+        "file_offset": 1874032,
+        "sha256": "e2915dc6250e69859f8abbd43ed42b8dfb3f661bb125d37e880ef3c16918be26",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Beautify",
+        "printable_strings": [
+          "Beautify"
+        ]
+      },
+      {
+        "index": 5980,
+        "path_id": 5981,
+        "byte_start": 1726880,
+        "byte_size": 204,
+        "type_index": 38,
+        "class_id": 114,
+        "file_offset": 1874240,
+        "sha256": "e2915dc6250e69859f8abbd43ed42b8dfb3f661bb125d37e880ef3c16918be26",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Beautify",
+        "printable_strings": [
+          "Beautify"
+        ]
+      },
+      {
+        "index": 5981,
+        "path_id": 5982,
+        "byte_start": 1727088,
+        "byte_size": 72,
+        "type_index": 39,
+        "class_id": 114,
+        "file_offset": 1874448,
+        "sha256": "62c9075e1bf45c956f3f0cf7e370076d8e18fd82be948388081f23e8f51f8136",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UmbraRenderFeature",
+        "printable_strings": [
+          "UmbraRenderFeature"
+        ]
+      },
+      {
+        "index": 5982,
+        "path_id": 5983,
+        "byte_start": 1727168,
+        "byte_size": 72,
+        "type_index": 39,
+        "class_id": 114,
+        "file_offset": 1874528,
+        "sha256": "62c9075e1bf45c956f3f0cf7e370076d8e18fd82be948388081f23e8f51f8136",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UmbraRenderFeature",
+        "printable_strings": [
+          "UmbraRenderFeature"
+        ]
+      },
+      {
+        "index": 5983,
+        "path_id": 5984,
+        "byte_start": 1727248,
+        "byte_size": 152,
+        "type_index": 40,
+        "class_id": 114,
+        "file_offset": 1874608,
+        "sha256": "d4f23a94ea99e175f1fc63ef6ac4fe0fb4339a951b4f1527786f55b572db8408",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ProbeVolumesOptions",
+        "printable_strings": [
+          "ProbeVolumesOptions"
+        ]
+      },
+      {
+        "index": 5984,
+        "path_id": 5985,
+        "byte_start": 1727408,
+        "byte_size": 76,
+        "type_index": 41,
+        "class_id": 114,
+        "file_offset": 1874768,
+        "sha256": "25d28042a45cac62e75a5d295bbf976bcc248cd92e449b6c6e79d07f2e4f6178",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorLookup",
+        "printable_strings": [
+          "ColorLookup"
+        ]
+      },
+      {
+        "index": 5985,
+        "path_id": 5986,
+        "byte_start": 1727488,
+        "byte_size": 84,
+        "type_index": 11,
+        "class_id": 114,
+        "file_offset": 1874848,
+        "sha256": "71629b29894e96f4a712450ca1d568143e5212c7c4a7c75d8369690cbb1f115c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UnpremultiplyAlphaRendererFeature",
+        "printable_strings": [
+          "UnpremultiplyAlphaRendererFeature"
+        ]
+      },
+      {
+        "index": 5986,
+        "path_id": 5987,
+        "byte_start": 1727584,
+        "byte_size": 216,
+        "type_index": 42,
+        "class_id": 114,
+        "file_offset": 1874944,
+        "sha256": "0208d198b08a6c04b417dbb462bead45b25fc078cd5f160029011f989d65c815",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ScreenSpaceLensFlare",
+        "printable_strings": [
+          "ScreenSpaceLensFlare"
+        ]
+      },
+      {
+        "index": 5987,
+        "path_id": 5988,
+        "byte_start": 1727808,
+        "byte_size": 80,
+        "type_index": 21,
+        "class_id": 114,
+        "file_offset": 1875168,
+        "sha256": "ca7320e987dfc11c0511b615737bf84311437145a3a28dc106de53c565d7605d",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ShinySSRR",
+        "printable_strings": [
+          "ShinySSRR"
+        ]
+      },
+      {
+        "index": 5988,
+        "path_id": 5989,
+        "byte_start": 1727888,
+        "byte_size": 64,
+        "type_index": 43,
+        "class_id": 114,
+        "file_offset": 1875248,
+        "sha256": "3221469d6732cf698c13cd748aa567903e0452751c57f15f93b193adbb00f621",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "WhiteBalance",
+        "printable_strings": [
+          "WhiteBalance"
+        ]
+      },
+      {
+        "index": 5989,
+        "path_id": 5990,
+        "byte_start": 1727952,
+        "byte_size": 180,
+        "type_index": 44,
+        "class_id": 114,
+        "file_offset": 1875312,
+        "sha256": "a34959b1c4654fb4c19999d8234394702c32bc7e29b34d90d915fcbbad2b420b",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RenderField",
+        "printable_strings": [
+          "RenderField",
+          "RenderField"
+        ]
+      },
+      {
+        "index": 5990,
+        "path_id": 5991,
+        "byte_start": 1728144,
+        "byte_size": 180,
+        "type_index": 44,
+        "class_id": 114,
+        "file_offset": 1875504,
+        "sha256": "a34959b1c4654fb4c19999d8234394702c32bc7e29b34d90d915fcbbad2b420b",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RenderField",
+        "printable_strings": [
+          "RenderField",
+          "RenderField"
+        ]
+      },
+      {
+        "index": 5991,
+        "path_id": 5992,
+        "byte_start": 1728336,
+        "byte_size": 76,
+        "type_index": 45,
+        "class_id": 114,
+        "file_offset": 1875696,
+        "sha256": "010348f5ce7d6c1e8123f302d07ee40c197e8120e67ef678d535968cc5655125",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DecalRendererFeature",
+        "printable_strings": [
+          "DecalRendererFeature"
+        ]
+      },
+      {
+        "index": 5992,
+        "path_id": 5993,
+        "byte_start": 1728416,
+        "byte_size": 76,
+        "type_index": 45,
+        "class_id": 114,
+        "file_offset": 1875776,
+        "sha256": "1520efe80786d3dc5d135d3e0ee677d91d62677852b7f0bc06b21eebe3619681",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DecalRendererFeature",
+        "printable_strings": [
+          "DecalRendererFeature"
+        ]
+      },
+      {
+        "index": 5993,
+        "path_id": 5994,
+        "byte_start": 1728496,
+        "byte_size": 76,
+        "type_index": 45,
+        "class_id": 114,
+        "file_offset": 1875856,
+        "sha256": "1520efe80786d3dc5d135d3e0ee677d91d62677852b7f0bc06b21eebe3619681",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DecalRendererFeature",
+        "printable_strings": [
+          "DecalRendererFeature"
+        ]
+      },
+      {
+        "index": 5994,
+        "path_id": 5995,
+        "byte_start": 1728576,
+        "byte_size": 76,
+        "type_index": 45,
+        "class_id": 114,
+        "file_offset": 1875936,
+        "sha256": "010348f5ce7d6c1e8123f302d07ee40c197e8120e67ef678d535968cc5655125",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DecalRendererFeature",
+        "printable_strings": [
+          "DecalRendererFeature"
+        ]
+      },
+      {
+        "index": 5995,
+        "path_id": 5996,
+        "byte_start": 1728656,
+        "byte_size": 76,
+        "type_index": 45,
+        "class_id": 114,
+        "file_offset": 1876016,
+        "sha256": "010348f5ce7d6c1e8123f302d07ee40c197e8120e67ef678d535968cc5655125",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "DecalRendererFeature",
+        "printable_strings": [
+          "DecalRendererFeature"
+        ]
+      },
+      {
+        "index": 5996,
+        "path_id": 5997,
+        "byte_start": 1728736,
+        "byte_size": 88,
+        "type_index": 13,
+        "class_id": 114,
+        "file_offset": 1876096,
+        "sha256": "fb03a46f8fefc0fcc9a102778e89fcd21d8b2bfd99343d29724e84809204e5e3",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RoughnessDebugRenderFeature",
+        "printable_strings": [
+          "RoughnessDebugRenderFeature"
+        ]
+      },
+      {
+        "index": 5997,
+        "path_id": 5998,
+        "byte_start": 1728832,
+        "byte_size": 84,
+        "type_index": 11,
+        "class_id": 114,
+        "file_offset": 1876192,
+        "sha256": "71629b29894e96f4a712450ca1d568143e5212c7c4a7c75d8369690cbb1f115c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UnpremultiplyAlphaRendererFeature",
+        "printable_strings": [
+          "UnpremultiplyAlphaRendererFeature"
+        ]
+      },
+      {
+        "index": 5998,
+        "path_id": 5999,
+        "byte_start": 1728928,
+        "byte_size": 84,
+        "type_index": 11,
+        "class_id": 114,
+        "file_offset": 1876288,
+        "sha256": "71629b29894e96f4a712450ca1d568143e5212c7c4a7c75d8369690cbb1f115c",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "UnpremultiplyAlphaRendererFeature",
+        "printable_strings": [
+          "UnpremultiplyAlphaRendererFeature"
+        ]
+      },
+      {
+        "index": 5999,
+        "path_id": 6000,
+        "byte_start": 1729024,
+        "byte_size": 204,
+        "type_index": 38,
+        "class_id": 114,
+        "file_offset": 1876384,
+        "sha256": "e2915dc6250e69859f8abbd43ed42b8dfb3f661bb125d37e880ef3c16918be26",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "Beautify",
+        "printable_strings": [
+          "Beautify"
+        ]
+      },
+      {
+        "index": 6000,
+        "path_id": 6001,
+        "byte_start": 1729232,
+        "byte_size": 560,
+        "type_index": 46,
+        "class_id": 114,
+        "file_offset": 1876592,
+        "sha256": "9b10d3d88d5a1da048453f10b216d5dd1bf6d2a8ff3250473185011e4a7dd501",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorCurves",
+        "printable_strings": [
+          "ColorCurves"
+        ]
+      },
+      {
+        "index": 6001,
+        "path_id": 6002,
+        "byte_start": 1729792,
+        "byte_size": 612,
+        "type_index": 47,
+        "class_id": 114,
+        "file_offset": 1877152,
+        "sha256": "61f58a6c4416a3a15c3ca31c7dafec656f404ada7a8e472e36a16510ebfcf745",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "RadiantGlobalIllumination",
+        "printable_strings": [
+          "RadiantGlobalIllumination",
+          "33S?",
+          "33s?"
+        ]
+      },
+      {
+        "index": 6002,
+        "path_id": 6003,
+        "byte_start": 1730416,
+        "byte_size": 104,
+        "type_index": 17,
+        "class_id": 114,
+        "file_offset": 1877776,
+        "sha256": "327883acefe9d21e35b8c85189ef3775426d279af7f03663c2719029ae4570b7",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorblindRendererFeature",
+        "printable_strings": [
+          "ColorblindRendererFeature"
+        ]
+      },
+      {
+        "index": 6003,
+        "path_id": 6004,
+        "byte_start": 1730528,
+        "byte_size": 104,
+        "type_index": 17,
+        "class_id": 114,
+        "file_offset": 1877888,
+        "sha256": "327883acefe9d21e35b8c85189ef3775426d279af7f03663c2719029ae4570b7",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorblindRendererFeature",
+        "printable_strings": [
+          "ColorblindRendererFeature"
+        ]
+      },
+      {
+        "index": 6004,
+        "path_id": 6005,
+        "byte_start": 1730640,
+        "byte_size": 104,
+        "type_index": 17,
+        "class_id": 114,
+        "file_offset": 1878000,
+        "sha256": "327883acefe9d21e35b8c85189ef3775426d279af7f03663c2719029ae4570b7",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ColorblindRendererFeature",
+        "printable_strings": [
+          "ColorblindRendererFeature"
+        ]
+      },
+      {
+        "index": 6005,
+        "path_id": 6006,
+        "byte_start": 1730752,
+        "byte_size": 64,
+        "type_index": 48,
+        "class_id": 114,
+        "file_offset": 1878112,
+        "sha256": "5f142c42b80ac5c34f0d315ef15efab7d952c9e33258ec0f090df9b1d9adfded",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ChromaticAberration",
+        "printable_strings": [
+          "ChromaticAberration"
+        ]
+      },
+      {
+        "index": 6006,
+        "path_id": 6007,
+        "byte_start": 1730816,
+        "byte_size": 120,
+        "type_index": 49,
+        "class_id": 114,
+        "file_offset": 1878176,
+        "sha256": "13d9391cc2402695f84aae7a48f90ad3014c9889b84a3de2d3f574fb881eb6e5",
+        "unity_class_name": "MonoBehaviour",
+        "first_string": "ChannelMixer",
+        "printable_strings": [
+          "ChannelMixer"
+        ]
+      }
+    ]
+  },
+  "resources_and_shared": {
+    "resources.assets": {
+      "summary": {
+        "version": 22,
+        "unity_version": "6000.3.18f1-custom",
+        "target_platform": 19,
+        "type_tree_enabled": false,
+        "endian": "little",
+        "type_count": 62,
+        "object_count": 2019,
+        "object_class_counts": {
+          "21": 12,
+          "28": 18,
+          "48": 22,
+          "49": 2,
+          "128": 1,
+          "213": 6,
+          "1": 515,
+          "4": 1,
+          "20": 1,
+          "222": 323,
+          "223": 2,
+          "224": 514,
+          "114": 602
+        },
+        "script_type_count": 50,
+        "external_count": 2,
+        "reference_type_count": 0,
+        "data_offset": 51488,
+        "metadata_size": 51429,
+        "file_size": 1249176,
+        "metadata_end": 51477,
+        "object_table_offset": 2308,
+        "object_table_end": 50764,
+        "metadata_consumed": 51429,
+        "metadata_trailing": "",
+        "source": "<BYOG_PATH> Manager 27\\fm_Data\\resources.assets"
+      },
+      "externals": [
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000000000000000000",
+          "type": 0,
+          "path": "globalgamemanagers.assets"
+        },
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000e00000000000000",
+          "type": 0,
+          "path": "Library/unity default resources"
+        }
+      ],
+      "type_counts": 62,
+      "object_count": 2019,
+      "class_counts": {
+        "21": 12,
+        "28": 18,
+        "48": 22,
+        "49": 2,
+        "128": 1,
+        "213": 6,
+        "1": 515,
+        "4": 1,
+        "20": 1,
+        "222": 323,
+        "223": 2,
+        "224": 514,
+        "114": 602
+      }
+    },
+    "sharedassets0.assets": {
+      "summary": {
+        "version": 22,
+        "unity_version": "6000.3.18f1-custom",
+        "target_platform": 19,
+        "type_tree_enabled": false,
+        "endian": "little",
+        "type_count": 7,
+        "object_count": 20,
+        "object_class_counts": {
+          "150": 1,
+          "21": 8,
+          "28": 4,
+          "48": 2,
+          "128": 2,
+          "213": 2,
+          "114": 1
+        },
+        "script_type_count": 1,
+        "external_count": 2,
+        "reference_type_count": 0,
+        "data_offset": 880,
+        "metadata_size": 817,
+        "file_size": 362700,
+        "metadata_end": 865,
+        "object_table_offset": 260,
+        "object_table_end": 740,
+        "metadata_consumed": 817,
+        "metadata_trailing": "",
+        "source": "<BYOG_PATH> Manager 27\\fm_Data\\sharedassets0.assets"
+      },
+      "externals": [
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000000000000000000",
+          "type": 0,
+          "path": "globalgamemanagers.assets"
+        },
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000e00000000000000",
+          "type": 0,
+          "path": "Library/unity default resources"
+        }
+      ],
+      "type_counts": 7,
+      "object_count": 20,
+      "class_counts": {
+        "150": 1,
+        "21": 8,
+        "28": 4,
+        "48": 2,
+        "128": 2,
+        "213": 2,
+        "114": 1
+      }
+    },
+    "level0": {
+      "summary": {
+        "version": 22,
+        "unity_version": "6000.3.18f1-custom",
+        "target_platform": 19,
+        "type_tree_enabled": false,
+        "endian": "little",
+        "type_count": 34,
+        "object_count": 328,
+        "object_class_counts": {
+          "1": 70,
+          "4": 5,
+          "20": 1,
+          "104": 1,
+          "157": 1,
+          "196": 1,
+          "222": 59,
+          "223": 1,
+          "224": 65,
+          "328": 2,
+          "114": 122
+        },
+        "script_type_count": 24,
+        "external_count": 3,
+        "reference_type_count": 0,
+        "data_offset": 9568,
+        "metadata_size": 9515,
+        "file_size": 40524,
+        "metadata_end": 9563,
+        "object_table_offset": 1248,
+        "object_table_end": 9120,
+        "metadata_consumed": 9515,
+        "metadata_trailing": "",
+        "source": "<BYOG_PATH> Manager 27\\fm_Data\\level0"
+      },
+      "externals": [
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000000000000000000",
+          "type": 0,
+          "path": "globalgamemanagers.assets"
+        },
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000e00000000000000",
+          "type": 0,
+          "path": "Library/unity default resources"
+        },
+        {
+          "temp_empty": "",
+          "guid": "00000000000000000000000000000000",
+          "type": 0,
+          "path": "sharedassets0.assets"
+        }
+      ],
+      "type_counts": 34,
+      "object_count": 328,
+      "class_counts": {
+        "1": 70,
+        "4": 5,
+        "20": 1,
+        "104": 1,
+        "157": 1,
+        "196": 1,
+        "222": 59,
+        "223": 1,
+        "224": 65,
+        "328": 2,
+        "114": 122
+      }
+    }
+  },
+  "external_resource_files": [
+    {
+      "path": "<BYOG_PATH> Manager 27\\fm_Data\\globalgamemanagers.assets.resS",
+      "size": 4173536,
+      "sha256": "3a7fb7218464e4e7390b566b010b45338746ff3b210bcf36bd3e3282b5de266d"
+    },
+    {
+      "path": "<BYOG_PATH> Manager 27\\fm_Data\\resources.assets.resS",
+      "size": 1595600,
+      "sha256": "7dca82661d3449a28a7f50543c501c4cf30830d73b47d2454677e650b8903683"
+    }
+  ]
+}

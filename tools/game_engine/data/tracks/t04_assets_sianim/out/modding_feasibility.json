@@ -1,0 +1,520 @@
+{
+  "source_is_read_only": true,
+  "offline_only": true,
+  "unity_version_alignment": {
+    "observed_targets": {
+      "6000.3.18f1-custom": 585,
+      "6000.3.18f1": 228
+    },
+    "required_for_repack": "保持 Unity 6000.3.18f1 / 6000.3.18f1-custom 与 UnityFS format 8"
+  },
+  "compression": {
+    "observed": {
+      "LZ4HC": 813
+    },
+    "flags": {
+      "0x0243": 813
+    },
+    "note": "compression_code=3(LZ4HC)；blocksInfo 使用 LZ4 block，重打包需保持 flag 0x243 与 16 字节对齐。"
+  },
+  "catalog_hash_checks": {
+    "catalog_hash_text": "bc824c385acb3bc352c9e5844c19aadc",
+    "standard_digests_of_catalog_bin": {
+      "md5": "a3ef1f2c9f93e4c22407eef397e6d254",
+      "sha1": "d884d464f9a2f39a9b51b33afc26b5f7562decd1",
+      "sha256": "bbd96d1b55378db1e6ec85f8e5ea4fd69931924304e4019e4bbeb7cf131edd8b",
+      "blake2b": "f1fc45a01b2bb6d0c9dfe8a74accae73e0dae40e17c27e060592a939e7065ac709f684d83f34fb9f28589765923b808a1a25cd108b0906b3578f475847674a18"
+    },
+    "catalog_hash_matches_standard_digest": false,
+    "unityfs_header_has_crc_field": false,
+    "unityfs_directory_block_hash_nonzero_count": 0,
+    "settings_has_explicit_crc_flag": false,
+    "settings_hash": "212bb833a424f3e6906d27715f47b6aa",
+    "addressables_version": "2.7.0",
+    "local_catalog_in_bundle": false,
+    "disable_catalog_update_on_start": false
+  },
+  "catalog_structure": {
+    "magic_hex": "4289e30d",
+    "version_u32": 2,
+    "offset_table_count": 36,
+    "runtime_path_refs": 537,
+    "hashed_bundle_refs": 647,
+    "addrdata_catalog_absence": {
+      "catalog_bin_contains_AddrData_token": false,
+      "catalog_bin_contains_portraits_assets": false,
+      "catalog_bin_contains_players_prefix": false,
+      "catalog_bin_contains_kits2d_prefix": false,
+      "local_addrdata_bundle_count": 228,
+      "local_addrdata_key_samples": [
+        {
+          "key_stem": "_unitybuiltinassets",
+          "bundles": [
+            "AddrData/_unitybuiltinassets.bundle"
+          ]
+        },
+        {
+          "key_stem": "adboards_assets_all",
+          "bundles": [
+            "AddrData/adboards_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "balls2d_assets_all",
+          "bundles": [
+            "AddrData/balls2d_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "balls3d_assets_all",
+          "bundles": [
+            "AddrData/balls3d_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "catalog_info_assets_all",
+          "bundles": [
+            "AddrData/catalog_info_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-arg_assets_all",
+          "bundles": [
+            "AddrData/club-arg_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-aus_assets_all",
+          "bundles": [
+            "AddrData/club-aus_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-aus_w_assets_all",
+          "bundles": [
+            "AddrData/club-aus_w_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-bel_assets_all",
+          "bundles": [
+            "AddrData/club-bel_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-can_assets_all",
+          "bundles": [
+            "AddrData/club-can_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-cro_assets_all",
+          "bundles": [
+            "AddrData/club-cro_assets_all.bundle"
+          ]
+        },
+        {
+          "key_stem": "club-cze_assets_all",
+          "bundles": [
+            "AddrData/club-cze_assets_all.bundle"
+          ]
+        }
+      ],
+      "note": "aa/catalog.bin 中未出现 AddrData/portraits_assets/players-/kits2d- 字符串；AddrData 的 228 个 bundle 由游戏侧独立加载逻辑管理，本静态扫描只能给出本地文件名 key 模式，不能声称 catalog 内存在对应 Key。"
+    },
+    "key_patterns": [
+      "UI/皮肤",
+      "光照/环境",
+      "其他",
+      "奖杯",
+      "游戏模块",
+      "球场/草皮",
+      "着色器",
+      "观众",
+      "角色/球衣",
+      "过场动画/场景",
+      "音频"
+    ]
+  },
+  "sianim_modding": {
+    "json_files_parsed": 62,
+    "schema_count": 44,
+    "skeleton_count": 10,
+    "dev_ui_count": 8,
+    "paths_are_plain_utf8_json": true
+  },
+  "replacement_workflow": [
+    "静态读取目标 bundle 的 UnityFS 头与 blocksInfo，确认 Unity 版本、compression_code 与 CAB 清单。",
+    "在仓库内制作同结构 UnityFS（format=8、flags=0x243、blocksInfo 16 字节对齐、LZ4HC 块）。",
+    "保持 CAB 名称/内部 asset path 与 Addressables Key 一致，避免破坏 catalog 中的 key→bundle 索引。",
+    "若仅本地替换同名 bundle 且未启用显式 CRC，可优先验证运行时加载；若涉及 catalog.hash/内容哈希，需同步更新 catalog.bin 与 catalog.hash。",
+    "sianim JSON 为明文 UTF-8，可直接编辑；修改骨骼数量/名称必须同步 Unity 侧 Avatar/skinning，单纯改权重风险较低。"
+  ],
+  "replaceable_asset_candidates": [
+    {
+      "path": "aa/StandaloneWindows64/art-environments-cityassets_assets_all.bundle",
+      "category": "光照/环境",
+      "subcategory": "lighting-environment",
+      "size": 193123394,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-props-trophies_assets_all.bundle",
+      "category": "奖杯",
+      "subcategory": "trophies",
+      "size": 155753362,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-props-stadiums_assets_common.bundle",
+      "category": "球场/草皮",
+      "subcategory": "stadium-pitch",
+      "size": 135251591,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/portraits_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "portraits(球员头像)",
+      "size": 115125650,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-jpn_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 108868843,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-female-outfits_assets_assets_art_materials_characters_female_clothes_manager.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 105089942,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-eng_efl_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 104403063,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-environments-tiles_assets_stadiums.bundle",
+      "category": "球场/草皮",
+      "subcategory": "stadium-pitch",
+      "size": 92238545,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/match-crowd_assets_assets_data_match_crowd_fm27_runtime.bundle",
+      "category": "观众",
+      "subcategory": "crowd",
+      "size": 90282689,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/match-cutscenes_assets_all.bundle",
+      "category": "过场动画/场景",
+      "subcategory": "cutscene-scene",
+      "size": 89772324,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-stadiums-pitch_assets_all.bundle",
+      "category": "球场/草皮",
+      "subcategory": "stadium-pitch",
+      "size": 89744143,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-female-player_assets_all.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 84009280,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-outfits_assets_assets_art_materials_characters_male_clothes_manager.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 83246372,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-props-electricals_assets_common.bundle",
+      "category": "其他",
+      "subcategory": "other",
+      "size": 79798210,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-player_assets_all.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 74361918,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-vegetation-trees_assets_all.bundle",
+      "category": "光照/环境",
+      "subcategory": "lighting-environment",
+      "size": 73530226,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/ui-backgrounds_assets_common.bundle",
+      "category": "UI/皮肤",
+      "subcategory": "ui",
+      "size": 64725925,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-ger_bl_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 64123638,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_beard_male_06.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 64084902,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-shared-manager_assets_all.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 61731200,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/adboards_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "adboards(广告牌)",
+      "size": 56479802,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 3
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_goatee_male_01.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 56282846,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_beard_male_03.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 53803085,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_beard_male_05.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 52864212,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_beard_male_02.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 51724182,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-props-furniture_assets_all.bundle",
+      "category": "其他",
+      "subcategory": "other",
+      "size": 50302428,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/videos-pc_assets_all.bundle",
+      "category": "过场动画/场景",
+      "subcategory": "cutscene-scene",
+      "size": 49503039,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/videos-touch_assets_all.bundle",
+      "category": "过场动画/场景",
+      "subcategory": "cutscene-scene",
+      "size": 49432962,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_beard_male_04.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 48510624,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-characters-male-facialhair_assets_moustache_male_01.bundle",
+      "category": "角色/球衣",
+      "subcategory": "characters",
+      "size": 48449759,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 1
+    },
+    {
+      "path": "AddrData/players-fra_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 47358840,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/audio_assets_all.bundle",
+      "category": "音频",
+      "subcategory": "audio",
+      "size": 45581448,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-kor_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 42735931,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-bel_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 40846412,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-eng_nl_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 40259897,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/art-environments-tiles_assets_changingrooms.bundle",
+      "category": "光照/环境",
+      "subcategory": "lighting-environment",
+      "size": 38557891,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/kits2d-eng_efl_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "kits2d(2D球衣)",
+      "size": 37883325,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-usa_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 37173688,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "AddrData/players-eng_w_assets_all.bundle",
+      "category": "AddrData 授权资产包",
+      "subcategory": "players(球员模型/头像)",
+      "size": 36783562,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1",
+      "cab_files": 2
+    },
+    {
+      "path": "aa/StandaloneWindows64/scenes_scenes_changingroombasic.bundle",
+      "category": "过场动画/场景",
+      "subcategory": "cutscene-scene",
+      "size": 36518625,
+      "compression": "LZ4HC",
+      "unity_target": "6000.3.18f1-custom",
+      "cab_files": 3
+    }
+  ],
+  "risks": [
+    "catalog.bin 为 Unity Addressables 二进制序列化格式，完整重建需要 Unity 编辑器或等价序列化器；本工具只做静态映射摘要。",
+    "AddrData 的 players/kits/portraits bundle 与授权/地区强绑定，替换可能影响版权与地区加载逻辑。",
+    "sianim 的 .cat/.amd 为二进制动画缓存，未发现公开字段文档，本工具只记录头部与大小，不宣称可安全改写。"
+  ]
+}

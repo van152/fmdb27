@@ -1,0 +1,207 @@
+{
+  "method": "CA/PA read from BASIC_PERSON +48/+50 (T24A parse); person record located in people_db.plain by the u32(dbid)||u32(uid) tail pair; the preceding capitalised ASCII run within 0x600 bytes is taken as the name",
+  "evidence": {
+    "people_db": "runtime\\db\\people_db.plain",
+    "csv": "tracks\\t24a_basic_people\\out\\basic_people_full.csv",
+    "sample_positions": [
+      {
+        "uid": 85139014,
+        "pair_pos": 255271963,
+        "name": "Kylian Mbapp",
+        "name_gap": 544
+      },
+      {
+        "uid": 1120,
+        "pair_pos": 105444823,
+        "name": "Josep Guardiola Sala",
+        "name_gap": 738
+      },
+      {
+        "uid": 9318,
+        "pair_pos": 243869689,
+        "name": "Norbert Klopp",
+        "name_gap": 923
+      },
+      {
+        "uid": 2000168051,
+        "pair_pos": 105445670,
+        "name": "Aitana Bonmat",
+        "name_gap": 169
+      },
+      {
+        "uid": 2000108625,
+        "pair_pos": 350230480,
+        "name": "Khadija Shaw",
+        "name_gap": 143
+      },
+      {
+        "uid": 2020287,
+        "pair_pos": 125626470,
+        "name": "Sir Alexander Chapman Fergusonm",
+        "name_gap": 684
+      }
+    ]
+  },
+  "min_ca": 185,
+  "queried": 12,
+  "named": 10,
+  "records": [
+    {
+      "uid": 85139014,
+      "dbid": 85139014,
+      "ca": 192,
+      "pa": 197,
+      "ptype": 2,
+      "ordinal": 260050,
+      "off": 21723255,
+      "pair_pos": 255271963,
+      "name": "Kylian Mbapp",
+      "name_off": 255271419,
+      "name_gap": 544
+    },
+    {
+      "uid": 1120,
+      "dbid": 1120,
+      "ca": 190,
+      "pa": 200,
+      "ptype": 1,
+      "ordinal": 184,
+      "off": 15461,
+      "pair_pos": 105444823,
+      "name": "Josep Guardiola Sala",
+      "name_off": 105444085,
+      "name_gap": 738
+    },
+    {
+      "uid": 9318,
+      "dbid": 9318,
+      "ca": 190,
+      "pa": 195,
+      "ptype": 1,
+      "ordinal": 1202,
+      "off": 100273,
+      "pair_pos": 243869689,
+      "name": "Norbert Klopp",
+      "name_off": 243868766,
+      "name_gap": 923
+    },
+    {
+      "uid": 2000168051,
+      "dbid": 2000168051,
+      "ca": 190,
+      "pa": 192,
+      "ptype": 2,
+      "ordinal": 371225,
+      "off": 31019505,
+      "pair_pos": 105445670,
+      "name": "Aitana Bonmat",
+      "name_off": 105445501,
+      "name_gap": 169
+    },
+    {
+      "uid": 2000108625,
+      "dbid": 2000108625,
+      "ca": 189,
+      "pa": 192,
+      "ptype": 2,
+      "ordinal": 336256,
+      "off": 28089109,
+      "pair_pos": 350230480,
+      "name": "Khadija Shaw",
+      "name_off": 350230337,
+      "name_gap": 143
+    },
+    {
+      "uid": 2000101300,
+      "dbid": 2000101300,
+      "ca": 189,
+      "pa": 190,
+      "ptype": 2,
+      "ordinal": 331858,
+      "off": 27720677,
+      "pair_pos": 60369009,
+      "name": null,
+      "name_off": null,
+      "name_gap": null
+    },
+    {
+      "uid": 2020287,
+      "dbid": 2020287,
+      "ca": 188,
+      "pa": 195,
+      "ptype": 1,
+      "ordinal": 25843,
+      "off": 2166417,
+      "pair_pos": 125626470,
+      "name": "Sir Alexander Chapman Fergusonm",
+      "name_off": 125625786,
+      "name_gap": 684
+    },
+    {
+      "uid": 28049320,
+      "dbid": 28049320,
+      "ca": 188,
+      "pa": 190,
+      "ptype": 2,
+      "ordinal": 116699,
+      "off": 9770771,
+      "pair_pos": 272977670,
+      "name": "Harry Edward Kane",
+      "name_off": 272977170,
+      "name_gap": 500
+    },
+    {
+      "uid": 29179241,
+      "dbid": 29179241,
+      "ca": 187,
+      "pa": 195,
+      "ptype": 2,
+      "ordinal": 123264,
+      "off": 10320781,
+      "pair_pos": 167592209,
+      "name": "Erling Braut Haaland",
+      "name_off": 167591657,
+      "name_gap": 552
+    },
+    {
+      "uid": 2000109093,
+      "dbid": 2000109093,
+      "ca": 187,
+      "pa": 193,
+      "ptype": 2,
+      "ordinal": 336528,
+      "off": 28111957,
+      "pair_pos": 272978529,
+      "name": "Harry Edward Kane",
+      "name_off": 272977170,
+      "name_gap": 1359
+    },
+    {
+      "uid": 2000168055,
+      "dbid": 2000168055,
+      "ca": 186,
+      "pa": 192,
+      "ptype": 2,
+      "ordinal": 371229,
+      "off": 31019841,
+      "pair_pos": 105446560,
+      "name": "Maria Francesca Caldentey OliverO",
+      "name_off": 105446341,
+      "name_gap": 219
+    },
+    {
+      "uid": 85140178,
+      "dbid": 85140178,
+      "ca": 186,
+      "pa": 188,
+      "ptype": 2,
+      "ordinal": 260086,
+      "off": 21726279,
+      "pair_pos": 255273093,
+      "name": null,
+      "name_off": null,
+      "name_gap": null
+    }
+  ],
+  "selftest_ok": true
+}

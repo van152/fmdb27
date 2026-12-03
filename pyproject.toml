@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-emulation = ["unicorn", "capstone", "pefile"]
+emulation = ["unicorn", "capstone", "pefile", "iced-x86"]
 
 [tool.setuptools]
 py-modules = []

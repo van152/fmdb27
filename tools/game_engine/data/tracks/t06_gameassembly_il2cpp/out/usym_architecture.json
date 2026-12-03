@@ -1,0 +1,2678 @@
+{
+  "format": {
+    "file": "<BYOG_PATH> Manager 27\\fm_Data\\il2cpp_data\\il2cpp.usym",
+    "size": 88070009,
+    "sha256": "cd1c31ca5d86538ddc2d7eee5ac2e4e59ab3ce5be1056f5ba0dc3670caaa0f1b",
+    "magic": "sym-",
+    "magic_value": "0x2D6D7973",
+    "version": 2,
+    "record_count": 3635421,
+    "header_size": 24,
+    "record_size": 24,
+    "strings_offset": 87250128,
+    "strings_size": 819881,
+    "id": "E979312841D640818248194953DE800E1",
+    "os": "Windows",
+    "arch": "x64",
+    "record_layout": {
+      "address": "u64 @0 (RVA relative to GameAssembly.dll image base)",
+      "method_index": "u32 @8 (index into global-metadata.dat method table)",
+      "file_offset": "u32 @12 (byte offset into USYM string table)",
+      "line": "u32 @16",
+      "parent": "u32 @20 (0xFFFFFFFF = no inlined parent)"
+    }
+  },
+  "cross_validation": {
+    "method": "USYM record 0: method_index 143619 -> metadata method '<ApplyAlternateStyle>b__0', source AlternateStyleContainerComponent.cs:52",
+    "verified": true
+  },
+  "distribution": {
+    "records": 3635421,
+    "mapped_to_method": 3493256,
+    "unmapped": 142165,
+    "inlined_with_parent": 508102,
+    "with_source_line": 3493256,
+    "distinct_method_indices": 124600,
+    "distinct_source_files": 6229,
+    "min_address": 7721,
+    "max_address": 37837166,
+    "addresses_monotonic": false
+  },
+  "namespace_stats": {
+    "prefixes": [
+      "FM.",
+      "SI.",
+      "SportsInteractive."
+    ],
+    "namespaces": [
+      {
+        "namespace": "<other>",
+        "records": 2677801,
+        "distinct_methods": 86066,
+        "source_files": 3425,
+        "min_address": 7721,
+        "max_address": 37837133
+      },
+      {
+        "namespace": "FM.UI",
+        "records": 282708,
+        "distinct_methods": 18688,
+        "source_files": 1596,
+        "min_address": 19753,
+        "max_address": 37640619
+      },
+      {
+        "namespace": "<unmapped>",
+        "records": 142165,
+        "distinct_methods": 1,
+        "source_files": 0,
+        "min_address": 7753,
+        "max_address": 37837166
+      },
+      {
+        "namespace": "SI.Bindable",
+        "records": 136350,
+        "distinct_methods": 6707,
+        "source_files": 482,
+        "min_address": 56772,
+        "max_address": 37757675
+      },
+      {
+        "namespace": "SI.Core",
+        "records": 102657,
+        "distinct_methods": 1230,
+        "source_files": 113,
+        "min_address": 33097,
+        "max_address": 37760392
+      },
+      {
+        "namespace": "SI.Bindable.Reference.Core",
+        "records": 52659,
+        "distinct_methods": 130,
+        "source_files": 34,
+        "min_address": 2785744,
+        "max_address": 26570290
+      },
+      {
+        "namespace": "SI.VisualScripting",
+        "records": 35646,
+        "distinct_methods": 1505,
+        "source_files": 178,
+        "min_address": 3937869,
+        "max_address": 37763027
+      },
+      {
+        "namespace": "SI.UI",
+        "records": 33463,
+        "distinct_methods": 1569,
+        "source_files": 107,
+        "min_address": 19705,
+        "max_address": 37761947
+      },
+      {
+        "namespace": "FM.Match",
+        "records": 23570,
+        "distinct_methods": 1308,
+        "source_files": 91,
+        "min_address": 17001,
+        "max_address": 37634568
+      },
+      {
+        "namespace": "FM.Graphics.CharacterBuilder.AppearanceController",
+        "records": 11546,
+        "distinct_methods": 568,
+        "source_files": 19,
+        "min_address": 3820512,
+        "max_address": 37633720
+      },
+      {
+        "namespace": "SI.CityGen",
+        "records": 9697,
+        "distinct_methods": 448,
+        "source_files": 79,
+        "min_address": 3912512,
+        "max_address": 26235663
+      },
+      {
+        "namespace": "FM.UI.Widgets",
+        "records": 8486,
+        "distinct_methods": 418,
+        "source_files": 20,
+        "min_address": 10309792,
+        "max_address": 37640947
+      },
+      {
+        "namespace": "FM.Graphics.StadiumBuilder",
+        "records": 8105,
+        "distinct_methods": 362,
+        "source_files": 16,
+        "min_address": 3738400,
+        "max_address": 37630862
+      },
+      {
+        "namespace": "FM.Graphics",
+        "records": 5692,
+        "distinct_methods": 329,
+        "source_files": 23,
+        "min_address": 3633184,
+        "max_address": 37630587
+      },
+      {
+        "namespace": "FM.Game",
+        "records": 5495,
+        "distinct_methods": 197,
+        "source_files": 28,
+        "min_address": 19817,
+        "max_address": 37641041
+      },
+      {
+        "namespace": "FM.Graphics.Crowd",
+        "records": 5305,
+        "distinct_methods": 255,
+        "source_files": 18,
+        "min_address": 15177,
+        "max_address": 37633294
+      },
+      {
+        "namespace": "FM.Graphics.Lighting",
+        "records": 4830,
+        "distinct_methods": 264,
+        "source_files": 18,
+        "min_address": 3634464,
+        "max_address": 13523027
+      },
+      {
+        "namespace": "SI.UI.Focus.Zones",
+        "records": 4820,
+        "distinct_methods": 195,
+        "source_files": 13,
+        "min_address": 14289984,
+        "max_address": 37762715
+      },
+      {
+        "namespace": "FM.Match.Camera",
+        "records": 4758,
+        "distinct_methods": 226,
+        "source_files": 33,
+        "min_address": 4667992,
+        "max_address": 37635208
+      },
+      {
+        "namespace": "FM.Match.Cutscene",
+        "records": 4175,
+        "distinct_methods": 198,
+        "source_files": 47,
+        "min_address": 4689808,
+        "max_address": 37634843
+      },
+      {
+        "namespace": "SI.UI.Focus",
+        "records": 4165,
+        "distinct_methods": 186,
+        "source_files": 15,
+        "min_address": 1914932,
+        "max_address": 37762222
+      },
+      {
+        "namespace": "SI.Core.Metrics",
+        "records": 3829,
+        "distinct_methods": 123,
+        "source_files": 3,
+        "min_address": 3991407,
+        "max_address": 37760258
+      },
+      {
+        "namespace": "SI.Bindable.Charts",
+        "records": 3454,
+        "distinct_methods": 187,
+        "source_files": 8,
+        "min_address": 9925899,
+        "max_address": 25248805
+      },
+      {
+        "namespace": "FM.Graphics.Utility",
+        "records": 3332,
+        "distinct_methods": 122,
+        "source_files": 15,
+        "min_address": 3758736,
+        "max_address": 37630923
+      },
+      {
+        "namespace": "SI.Bindable.Events",
+        "records": 3261,
+        "distinct_methods": 347,
+        "source_files": 41,
+        "min_address": 8134448,
+        "max_address": 25250069
+      },
+      {
+        "namespace": "FM.Match.Animation",
+        "records": 2795,
+        "distinct_methods": 109,
+        "source_files": 13,
+        "min_address": 18585,
+        "max_address": 37635163
+      },
+      {
+        "namespace": "SI.Input",
+        "records": 2722,
+        "distinct_methods": 147,
+        "source_files": 5,
+        "min_address": 1913988,
+        "max_address": 26536552
+      },
+      {
+        "namespace": "SI.Anim",
+        "records": 2489,
+        "distinct_methods": 144,
+        "source_files": 15,
+        "min_address": 12772768,
+        "max_address": 24431675
+      },
+      {
+        "namespace": "FM.Input",
+        "records": 2280,
+        "distinct_methods": 98,
+        "source_files": 9,
+        "min_address": 4266576,
+        "max_address": 37633771
+      },
+      {
+        "namespace": "FM.Graphics.Portraits",
+        "records": 2126,
+        "distinct_methods": 68,
+        "source_files": 6,
+        "min_address": 3818752,
+        "max_address": 37631366
+      },
+      {
+        "namespace": "FM.UI.Bodymovin",
+        "records": 2090,
+        "distinct_methods": 84,
+        "source_files": 11,
+        "min_address": 10310304,
+        "max_address": 10397125
+      },
+      {
+        "namespace": "FM.GamePlugin",
+        "records": 1861,
+        "distinct_methods": 134,
+        "source_files": 14,
+        "min_address": 11913,
+        "max_address": 37629920
+      },
+      {
+        "namespace": "SI.Audio",
+        "records": 1845,
+        "distinct_methods": 124,
+        "source_files": 16,
+        "min_address": 4772672,
+        "max_address": 24451249
+      },
+      {
+        "namespace": "FM.Graphics.EnvironmentBuilder",
+        "records": 1834,
+        "distinct_methods": 94,
+        "source_files": 21,
+        "min_address": 3912928,
+        "max_address": 4330086
+      },
+      {
+        "namespace": "FM.Match.Audio",
+        "records": 1778,
+        "distinct_methods": 68,
+        "source_files": 4,
+        "min_address": 4776224,
+        "max_address": 4838353
+      },
+      {
+        "namespace": "FM.Graphics.Environment",
+        "records": 1718,
+        "distinct_methods": 127,
+        "source_files": 15,
+        "min_address": 3914806,
+        "max_address": 4062777
+      },
+      {
+        "namespace": "FM.Lattice",
+        "records": 1671,
+        "distinct_methods": 84,
+        "source_files": 12,
+        "min_address": 15705,
+        "max_address": 37634090
+      },
+      {
+        "namespace": "SI.Live",
+        "records": 1559,
+        "distinct_methods": 75,
+        "source_files": 5,
+        "min_address": 4957741,
+        "max_address": 37635447
+      },
+      {
+        "namespace": "FM.UI.TacticInstructions",
+        "records": 1533,
+        "distinct_methods": 54,
+        "source_files": 8,
+        "min_address": 10250928,
+        "max_address": 10309730
+      },
+      {
+        "namespace": "FM.Match.Mood",
+        "records": 1489,
+        "distinct_methods": 80,
+        "source_files": 14,
+        "min_address": 4689392,
+        "max_address": 17541878
+      },
+      {
+        "namespace": "SI.Lattice.uss",
+        "records": 1453,
+        "distinct_methods": 47,
+        "source_files": 5,
+        "min_address": 26540212,
+        "max_address": 37760942
+      },
+      {
+        "namespace": "SI.Data",
+        "records": 1427,
+        "distinct_methods": 47,
+        "source_files": 5,
+        "min_address": 30425,
+        "max_address": 37654713
+      },
+      {
+        "namespace": "SI.CityGen.Geometry",
+        "records": 1289,
+        "distinct_methods": 30,
+        "source_files": 3,
+        "min_address": 15148096,
+        "max_address": 26233153
+      },
+      {
+        "namespace": "FM.UI.SetPiecesPitchWidget",
+        "records": 1255,
+        "distinct_methods": 58,
+        "source_files": 2,
+        "min_address": 10238528,
+        "max_address": 10309295
+      },
+      {
+        "namespace": "SI.Translation",
+        "records": 1218,
+        "distinct_methods": 51,
+        "source_files": 7,
+        "min_address": 8851447,
+        "max_address": 37758732
+      },
+      {
+        "namespace": "FM.UI.MatchSimulation",
+        "records": 1217,
+        "distinct_methods": 68,
+        "source_files": 7,
+        "min_address": 10227488,
+        "max_address": 10397008
+      },
+      {
+        "namespace": "FM.Graphics.FogSystem",
+        "records": 1207,
+        "distinct_methods": 40,
+        "source_files": 3,
+        "min_address": 3915120,
+        "max_address": 37631742
+      },
+      {
+        "namespace": "FM.Graphics.CharacterBuilder",
+        "records": 1056,
+        "distinct_methods": 54,
+        "source_files": 8,
+        "min_address": 3724976,
+        "max_address": 4189642
+      },
+      {
+        "namespace": "SI.Core.StateMachine",
+        "records": 1050,
+        "distinct_methods": 71,
+        "source_files": 7,
+        "min_address": 4634618,
+        "max_address": 26500736
+      },
+      {
+        "namespace": "FM.UI.VisualFunctions",
+        "records": 1017,
+        "distinct_methods": 63,
+        "source_files": 9,
+        "min_address": 10317088,
+        "max_address": 10376843
+      },
+      {
+        "namespace": "SI.Marshalling",
+        "records": 901,
+        "distinct_methods": 46,
+        "source_files": 9,
+        "min_address": 1914080,
+        "max_address": 26561870
+      },
+      {
+        "namespace": "FM.Match.PlayerBillboard",
+        "records": 828,
+        "distinct_methods": 25,
+        "source_files": 1,
+        "min_address": 4752784,
+        "max_address": 37634888
+      },
+      {
+        "namespace": "FM.Match.Stadium",
+        "records": 819,
+        "distinct_methods": 47,
+        "source_files": 4,
+        "min_address": 4604500,
+        "max_address": 4664302
+      },
+      {
+        "namespace": "SI.Core.Spatial",
+        "records": 798,
+        "distinct_methods": 26,
+        "source_files": 2,
+        "min_address": 14291808,
+        "max_address": 26232065
+      },
+      {
+        "namespace": "SI.UI.Focus.Spatial",
+        "records": 751,
+        "distinct_methods": 22,
+        "source_files": 2,
+        "min_address": 26998432,
+        "max_address": 27077403
+      },
+      {
+        "namespace": "FM.UI.ManagerAppearance",
+        "records": 729,
+        "distinct_methods": 64,
+        "source_files": 4,
+        "min_address": 10368112,
+        "max_address": 10392265
+      },
+      {
+        "namespace": "FM.Match.Simulation",
+        "records": 697,
+        "distinct_methods": 34,
+        "source_files": 3,
+        "min_address": 4620176,
+        "max_address": 12435181
+      },
+      {
+        "namespace": "SI.Addressables",
+        "records": 653,
+        "distinct_methods": 17,
+        "source_files": 6,
+        "min_address": 11173376,
+        "max_address": 37755198
+      },
+      {
+        "namespace": "FM.UI.PromoBanner",
+        "records": 607,
+        "distinct_methods": 34,
+        "source_files": 5,
+        "min_address": 10317088,
+        "max_address": 13968096
+      },
+      {
+        "namespace": "SI.Match.CityGenerator",
+        "records": 604,
+        "distinct_methods": 12,
+        "source_files": 2,
+        "min_address": 26144016,
+        "max_address": 26169668
+      },
+      {
+        "namespace": "FM.Graphics.CharacterBuilder.AssetRegistry",
+        "records": 601,
+        "distinct_methods": 55,
+        "source_files": 9,
+        "min_address": 3991232,
+        "max_address": 4414593
+      },
+      {
+        "namespace": "SI.Core.Configuration",
+        "records": 600,
+        "distinct_methods": 34,
+        "source_files": 4,
+        "min_address": 10725479,
+        "max_address": 26492383
+      },
+      {
+        "namespace": "FM.Graphics.Props",
+        "records": 595,
+        "distinct_methods": 54,
+        "source_files": 10,
+        "min_address": 3820592,
+        "max_address": 3903881
+      },
+      {
+        "namespace": "FM.Graphics.Tools",
+        "records": 535,
+        "distinct_methods": 25,
+        "source_files": 6,
+        "min_address": 3725280,
+        "max_address": 3731971
+      },
+      {
+        "namespace": "FM.Graphics.CharacterBuilder.KitCreator",
+        "records": 479,
+        "distinct_methods": 14,
+        "source_files": 2,
+        "min_address": 4157040,
+        "max_address": 37633483
+      },
+      {
+        "namespace": "FM.GamePlugin.Bindings",
+        "records": 471,
+        "distinct_methods": 77,
+        "source_files": 2,
+        "min_address": 3408560,
+        "max_address": 3616638
+      },
+      {
+        "namespace": "SI.UnityBuildVerification",
+        "records": 466,
+        "distinct_methods": 26,
+        "source_files": 4,
+        "min_address": 27084896,
+        "max_address": 27096308
+      },
+      {
+        "namespace": "SI.Services",
+        "records": 396,
+        "distinct_methods": 23,
+        "source_files": 4,
+        "min_address": 8765151,
+        "max_address": 37646747
+      },
+      {
+        "namespace": "FM.UI.Utility",
+        "records": 384,
+        "distinct_methods": 4,
+        "source_files": 1,
+        "min_address": 10330352,
+        "max_address": 10370328
+      },
+      {
+        "namespace": "FM.Graphics.VFX",
+        "records": 362,
+        "distinct_methods": 9,
+        "source_files": 1,
+        "min_address": 3667512,
+        "max_address": 3718989
+      },
+      {
+        "namespace": "FM.Graphics.CharacterBuilder.AssetRegistry.Data",
+        "records": 347,
+        "distinct_methods": 24,
+        "source_files": 7,
+        "min_address": 4077844,
+        "max_address": 17718311
+      },
+      {
+        "namespace": "FM.Graphics.StadiumBuilder.StadiumFlags",
+        "records": 303,
+        "distinct_methods": 20,
+        "source_files": 4,
+        "min_address": 3900752,
+        "max_address": 3903786
+      },
+      {
+        "namespace": "FM.Graphics.Environment.Debug",
+        "records": 292,
+        "distinct_methods": 14,
+        "source_files": 2,
+        "min_address": 4031200,
+        "max_address": 4062916
+      },
+      {
+        "namespace": "SI.Interop",
+        "records": 286,
+        "distinct_methods": 19,
+        "source_files": 3,
+        "min_address": 3405487,
+        "max_address": 26539712
+      },
+      {
+        "namespace": "FM.Match.Replays",
+        "records": 255,
+        "distinct_methods": 27,
+        "source_files": 7,
+        "min_address": 4607601,
+        "max_address": 4768438
+      },
+      {
+        "namespace": "SI.VisualScripting.Util",
+        "records": 234,
+        "distinct_methods": 7,
+        "source_files": 2,
+        "min_address": 12774096,
+        "max_address": 27284499
+      },
+      {
+        "namespace": "FM.Graphics.Colorblind",
+        "records": 201,
+        "distinct_methods": 17,
+        "source_files": 3,
+        "min_address": 4127655,
+        "max_address": 4130464
+      },
+      {
+        "namespace": "SI.AddressablesBridge",
+        "records": 200,
+        "distinct_methods": 19,
+        "source_files": 2,
+        "min_address": 11896704,
+        "max_address": 33980088
+      },
+      {
+        "namespace": "SI.Marshalling.RuntimeTests",
+        "records": 135,
+        "distinct_methods": 68,
+        "source_files": 1,
+        "min_address": 3467056,
+        "max_address": 3468128
+      },
+      {
+        "namespace": "FM.Graphics.RoughnessDebugRender",
+        "records": 130,
+        "distinct_methods": 10,
+        "source_files": 2,
+        "min_address": 3821504,
+        "max_address": 3830186
+      },
+      {
+        "namespace": "FM.Graphics.KitNumber",
+        "records": 120,
+        "distinct_methods": 9,
+        "source_files": 2,
+        "min_address": 4165248,
+        "max_address": 4418275
+      },
+      {
+        "namespace": "SI.Addressables.Runtime",
+        "records": 114,
+        "distinct_methods": 8,
+        "source_files": 2,
+        "min_address": 24400880,
+        "max_address": 24403924
+      },
+      {
+        "namespace": "SI.Match",
+        "records": 97,
+        "distinct_methods": 16,
+        "source_files": 2,
+        "min_address": 26561888,
+        "max_address": 26562647
+      },
+      {
+        "namespace": "FM.UI.Widgets.DebugDisplays",
+        "records": 93,
+        "distinct_methods": 4,
+        "source_files": 1,
+        "min_address": 10451862,
+        "max_address": 10452898
+      },
+      {
+        "namespace": "FM.Graphics.Settings",
+        "records": 83,
+        "distinct_methods": 5,
+        "source_files": 3,
+        "min_address": 3828838,
+        "max_address": 3882113
+      },
+      {
+        "namespace": "FM.Graphics.UnpremultiplyAlpha",
+        "records": 79,
+        "distinct_methods": 6,
+        "source_files": 2,
+        "min_address": 3818048,
+        "max_address": 3818720
+      },
+      {
+        "namespace": "SI.Translation.Marshalling",
+        "records": 66,
+        "distinct_methods": 3,
+        "source_files": 2,
+        "min_address": 26236752,
+        "max_address": 26266440
+      },
+      {
+        "namespace": "FM.Graphics.ShaderManager",
+        "records": 47,
+        "distinct_methods": 1,
+        "source_files": 1,
+        "min_address": 3828832,
+        "max_address": 3882289
+      },
+      {
+        "namespace": "SI.UI.Events",
+        "records": 41,
+        "distinct_methods": 14,
+        "source_files": 5,
+        "min_address": 25200329,
+        "max_address": 27052695
+      },
+      {
+        "namespace": "SI.UI.Json",
+        "records": 27,
+        "distinct_methods": 4,
+        "source_files": 2,
+        "min_address": 26924016,
+        "max_address": 26994788
+      },
+      {
+        "namespace": "SI.Core.Profiling",
+        "records": 22,
+        "distinct_methods": 3,
+        "source_files": 2,
+        "min_address": 26447392,
+        "max_address": 26500754
+      },
+      {
+        "namespace": "SI.VisualScripting.Core",
+        "records": 10,
+        "distinct_methods": 2,
+        "source_files": 1,
+        "min_address": 27096368,
+        "max_address": 27096512
+      },
+      {
+        "namespace": "FM.Match.Stadium.Testing",
+        "records": 6,
+        "distinct_methods": 1,
+        "source_files": 1,
+        "min_address": 4656324,
+        "max_address": 4656344
+      },
+      {
+        "namespace": "FM.Performance.TestManager",
+        "records": 6,
+        "distinct_methods": 1,
+        "source_files": 1,
+        "min_address": 4876400,
+        "max_address": 4876433
+      },
+      {
+        "namespace": "FM.Match.StadiumFlags",
+        "records": 3,
+        "distinct_methods": 2,
+        "source_files": 1,
+        "min_address": 4751200,
+        "max_address": 4751206
+      }
+    ]
+  },
+  "namespace_top": [
+    {
+      "namespace": "",
+      "records": 469984
+    },
+    {
+      "namespace": "System.Collections.Generic",
+      "records": 348864
+    },
+    {
+      "namespace": "FM.UI",
+      "records": 282708
+    },
+    {
+      "namespace": "System",
+      "records": 266649
+    },
+    {
+      "namespace": "<unmapped>",
+      "records": 142165
+    },
+    {
+      "namespace": "UnityEngine.UIElements",
+      "records": 141162
+    },
+    {
+      "namespace": "SI.Bindable",
+      "records": 136350
+    },
+    {
+      "namespace": "UnityEngine",
+      "records": 127061
+    },
+    {
+      "namespace": "SI.Core",
+      "records": 102657
+    },
+    {
+      "namespace": "Unity.Collections",
+      "records": 68773
+    },
+    {
+      "namespace": "UnityEngine.Rendering",
+      "records": 55784
+    },
+    {
+      "namespace": "MagicaCloth2",
+      "records": 52731
+    },
+    {
+      "namespace": "SI.Bindable.Reference.Core",
+      "records": 52659
+    },
+    {
+      "namespace": "System.Xml.Schema",
+      "records": 51467
+    },
+    {
+      "namespace": "System.Data",
+      "records": 50035
+    },
+    {
+      "namespace": "System.Xml",
+      "records": 45620
+    },
+    {
+      "namespace": "Unity.Properties",
+      "records": 37902
+    },
+    {
+      "namespace": "SI.VisualScripting",
+      "records": 35646
+    },
+    {
+      "namespace": "UnityEngine.InputSystem",
+      "records": 35029
+    },
+    {
+      "namespace": "Unity.Collections.LowLevel.Unsafe",
+      "records": 34694
+    },
+    {
+      "namespace": "SI.UI",
+      "records": 33463
+    },
+    {
+      "namespace": "Unity.Mathematics",
+      "records": 32097
+    },
+    {
+      "namespace": "ExCSS",
+      "records": 31580
+    },
+    {
+      "namespace": "UnityEngine.Rendering.Universal",
+      "records": 29368
+    },
+    {
+      "namespace": "UnityEngine.UIElements.Internal",
+      "records": 23912
+    },
+    {
+      "namespace": "FM.Match",
+      "records": 23570
+    },
+    {
+      "namespace": "System.Text.Json",
+      "records": 22714
+    },
+    {
+      "namespace": "UnityEngine.TextCore.Text",
+      "records": 21448
+    },
+    {
+      "namespace": "UnityEngine.UI",
+      "records": 17776
+    },
+    {
+      "namespace": "System.Net",
+      "records": 17718
+    },
+    {
+      "namespace": "System.Runtime.CompilerServices",
+      "records": 16912
+    },
+    {
+      "namespace": "UnityEngine.UIElements.UIR",
+      "records": 16280
+    },
+    {
+      "namespace": "System.Linq.Expressions.Interpreter",
+      "records": 15791
+    },
+    {
+      "namespace": "Cysharp.Text",
+      "records": 15282
+    },
+    {
+      "namespace": "System.Globalization",
+      "records": 14446
+    },
+    {
+      "namespace": "System.Collections.Concurrent",
+      "records": 13806
+    },
+    {
+      "namespace": "System.Text.Json.Serialization.Metadata",
+      "records": 13481
+    },
+    {
+      "namespace": "System.Linq.Expressions",
+      "records": 13181
+    },
+    {
+      "namespace": "System.Security.Cryptography",
+      "records": 12986
+    },
+    {
+      "namespace": "Newtonsoft.Json.Serialization",
+      "records": 12113
+    }
+  ],
+  "source_tree_top": [
+    {
+      "directory": "<no-source>",
+      "files": 1,
+      "records": 1456870,
+      "min_address": 8393,
+      "max_address": 37832801
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator",
+      "files": 1024,
+      "records": 183206,
+      "min_address": 2785744,
+      "max_address": 24332914
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 36,
+      "records": 81770,
+      "min_address": 33097,
+      "max_address": 37760392
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.collections@12999e356c23/Unity.Collections",
+      "files": 37,
+      "records": 66287,
+      "min_address": 3992032,
+      "max_address": 33128755
+    },
+    {
+      "directory": "./SI.VisualScripting.Generator/SI.VisualScripting.Generator.NodeGenerator",
+      "files": 355,
+      "records": 48785,
+      "min_address": 24543520,
+      "max_address": 27284288
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 46853,
+      "min_address": 3993337,
+      "max_address": 37512726
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 87,
+      "records": 46051,
+      "min_address": 58297,
+      "max_address": 37836318
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 88,
+      "records": 45452,
+      "min_address": 56772,
+      "max_address": 37757024
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules",
+      "files": 51,
+      "records": 36028,
+      "min_address": 19817,
+      "max_address": 37639067
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 14,
+      "records": 33420,
+      "min_address": 2875970,
+      "max_address": 37627754
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.mathematics@19a9377c4ffa/Unity.Mathematics",
+      "files": 29,
+      "records": 31871,
+      "min_address": 3912368,
+      "max_address": 34112886
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 50,
+      "records": 30454,
+      "min_address": 48889,
+      "max_address": 37833417
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.PropertyGenerator",
+      "files": 1,
+      "records": 26562,
+      "min_address": 2786000,
+      "max_address": 24332880
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 22471,
+      "min_address": 26521,
+      "max_address": 37657132
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/Controls",
+      "files": 25,
+      "records": 21316,
+      "min_address": 1927908,
+      "max_address": 37823627
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets",
+      "files": 33,
+      "records": 20674,
+      "min_address": 21017,
+      "max_address": 37640619
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 12,
+      "records": 19636,
+      "min_address": 25097,
+      "max_address": 35133728
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 46,
+      "records": 19248,
+      "min_address": 1940457,
+      "max_address": 37836430
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 11,
+      "records": 18694,
+      "min_address": 35752848,
+      "max_address": 37292348
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 18638,
+      "min_address": 11843094,
+      "max_address": 37657205
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Utility/NativeCollection",
+      "files": 15,
+      "records": 18596,
+      "min_address": 29785,
+      "max_address": 37722248
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime",
+      "files": 36,
+      "records": 17102,
+      "min_address": 34233,
+      "max_address": 37827515
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 15977,
+      "min_address": 20441,
+      "max_address": 37658345
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI",
+      "files": 36,
+      "records": 15517,
+      "min_address": 19705,
+      "max_address": 37639710
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.ugui@2e4da8434a5c/Runtime/UGUI/UI/Core",
+      "files": 30,
+      "records": 14584,
+      "min_address": 12075956,
+      "max_address": 37832903
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 43,
+      "records": 13864,
+      "min_address": 1912569,
+      "max_address": 37757675
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 56,
+      "records": 13563,
+      "min_address": 11985635,
+      "max_address": 37289320
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/Devices/Precompiled",
+      "files": 4,
+      "records": 13486,
+      "min_address": 31832304,
+      "max_address": 32095348
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/SI.VisualScripting.Generator/SI.VisualScripting.Generator.NodeGenerator",
+      "files": 88,
+      "records": 13342,
+      "min_address": 3914800,
+      "max_address": 10451869
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/Actions",
+      "files": 15,
+      "records": 13261,
+      "min_address": 1927412,
+      "max_address": 37823502
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 12,
+      "records": 12967,
+      "min_address": 12911536,
+      "max_address": 35435041
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 13,
+      "records": 12935,
+      "min_address": 11913,
+      "max_address": 37630375
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/Utilities",
+      "files": 22,
+      "records": 12676,
+      "min_address": 11748224,
+      "max_address": 37655880
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 6,
+      "records": 12432,
+      "min_address": 1940500,
+      "max_address": 36939623
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchComponents",
+      "files": 10,
+      "records": 12376,
+      "min_address": 17001,
+      "max_address": 37634888
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/CharacterBuilder/AppearanceController",
+      "files": 18,
+      "records": 12353,
+      "min_address": 15641,
+      "max_address": 37633720
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/Events",
+      "files": 113,
+      "records": 12247,
+      "min_address": 4652090,
+      "max_address": 10201532
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 32,
+      "records": 12186,
+      "min_address": 1908425,
+      "max_address": 37751768
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Lighting/ProbeVolume",
+      "files": 22,
+      "records": 11559,
+      "min_address": 1929033,
+      "max_address": 37825470
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 20,
+      "records": 11543,
+      "min_address": 1914777,
+      "max_address": 37761720
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 31,
+      "records": 11333,
+      "min_address": 61273,
+      "max_address": 37749117
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders",
+      "files": 17,
+      "records": 11142,
+      "min_address": 8126528,
+      "max_address": 13523158
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 35,
+      "records": 11035,
+      "min_address": 3634640,
+      "max_address": 37830272
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 38,
+      "records": 10708,
+      "min_address": 14569,
+      "max_address": 37830919
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 24,
+      "records": 10199,
+      "min_address": 1936425,
+      "max_address": 37205586
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 26,
+      "records": 9917,
+      "min_address": 1942009,
+      "max_address": 37835464
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/GPUDriven",
+      "files": 22,
+      "records": 9662,
+      "min_address": 1929296,
+      "max_address": 37826360
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 1,
+      "records": 9362,
+      "min_address": 3937869,
+      "max_address": 27282369
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/ManagerAppearance",
+      "files": 4,
+      "records": 9227,
+      "min_address": 20345,
+      "max_address": 37638379
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 9,
+      "records": 9070,
+      "min_address": 1910151,
+      "max_address": 37756046
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/AsyncOperations",
+      "files": 8,
+      "records": 8991,
+      "min_address": 10931280,
+      "max_address": 37704292
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 18,
+      "records": 8984,
+      "min_address": 12337152,
+      "max_address": 37748736
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 4,
+      "records": 8913,
+      "min_address": 25689,
+      "max_address": 37829351
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Passes",
+      "files": 24,
+      "records": 8726,
+      "min_address": 3634704,
+      "max_address": 37827854
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/RenderGraph",
+      "files": 18,
+      "records": 8331,
+      "min_address": 1929124,
+      "max_address": 37826145
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 15,
+      "records": 7746,
+      "min_address": 34697,
+      "max_address": 37833854
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 4,
+      "records": 7711,
+      "min_address": 12280224,
+      "max_address": 18085594
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 13,
+      "records": 7602,
+      "min_address": 47049,
+      "max_address": 37759035
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 15,
+      "records": 7593,
+      "min_address": 1908532,
+      "max_address": 37751984
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.splines@56b2023b4b9f/Runtime",
+      "files": 17,
+      "records": 7512,
+      "min_address": 31545,
+      "max_address": 37655755
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 7417,
+      "min_address": 12639536,
+      "max_address": 35161783
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 23,
+      "records": 7401,
+      "min_address": 1938937,
+      "max_address": 36729771
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 13,
+      "records": 7184,
+      "min_address": 1940932,
+      "max_address": 37835179
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 8,
+      "records": 7124,
+      "min_address": 2876528,
+      "max_address": 37460163
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 23,
+      "records": 7027,
+      "min_address": 3074096,
+      "max_address": 37629351
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 14,
+      "records": 7004,
+      "min_address": 1942749,
+      "max_address": 37835886
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 6899,
+      "min_address": 1911881,
+      "max_address": 25895146
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 6820,
+      "min_address": 30137,
+      "max_address": 37654651
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 4,
+      "records": 6773,
+      "min_address": 1910633,
+      "max_address": 37756286
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 17,
+      "records": 6769,
+      "min_address": 27609,
+      "max_address": 37833230
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.cinemachine@285f38545487/Runtime/Core",
+      "files": 26,
+      "records": 6753,
+      "min_address": 11958311,
+      "max_address": 31624830
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/Beautify/Runtime",
+      "files": 5,
+      "records": 6703,
+      "min_address": 33712608,
+      "max_address": 37828043
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 20,
+      "records": 6604,
+      "min_address": 1914548,
+      "max_address": 37762222
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 6,
+      "records": 6602,
+      "min_address": 11801,
+      "max_address": 17726928
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Debugging",
+      "files": 19,
+      "records": 6595,
+      "min_address": 67609,
+      "max_address": 37715403
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match",
+      "files": 21,
+      "records": 6583,
+      "min_address": 4323264,
+      "max_address": 37634270
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/VirtualMesh/Function",
+      "files": 7,
+      "records": 6529,
+      "min_address": 1900953,
+      "max_address": 37725885
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 25,
+      "records": 6465,
+      "min_address": 12911984,
+      "max_address": 36196744
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Cloth/Constraints",
+      "files": 9,
+      "records": 6358,
+      "min_address": 1900681,
+      "max_address": 37721363
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchPreferences",
+      "files": 3,
+      "records": 6280,
+      "min_address": 4389093,
+      "max_address": 13537757
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Crowd",
+      "files": 17,
+      "records": 6242,
+      "min_address": 15177,
+      "max_address": 37633294
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 6162,
+      "min_address": 31001,
+      "max_address": 37655166
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/StadiumBuilder/Stadium",
+      "files": 8,
+      "records": 6094,
+      "min_address": 3738400,
+      "max_address": 37630731
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 11,
+      "records": 6094,
+      "min_address": 17485488,
+      "max_address": 26786212
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Cloth",
+      "files": 17,
+      "records": 5975,
+      "min_address": 1900569,
+      "max_address": 37721012
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/Devices",
+      "files": 13,
+      "records": 5862,
+      "min_address": 29225,
+      "max_address": 37825120
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics",
+      "files": 17,
+      "records": 5791,
+      "min_address": 3633184,
+      "max_address": 37630587
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/Util",
+      "files": 11,
+      "records": 5628,
+      "min_address": 46313,
+      "max_address": 37828247
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 5,
+      "records": 5618,
+      "min_address": 2949680,
+      "max_address": 3165540
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 13,
+      "records": 5551,
+      "min_address": 14289984,
+      "max_address": 37762715
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Lighting",
+      "files": 17,
+      "records": 5368,
+      "min_address": 14649,
+      "max_address": 37632511
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 5184,
+      "min_address": 1910225,
+      "max_address": 37760258
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Simulation",
+      "files": 6,
+      "records": 5146,
+      "min_address": 21496128,
+      "max_address": 21653328
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 17,
+      "records": 5111,
+      "min_address": 19499008,
+      "max_address": 37751819
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime",
+      "files": 5,
+      "records": 5090,
+      "min_address": 11166276,
+      "max_address": 37822714
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/RenderGraph/Compiler",
+      "files": 5,
+      "records": 5005,
+      "min_address": 1929257,
+      "max_address": 32919796
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 4725,
+      "min_address": 56361,
+      "max_address": 37705353
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/Charts",
+      "files": 9,
+      "records": 4698,
+      "min_address": 20953,
+      "max_address": 9987054
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/GPUDriven/InstanceData",
+      "files": 8,
+      "records": 4665,
+      "min_address": 1930272,
+      "max_address": 33129092
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Common",
+      "files": 9,
+      "records": 4664,
+      "min_address": 56281,
+      "max_address": 37705449
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 15,
+      "records": 4589,
+      "min_address": 1910585,
+      "max_address": 25865699
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 1,
+      "records": 4547,
+      "min_address": 10936928,
+      "max_address": 34364295
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 6,
+      "records": 4457,
+      "min_address": 8151017,
+      "max_address": 26832642
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem",
+      "files": 9,
+      "records": 4452,
+      "min_address": 12328058,
+      "max_address": 37824498
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/ShinySSRR/Runtime/Scripts",
+      "files": 8,
+      "records": 4438,
+      "min_address": 12473295,
+      "max_address": 37754968
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 4426,
+      "min_address": 25641312,
+      "max_address": 26943131
+    },
+    {
+      "directory": "./Library/PackageCache/io.backtrace.unity@ecb0c694c450/Runtime/Model",
+      "files": 22,
+      "records": 4400,
+      "min_address": 2788048,
+      "max_address": 37628032
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 4255,
+      "min_address": 10438897,
+      "max_address": 25819333
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 12,
+      "records": 4245,
+      "min_address": 36057312,
+      "max_address": 37833966
+    },
+    {
+      "directory": "./Unity.UIToolkit.SourceGenerator/Unity.UIToolkit.SourceGenerator.UxmlSerializedDataGenerator",
+      "files": 104,
+      "records": 4176,
+      "min_address": 18453720,
+      "max_address": 26714218
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Debug",
+      "files": 8,
+      "records": 4176,
+      "min_address": 33131536,
+      "max_address": 33200034
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/CameraSystem",
+      "files": 17,
+      "records": 4169,
+      "min_address": 4331904,
+      "max_address": 37635208
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 44,
+      "records": 4153,
+      "min_address": 1912505,
+      "max_address": 37757520
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/RadiantGI/Runtime/Scripts",
+      "files": 6,
+      "records": 4145,
+      "min_address": 33669145,
+      "max_address": 33863973
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.timeline@bfd27f8016ff/Runtime",
+      "files": 11,
+      "records": 4076,
+      "min_address": 1931705,
+      "max_address": 37828459
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 3914,
+      "min_address": 4524608,
+      "max_address": 35121168
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 6,
+      "records": 3789,
+      "min_address": 11920839,
+      "max_address": 37552269
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/GameUI",
+      "files": 4,
+      "records": 3769,
+      "min_address": 9478432,
+      "max_address": 9635173
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Volume",
+      "files": 8,
+      "records": 3747,
+      "min_address": 1928889,
+      "max_address": 37825419
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 31,
+      "records": 3727,
+      "min_address": 1936073,
+      "max_address": 37831460
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Game",
+      "files": 12,
+      "records": 3701,
+      "min_address": 21968,
+      "max_address": 37641096
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 7,
+      "records": 3610,
+      "min_address": 9925899,
+      "max_address": 25248805
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Debugging/Prefabs/Scripts",
+      "files": 35,
+      "records": 3602,
+      "min_address": 12039012,
+      "max_address": 32920848
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 25,
+      "records": 3552,
+      "min_address": 3281392,
+      "max_address": 20982480
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 3545,
+      "min_address": 12222848,
+      "max_address": 37832603
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Utilities",
+      "files": 15,
+      "records": 3463,
+      "min_address": 1929081,
+      "max_address": 33552595
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 8,
+      "records": 3439,
+      "min_address": 15998576,
+      "max_address": 37834679
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 3398,
+      "min_address": 8658951,
+      "max_address": 37655641
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/PlaybackStates",
+      "files": 25,
+      "records": 3349,
+      "min_address": 4534672,
+      "max_address": 37634568
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 8,
+      "records": 3306,
+      "min_address": 13501888,
+      "max_address": 36929882
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/Plugins/UI",
+      "files": 8,
+      "records": 3221,
+      "min_address": 1928793,
+      "max_address": 32247476
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/GameUI/PanelHistoryManager",
+      "files": 7,
+      "records": 3203,
+      "min_address": 9549280,
+      "max_address": 37639387
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 5,
+      "records": 3161,
+      "min_address": 1937321,
+      "max_address": 37832302
+    },
+    {
+      "directory": "./Library/PackageCache/io.backtrace.unity@ecb0c694c450/Runtime",
+      "files": 4,
+      "records": 3107,
+      "min_address": 2788048,
+      "max_address": 37624759
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 12,
+      "records": 3083,
+      "min_address": 1914980,
+      "max_address": 37761947
+    },
+    {
+      "directory": "./SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator",
+      "files": 28,
+      "records": 3073,
+      "min_address": 3393744,
+      "max_address": 26570290
+    },
+    {
+      "directory": "./Packages/com.unity.inputsystem/InputSystem/State",
+      "files": 4,
+      "records": 3046,
+      "min_address": 44377,
+      "max_address": 37676744
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.burst@6bb9aca3ef38/Runtime",
+      "files": 8,
+      "records": 3042,
+      "min_address": 1926128,
+      "max_address": 31475636
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/ResourceProviders",
+      "files": 15,
+      "records": 3038,
+      "min_address": 12335815,
+      "max_address": 37828141
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 3026,
+      "min_address": 26131488,
+      "max_address": 26235684
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 2950,
+      "min_address": 13129145,
+      "max_address": 37834394
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/Entities",
+      "files": 5,
+      "records": 2928,
+      "min_address": 4323872,
+      "max_address": 37634443
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Utility/Math",
+      "files": 3,
+      "records": 2885,
+      "min_address": 21331268,
+      "max_address": 21833597
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 4,
+      "records": 2882,
+      "min_address": 14278516,
+      "max_address": 37763027
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 18,
+      "records": 2857,
+      "min_address": 3912080,
+      "max_address": 37758018
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 2,
+      "records": 2853,
+      "min_address": 12032845,
+      "max_address": 25441123
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 2781,
+      "min_address": 18087440,
+      "max_address": 35747174
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Team",
+      "files": 2,
+      "records": 2759,
+      "min_address": 21334960,
+      "max_address": 21650532
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Input",
+      "files": 6,
+      "records": 2758,
+      "min_address": 4266576,
+      "max_address": 37633771
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 16,
+      "records": 2611,
+      "min_address": 11982752,
+      "max_address": 34843820
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 4,
+      "records": 2608,
+      "min_address": 1913988,
+      "max_address": 26536552
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 11,
+      "records": 2583,
+      "min_address": 1913081,
+      "max_address": 37758555
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/Animation",
+      "files": 8,
+      "records": 2571,
+      "min_address": 18585,
+      "max_address": 37635163
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 9,
+      "records": 2568,
+      "min_address": 1941433,
+      "max_address": 37835371
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.ugui@2e4da8434a5c/Runtime/UGUI/UI/Core/Layout",
+      "files": 11,
+      "records": 2507,
+      "min_address": 12364789,
+      "max_address": 37377856
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/Textures",
+      "files": 6,
+      "records": 2488,
+      "min_address": 32606702,
+      "max_address": 33443800
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Tiling",
+      "files": 6,
+      "records": 2477,
+      "min_address": 33417680,
+      "max_address": 33554840
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 2446,
+      "min_address": 11899840,
+      "max_address": 24908549
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 7,
+      "records": 2417,
+      "min_address": 12929216,
+      "max_address": 24900873
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 13,
+      "records": 2415,
+      "min_address": 12772768,
+      "max_address": 24431675
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 12,
+      "records": 2406,
+      "min_address": 1936793,
+      "max_address": 35107283
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Environment",
+      "files": 14,
+      "records": 2402,
+      "min_address": 15275,
+      "max_address": 37632696
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 2396,
+      "min_address": 1908713,
+      "max_address": 37754807
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/DataReferences",
+      "files": 171,
+      "records": 2362,
+      "min_address": 5033024,
+      "max_address": 37635688
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.cinemachine@285f38545487/Runtime/Behaviours",
+      "files": 8,
+      "records": 2350,
+      "min_address": 11958880,
+      "max_address": 31584282
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 6,
+      "records": 2326,
+      "min_address": 12321136,
+      "max_address": 27172972
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Unity.UIToolkit.SourceGenerator/Unity.UIToolkit.SourceGenerator.UxmlSerializedDataGenerator",
+      "files": 57,
+      "records": 2314,
+      "min_address": 2786720,
+      "max_address": 10473796
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 20,
+      "records": 2303,
+      "min_address": 11288896,
+      "max_address": 34279344
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 3,
+      "records": 2293,
+      "min_address": 4876768,
+      "max_address": 37621904
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 14,
+      "records": 2285,
+      "min_address": 3991332,
+      "max_address": 37760331
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/ImageHelpers",
+      "files": 8,
+      "records": 2274,
+      "min_address": 9549328,
+      "max_address": 37639217
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 6,
+      "records": 2262,
+      "min_address": 11979168,
+      "max_address": 36606943
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Portraits",
+      "files": 5,
+      "records": 2228,
+      "min_address": 3818752,
+      "max_address": 37631366
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 1,
+      "records": 2217,
+      "min_address": 12611904,
+      "max_address": 26404495
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager",
+      "files": 1,
+      "records": 2214,
+      "min_address": 12724359,
+      "max_address": 37659451
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/DataRequestHandlers",
+      "files": 9,
+      "records": 2208,
+      "min_address": 8619824,
+      "max_address": 8682736
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/DateSelector",
+      "files": 6,
+      "records": 2195,
+      "min_address": 10397136,
+      "max_address": 37640947
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Render",
+      "files": 5,
+      "records": 2177,
+      "min_address": 1900857,
+      "max_address": 37721998
+    },
+    {
+      "directory": "/Users/grant.smith/Perforce/M-SI-GSMITH_fm-macaroni/shared/packages/com.si.bindable/.ReferenceGenerator/SI.Bindable.Reference.Core/src/Identifiers",
+      "files": 3,
+      "records": 2138,
+      "min_address": 4266608,
+      "max_address": 26089843
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 12,
+      "records": 2124,
+      "min_address": 34127498,
+      "max_address": 34180086
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/StaticDataEntries",
+      "files": 21,
+      "records": 2068,
+      "min_address": 4886896,
+      "max_address": 9814292
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Decal/Entities",
+      "files": 8,
+      "records": 2066,
+      "min_address": 12039312,
+      "max_address": 33313010
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/Tutorial",
+      "files": 4,
+      "records": 2006,
+      "min_address": 9836480,
+      "max_address": 12213250
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 15,
+      "records": 2002,
+      "min_address": 24559824,
+      "max_address": 25918696
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/FMFC",
+      "files": 2,
+      "records": 1968,
+      "min_address": 8778608,
+      "max_address": 37637390
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.render-pipelines.core@43eeb73e554f/Runtime/PostProcessing",
+      "files": 3,
+      "records": 1965,
+      "min_address": 32595408,
+      "max_address": 32744659
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 1,
+      "records": 1956,
+      "min_address": 16848272,
+      "max_address": 26289660
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/TransformManager",
+      "files": 5,
+      "records": 1925,
+      "min_address": 12923123,
+      "max_address": 21734367
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/VirtualMesh",
+      "files": 1,
+      "records": 1921,
+      "min_address": 21655071,
+      "max_address": 21733678
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 14,
+      "records": 1911,
+      "min_address": 26111488,
+      "max_address": 26179508
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 10,
+      "records": 1904,
+      "min_address": 2950976,
+      "max_address": 3062498
+    },
+    {
+      "directory": "./Library/PackageCache/com.unity.ugui@2e4da8434a5c/Runtime/UGUI/EventSystem/UIElements",
+      "files": 4,
+      "records": 1893,
+      "min_address": 12587128,
+      "max_address": 37456507
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/GameSimulation",
+      "files": 4,
+      "records": 1892,
+      "min_address": 3617008,
+      "max_address": 3633176
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 5,
+      "records": 1865,
+      "min_address": 33677936,
+      "max_address": 37827902
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/ScreenSettings",
+      "files": 4,
+      "records": 1864,
+      "min_address": 9723504,
+      "max_address": 9814484
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 7,
+      "records": 1861,
+      "min_address": 2949775,
+      "max_address": 37629060
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 13,
+      "records": 1854,
+      "min_address": 4276590,
+      "max_address": 26998378
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 11,
+      "records": 1847,
+      "min_address": 4772672,
+      "max_address": 37755306
+    },
+    {
+      "directory": "<BYOG_PATH> Unity/Assets/Scripts/Match/Audio",
+      "files": 4,
+      "records": 1847,
+      "min_address": 4775440,
+      "max_address": 4858164
+    },
+    {
+      "directory": "<BYOG_PATH>",
+      "files": 8,
+      "records": 1821,
+      "min_address": 1910887,
+      "max_address": 37756435
+    }
+  ],
+  "core_source_paths": [
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.PropertyGenerator/PropertyRegistration.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/FM_UI_ReferenceRegistration.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/PersonReference.generated.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/IPlayerReference.generated.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Utility/NativeCollection/ExNativeArray.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/ManagerAppearance/EditManagerAppearanceModule.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchComponents/FMMatchUIComponent.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Utility/NativeCollection/ExSimpleNativeArray.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/INonPlayerReference.generated.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchPreferences/MatchPreferences.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/ClubReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/CharacterBuilder/AppearanceController/AppearanceController.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/TeamReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/Beautify/Runtime/BeautifyRendererFeature.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/GameWorldTabsAndBookmarksModule.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/ContinueManagerModule.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/ManagerPersonaModule.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/ColourSettingsDataRequestHandler.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Passes/PostProcessPassRenderGraph.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/AddressablesImpl.cs",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/AsyncOperations/AsyncOperationHandle.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameUI/GameWorldTabsAndBookmarksLookupDataHandler.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/FantasyDraftController.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Cloth/ClothProcess.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/FMTacticsPanel.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/Match.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/NewsActionHandlerGameModule.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/RadiantGI/Runtime/Scripts/RadiantRenderFeature.cs",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/AsyncOperations/AsyncOperationBase.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Team/TeamManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/StaticDataRequestHandler.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/UniversalRenderPipeline.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/ShinySSRR/Runtime/Scripts/ShinySSRR.cs",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/Util/BinaryStorageBuffer.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/Entities/MatchCharacterFactory.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/IAgentReference.generated.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/IOfficialReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Utility/Math/MathUtility.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/IJournalistReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/FMNavigationManager.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Cloth/Constraints/SelfCollisionConstraint.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchComponents/MatchCutscenePlaybackComponent.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/VirtualMesh/Function/VirtualMeshProxy.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/ResourceManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/StadiumBuilder/Stadium/Stadium.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/CompReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/LicensingCaptureModule.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Tiling/TilingJob.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/VirtualMesh/Function/VirtualMeshInputOutput.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/UniversalRendererRenderGraph.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/URPQualityManager.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/FMTacticsWithPhases.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/IPersonBaseReference.generated.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/TacticReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/VirtualMesh/VirtualMeshManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/UIColourPresetsDataHandler.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/PitchDrawing.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Lighting/PresetBlendingController.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Debug/DebugDisplaySettingsRendering.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Input/GameInputManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/FMFC/FMFCSystem.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Simulation/ColliderManager.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Simulation/SimulationManager.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/ResourceManager/AsyncOperations/ChainOperation.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/DeferredLights.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Events/CharacterSettingsEvents.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/DateSelector/DateSelectorWidget.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/Kronnect/Beautify/Runtime/Beautify.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/DateGrid.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Tutorial/FMTutorialHandler.cs",
+    "<BYOG_PATH> Unity/Packages/com.unity.addressables/Runtime/Addressables.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/GameSimulation/NativeConstants.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/PluginContextMenuContributor.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/StadiumBuilder/Stadium/AdboardsGenerator.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/FMCombobox.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/Audio/MatchAudioComponent.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/Debug/DebugDisplaySettingsMaterial.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/StadiumBuilder/Pitch/DynamicPitch.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/PlaybackStates/MatchPlaybackFSMState.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameUI/PanelHistoryManager/PanelHistoryManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/Charts/FMSpiderChart.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/LightCookieManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Lighting/PresetLightingSystem.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchPlaybackController.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/IntroPanel.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/GameBackgroundModule.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Events/ManagerPersonaEvents.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Game/FMInitialiser.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Crowd/CrowdPeopleController.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/IGEModule.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/GlobalGameModule.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/FileBrowserHandler.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/CharacterBuilder/AppearanceController/AssetLoadManager.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/PrivacyPolicy/PrivacyPolicyEntryDataHandler.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/ScriptableRenderer.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Crowd/CrowdRenderIndirect.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/PitchCardOverlapResolver.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Cloth/Constraints/ColliderCollisionConstraint.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/StadiumBuilder/Stadium/StadiumStand.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/SILive/Runtime/RemoteCatalogHandler.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/CharacterSettingsReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/MultiplayerManager.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/TransformManager/TransformManager.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Cloth/Constraints/TriangleBendingConstraint.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Portraits/NewgenPortraitRenderer.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/Animation/Match3DAnimation.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/ConfigReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/DataProviders/ScreenSettings/Settings3DDataHandler.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/Widgets/MessagesStreamedObjectList.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/ForwardLights.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/NationalTeamContainerReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/TacticalTweakHandlerModule.cs",
+    "<BYOG_PATH> Unity/Library/PackageCache/com.unity.render-pipelines.universal@35356061dd01/Runtime/UniversalRenderPipelineCore.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchComponents/PlayerBillboardsComponent.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/GameReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/UI/GameModules/ManagerAppearance/ManagerAppearanceModuleHelper.cs",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/CharacterBuilder/AppearanceController/AppearanceObject.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Graphics/CharacterBuilder/AppearanceController/Utils.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/Assets/Scripts/Match/MatchReel/MatchReel.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Utility/NativeCollection/NativeArrayExtensions.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/MatchReference.generated.cs",
+    "<BYOG_PATH>",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/TransferOfferEditSessionReference.generated.cs",
+    "<BYOG_PATH> Unity/Assets/ThirdParty/MagicaCloth2/Scripts/Core/Manager/Simulation/SimulationManagerNormal.cs",
+    "<BYOG_PATH> Unity/SI.Bindable.Reference.Generator/SI.Bindable.Reference.Generator.ReferenceGenerator/FixtureReference.generated.cs",
+    "<BYOG_PATH>"
+  ],
+  "sample_address_mappings": [
+    {
+      "index": 0,
+      "address": 7721,
+      "method_index": 143619,
+      "symbol": "<ApplyAlternateStyle>b__0",
+      "file_offset": 46,
+      "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Components/AlternateStyleContainerComponent.cs",
+      "line": 52,
+      "parent": -1
+    },
+    {
+      "index": 1,
+      "address": 7753,
+      "method_index": -1,
+      "symbol": "",
+      "file_offset": -1,
+      "source_file": "",
+      "line": -1,
+      "parent": -1
+    },
+    {
+      "index": 2,
+      "address": 8105,
+      "method_index": 124175,
+      "symbol": "Save",
+      "file_offset": 179,
+      "source_file": "./Library/PackageCache/io.backtrace.unity@ecb0c694c450/Runtime/Services/BacktraceDatabaseFileContext.cs",
+      "line": 365,
+      "parent": -1
+    },
+    {
+      "index": 3,
+      "address": 8115,
+      "method_index": 124175,
+      "symbol": "Save",
+      "file_offset": 179,
+      "source_file": "./Library/PackageCache/io.backtrace.unity@ecb0c694c450/Runtime/Services/BacktraceDatabaseFileContext.cs",
+      "line": 365,
+      "parent": -1
+    },
+    {
+      "index": 100,
+      "address": 14582,
+      "method_index": 72766,
+      "symbol": "RaiseManagedCompletion",
+      "file_offset": 1464,
+      "source_file": "<BYOG_PATH>",
+      "line": 144,
+      "parent": -1
+    },
+    {
+      "index": 1000,
+      "address": 1914080,
+      "method_index": 143147,
+      "symbol": "ToString",
+      "file_offset": 12205,
+      "source_file": "<BYOG_PATH>",
+      "line": 66,
+      "parent": -1
+    },
+    {
+      "index": 100000,
+      "address": 3838298,
+      "method_index": 88381,
+      "symbol": "CreateRig",
+      "file_offset": 90858,
+      "source_file": "<BYOG_PATH> Unity/Assets/Scripts/Graphics/Portraits/NewgenPortraitRenderer.cs",
+      "line": 292,
+      "parent": -1
+    },
+    {
+      "index": 1000000,
+      "address": 12675407,
+      "method_index": 130556,
+      "symbol": "TryAccept",
+      "file_offset": 481211,
+      "source_file": "<BYOG_PATH>",
+      "line": 207,
+      "parent": -1
+    },
+    {
+      "index": 3000000,
+      "address": 31684266,
+      "method_index": 81061,
+      "symbol": "DeferredResolutionOfBindings",
+      "file_offset": 13357,
+      "source_file": "./Packages/com.unity.inputsystem/InputSystem/Actions/InputActionState.cs",
+      "line": 4545,
+      "parent": -1
+    },
+    {
+      "index": 3635420,
+      "address": 37837166,
+      "method_index": -1,
+      "symbol": "",
+      "file_offset": -1,
+      "source_file": "",
+      "line": -1,
+      "parent": -1
+    }
+  ]
+}

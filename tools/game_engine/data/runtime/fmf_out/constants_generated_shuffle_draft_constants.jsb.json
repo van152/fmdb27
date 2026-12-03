@@ -1,0 +1,97 @@
+{
+ "records": [
+  {
+   "path": [
+    "root",
+    "Players Set",
+    "MIN_NUM_DEF_PER_MANAGER_IN_PLAYERS_SET"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "MIN_NUM_GK_PER_MANAGER_IN_PLAYERS_SET"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "MIN_NUM_MID_PER_MANAGER_IN_PLAYERS_SET"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "MIN_NUM_ST_PER_MANAGER_IN_PLAYERS_SET"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "MIN_NUM_WNG_PER_MANAGER_IN_PLAYERS_SET"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "Shuffle Draft",
+    "MIN_NUM_AMC_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "MIN_NUM_CB_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "MIN_NUM_CM_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "MIN_NUM_EXTRA_AMC_OR_WNRS_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "MIN_NUM_EXTRA_FB_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "MIN_NUM_GK_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "MIN_NUM_LB_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "MIN_NUM_RB_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "MIN_NUM_ST_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "MIN_NUM_WNRS_PER_MANAGER_IN_SHUFFLE_DRAFT"
+   ],
+   "value": 3
+  }
+ ]
+}

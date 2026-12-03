@@ -1,0 +1,1661 @@
+{
+  "addressables": {
+    "settings": {
+      "m_buildTarget": "StandaloneWindows64",
+      "m_AddressablesVersion": "2.7.0",
+      "m_SettingsHash": "212bb833a424f3e6906d27715f47b6aa",
+      "m_IsLocalCatalogInBundle": false,
+      "m_DisableCatalogUpdateOnStart": false,
+      "m_maxConcurrentWebRequests": 500
+    },
+    "catalog": {
+      "file": "<BYOG_PATH> Manager 27\\fm_Data\\StreamingAssets\\aa\\catalog.bin",
+      "size": 3315302,
+      "sha256": "bbd96d1b55378db1e6ec85f8e5ea4fd69931924304e4019e4bbeb7cf131edd8b",
+      "hash_file": "bc824c385acb3bc352c9e5844c19aadc",
+      "ascii_string_count": 31742
+    },
+    "bundles": {
+      "directory": "<BYOG_PATH> Manager 27\\fm_Data\\StreamingAssets\\aa\\StandaloneWindows64",
+      "count": 537,
+      "group_count": 111,
+      "groups": [
+        {
+          "group": "art-characters-male-outfits",
+          "count": 83
+        },
+        {
+          "group": "art-characters-female-outfits",
+          "count": 81
+        },
+        {
+          "group": "shaders",
+          "count": 65
+        },
+        {
+          "group": "art-lighting-skies",
+          "count": 48
+        },
+        {
+          "group": "art-characters-female-hair",
+          "count": 32
+        },
+        {
+          "group": "art-characters-male-hair",
+          "count": 32
+        },
+        {
+          "group": "art-characters-male-facialhair",
+          "count": 15
+        },
+        {
+          "group": "ui-fonts",
+          "count": 10
+        },
+        {
+          "group": "ui-styles",
+          "count": 8
+        },
+        {
+          "group": "art-characters-female-skin",
+          "count": 7
+        },
+        {
+          "group": "art-characters-male-skin",
+          "count": 7
+        },
+        {
+          "group": "gamemodules",
+          "count": 7
+        },
+        {
+          "group": "stadiums-models",
+          "count": 6
+        },
+        {
+          "group": "ui-backgrounds",
+          "count": 6
+        },
+        {
+          "group": "ui-icons",
+          "count": 6
+        },
+        {
+          "group": "ui-visualtreeassets",
+          "count": 6
+        },
+        {
+          "group": "art-environments-tiles",
+          "count": 5
+        },
+        {
+          "group": "art-props-electricals",
+          "count": 5
+        },
+        {
+          "group": "ui-prematch-backgrounds",
+          "count": 5
+        },
+        {
+          "group": "art-characters",
+          "count": 4
+        },
+        {
+          "group": "ui-iconspriteatlases",
+          "count": 4
+        },
+        {
+          "group": "art-props-sportsaccessories",
+          "count": 3
+        },
+        {
+          "group": "art-props-stadiums",
+          "count": 3
+        },
+        {
+          "group": "art-characters-female-facialhair",
+          "count": 2
+        },
+        {
+          "group": "art-characters-2d",
+          "count": 1
+        },
+        {
+          "group": "art-characters-3d",
+          "count": 1
+        },
+        {
+          "group": "art-characters-eyes",
+          "count": 1
+        },
+        {
+          "group": "art-characters-female-accessories",
+          "count": 1
+        },
+        {
+          "group": "art-characters-female-manager",
+          "count": 1
+        },
+        {
+          "group": "art-characters-female-player",
+          "count": 1
+        },
+        {
+          "group": "art-characters-generic",
+          "count": 1
+        },
+        {
+          "group": "art-characters-kitresources",
+          "count": 1
+        },
+        {
+          "group": "art-characters-male-accessories",
+          "count": 1
+        },
+        {
+          "group": "art-characters-male-manager",
+          "count": 1
+        },
+        {
+          "group": "art-characters-male-player",
+          "count": 1
+        },
+        {
+          "group": "art-characters-shared-manager",
+          "count": 1
+        },
+        {
+          "group": "art-characters-shared-player",
+          "count": 1
+        },
+        {
+          "group": "art-common",
+          "count": 1
+        },
+        {
+          "group": "art-environments-buildings",
+          "count": 1
+        },
+        {
+          "group": "art-environments-cityassets",
+          "count": 1
+        },
+        {
+          "group": "art-environments-modularkit",
+          "count": 1
+        },
+        {
+          "group": "art-environments-vista-props",
+          "count": 1
+        },
+        {
+          "group": "art-environments-vista",
+          "count": 1
+        },
+        {
+          "group": "art-props-construction",
+          "count": 1
+        },
+        {
+          "group": "art-props-emergencyservices",
+          "count": 1
+        },
+        {
+          "group": "art-props-furniture",
+          "count": 1
+        },
+        {
+          "group": "art-props-interioraccessories",
+          "count": 1
+        },
+        {
+          "group": "art-props-people",
+          "count": 1
+        },
+        {
+          "group": "art-props-trophies",
+          "count": 1
+        },
+        {
+          "group": "art-props-vehicles",
+          "count": 1
+        },
+        {
+          "group": "art-stadiums-pitch",
+          "count": 1
+        },
+        {
+          "group": "art-vegetation-trees",
+          "count": 1
+        },
+        {
+          "group": "audio",
+          "count": 1
+        },
+        {
+          "group": "changingroom-assets",
+          "count": 1
+        },
+        {
+          "group": "characterbuilder",
+          "count": 1
+        },
+        {
+          "group": "f87a5c426c04c02c5c32c1ef21ae2ad6_monoscripts.bundle",
+          "count": 1
+        },
+        {
+          "group": "f87a5c426c04c02c5c32c1ef21ae2ad6_unitybuiltinassets.bundle",
+          "count": 1
+        },
+        {
+          "group": "fantasydraft",
+          "count": 1
+        },
+        {
+          "group": "globalobjects",
+          "count": 1
+        },
+        {
+          "group": "graphics",
+          "count": 1
+        },
+        {
+          "group": "initscene-assets",
+          "count": 1
+        },
+        {
+          "group": "match-assets",
+          "count": 1
+        },
+        {
+          "group": "match-crowd",
+          "count": 1
+        },
+        {
+          "group": "match-cutscenes",
+          "count": 1
+        },
+        {
+          "group": "match-scene",
+          "count": 1
+        },
+        {
+          "group": "performance",
+          "count": 1
+        },
+        {
+          "group": "projectconfigurationassets",
+          "count": 1
+        },
+        {
+          "group": "promobanner",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_changingroombasic.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_changingroomhighend.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_changingroomstandard.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_changingroomstateoftheart.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_environmentselector.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_fantasydraftscene.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_gameworld.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_initscene.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_introscene.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_loadingtransition.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_managercreator.bundle",
+          "count": 1
+        },
+        {
+          "group": "scenes_scenes_matchplayback.bundle",
+          "count": 1
+        },
+        {
+          "group": "settings",
+          "count": 1
+        },
+        {
+          "group": "shortcutdata",
+          "count": 1
+        },
+        {
+          "group": "sibindable",
+          "count": 1
+        },
+        {
+          "group": "stadiumbuilder",
+          "count": 1
+        },
+        {
+          "group": "stadiums-seats",
+          "count": 1
+        },
+        {
+          "group": "ui-bounds",
+          "count": 1
+        },
+        {
+          "group": "ui-calendar",
+          "count": 1
+        },
+        {
+          "group": "ui-credits",
+          "count": 1
+        },
+        {
+          "group": "ui-datacollections",
+          "count": 1
+        },
+        {
+          "group": "ui-dynamiccardcollections",
+          "count": 1
+        },
+        {
+          "group": "ui-factoryxml",
+          "count": 1
+        },
+        {
+          "group": "ui-globalnavigation",
+          "count": 1
+        },
+        {
+          "group": "ui-mainmenu-assets",
+          "count": 1
+        },
+        {
+          "group": "ui-managercreation",
+          "count": 1
+        },
+        {
+          "group": "ui-managercreationimages",
+          "count": 1
+        },
+        {
+          "group": "ui-match",
+          "count": 1
+        },
+        {
+          "group": "ui-panelids",
+          "count": 1
+        },
+        {
+          "group": "ui-settings",
+          "count": 1
+        },
+        {
+          "group": "ui-staticdataentries",
+          "count": 1
+        },
+        {
+          "group": "ui-tablefactories",
+          "count": 1
+        },
+        {
+          "group": "ui-tableviews",
+          "count": 1
+        },
+        {
+          "group": "ui-tacticalanimations",
+          "count": 1
+        },
+        {
+          "group": "ui-tactics",
+          "count": 1
+        },
+        {
+          "group": "ui-textures",
+          "count": 1
+        },
+        {
+          "group": "ui-tifo-icons-controller-keyboard",
+          "count": 1
+        },
+        {
+          "group": "ui-tileslayouts",
+          "count": 1
+        },
+        {
+          "group": "ui-visualfunctions",
+          "count": 1
+        },
+        {
+          "group": "vfx",
+          "count": 1
+        },
+        {
+          "group": "videos-pc",
+          "count": 1
+        },
+        {
+          "group": "videos-touch",
+          "count": 1
+        },
+        {
+          "group": "videos",
+          "count": 1
+        }
+      ],
+      "ui_related_assets": [
+        "gamemodules_assetsMR&",
+        "gamemodules_assets_",
+        "gamemodules_assets__650fe703bc9e92c04aa8d1e3bf8f4275.bundleg",
+        "gamemodules_assets_gameworld_492a8ce11fabc416df54867c36a9a7fe.bundlep",
+        "gamemodules_assets_gameworldintro_a4ca2a70e8927b8795c7663f64b79226.bundleu",
+        "gamemodules_assets_gameworldintromatch_3eb5443691722fd5e8d7087717a0ad1c.bundlez",
+        "gamemodules_assets_gameworldmatch_f4556d81900904c46e08d1cb8f90404e.bundleu",
+        "gamemodules_assets_intro_7f74ad37c1243fb0a5a18c34b83e3eb0.bundlel",
+        "gamemodules_assets_match_11af58cedabaebd6fcd2fed4947fca86.bundlel",
+        "ui-backgrounds",
+        "ui-backgrounds_assets_-",
+        "ui-backgrounds_assets_1x_e44c5e595b8f993d3d42589715321904.bundlel",
+        "ui-backgrounds_assets_2x_02906b70c06fc1a081344add57705cea.bundlel",
+        "ui-backgrounds_assets_3x_2f58b9c188ff38ac8b8184e665a8f93d.bundlel",
+        "ui-backgrounds_assets_4x_76e4821c6f3d07e00b4fefe8ea3df0d5.bundlel",
+        "ui-backgrounds_assets__870b84035ab93724e5609073d4f00b58.bundlej",
+        "ui-backgrounds_assets_common_0bb6a2f383e3b0def65f6f4d540e3faa.bundlep",
+        "ui-bounds_assets_all_f9f32d26d0813bf739eba1a7dd71d253.bundleh",
+        "ui-calendar_assets_all_a741a3529b5cd92c6463bdcff6728a66.bundlej",
+        "ui-credits_assets_all_5afbab142ccf93c947a59309397b6e1e.bundlei",
+        "ui-datacollections",
+        "ui-datacollections_assets_all_48b3eea110b6e82b0003c61f8061d0df.bundleq",
+        "ui-dynamiccardcollections",
+        "ui-dynamiccardcollections_assets_all_24b640907894c3c5ab394fc7a22519bb.bundlex",
+        "ui-factoryxml_assets_all_ea8f79ef666b12861b4332d5ee47341a.bundlel",
+        "ui-factoryxml{",
+        "ui-fonts_assets",
+        "ui-fonts_assets_assets_uiassets_fonts_licenced_fifa_worldcup_232c681d71f24c59ea60041a64e53880.bundle",
+        "ui-fonts_assets_bundesliga_4b9043d949e75b21bbdff9f484808cd7.bundlen",
+        "ui-fonts_assets_efl_40341f812330c70268dea8871f341dc5.bundleg",
+        "ui-fonts_assets_fmuniverse_54838d46956aef00181256ca75ce380b.bundlen",
+        "ui-fonts_assets_premierleague_80aa70e58f19f8e26b6a10aeb1030d1f.bundleq",
+        "ui-fonts_assets_production_c2bc16b1f83551128c1a5f7fdf3d8624.bundlen",
+        "ui-fonts_assets_uefa_championsleague_48e1122c104f5ff97547933075c188ae.bundlex",
+        "ui-fonts_assets_uefa_europa_aaf3a649984b6d61cad3b61761836ff2.bundleo",
+        "ui-fonts_assets_uefa_supercup_1c3e2f731e0c99a17ea715fbb6bd0b24.bundleq",
+        "ui-fonts_assets_uefa_uwcl_4131a05e725a38bd4483f8f6e9d5e67f.bundlem",
+        "ui-globalnavigationG",
+        "ui-globalnavigation_assets_all_09317c4da25da31d70c472bc1a619b19.bundler",
+        "ui-icons_assets_",
+        "ui-icons_assets_1x_85694e93a9831b3b64c7847589586b9f.bundlef",
+        "ui-icons_assets_2x_2c0e308ae898d57400f914cb9140af7b.bundlef",
+        "ui-icons_assets_3x_c36db92cf0eb63e6d4749309118cb156.bundlef",
+        "ui-icons_assets_4x_e0aed599dd644e575e41c523d768a5e6.bundlef",
+        "ui-icons_assets__87c6b760f1b1aa177148afc620f35fee.bundled",
+        "ui-icons_assets_common_e86b1cb57742fe60e9c29d50bd037b96.bundlej",
+        "ui-iconspriteatlases",
+        "ui-iconspriteatlases_assets_1x_4a435fa1a358a781bb9aaaf8508315ca.bundler",
+        "ui-iconspriteatlases_assets_2x_3f975253affd9515f6a9cddfde0ddd32.bundler",
+        "ui-iconspriteatlases_assets_3x_04467ffbea5e1c939d353cd313e3df04.bundler",
+        "ui-iconspriteatlases_assets_4x_79b1416bbbfe53008f012502cef1b434.bundler",
+        "ui-mainmenu-assets/",
+        "ui-mainmenu-assets_assets_all_8406f0a4d06e620fa5697555989c5aa3.bundleq",
+        "ui-managercreation",
+        "ui-managercreation_assets_all_738dd75f8a8fa43780ffbabe82da0960.bundleq",
+        "ui-managercreationimages",
+        "ui-managercreationimages_assets_all_c9a405892dcf7c8d11c1cab60b299876.bundlew",
+        "ui-match_assets_all_20a04825d578c4975de33babbc88b70b.bundleg",
+        "ui-panelids_assets_all_bebafc7d1a30a1c50e65ba17168a3e53.bundlej",
+        "ui-prematch-backgroundsI",
+        "ui-prematch-backgrounds_assets_1x_89ea71c91d33b0cdb961dcf1612a9df4.bundleu",
+        "ui-prematch-backgrounds_assets_2x_1f99b80bc6e4fc99b2013c5d0082a81a.bundleu",
+        "ui-prematch-backgrounds_assets_3x_b5cc9eecc63e0cd827e735e4fc1b1cbf.bundleu",
+        "ui-prematch-backgrounds_assets_4x_3773578b7e239f5965ec82be671ba059.bundleu",
+        "ui-prematch-backgrounds_assets_common_12ae6cdf2f9bbf084d6ffde428c6808b.bundley",
+        "ui-settings_assets_all_00d314c1911c483755af9ddbdc719c0d.bundlej",
+        "ui-staticdataentries_assets_all_353309b369d82b53046e563b0f4f2a3c.bundles",
+        "ui-staticdataentriesm",
+        "ui-styles_assets_",
+        "ui-styles_assets_1x_9e4e598f12fa3b7177cbfe20b3a2e284.bundleg",
+        "ui-styles_assets_2x_e5ed51ee7b4b477fff082ec6e5c73631.bundleg",
+        "ui-styles_assets_3x_756238d24aeb072ab7e2806f8b39bde6.bundleg",
+        "ui-styles_assets_4x_fecb2fd2b58663169aae51d96ab8d1f2.bundleg",
+        "ui-styles_assets__3d385c702502625f452ad3ea9f6a8530.bundlee",
+        "ui-styles_assets_common_33d69d202b6fa83c0fb84445b1d770f9.bundlek",
+        "ui-styles_assets_default_d32b3a96cffbff8f273d64451d56427b.bundlel",
+        "ui-styles_assets_match_068a223235e8c822e1f639dd7c0dfd38.bundlej",
+        "ui-tablefactories",
+        "ui-tablefactories_assets_all_df586b5fd584dcc2513adad6b5bac127.bundlep",
+        "ui-tableviews$",
+        "ui-tableviews_assets_all_d5ba091edd37978c67fe75afe9a49c1b.bundlel",
+        "ui-tacticalanimations",
+        "ui-tacticalanimations_assets_all_6ded74371fb1ed5525d69d5e595f6c16.bundlet",
+        "ui-tactics_assets_all_db2ce606c2b994bb88c8124350cf20c9.bundlei",
+        "ui-textures_assets_all_6c68395b188233a57eb5069f47d03e2f.bundlej",
+        "ui-texturesm",
+        "ui-tifo-icons-controller-keyboard_assets_all_304c64a53dd993d594374524d50795f7.bundle",
+        "ui-tileslayouts_assets_all_00348c98b609bb2a79d9a971e529bc40.bundlen",
+        "ui-tileslayouts`",
+        "ui-visualfunctions",
+        "ui-visualfunctions_assets_all_85f23a0510c6a18da445f53ce1596113.bundleq",
+        "ui-visualtreeassets_assets_fantasydraftvisualtreeassetpreload_f94a3d143766ae44885134faab5a935b.bundle",
+        "ui-visualtreeassets_assets_gameworldvisualtreeassetpreload_da68ddda86b02b6c49782ae9659b7499.bundle",
+        "ui-visualtreeassets_assets_globalvisualtreeassetpreload_fbfbfe16ad91fac2332c285ab7f63ced.bundle",
+        "ui-visualtreeassets_assets_initvisualtreeassetpreload_c327795f889a499f4baf246bc198509c.bundle",
+        "ui-visualtreeassets_assets_introvisualtreeassetpreload_d1fbf6c71b506b0af2c9915ee26166b6.bundle",
+        "ui-visualtreeassets_assets_matchvisualtreeassetpreload_0a8a9268b9ff415332f705f4cd0b06b1.bundle",
+        "ui-visualtreeassets_assetse"
+      ]
+    },
+    "link_xml": {
+      "file": "<BYOG_PATH> Manager 27\\fm_Data\\StreamingAssets\\aa\\AddressablesLink\\link.xml",
+      "size": 164652,
+      "assembly_count": 51,
+      "type_count": 1635
+    },
+    "scripting_assemblies_count": 209,
+    "runtime_initialize_count": 97
+  },
+  "ui_framework": {
+    "scripting_assemblies": [
+      "FM.UI.dll",
+      "SI.Addressables.dll",
+      "SI.Lattice.dll",
+      "SI.UI.dll",
+      "SIShared.Skinning.dll",
+      "UXML.dll"
+    ],
+    "runtime_initialize_samples": [
+      {
+        "assemblyName": "FM.GameConfig",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GameConfig",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GameConfig",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_GameConfig_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_GamePlugin_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "FM.GamePlugin",
+        "className": "CashTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "FM.GamePlugin",
+        "className": "DistanceTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "FM.GamePlugin",
+        "className": "GenderSplitTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "FM.GamePlugin",
+        "className": "HeightTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "FM.GamePlugin",
+        "className": "PositionTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.GamePlugin",
+        "nameSpace": "FM.GamePlugin",
+        "className": "TacticalStyleTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_Graphics_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics",
+        "nameSpace": "FM.Graphics.Lighting",
+        "className": "LightingLock",
+        "methodName": "ResetOnEnterPlayMode",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__7422250079403282767",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics.Tools",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics.Tools",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics.Tools",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_Graphics_Tools_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Graphics.Tools",
+        "nameSpace": "FM.Graphics.Tools",
+        "className": "Initialiser",
+        "methodName": "Initialise",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Input",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Input",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Input",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_Input_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Lattice",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Lattice",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Lattice",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_Lattice_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Match",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Match",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Match",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_Match_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Match",
+        "nameSpace": "FM.Match",
+        "className": "HighlightSpeedFormatType",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Performance",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Performance",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.Performance",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_Performance_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "FM_UI_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "FM.UI",
+        "className": "AutoplayGamepadDevice",
+        "methodName": "ResetForNewSession",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "FM.UI",
+        "className": "PreferencesEditSession",
+        "methodName": "ResetStaticState",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "FM.UI",
+        "className": "SeasonYearTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "FM.UI",
+        "nameSpace": "FM.UI",
+        "className": "TacticalRoleTranslatable",
+        "methodName": "RegisterFormatType",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Bindable",
+        "nameSpace": "SI.Bindable",
+        "className": "DynamicReference",
+        "methodName": "Initialise",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Bindable",
+        "nameSpace": "SI.Bindable",
+        "className": "Diagnostics",
+        "methodName": "Register",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Bindable",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Bindable",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Bindable",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "SI_Bindable_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Core",
+        "nameSpace": "SI.Core",
+        "className": "Dbg",
+        "methodName": "Init",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Core",
+        "nameSpace": "SI.Core",
+        "className": "SaveSettings",
+        "methodName": "ResetStaticState",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Core",
+        "nameSpace": "SI.Core",
+        "className": "VisualTreeAssetExtensions",
+        "methodName": "Setup",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Core",
+        "nameSpace": "SI.Core.Profiling",
+        "className": "WindowsMemory",
+        "methodName": "CheckMemoryOnBoot",
+        "loadTypes": 3,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Graphics",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__18271170406362926270",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Playerloop",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Playerloop",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Playerloop",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "SI_Playerloop_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Services",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "ContextRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Services",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "PropertyRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.Services",
+        "nameSpace": "SI.Bindable.Reference.Core",
+        "className": "SI_Services_ReferenceRegistration",
+        "methodName": "Initialise",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.UI",
+        "nameSpace": "",
+        "className": "SwipeInteraction",
+        "methodName": "Initialize",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.UI",
+        "nameSpace": "SI.UI",
+        "className": "ProcessedTextureCache",
+        "methodName": "Reset",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "SI.UI",
+        "nameSpace": "SI.UI",
+        "className": "VisualTreeAssetInternRegistration",
+        "methodName": "Register",
+        "loadTypes": 4,
+        "isUnityClass": false
+      }
+    ],
+    "skin_and_asset_classes": [
+      {
+        "index": 98,
+        "namespace": "SI.Live",
+        "name": "AddressableConfigData",
+        "methodCount": 1,
+        "fieldCount": 1
+      },
+      {
+        "index": 179,
+        "namespace": "FM.UI",
+        "name": "FMpediaUxmlEntry",
+        "methodCount": 3,
+        "fieldCount": 2
+      },
+      {
+        "index": 771,
+        "namespace": "FM.UI",
+        "name": "MatchFocusSessionReference",
+        "methodCount": 13,
+        "fieldCount": 0
+      },
+      {
+        "index": 939,
+        "namespace": "FM.UI",
+        "name": "PreviousStageTeamLinkReference",
+        "methodCount": 16,
+        "fieldCount": 0
+      },
+      {
+        "index": 988,
+        "namespace": "FM.UI",
+        "name": "ScoutNewsRecruitmentFocusSuggestionReference",
+        "methodCount": 13,
+        "fieldCount": 0
+      },
+      {
+        "index": 2187,
+        "namespace": "FM.UI",
+        "name": "GameUISkin",
+        "methodCount": 0,
+        "fieldCount": 3
+      },
+      {
+        "index": 2188,
+        "namespace": "FM.UI",
+        "name": "GameUISkinManager",
+        "methodCount": 6,
+        "fieldCount": 1
+      },
+      {
+        "index": 2256,
+        "namespace": "FM.UI",
+        "name": "BindingDrivenStylesheetConfig",
+        "methodCount": 6,
+        "fieldCount": 8
+      },
+      {
+        "index": 2259,
+        "namespace": "FM.UI",
+        "name": "BindingSelectableStylesheetConfig",
+        "methodCount": 10,
+        "fieldCount": 7
+      },
+      {
+        "index": 2260,
+        "namespace": "FM.UI",
+        "name": "BindingSelectionDrivenStylesheetConfig",
+        "methodCount": 6,
+        "fieldCount": 7
+      },
+      {
+        "index": 2262,
+        "namespace": "FM.UI",
+        "name": "LanguageDirectionStylesheetConfig",
+        "methodCount": 5,
+        "fieldCount": 1
+      },
+      {
+        "index": 2264,
+        "namespace": "FM.UI",
+        "name": "LanguageNameOrderStylesheetConfig",
+        "methodCount": 5,
+        "fieldCount": 1
+      },
+      {
+        "index": 2265,
+        "namespace": "FM.UI",
+        "name": "PanelDrivenStylesheetConfig",
+        "methodCount": 7,
+        "fieldCount": 7
+      },
+      {
+        "index": 2294,
+        "namespace": "FM.UI",
+        "name": "GridCompositionValidatorGameSkin",
+        "methodCount": 3,
+        "fieldCount": 1
+      },
+      {
+        "index": 2510,
+        "namespace": "FM.UI",
+        "name": "DatabaseObjectImageHelpers_ConvertObjectIDToAddressableID",
+        "methodCount": 14,
+        "fieldCount": 10
+      },
+      {
+        "index": 2511,
+        "namespace": "FM.UI",
+        "name": "DatabaseObjectImageHelpers_ConvertDynamicReferenceToAddressableID",
+        "methodCount": 14,
+        "fieldCount": 13
+      },
+      {
+        "index": 6188,
+        "namespace": "SI.Bindable",
+        "name": "BindableUxmlEntry",
+        "methodCount": 3,
+        "fieldCount": 3
+      },
+      {
+        "index": 6190,
+        "namespace": "SI.Bindable",
+        "name": "BindableUxmlList",
+        "methodCount": 9,
+        "fieldCount": 5
+      },
+      {
+        "index": 6284,
+        "namespace": "SI.Bindable",
+        "name": "ListFocusStyleResolver",
+        "methodCount": 3,
+        "fieldCount": 0
+      },
+      {
+        "index": 6306,
+        "namespace": "SI.Bindable",
+        "name": "NavigationFocusser",
+        "methodCount": 4,
+        "fieldCount": 1
+      },
+      {
+        "index": 6735,
+        "namespace": "SI.Bindable",
+        "name": "UxmlEventTemplateAttributeDescription",
+        "methodCount": 3,
+        "fieldCount": 0
+      },
+      {
+        "index": 6896,
+        "namespace": "SI.Bindable",
+        "name": "BindableWidgetUtils_LogErrorElement_void_string_UnityEngine_UIElements_VisualElement",
+        "methodCount": 14,
+        "fieldCount": 9
+      },
+      {
+        "index": 6959,
+        "namespace": "SI.Bindable",
+        "name": "VisualFunctionLibrary_AssetReferenceToID_string_UnityEngine_AddressableAssets_AssetReference",
+        "methodCount": 14,
+        "fieldCount": 7
+      },
+      {
+        "index": 6976,
+        "namespace": "SI.Bindable",
+        "name": "VisualFunctionLibrary_GetBoolAtMaskIndex",
+        "methodCount": 14,
+        "fieldCount": 10
+      },
+      {
+        "index": 7028,
+        "namespace": "SI.Bindable.Events",
+        "name": "FocusSpecificElementEvent",
+        "methodCount": 4,
+        "fieldCount": 1
+      },
+      {
+        "index": 7029,
+        "namespace": "SI.Bindable.Events",
+        "name": "FocusSpecificElementEventContext",
+        "methodCount": 5,
+        "fieldCount": 1
+      },
+      {
+        "index": 7068,
+        "namespace": "SI.Bindable.Events",
+        "name": "ReloadSkinEvent",
+        "methodCount": 2,
+        "fieldCount": 0
+      },
+      {
+        "index": 7069,
+        "namespace": "SI.Bindable.Events",
+        "name": "ReloadSkinEventContext",
+        "methodCount": 4,
+        "fieldCount": 0
+      },
+      {
+        "index": 10862,
+        "namespace": "FM.Graphics.Utility",
+        "name": "SkinnedMeshRendererExtensions",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 11206,
+        "namespace": "FM.Graphics.CharacterBuilder.AssetRegistry",
+        "name": "ManagerSkinTextureRegistry",
+        "methodCount": 10,
+        "fieldCount": 9
+      },
+      {
+        "index": 12580,
+        "namespace": "FM.UI",
+        "name": "ConfigDependantStylesheetConfig",
+        "methodCount": 5,
+        "fieldCount": 2
+      },
+      {
+        "index": 12581,
+        "namespace": "FM.UI",
+        "name": "DebugOnlyStylesheetConfig",
+        "methodCount": 3,
+        "fieldCount": 1
+      },
+      {
+        "index": 12696,
+        "namespace": "SI.UI",
+        "name": "TableFocusScrollType",
+        "methodCount": 0,
+        "fieldCount": 3
+      },
+      {
+        "index": 12701,
+        "namespace": "SI.UI",
+        "name": "FocusSubsystem",
+        "methodCount": 58,
+        "fieldCount": 16
+      },
+      {
+        "index": 12804,
+        "namespace": "SI.UI",
+        "name": "AlwaysApplyStylesheetConfig",
+        "methodCount": 2,
+        "fieldCount": 2
+      },
+      {
+        "index": 12807,
+        "namespace": "SI.UI",
+        "name": "ColourBlindSettingStylesheetConfig",
+        "methodCount": 2,
+        "fieldCount": 2
+      },
+      {
+        "index": 12808,
+        "namespace": "SI.UI",
+        "name": "EditorOnlyStylesheetConfig",
+        "methodCount": 1,
+        "fieldCount": 1
+      },
+      {
+        "index": 12810,
+        "namespace": "SI.UI",
+        "name": "InputTypeStylesheetConfig",
+        "methodCount": 5,
+        "fieldCount": 2
+      },
+      {
+        "index": 12811,
+        "namespace": "SI.UI",
+        "name": "PlatformResolutionScaleStylesheetConfig",
+        "methodCount": 2,
+        "fieldCount": 1
+      },
+      {
+        "index": 12812,
+        "namespace": "SI.UI",
+        "name": "ResolutionScaleStylesheetConfig",
+        "methodCount": 2,
+        "fieldCount": 1
+      },
+      {
+        "index": 12814,
+        "namespace": "SI.UI",
+        "name": "RulesBasedStyleSheetConfigBase",
+        "methodCount": 3,
+        "fieldCount": 3
+      },
+      {
+        "index": 12816,
+        "namespace": "SI.UI",
+        "name": "StylesheetManager",
+        "methodCount": 20,
+        "fieldCount": 10
+      },
+      {
+        "index": 12959,
+        "namespace": "SI.UI",
+        "name": "UxmlAnimationKeysAttributeDescription",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 12960,
+        "namespace": "SI.UI",
+        "name": "UxmlCustomAttributeDescription",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 12961,
+        "namespace": "SI.UI",
+        "name": "UxmlCustomAttributeDescription`1",
+        "methodCount": 4,
+        "fieldCount": 2
+      },
+      {
+        "index": 12962,
+        "namespace": "SI.UI",
+        "name": "VisualTreeAssetInternRegistration",
+        "methodCount": 2,
+        "fieldCount": 0
+      },
+      {
+        "index": 12972,
+        "namespace": "SI.UI.Focus",
+        "name": "FocusScrollWatcher",
+        "methodCount": 12,
+        "fieldCount": 8
+      },
+      {
+        "index": 13009,
+        "namespace": "SI.UI.Focus.Zones",
+        "name": "ListFocusStyle",
+        "methodCount": 0,
+        "fieldCount": 5
+      },
+      {
+        "index": 14637,
+        "namespace": "SI.Core",
+        "name": "AddressableAssetPreloaderComponent",
+        "methodCount": 9,
+        "fieldCount": 9
+      },
+      {
+        "index": 14908,
+        "namespace": "SI.Core",
+        "name": "VisualTreeAssetExtensions",
+        "methodCount": 7,
+        "fieldCount": 3
+      },
+      {
+        "index": 14918,
+        "namespace": "SI.Core",
+        "name": "AddressableAssetsLoader",
+        "methodCount": 22,
+        "fieldCount": 13
+      },
+      {
+        "index": 14967,
+        "namespace": "SI.Core.Configuration",
+        "name": "StylesheetConfigValue",
+        "methodCount": 1,
+        "fieldCount": 1
+      },
+      {
+        "index": 16048,
+        "namespace": "SI.UI",
+        "name": "CombinedStyleSheet",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 16786,
+        "namespace": "SI.AddressablesBridge",
+        "name": "ResourceManagerBridge",
+        "methodCount": 2,
+        "fieldCount": 0
+      },
+      {
+        "index": 16787,
+        "namespace": "SI.AddressablesBridge",
+        "name": "IRetryableResourceProvider",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 16788,
+        "namespace": "SI.AddressablesBridge",
+        "name": "BaseProviderOperation",
+        "methodCount": 15,
+        "fieldCount": 3
+      },
+      {
+        "index": 16789,
+        "namespace": "SI.AddressablesBridge",
+        "name": "RetryingProviderOperation",
+        "methodCount": 2,
+        "fieldCount": 0
+      },
+      {
+        "index": 16790,
+        "namespace": "SI.AddressablesBridge",
+        "name": "NoCrcProviderOperation",
+        "methodCount": 2,
+        "fieldCount": 2
+      },
+      {
+        "index": 19176,
+        "namespace": "SI.Match",
+        "name": "SkinTone",
+        "methodCount": 0,
+        "fieldCount": 22
+      },
+      {
+        "index": 19356,
+        "namespace": "FM.Lattice",
+        "name": "SkinCatalog",
+        "methodCount": 5,
+        "fieldCount": 3
+      },
+      {
+        "index": 19357,
+        "namespace": "FM.Lattice",
+        "name": "SkinManifest",
+        "methodCount": 1,
+        "fieldCount": 2
+      },
+      {
+        "index": 19358,
+        "namespace": "FM.Lattice",
+        "name": "SkinReloadInput",
+        "methodCount": 3,
+        "fieldCount": 2
+      },
+      {
+        "index": 19359,
+        "namespace": "FM.Lattice",
+        "name": "SkinReloadReport",
+        "methodCount": 2,
+        "fieldCount": 2
+      },
+      {
+        "index": 19360,
+        "namespace": "FM.Lattice",
+        "name": "SkinReloadSummary",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 19363,
+        "namespace": "FM.Lattice",
+        "name": "StyleSheetLocalResourceProvider",
+        "methodCount": 7,
+        "fieldCount": 3
+      },
+      {
+        "index": 19691,
+        "namespace": "SI.Lattice.uss",
+        "name": "ConfinedSkinResolver",
+        "methodCount": 3,
+        "fieldCount": 0
+      },
+      {
+        "index": 19692,
+        "namespace": "SI.Lattice.uss",
+        "name": "FileSkinAssetLoader",
+        "methodCount": 8,
+        "fieldCount": 1
+      },
+      {
+        "index": 19693,
+        "namespace": "SI.Lattice.uss",
+        "name": "IFontOriginalProvider",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 19694,
+        "namespace": "SI.Lattice.uss",
+        "name": "ISkinAssetLoader",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 19695,
+        "namespace": "SI.Lattice.uss",
+        "name": "SIStylesheetParser",
+        "methodCount": 4,
+        "fieldCount": 1
+      },
+      {
+        "index": 19696,
+        "namespace": "SI.Lattice.uss",
+        "name": "UssAssetResolver",
+        "methodCount": 2,
+        "fieldCount": 0
+      },
+      {
+        "index": 19697,
+        "namespace": "SI.Lattice.uss",
+        "name": "UssDecodeReport",
+        "methodCount": 3,
+        "fieldCount": 2
+      },
+      {
+        "index": 19699,
+        "namespace": "SI.Lattice.uss",
+        "name": "USSDecoder",
+        "methodCount": 23,
+        "fieldCount": 0
+      },
+      {
+        "index": 19701,
+        "namespace": "SI.Lattice.uss",
+        "name": "UssImportFlattener",
+        "methodCount": 5,
+        "fieldCount": 2
+      },
+      {
+        "index": 19864,
+        "namespace": "SI.Addressables",
+        "name": "CatalogInfoData",
+        "methodCount": 5,
+        "fieldCount": 3
+      },
+      {
+        "index": 19865,
+        "namespace": "SI.Addressables",
+        "name": "DeletedResource",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 19867,
+        "namespace": "SI.Addressables",
+        "name": "MultiAddressIndex",
+        "methodCount": 3,
+        "fieldCount": 4
+      },
+      {
+        "index": 19868,
+        "namespace": "SI.Addressables",
+        "name": "AddressableUtilities",
+        "methodCount": 1,
+        "fieldCount": 0
+      },
+      {
+        "index": 19871,
+        "namespace": "SI.Addressables",
+        "name": "MappingUtils",
+        "methodCount": 9,
+        "fieldCount": 6
+      },
+      {
+        "index": 19872,
+        "namespace": "SI.Addressables",
+        "name": "TextUtils",
+        "methodCount": 2,
+        "fieldCount": 0
+      },
+      {
+        "index": 19874,
+        "namespace": "SI.Addressables.Runtime",
+        "name": "SIAssetBundleProvider",
+        "methodCount": 8,
+        "fieldCount": 3
+      },
+      {
+        "index": 19969,
+        "namespace": "SIShared.Skinning",
+        "name": "UpdateBoneTransforms",
+        "methodCount": 1,
+        "fieldCount": 6
+      },
+      {
+        "index": 19970,
+        "namespace": "SIShared.Skinning",
+        "name": "CustomAnimationState",
+        "methodCount": 21,
+        "fieldCount": 22
+      }
+    ],
+    "skin_class_count": 83
+  },
+  "conclusion": {
+    "ui_stack": "Unity UI Toolkit (UIElements) + UXML 布局 + USS 样式表 + ThemeStyleSheet + Addressables 2.7.0 热加载",
+    "替换路径": "ui-styles / ui-visualtreeassets / ui-fonts / ui-icons / ui-backgrounds bundle 为可替换资源；逻辑位于 IL2CPP 中的 FM.UI / SI.UI / SIShared.Skinning，不可直接修改",
+    "skin_loader": "SI.Lattice.uss.FileSkinAssetLoader / ConfinedSkinResolver / SIStylesheetParser",
+    "skin_manager": "FM.UI.GameUISkinManager (Skin 属性、Initialise/Deinitialise、输入设备切换)",
+    "bridge": "FM.GamePlugin.Bindings.MarshallingWrappers (78 个原生编组方法)"
+  }
+}

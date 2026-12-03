@@ -1,0 +1,178 @@
+{
+  "format": "FM27 sianim AMD (observed subset)",
+  "endianness": "little-endian for observed integer and float fields",
+  "confidence": "表格边界与字段宽度经三份完整 AMD 文件验证；payload 与字段语义未完全破译。",
+  "layout": [
+    {
+      "offset": 0,
+      "size": 1,
+      "type": "u8",
+      "label": "byte0",
+      "observed_value": 4,
+      "semantic_meaning": "unknown"
+    },
+    {
+      "offset": 1,
+      "size": 2,
+      "type": "u16",
+      "label": "row_count_candidate",
+      "note": "在三份完整文件中等于后续 11-byte row 数量；不得套用于 5-byte stub。"
+    },
+    {
+      "offset": 3,
+      "size": "11 * row_count",
+      "type": "row array",
+      "label": "index_table",
+      "row_fields": [
+        {
+          "offset": 0,
+          "size": 4,
+          "type": "u32",
+          "label": "start",
+          "semantic_meaning": "unknown; raw numeric range endpoint"
+        },
+        {
+          "offset": 4,
+          "size": 4,
+          "type": "u32",
+          "label": "end",
+          "semantic_meaning": "unknown; raw numeric range endpoint"
+        },
+        {
+          "offset": 8,
+          "size": 2,
+          "type": "u16",
+          "label": "tag",
+          "semantic_meaning": "unknown categorical value"
+        },
+        {
+          "offset": 10,
+          "size": 1,
+          "type": "u8",
+          "label": "flags",
+          "semantic_meaning": "unknown; observed zero in parsed rows"
+        }
+      ]
+    },
+    {
+      "offset": "3 + 11 * row_count",
+      "size": 2,
+      "type": "u16",
+      "label": "echoed_count",
+      "note": "三份完整文件中与表头 row_count 相等。"
+    },
+    {
+      "offset": "5 + 11 * row_count",
+      "size": 4,
+      "type": "f32",
+      "label": "trailing_f32",
+      "semantic_meaning": "unknown scalar"
+    },
+    {
+      "offset": "9 + 11 * row_count",
+      "size": "remaining bytes",
+      "type": "opaque payload",
+      "note": "解析器报告按 f32 投影的字数与尾余字节，但不把其语义命名为姿态/特征/帧。"
+    }
+  ],
+  "complete_file_observations": {
+    "locomotion_female.amd": {
+      "file_size": 7076130,
+      "table_count": 1503,
+      "table_end": 16536,
+      "echoed_count": 1503,
+      "trailing_f32": -0.025728808715939522,
+      "payload_offset": 16542,
+      "row_summary": {
+        "count": 1503,
+        "start_min": 2,
+        "start_max": 186812,
+        "end_min": 43,
+        "end_max": 186845,
+        "sum_end_minus_start": 45100,
+        "start_order_breaks": 3,
+        "tag_counts": {
+          "64": 2,
+          "75": 3,
+          "86": 3,
+          "100": 3,
+          "320": 418,
+          "331": 432,
+          "342": 334,
+          "356": 308
+        },
+        "flag_counts": {
+          "0": 1503
+        }
+      }
+    },
+    "locomotion_male.amd": {
+      "file_size": 8259025,
+      "table_count": 1447,
+      "table_end": 15920,
+      "echoed_count": 1447,
+      "trailing_f32": 0.0019332850351929665,
+      "payload_offset": 15926,
+      "row_summary": {
+        "count": 1447,
+        "start_min": 32,
+        "start_max": 172190,
+        "end_min": 56,
+        "end_max": 172238,
+        "sum_end_minus_start": 51824,
+        "start_order_breaks": 3,
+        "tag_counts": {
+          "22": 6,
+          "23": 10,
+          "48": 3,
+          "278": 487,
+          "279": 197,
+          "302": 401,
+          "304": 343
+        },
+        "flag_counts": {
+          "0": 1447
+        }
+      }
+    },
+    "locomotion_official.amd": {
+      "file_size": 648569,
+      "table_count": 2550,
+      "table_end": 28053,
+      "echoed_count": 2550,
+      "trailing_f32": 0.012012708932161331,
+      "payload_offset": 28059,
+      "row_summary": {
+        "count": 2550,
+        "start_min": 131,
+        "start_max": 187068,
+        "end_min": 153,
+        "end_max": 187126,
+        "sum_end_minus_start": 68775,
+        "start_order_breaks": 3,
+        "tag_counts": {
+          "0": 13,
+          "3": 12,
+          "6": 5,
+          "9": 7,
+          "256": 814,
+          "259": 851,
+          "262": 442,
+          "265": 406
+        },
+        "flag_counts": {
+          "0": 2550
+        }
+      }
+    }
+  },
+  "short_variant": {
+    "file": "locomotion.amd",
+    "size": 5,
+    "bytes_hex": "04 00 0c 40 71",
+    "status": "short_opaque_stub",
+    "note": "5 bytes 不足以容纳候选表；offset 1 的 u16=0x0c00 仅保留为原始候选值，不认定为条目数。"
+  },
+  "recognized_path_catalog_found_in_amd": false,
+  "cat_linkage": "尚未证实 AMD start/end/tag 与对应 CAT 中具体 clip/name 的关联关系。"
+}

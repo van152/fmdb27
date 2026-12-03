@@ -1,0 +1,1414 @@
+{
+ "data_array": [
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Passing Style",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Build Up",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Chance Creation",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "In Possession Shape",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Line of Engagement",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Pressing Intensity",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Pressing Trap",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Tactical Understanding"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 8,
+   "name": "Out Of Possession Shape",
+   "sharpness": 1
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Press Avoidance",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Ball Progression",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Final Third",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Defensive Block",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Defensive Positioning",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Defensive Engagement",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Corners",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Free Kicks",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Match Preparation"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": 0,
+   "happiness": 0,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 1,
+   "name": "Penalties",
+   "sharpness": 2
+  },
+  {
+   "attributes": {
+    "attacking": {
+     "defensive": {
+      "goalkeeping": {
+       "midfield": {
+        "category": "Footballing Development"
+       }
+      }
+     }
+    }
+   },
+   "condition": -1,
+   "fatigue": -1,
+   "happiness": 1,
+   "ignores_category_limits": true,
+   "injuries": -1,
+   "max_sessions_per_week": 7,
+   "name": "Individual Development",
+   "sharpness": 0
+  },
+  {
+   "attributes": {
+    "attacking": [
+     {
+      "defensive": [
+       {
+        "goalkeeping": [
+         {
+          "midfield": [
+           {
+            "category": "Footballing Development",
+            "condition": -1,
+            "fatigue": -1,
+            "happiness": 1,
+            "ignores_category_limits": true,
+            "injuries": -1,
+            "max_sessions_per_week": 7,
+            "name": "Attacking Ball Work",
+            "sharpness": 0,
+            "attributes": {
+             "attacking": [
+              {
+               "defensive": [
+                {
+                 "goalkeeping": [
+                  {
+                   "midfield": [
+                    {
+                     "category": "Footballing Development",
+                     "condition": -1,
+                     "fatigue": -1,
+                     "happiness": 1,
+                     "ignores_category_limits": true,
+                     "injuries": -1,
+                     "max_sessions_per_week": 7,
+                     "name": "Defensive Ball Work",
+                     "sharpness": 1,
+                     "attributes": {
+                      "attacking": [
+                       {
+                        "defensive": [
+                         {
+                          "goalkeeping": [
+                           {
+                            "midfield": [
+                             {
+                              "category": "Footballing Development",
+                              "condition": -1,
+                              "fatigue": -1,
+                              "happiness": 1,
+                              "ignores_category_limits": true,
+                              "injuries": -1,
+                              "max_sessions_per_week": 7,
+                              "name": "Possession Ball Work",
+                              "sharpness": 0,
+                              "attributes": {
+                               "attacking": [
+                                {
+                                 "defensive": [
+                                  {
+                                   "goalkeeping": [
+                                    {
+                                     "midfield": [
+                                      {
+                                       "category": "Footballing Development",
+                                       "condition": -1,
+                                       "fatigue": -1,
+                                       "happiness": 1,
+                                       "ignores_category_limits": true,
+                                       "injuries": -1,
+                                       "max_sessions_per_week": 7,
+                                       "name": "Attacking - Balanced",
+                                       "sharpness": 0,
+                                       "attributes": {
+                                        "attacking": [
+                                         {
+                                          "defensive": [
+                                           {
+                                            "goalkeeping": [
+                                             {
+                                              "midfield": [
+                                               {
+                                                "category": "Footballing Development",
+                                                "condition": -1,
+                                                "fatigue": -1,
+                                                "happiness": 1,
+                                                "ignores_category_limits": true,
+                                                "injuries": -1,
+                                                "max_sessions_per_week": 7,
+                                                "name": "Attacking - Patient",
+                                                "sharpness": 0,
+                                                "attributes": {
+                                                 "attacking": [
+                                                  {
+                                                   "defensive": [
+                                                    {
+                                                     "goalkeeping": [
+                                                      {
+                                                       "midfield": [
+                                                        {
+                                                         "category": "Footballing Development",
+                                                         "condition": -1,
+                                                         "fatigue": -1,
+                                                         "happiness": 1,
+                                                         "ignores_category_limits": true,
+                                                         "injuries": -1,
+                                                         "max_sessions_per_week": 7,
+                                                         "name": "Attacking - Direct",
+                                                         "sharpness": 0,
+                                                         "attributes": {
+                                                          "attacking": [
+                                                           {
+                                                            "defensive": [
+                                                             {
+                                                              "goalkeeping": [
+                                                               {
+                                                                "midfield": [
+                                                                 {
+                                                                  "category": "Footballing Development",
+                                                                  "condition": -1,
+                                                                  "fatigue": -1,
+                                                                  "happiness": 1,
+                                                                  "ignores_category_limits": true,
+                                                                  "injuries": -1,
+                                                                  "max_sessions_per_week": 7,
+                                                                  "name": "Attacking - Wings",
+                                                                  "sharpness": 0,
+                                                                  "attributes": {
+                                                                   "attacking": [
+                                                                    {
+                                                                     "defensive": [
+                                                                      {
+                                                                       "goalkeeping": [
+                                                                        {
+                                                                         "midfield": [
+                                                                          {
+                                                                           "category": "Footballing Development",
+                                                                           "condition": -1,
+                                                                           "fatigue": -1,
+                                                                           "happiness": 1,
+                                                                           "ignores_category_limits": true,
+                                                                           "injuries": -1,
+                                                                           "max_sessions_per_week": 7,
+                                                                           "name": "Defending - Balanced",
+                                                                           "sharpness": 0,
+                                                                           "attributes": {
+                                                                            "attacking": [
+                                                                             {
+                                                                              "defensive": [
+                                                                               {
+                                                                                "goalkeeping": [
+                                                                                 {
+                                                                                  "midfield": [
+                                                                                   {
+                                                                                    "category": "Footballing Development",
+                                                                                    "condition": -1,
+                                                                                    "fatigue": -1,
+                                                                                    "happiness": 1,
+                                                                                    "ignores_category_limits": true,
+                                                                                    "injuries": -1,
+                                                                                    "max_sessions_per_week": 7,
+                                                                                    "name": "Defending - Engaged",
+                                                                                    "sharpness": 0,
+                                                                                    "attributes": {
+                                                                                     "attacking": [
+                                                                                      {
+                                                                                       "defensive": [
+                                                                                        {
+                                                                                         "goalkeeping": [
+                                                                                          {
+                                                                                           "midfield": [
+                                                                                            {
+                                                                                             "category": "Footballing Development",
+                                                                                             "condition": -1,
+                                                                                             "fatigue": -1,
+                                                                                             "happiness": 1,
+                                                                                             "ignores_category_limits": true,
+                                                                                             "injuries": -1,
+                                                                                             "max_sessions_per_week": 7,
+                                                                                             "name": "Defending - Disengaged",
+                                                                                             "sharpness": 0,
+                                                                                             "attributes": {
+                                                                                              "attacking": [
+                                                                                               {
+                                                                                                "defensive": [
+                                                                                                 {
+                                                                                                  "goalkeeping": [
+                                                                                                   {
+                                                                                                    "midfield": [
+                                                                                                     {
+                                                                                                      "category": "Footballing Development",
+                                                                                                      "condition": -1,
+                                                                                                      "fatigue": -1,
+                                                                                                      "happiness": 1,
+                                                                                                      "ignores_category_limits": true,
+                                                                                                      "injuries": -1,
+                                                                                                      "max_sessions_per_week": 7,
+                                                                                                      "name": "Defending - Wide",
+                                                                                                      "sharpness": 0,
+                                                                                                      "attributes": {
+                                                                                                       "attacking": [
+                                                                                                        {
+                                                                                                         "defensive": [
+                                                                                                          {
+                                                                                                           "goalkeeping": [
+                                                                                                            {
+                                                                                                             "midfield": [
+                                                                                                              {
+                                                                                                               "category": "Footballing Development",
+                                                                                                               "condition": -1,
+                                                                                                               "fatigue": -1,
+                                                                                                               "happiness": 1,
+                                                                                                               "ignores_category_limits": true,
+                                                                                                               "injuries": -1,
+                                                                                                               "max_sessions_per_week": 7,
+                                                                                                               "name": "Theory - Attacking Shadow Play",
+                                                                                                               "sharpness": 0,
+                                                                                                               "attributes": {
+                                                                                                                "attacking": [
+                                                                                                                 {
+                                                                                                                  "defensive": [
+                                                                                                                   {
+                                                                                                                    "goalkeeping": [
+                                                                                                                     {
+                                                                                                                      "midfield": [
+                                                                                                                       {
+                                                                                                                        "category": "Footballing Development",
+                                                                                                                        "condition": -1,
+                                                                                                                        "fatigue": -1,
+                                                                                                                        "happiness": 1,
+                                                                                                                        "ignores_category_limits": true,
+                                                                                                                        "injuries": -1,
+                                                                                                                        "max_sessions_per_week": 7,
+                                                                                                                        "name": "Theory - Defensive Shadow Play",
+                                                                                                                        "sharpness": 0,
+                                                                                                                        "attributes": {
+                                                                                                                         "attacking": [
+                                                                                                                          {
+                                                                                                                           "defensive": [
+                                                                                                                            {
+                                                                                                                             "goalkeeping": [
+                                                                                                                              {
+                                                                                                                               "midfield": [
+                                                                                                                                {
+                                                                                                                                 "category": "Footballing Development",
+                                                                                                                                 "condition": -1,
+                                                                                                                                 "fatigue": -1,
+                                                                                                                                 "happiness": 1,
+                                                                                                                                 "ignores_category_limits": true,
+                                                                                                                                 "injuries": -1,
+                                                                                                                                 "max_sessions_per_week": 7,
+                                                                                                                                 "name": "Technical - Chance Creation",
+                                                                                                                                 "sharpness": 0,
+                                                                                                                                 "attributes": {
+                                                                                                                                  "attacking": [
+                                                                                                                                   {
+                                                                                                                                    "defensive": [
+                                                                                                                                     {
+                                                                                                                                      "goalkeeping": [
+                                                                                                                                       {
+                                                                                                                                        "midfield": [
+                                                                                                                                         {
+                                                                                                                                          "category": "Footballing Development",
+                                                                                                                                          "condition": -1,
+                                                                                                                                          "fatigue": -1,
+                                                                                                                                          "happiness": 1,
+                                                                                                                                          "ignores_category_limits": true,
+                                                                                                                                          "injuries": -1,
+                                                                                                                                          "max_sessions_per_week": 7,
+                                                                                                                                          "name": "Technical - Chance Conversion",
+                                                                                                                                          "sharpness": 0,
+                                                                                                                                          "attributes": {
+                                                                                                                                           "attacking": [
+                                                                                                                                            {
+                                                                                                                                             "defensive": [
+                                                                                                                                              {
+                                                                                                                                               "goalkeeping": [
+                                                                                                                                                {
+                                                                                                                                                 "midfield": [
+                                                                                                                                                  {
+                                                                                                                                                   "category": "Footballing Development",
+                                                                                                                                                   "condition": -1,
+                                                                                                                                                   "fatigue": -1,
+                                                                                                                                                   "happiness": 1,
+                                                                                                                                                   "ignores_category_limits": true,
+                                                                                                                                                   "injuries": -1,
+                                                                                                                                                   "max_sessions_per_week": 7,
+                                                                                                                                                   "name": "Technical - Ball Retention",
+                                                                                                                                                   "sharpness": 0,
+                                                                                                                                                   "attributes": {
+                                                                                                                                                    "attacking": [
+                                                                                                                                                     {
+                                                                                                                                                      "defensive": [
+                                                                                                                                                       {
+                                                                                                                                                        "goalkeeping": [
+                                                                                                                                                         {
+                                                                                                                                                          "midfield": [
+                                                                                                                                                           {
+                                                                                                                                                            "category": "Footballing Development",
+                                                                                                                                                            "condition": -1,
+                                                                                                                                                            "fatigue": -1,
+                                                                                                                                                            "happiness": 1,
+                                                                                                                                                            "ignores_category_limits": true,
+                                                                                                                                                            "injuries": -1,
+                                                                                                                                                            "max_sessions_per_week": 7,
+                                                                                                                                                            "name": "Technical - Ground Defence",
+                                                                                                                                                            "sharpness": 0,
+                                                                                                                                                            "attributes": {
+                                                                                                                                                             "attacking": [
+                                                                                                                                                              {
+                                                                                                                                                               "defensive": [
+                                                                                                                                                                {
+                                                                                                                                                                 "goalkeeping": [
+                                                                                                                                                                  {
+                                                                                                                                                                   "midfield": [
+                                                                                                                                                                    {
+                                                                                                                                                                     "category": "Footballing Development",
+                                                                                                                                                                     "condition": -1,
+                                                                                                                                                                     "fatigue": -1,
+                                                                                                                                                                     "happiness": 1,
+                                                                                                                                                                     "ignores_category_limits": true,
+                                                                                                                                                                     "injuries": -1,
+                                                                                                                                                                     "max_sessions_per_week": 7,
+                                                                                                                                                                     "name": "Technical - Aerial Defence",
+                                                                                                                                                                     "sharpness": 0,
+                                                                                                                                                                     "attributes": {
+                                                                                                                                                                      "attacking": [
+                                                                                                                                                                       {
+                                                                                                                                                                        "defensive": [
+                                                                                                                                                                         {
+                                                                                                                                                                          "goalkeeping": [
+                                                                                                                                                                           {
+                                                                                                                                                                            "midfield": [
+                                                                                                                                                                             {
+                                                                                                                                                                              "category": "Footballing Development",
+                                                                                                                                                                              "condition": -1,
+                                                                                                                                                                              "fatigue": -1,
+                                                                                                                                                                              "happiness": 1,
+                                                                                                                                                                              "ignores_category_limits": true,
+                                                                                                                                                                              "injuries": -1,
+                                                                                                                                                                              "max_sessions_per_week": 7,
+                                                                                                                                                                              "name": "Transition - Restrict",
+                                                                                                                                                                              "sharpness": 0,
+                                                                                                                                                                              "attributes": {
+                                                                                                                                                                               "attacking": [
+                                                                                                                                                                                {
+                                                                                                                                                                                 "defensive": [
+                                                                                                                                                                                  {
+                                                                                                                                                                                   "goalkeeping": [
+                                                                                                                                                                                    {
+                                                                                                                                                                                     "midfield": [
+                                                                                                                                                                                      {
+                                                                                                                                                                                       "category": "Footballing Development",
+                                                                                                                                                                                       "condition": -1,
+                                                                                                                                                                                       "fatigue": -1,
+                                                                                                                                                                                       "happiness": 1,
+                                                                                                                                                                                       "ignores_category_limits": true,
+                                                                                                                                                                                       "injuries": -1,
+                                                                                                                                                                                       "max_sessions_per_week": 7,
+                                                                                                                                                                                       "name": "Transition - Press",
+                                                                                                                                                                                       "sharpness": 0,
+                                                                                                                                                                                       "attributes": {
+                                                                                                                                                                                        "attacking": [
+                                                                                                                                                                                         {
+                                                                                                                                                                                          "defensive": [
+                                                                                                                                                                                           {
+                                                                                                                                                                                            "goalkeeping": [
+                                                                                                                                                                                             {
+                                                                                                                                                                                              "midfield": [
+                                                                                                                                                                                               {
+                                                                                                                                                                                                "category": "Footballing Development",
+                                                                                                                                                                                                "condition": -1,
+                                                                                                                                                                                                "fatigue": -1,
+                                                                                                                                                                                                "happiness": 1,
+                                                                                                                                                                                                "ignores_category_limits": true,
+                                                                                                                                                                                                "injuries": -1,
+                                                                                                                                                                                                "max_sessions_per_week": 7,
+                                                                                                                                                                                                "name": "Transition - Progress",
+                                                                                                                                                                                                "sharpness": 0,
+                                                                                                                                                                                                "attributes": {
+                                                                                                                                                                                                 "attacking": [
+                                                                                                                                                                                                  {
+                                                                                                                                                                                                   "defensive": [
+                                                                                                                                                                                                    {
+                                                                                                                                                                                                     "goalkeeping": [
+                                                                                                                                                                                                      {
+                                                                                                                                                                                                       "midfield": [
+                                                                                                                                                                                                        {
+                                                                                                                                                                                                         "category": "Footballing Development",
+                                                                                                                                                                                                         "condition": -1,
+                                                                                                                                                                                                         "fatigue": -1,
+                                                                                                                                                                                                         "happiness": 1,
+                                                                                                                                                                                                         "ignores_category_limits": true,
+                                                                                                                                                                                                         "injuries": -1,
+                                                                                                                                                                                                         "max_sessions_per_week": 7,
+                                                                                                                                                                                                         "name": "GK - Balanced",
+                                                                                                                                                                                                         "sharpness": 0,
+                                                                                                                                                                                                         "attributes": {
+                                                                                                                                                                                                          "attacking": [
+                                                                                                                                                                                                           {
+                                                                                                                                                                                                            "defensive": [
+                                                                                                                                                                                                             {
+                                                                                                                                                                                                              "goalkeeping": [
+                                                                                                                                                                                                               {
+                                                                                                                                                                                                                "midfield": [
+                                                                                                                                                                                                                 {
+                                                                                                                                                                                                                  "category": "Footballing Development",
+                                                                                                                                                                                                                  "condition": -1,
+                                                                                                                                                                                                                  "fatigue": -1,
+                                                                                                                                                                                                                  "happiness": 1,
+                                                                                                                                                                                                                  "ignores_category_limits": true,
+                                                                                                                                                                                                                  "injuries": -1,
+                                                                                                                                                                                                                  "max_sessions_per_week": 7,
+                                                                                                                                                                                                                  "name": "GK - Shot Stopping",
+                                                                                                                                                                                                                  "sharpness": 0,
+                                                                                                                                                                                                                  "attributes": {
+                                                                                                                                                                                                                   "attacking": [
+                                                                                                                                                                                                                    {
+                                                                                                                                                                                                                     "defensive": [
+                                                                                                                                                                                                                      {
+                                                                                                                                                                                                                       "goalkeeping": [
+                                                                                                                                                                                                                        {
+                                                                                                                                                                                                                         "midfield": [
+                                                                                                                                                                                                                          {
+                                                                                                                                                                                                                           "category": "Footballing Development",
+                                                                                                                                                                                                                           "condition": -1,
+                                                                                                                                                                                                                           "fatigue": -1,
+                                                                                                                                                                                                                           "happiness": 1,
+                                                                                                                                                                                                                           "ignores_category_limits": true,
+                                                                                                                                                                                                                           "injuries": -1,
+                                                                                                                                                                                                                           "max_sessions_per_week": 7,
+                                                                                                                                                                                                                           "name": "GK - Handling",
+                                                                                                                                                                                                                           "sharpness": 0,
+                                                                                                                                                                                                                           "attributes": {
+                                                                                                                                                                                                                            "attacking": [
+                                                                                                                                                                                                                             {
+                                                                                                                                                                                                                              "defensive": [
+                                                                                                                                                                                                                               {
+                                                                                                                                                                                                                                "goalkeeping": [
+                                                                                                                                                                                                                                 {
+                                                                                                                                                                                                                                  "midfield": [
+                                                                                                                                                                                                                                   {
+                                                                                                                                                                                                                                    "category": "Footballing Development",
+                                                                                                                                                                                                                                    "condition": -1,
+                                                                                                                                                                                                                                    "fatigue": -1,
+                                                                                                                                                                                                                                    "happiness": 1,
+                                                                                                                                                                                                                                    "ignores_category_limits": true,
+                                                                                                                                                                                                                                    "injuries": -1,
+                                                                                                                                                                                                                                    "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                    "name": "GK - One On Ones",
+                                                                                                                                                                                                                                    "sharpness": 0,
+                                                                                                                                                                                                                                    "attributes": {
+                                                                                                                                                                                                                                     "attacking": [
+                                                                                                                                                                                                                                      {
+                                                                                                                                                                                                                                       "defensive": [
+                                                                                                                                                                                                                                        {
+                                                                                                                                                                                                                                         "goalkeeping": [
+                                                                                                                                                                                                                                          {
+                                                                                                                                                                                                                                           "midfield": [
+                                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                             "category": "Footballing Development",
+                                                                                                                                                                                                                                             "condition": -1,
+                                                                                                                                                                                                                                             "fatigue": -1,
+                                                                                                                                                                                                                                             "happiness": 1,
+                                                                                                                                                                                                                                             "ignores_category_limits": true,
+                                                                                                                                                                                                                                             "injuries": -1,
+                                                                                                                                                                                                                                             "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                             "name": "GK - Distribution",
+                                                                                                                                                                                                                                             "sharpness": 0,
+                                                                                                                                                                                                                                             "attributes": {
+                                                                                                                                                                                                                                              "attacking": [
+                                                                                                                                                                                                                                               {
+                                                                                                                                                                                                                                                "defensive": [
+                                                                                                                                                                                                                                                 {
+                                                                                                                                                                                                                                                  "goalkeeping": [
+                                                                                                                                                                                                                                                   {
+                                                                                                                                                                                                                                                    "midfield": [
+                                                                                                                                                                                                                                                     {
+                                                                                                                                                                                                                                                      "category": "Footballing Development",
+                                                                                                                                                                                                                                                      "condition": -1,
+                                                                                                                                                                                                                                                      "fatigue": -1,
+                                                                                                                                                                                                                                                      "happiness": 1,
+                                                                                                                                                                                                                                                      "ignores_category_limits": true,
+                                                                                                                                                                                                                                                      "injuries": -1,
+                                                                                                                                                                                                                                                      "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                      "name": "Set Pieces - Delivery",
+                                                                                                                                                                                                                                                      "sharpness": 0,
+                                                                                                                                                                                                                                                      "attributes": {
+                                                                                                                                                                                                                                                       "attacking": [
+                                                                                                                                                                                                                                                        {
+                                                                                                                                                                                                                                                         "defensive": [
+                                                                                                                                                                                                                                                          {
+                                                                                                                                                                                                                                                           "goalkeeping": [
+                                                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                                             "midfield": [
+                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                               "category": "Footballing Development",
+                                                                                                                                                                                                                                                               "condition": -1,
+                                                                                                                                                                                                                                                               "fatigue": -1,
+                                                                                                                                                                                                                                                               "happiness": 1,
+                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                               "injuries": -1,
+                                                                                                                                                                                                                                                               "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                               "name": "Set Pieces - Penalties",
+                                                                                                                                                                                                                                                               "sharpness": 0
+                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                    "category": "Physical & Recovery"
+                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                               "condition": 3,
+                                                                                                                                                                                                                                                               "fatigue": 1,
+                                                                                                                                                                                                                                                               "happiness": 2,
+                                                                                                                                                                                                                                                               "ignores_category_limits": {
+                                                                                                                                                                                                                                                                "injuries": 0
+                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                               "max_sessions_per_week": 21,
+                                                                                                                                                                                                                                                               "name": "Rest",
+                                                                                                                                                                                                                                                               "sharpness": -3
+                                                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                                                             ],
+                                                                                                                                                                                                                                                             "attributes": {
+                                                                                                                                                                                                                                                              "attacking": {
+                                                                                                                                                                                                                                                               "defensive": {
+                                                                                                                                                                                                                                                                "goalkeeping": {
+                                                                                                                                                                                                                                                                 "midfield": {
+                                                                                                                                                                                                                                                                  "category": "Physical & Recovery"
+                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                               }
+                                                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                                                             },
+                                                                                                                                                                                                                                                             "condition": 1,
+                                                                                                                                                                                                                                                             "fatigue": 2,
+                                                                                                                                                                                                                                                             "happiness": 1,
+                                                                                                                                                                                                                                                             "ignores_category_limits": true,
+                                                                                                                                                                                                                                                             "injuries": 1,
+                                                                                                                                                                                                                                                             "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                             "name": "Recovery",
+                                                                                                                                                                                                                                                             "sharpness": -2
+                                                                                                                                                                                                                                                            },
+                                                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                                             "attributes": {
+                                                                                                                                                                                                                                                              "attacking": [
+                                                                                                                                                                                                                                                               {
+                                                                                                                                                                                                                                                                "defensive": [
+                                                                                                                                                                                                                                                                 {
+                                                                                                                                                                                                                                                                  "goalkeeping": [
+                                                                                                                                                                                                                                                                   {
+                                                                                                                                                                                                                                                                    "midfield": [
+                                                                                                                                                                                                                                                                     {
+                                                                                                                                                                                                                                                                      "category": "Physical & Recovery",
+                                                                                                                                                                                                                                                                      "condition": -3,
+                                                                                                                                                                                                                                                                      "fatigue": -2,
+                                                                                                                                                                                                                                                                      "happiness": -2,
+                                                                                                                                                                                                                                                                      "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                      "injuries": -2,
+                                                                                                                                                                                                                                                                      "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                                      "name": "Conditioning",
+                                                                                                                                                                                                                                                                      "sharpness": -1,
+                                                                                                                                                                                                                                                                      "attributes": {
+                                                                                                                                                                                                                                                                       "attacking": [
+                                                                                                                                                                                                                                                                        {
+                                                                                                                                                                                                                                                                         "defensive": [
+                                                                                                                                                                                                                                                                          {
+                                                                                                                                                                                                                                                                           "goalkeeping": [
+                                                                                                                                                                                                                                                                            {
+                                                                                                                                                                                                                                                                             "midfield": [
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "category": "Physical & Recovery",
+                                                                                                                                                                                                                                                                               "condition": -3,
+                                                                                                                                                                                                                                                                               "fatigue": -3,
+                                                                                                                                                                                                                                                                               "happiness": -3,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                               "injuries": -2,
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                                               "name": "Heavy Conditioning",
+                                                                                                                                                                                                                                                                               "sharpness": -1
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Physical & Recovery"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 0,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 0,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": {
+                                                                                                                                                                                                                                                                                "injuries": 0
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 21,
+                                                                                                                                                                                                                                                                               "name": "Rest (IM)",
+                                                                                                                                                                                                                                                                               "sharpness": 0
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Physical & Recovery"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 0,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 0,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                               "injuries": 0,
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                                               "name": "Recovery (IM)",
+                                                                                                                                                                                                                                                                               "sharpness": 0
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Physical & Recovery"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 0,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 0,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                               "injuries": 0,
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                                               "name": "Light Conditioning (IM)",
+                                                                                                                                                                                                                                                                               "sharpness": 0
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Extra-Curricular"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 1,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 3,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                               "injuries": 0,
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 2,
+                                                                                                                                                                                                                                                                               "name": "Team Bonding",
+                                                                                                                                                                                                                                                                               "sharpness": -3
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Extra-Curricular"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 1,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 3,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                               "injuries": 0,
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 2,
+                                                                                                                                                                                                                                                                               "name": "Community Outreach",
+                                                                                                                                                                                                                                                                               "sharpness": -3
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Extra-Curricular"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 1,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 0,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": {
+                                                                                                                                                                                                                                                                                "injuries": 0
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 21,
+                                                                                                                                                                                                                                                                               "name": "Travel",
+                                                                                                                                                                                                                                                                               "sharpness": -3
+                                                                                                                                                                                                                                                                              },
+                                                                                                                                                                                                                                                                              {
+                                                                                                                                                                                                                                                                               "attributes": {
+                                                                                                                                                                                                                                                                                "attacking": {
+                                                                                                                                                                                                                                                                                 "defensive": {
+                                                                                                                                                                                                                                                                                  "goalkeeping": {
+                                                                                                                                                                                                                                                                                   "midfield": {
+                                                                                                                                                                                                                                                                                    "category": "Match"
+                                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               },
+                                                                                                                                                                                                                                                                               "condition": 0,
+                                                                                                                                                                                                                                                                               "fatigue": 0,
+                                                                                                                                                                                                                                                                               "happiness": 0,
+                                                                                                                                                                                                                                                                               "ignores_category_limits": true,
+                                                                                                                                                                                                                                                                               "injuries": 0,
+                                                                                                                                                                                                                                                                               "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                                               "name": "Match",
+                                                                                                                                                                                                                                                                               "sharpness": 0
+                                                                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                                                                             ],
+                                                                                                                                                                                                                                                                             "attributes": {
+                                                                                                                                                                                                                                                                              "attacking": {
+                                                                                                                                                                                                                                                                               "defensive": {
+                                                                                                                                                                                                                                                                                "goalkeeping": {
+                                                                                                                                                                                                                                                                                 "midfield": {
+                                                                                                                                                                                                                                                                                  "category": "Physical & Recovery"
+                                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                               }
+                                                                                                                                                                                                                                                                              }
+                                                                                                                                                                                                                                                                             },
+                                                                                                                                                                                                                                                                             "condition": 0,
+                                                                                                                                                                                                                                                                             "fatigue": 0,
+                                                                                                                                                                                                                                                                             "happiness": 0,
+                                                                                                                                                                                                                                                                             "ignores_category_limits": {
+                                                                                                                                                                                                                                                                              "injuries": 0
+                                                                                                                                                                                                                                                                             },
+                                                                                                                                                                                                                                                                             "max_sessions_per_week": 21,
+                                                                                                                                                                                                                                                                             "name": "Not Available",
+                                                                                                                                                                                                                                                                             "sharpness": 0
+                                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                                           ]
+                                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                                         ]
+                                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                                       ]
+                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                     }
+                                                                                                                                                                                                                                                                    ]
+                                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                                  ]
+                                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                                ]
+                                                                                                                                                                                                                                                               }
+                                                                                                                                                                                                                                                              ]
+                                                                                                                                                                                                                                                             },
+                                                                                                                                                                                                                                                             "condition": -1,
+                                                                                                                                                                                                                                                             "fatigue": -1,
+                                                                                                                                                                                                                                                             "happiness": -1,
+                                                                                                                                                                                                                                                             "ignores_category_limits": true,
+                                                                                                                                                                                                                                                             "injuries": -2,
+                                                                                                                                                                                                                                                             "max_sessions_per_week": 7,
+                                                                                                                                                                                                                                                             "name": "Light Conditioning",
+                                                                                                                                                                                                                                                             "sharpness": -1
+                                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                                           ]
+                                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                                         ]
+                                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                                       ]
+                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                     }
+                                                                                                                                                                                                                                                    ]
+                                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                                  ]
+                                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                                ]
+                                                                                                                                                                                                                                               }
+                                                                                                                                                                                                                                              ]
+                                                                                                                                                                                                                                             }
+                                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                                           ]
+                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                         ]
+                                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                                       ]
+                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                     ]
+                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                   }
+                                                                                                                                                                                                                                  ]
+                                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                                ]
+                                                                                                                                                                                                                               }
+                                                                                                                                                                                                                              ]
+                                                                                                                                                                                                                             }
+                                                                                                                                                                                                                            ]
+                                                                                                                                                                                                                           }
+                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                         ]
+                                                                                                                                                                                                                        }
+                                                                                                                                                                                                                       ]
+                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                     ]
+                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                   ]
+                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                 }
+                                                                                                                                                                                                                ]
+                                                                                                                                                                                                               }
+                                                                                                                                                                                                              ]
+                                                                                                                                                                                                             }
+                                                                                                                                                                                                            ]
+                                                                                                                                                                                                           }
+                                                                                                                                                                                                          ]
+                                                                                                                                                                                                         }
+                                                                                                                                                                                                        }
+                                                                                                                                                                                                       ]
+                                                                                                                                                                                                      }
+                                                                                                                                                                                                     ]
+                                                                                                                                                                                                    }
+                                                                                                                                                                                                   ]
+                                                                                                                                                                                                  }
+                                                                                                                                                                                                 ]
+                                                                                                                                                                                                }
+                                                                                                                                                                                               }
+                                                                                                                                                                                              ]
+                                                                                                                                                                                             }
+                                                                                                                                                                                            ]
+                                                                                                                                                                                           }
+                                                                                                                                                                                          ]
+                                                                                                                                                                                         }
+                                                                                                                                                                                        ]
+                                                                                                                                                                                       }
+                                                                                                                                                                                      }
+                                                                                                                                                                                     ]
+                                                                                                                                                                                    }
+                                                                                                                                                                                   ]
+                                                                                                                                                                                  }
+                                                                                                                                                                                 ]
+                                                                                                                                                                                }
+                                                                                                                                                                               ]
+                                                                                                                                                                              }
+                                                                                                                                                                             }
+                                                                                                                                                                            ]
+                                                                                                                                                                           }
+                                                                                                                                                                          ]
+                                                                                                                                                                         }
+                                                                                                                                                                        ]
+                                                                                                                                                                       }
+                                                                                                                                                                      ]
+                                                                                                                                                                     }
+                                                                                                                                                                    }
+                                                                                                                                                                   ]
+                                                                                                                                                                  }
+                                                                                                                                                                 ]
+                                                                                                                                                                }
+                                                                                                                                                               ]
+                                                                                                                                                              }
+                                                                                                                                                             ]
+                                                                                                                                                            }
+                                                                                                                                                           }
+                                                                                                                                                          ]
+                                                                                                                                                         }
+                                                                                                                                                        ]
+                                                                                                                                                       }
+                                                                                                                                                      ]
+                                                                                                                                                     }
+                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                                  }
+                                                                                                                                                 ]
+                                                                                                                                                }
+                                                                                                                                               ]
+                                                                                                                                              }
+                                                                                                                                             ]
+                                                                                                                                            }
+                                                                                                                                           ]
+                                                                                                                                          }
+                                                                                                                                         }
+                                                                                                                                        ]
+                                                                                                                                       }
+                                                                                                                                      ]
+                                                                                                                                     }
+                                                                                                                                    ]
+                                                                                                                                   }
+                                                                                                                                  ]
+                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                             ]
+                                                                                                                            }
+                                                                                                                           ]
+                                                                                                                          }
+                                                                                                                         ]
+                                                                                                                        }
+                                                                                                                       }
+                                                                                                                      ]
+                                                                                                                     }
+                                                                                                                    ]
+                                                                                                                   }
+                                                                                                                  ]
+                                                                                                                 }
+                                                                                                                ]
+                                                                                                               }
+                                                                                                              }
+                                                                                                             ]
+                                                                                                            }
+                                                                                                           ]
+                                                                                                          }
+                                                                                                         ]
+                                                                                                        }
+                                                                                                       ]
+                                                                                                      }
+                                                                                                     }
+                                                                                                    ]
+                                                                                                   }
+                                                                                                  ]
+                                                                                                 }
+                                                                                                ]
+                                                                                               }
+                                                                                              ]
+                                                                                             }
+                                                                                            }
+                                                                                           ]
+                                                                                          }
+                                                                                         ]
+                                                                                        }
+                                                                                       ]
+                                                                                      }
+                                                                                     ]
+                                                                                    }
+                                                                                   }
+                                                                                  ]
+                                                                                 }
+                                                                                ]
+                                                                               }
+                                                                              ]
+                                                                             }
+                                                                            ]
+                                                                           }
+                                                                          }
+                                                                         ]
+                                                                        }
+                                                                       ]
+                                                                      }
+                                                                     ]
+                                                                    }
+                                                                   ]
+                                                                  }
+                                                                 }
+                                                                ]
+                                                               }
+                                                              ]
+                                                             }
+                                                            ]
+                                                           }
+                                                          ]
+                                                         }
+                                                        }
+                                                       ]
+                                                      }
+                                                     ]
+                                                    }
+                                                   ]
+                                                  }
+                                                 ]
+                                                }
+                                               }
+                                              ]
+                                             }
+                                            ]
+                                           }
+                                          ]
+                                         }
+                                        ]
+                                       }
+                                      }
+                                     ]
+                                    }
+                                   ]
+                                  }
+                                 ]
+                                }
+                               ]
+                              }
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    }
+                   ]
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

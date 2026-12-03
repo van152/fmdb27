@@ -1,0 +1,26 @@
+{
+  "source_bundle": "ui-styles_assets_.bundle (read-only source)",
+  "output_bundle": "tracks\\t10_unityfs_repack\\out\\t10_repacked_style_probe.bundle",
+  "source_bundle_sha256": "1ca70c0d77d357b9b0f079f1ecf7ecc885123387517569df33b5146d22eea987",
+  "repacked_bundle_sha256": "7ffc0539275e14d7fcf947559c55b9a080d5369cde87e0ad6df8faf130614a42",
+  "source_cab": "CAB-e5fc96f80d62dcd1dc7df6a5cd21a4a4",
+  "source_cab_sha256": "1f5869b8bc64cca2a8040d599e51f50d5617f084cb2dc6eb36c7b56963590edf",
+  "modified_cab_sha256": "25a0571fa3a8f723525eeaee90bc4deb3b6dfa5cf7bb93f78bd68348c30ac242",
+  "cab_size_before_after": [
+    4588,
+    4588
+  ],
+  "single_changed_cab_byte_offset": 4369,
+  "single_changed_uncompressed_stream_offset": 4369,
+  "mutated_path_id": 8390209347735627751,
+  "object_name_before_after": [
+    "MatchWCCompetitionStylesheetConfig",
+    "MatchWCCompetitionStylesheetConfiG"
+  ],
+  "object_table_unchanged": true,
+  "all_other_object_payloads_unchanged": true,
+  "reopened_unityfs_format": 8,
+  "reopened_flags": "0x0243",
+  "reopened_cab_objects": 2,
+  "all_assertions_passed": true
+}

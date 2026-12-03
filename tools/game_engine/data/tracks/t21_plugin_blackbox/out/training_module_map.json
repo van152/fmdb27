@@ -1,0 +1,603 @@
+{
+ "0x016DB2A0": [
+  ")\\)\\)\\)\\",
+  "333333",
+  "333?333"
+ ],
+ "0x016E1390": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x016E33C0": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x016E4EB0": [
+  "invalid hash bucket count",
+  "unordered_map/set too long"
+ ],
+ "0x016E6C20": [
+  "Added",
+  "Passed",
+  "Removed",
+  "player_id",
+  "team_id"
+ ],
+ "0x016EB5F0": [
+  ".dat"
+ ],
+ "0x016EC140": [
+  ".dat"
+ ],
+ "0x016ECDE0": [
+  "Position/Role",
+  "TRAINING_SESSION",
+  "false",
+  "true",
+  "unknown"
+ ],
+ "0x016EF360": [
+  "false",
+  "true",
+  "unknown"
+ ],
+ "0x016EF880": [
+  "Club Pro Senior - Development Focus - Balanced",
+  "Club Pro Senior - Development Focus - In Possession",
+  "Club Pro Senior - Development Focus - Out Of Possession",
+  "Club Pro Senior - Fixture Congestion",
+  "Club Pro Senior - Match Focus",
+  "Club Pro Senior - Pre-Season - Early",
+  "Club Pro Senior - Pre-Season - Late",
+  "Club Pro Senior - Pre-Season - Mid",
+  "Club Pro Senior - Tactical And Match Focus Mix",
+  "Club Pro Senior - Tactical Focus - Balanced",
+  "Club Pro Senior - Tactical Focus - In Possession",
+  "Club Pro Senior - Tactical Focus - Out Of Possession",
+  "Club Pro Youth - Development Focus - Balanced",
+  "Club Pro Youth - Development Focus - In Possession",
+  "Club Pro Youth - Development Focus - Out Of Possession",
+  "Club Pro Youth - Fixture Congestion",
+  "Club Pro Youth - Pre-Season - Early",
+  "Club Pro Youth - Pre-Season - Late",
+  "Club Pro Youth - Pre-Season - Mid",
+  "Club Semi-Pro Senior - Development Focus",
+  "Club Semi-Pro Senior - Fixture Congestion",
+  "Club Semi-Pro Senior - Match Focus",
+  "Club Semi-Pro Senior - Pre-Season - Early",
+  "Club Semi-Pro Senior - Pre-Season - Late",
+  "Club Semi-Pro Senior - Pre-Season - Mid",
+  "Club Semi-Pro Senior - Tactical Focus",
+  "Club Semi-Pro Youth - Development Focus",
+  "Club Semi-Pro Youth - Fixture Congestion",
+  "Club Semi-Pro Youth - Pre-Season - Early",
+  "Club Semi-Pro Youth - Pre-Season - Late",
+  "Club Semi-Pro Youth - Pre-Season - Mid",
+  "FMC Club Pro Reserves - Attacking",
+  "FMC Club Pro Reserves - Balanced",
+  "FMC Club Pro Reserves - Defending",
+  "FMC Club Pro Senior - Attacking",
+  "FMC Club Pro Senior - Balanced",
+  "FMC Club Pro Senior - Defending",
+  "FMC Club Pro Senior - Fixture Congestion",
+  "FMC Club Pro Senior - Individual",
+  "FMC Club Pro Senior - Physical",
+  "FMC Club Pro Senior - Possession",
+  "FMC Club Pro Senior - Pre-Season",
+  "FMC Club Semi-Pro Senior - Attacking",
+  "FMC Club Semi-Pro Senior - Balanced",
+  "FMC Club Semi-Pro Senior - Defending",
+  "FMC Club Semi-Pro Senior - Fixture Congestion",
+  "FMC Club Semi-Pro Senior - Individual",
+  "FMC Club Semi-Pro Senior - Physical",
+  "FMC Club Semi-Pro Senior - Possession",
+  "FMC Club Semi-Pro Senior - Pre-Season",
+  "FMC International - Fixed",
+  "Full Week of Rest",
+  "International - Fixture Congestion",
+  "International - Match Focus",
+  "International - Pre-Tournament Camp",
+  "International - Tactical Focus - Balanced",
+  "International - Tactical Focus - In Possession",
+  "International - Tactical Focus - Out Of Possession",
+  "attack",
+  "balanced",
+  "defence",
+  "false",
+  "individual",
+  "match day",
+  "match preparation",
+  "physical",
+  "physical intense",
+  "possession",
+  "recovery",
+  "true",
+  "unavailable",
+  "unknown"
+ ],
+ "0x016F25A0": [
+  "Attacking - Balanced",
+  "Attacking - Direct",
+  "Attacking - Patient",
+  "Attacking - Wings",
+  "Attacking Ball Work",
+  "Ball Progression",
+  "Build Up",
+  "Chance Creation",
+  "Community Outreach",
+  "Conditioning",
+  "Corners",
+  "Defending - Balanced",
+  "Defending - Disengaged",
+  "Defending - Engaged",
+  "Defending - Wide",
+  "Defensive Ball Work",
+  "Defensive Block",
+  "Defensive Engagement",
+  "Defensive Positioning",
+  "Final Third",
+  "Free Kicks",
+  "GK - Balanced",
+  "GK - Distribution",
+  "GK - Handling",
+  "GK - One On Ones",
+  "GK - Shot Stopping",
+  "Heavy Conditioning",
+  "In Possession Shape",
+  "Individual Development",
+  "Light Conditioning",
+  "Light Conditioning (IM)",
+  "Line of Engagement",
+  "Match",
+  "Match Preparation",
+  "Not Available",
+  "Out Of Possession Shape",
+  "Passing Style",
+  "Penalties",
+  "Possession Ball Work",
+  "Press Avoidance",
+  "Pressing Intensity",
+  "Pressing Trap",
+  "Recovery",
+  "Recovery (IM)",
+  "Rest",
+  "Rest (IM)",
+  "Set Pieces - Delivery",
+  "Set Pieces - Penalties",
+  "Tactical Understanding",
+  "Tactical Understanding IP",
+  "Tactical Understanding OOP",
+  "Team Bonding",
+  "Technical - Aerial Defence",
+  "Technical - Ball Retention",
+  "Technical - Chance Conversion",
+  "Technical - Chance Creation",
+  "Technical - Ground Defence",
+  "Theory - Attacking Shadow Play",
+  "Theory - Defensive Shadow Play",
+  "Transition - Press",
+  "Transition - Progress",
+  "Transition - Restrict",
+  "Travel"
+ ],
+ "0x016F3770": [
+  "Extra Curricular",
+  "Extra-Curricular",
+  "Footballing Development",
+  "Match",
+  "Match Preparation",
+  "Physical & Recovery",
+  "Physical and Recovery",
+  "Tactical Understanding"
+ ],
+ "0x016F39E0": [
+  "Acceleration",
+  "Aerial Reach",
+  "Aggression",
+  "Agility",
+  "Anticipation",
+  "Balance",
+  "Bravery",
+  "Command Of Area",
+  "Communication",
+  "Composure",
+  "Concentration",
+  "Corners",
+  "Crossing",
+  "Decisions",
+  "Dribbling",
+  "Eccentricity",
+  "Finishing",
+  "First Touch",
+  "Flair",
+  "Free Kick Taking",
+  "Handling",
+  "Heading",
+  "Injury Proneness",
+  "Jumping Reach",
+  "Kicking",
+  "Long Shots",
+  "Long Throws",
+  "Marking",
+  "Natural Fitness",
+  "Off The Ball",
+  "One On Ones",
+  "Pace",
+  "Passing",
+  "Penalty Taking",
+  "Positioning",
+  "Reflexes",
+  "Rushing Out (Tendency)",
+  "Stamina",
+  "Strength",
+  "Tackling",
+  "Teamwork",
+  "Technique",
+  "Throwing",
+  "Vision",
+  "Work Rate"
+ ],
+ "0x016F6E90": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x016FD9A0": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x016FF900": [
+  "ff&@ffffff"
+ ],
+ "0x01702090": [
+  "OOOOOOOO",
+  "QQQQQQQQQQQQQQQQOOOOOOOOOOOOOOOOQQQQQQQQ"
+ ],
+ "0x01708F20": [
+  "TRAINING_SESSION"
+ ],
+ "0x0170BA00": [
+  "333?333"
+ ],
+ "0x0170FE50": [
+  "INDIVIDUAL_OOP_TRAINING"
+ ],
+ "0x017167E0": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x0172F5E0": [
+  "club_training_intensity",
+  "individual_focus",
+  "national_training_intensity",
+  "player_id"
+ ],
+ "0x01731380": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x01732D30": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x01733320": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x01734750": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x01737640": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x01738730": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x0173C250": [
+  "333?333"
+ ],
+ "0x0173D200": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x0173DB60": [
+  "vector too long"
+ ],
+ "0x0173DB80": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x01740CF0": [
+  "vector too long"
+ ],
+ "0x01741520": [
+  "vector too long"
+ ],
+ "0x01741540": [
+  "vector too long"
+ ],
+ "0x01741D50": [
+  "vector too long"
+ ],
+ "0x01741D70": [
+  "vector too long"
+ ],
+ "0x01746090": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x017481D0": [
+  "vector too long"
+ ],
+ "0x017481F0": [
+  "vector too long"
+ ],
+ "0x01748400": [
+  "PERSON_HISTORY_CAREER_ENTRY"
+ ],
+ "0x017493A0": [
+  "vector too long"
+ ],
+ "0x0174A570": [
+  "vector too long"
+ ],
+ "0x0174A5A0": [
+  ".dat",
+  ".dbc",
+  ".dbs",
+  "TRAINING_MANAGER_all_training_reset_patch_fm27",
+  "TRAINING_MANAGER_clear_orphaned_position_training_ratings_patch_fm27",
+  "TRAINING_MANAGER_initialise_new_match_preparation_news_flow_patch_fm27",
+  "TRAINING_MANAGER_patch_replace_deprecated_training_happiness_fm25",
+  "TRAINING_MANAGER_reset_national_training_schedules_patch_fm26",
+  "TRAINING_MANAGER_seed_existing_human_training_contributions_patch_fm27",
+  "TRAINING_MANAGER_tactical_effectiveness_reset_patch_fm27",
+  "TRAINING_MANAGER_tactical_understanding_coach_storage_patch_fm27",
+  "attacking",
+  "attributes",
+  "category",
+  "condition",
+  "considers_limits_per_match",
+  "data_array",
+  "day_type",
+  "days",
+  "defensive",
+  "extra",
+  "fatigue",
+  "goalkeeping",
+  "happiness",
+  "ignores_category_limits",
+  "injuries",
+  "match_boost",
+  "matches",
+  "max_sessions_per_week",
+  "midfield",
+  "name",
+  "session1",
+  "session2",
+  "sharpness",
+  "training/training_schedule_templates",
+  "training/training_schedule_templates_fmc",
+  "training/training_session_categories",
+  "training/training_sessions",
+  "version"
+ ],
+ "0x017572B0": [
+  "vector too long"
+ ],
+ "0x017572D0": [
+  "vector too long"
+ ],
+ "0x0175CC50": [
+  "dddd",
+  "dddddddddddddddd"
+ ],
+ "0x01768CA0": [
+  "Acceleration",
+  "Aerial Reach",
+  "Aggression",
+  "Agility",
+  "Anticipation",
+  "Balance",
+  "Bravery",
+  "Command Of Area",
+  "Communication",
+  "Composure",
+  "Concentration",
+  "Corners",
+  "Decisions",
+  "Dribbling",
+  "Eccentricity",
+  "Finishing",
+  "First Touch",
+  "Flair",
+  "Free Kick Taking",
+  "Heading",
+  "Jumping Reach",
+  "Kicking",
+  "Long Shots",
+  "Long Throws",
+  "Marking",
+  "Natural Fitness",
+  "Off The Ball",
+  "One On Ones",
+  "Passing",
+  "Penalty Taking",
+  "Positioning",
+  "Punching (Tendency)",
+  "Rushing Out (Tendency)",
+  "Stamina",
+  "Technique",
+  "Vision",
+  "Work Rate"
+ ],
+ "0x0176E0E0": [
+  ".dat",
+  ".dbc",
+  ".dbs",
+  "sort_attributes_using_english"
+ ],
+ "0x0176E3F0": [
+  "[%number#1]-[%number#2]",
+  "[%number#2]-[%number#1]"
+ ],
+ "0x0176E770": [
+  ".dat",
+  ".dbc",
+  ".dbs"
+ ],
+ "0x0176EA60": [
+  "[%stage_name#1-short]"
+ ],
+ "0x01771740": [
+  "[%comp#1-3letter]"
+ ],
+ "0x01771AF0": [
+  ".dat",
+  ".dbc",
+  ".dbs",
+  "3letter",
+  "3letter_stage_comp",
+  "comp_only",
+  "comp_only_inc_friendly",
+  "fixture_name",
+  "long_no_leg",
+  "nocomp",
+  "short",
+  "short_comp"
+ ],
+ "0x01773840": [
+  "Label needs to be an empty string, not a null ptr",
+  "could not find value for string - ",
+  "should match code at top of function"
+ ],
+ "0x01774160": [
+  "No preseason dates found for [%nation#1]"
+ ],
+ "0x01775190": [
+  " from nation ",
+  ")\\)\\)\\)\\",
+  ")\\)\\)\\)\\)\\)\\)\\)\\",
+  "<BYOG_PATH>",
+  "Competition not set for midseason end date fixture date",
+  "Competition not set for midseason start date fixture date",
+  "Competition not set for season end date fixture date",
+  "Competition not set for season start date fixture date",
+  "Found continental cup start date rule for [%nation#1], these get automatically generated now",
+  "No fixture date specified for midseason end date for [%nation#1]",
+  "No fixture date specified for midseason start date for [%nation#1]",
+  "Should not be getting fixture dates for a child comp as they don't setup next season rules",
+  "Should only be one start of season date : ",
+  "day of week doesnt match up",
+  "invalid days not supported",
+  "no club found for national service",
+  "no competition set for getting start date ",
+  "sicomps::TRANSFER_RULES::import_midseason_windows",
+  "sicomps::TRANSFER_RULES::import_season_windows",
+  "sicomps::TRANSFER_RULES::import_transfer_windows"
+ ],
+ "0x01787D60": [
+  "domestic and foreign player rules not supported",
+  "domestic, foreign and same division player rules not supported",
+  "if this rule isnt used anywhere, remove it - there is no support for verifying it at moment",
+  "invalid type"
+ ],
+ "0x0178AE40": [
+  "Need to up this maximum if a nation uses more end months",
+  "TRANSFER_RULES::set_comp_transfer_rules() - could not find competition",
+  "all_players",
+  "chinese_naturalised_players",
+  "could not find value for string - ",
+  "division level should be stored",
+  "domestic",
+  "domestic_capped",
+  "domestic_not_called_up_to_wc_or_continent_cup",
+  "domestic_u21_minutes",
+  "domestic_u21_minutes_last_season_or_this_season",
+  "domestic_u21_minutes_this_season",
+  "domestic_uncapped",
+  "foreign",
+  "foreign_not_including_hk_macau_taipei",
+  "last_sat_in_may_or_7_days_after_last_game",
+  "local region not found in database",
+  "mls_reserve",
+  "mls_senior",
+  "non_eu",
+  "registered",
+  "should match code at top of function",
+  "third_sat_in_may_or_4_days_after_last_game"
+ ],
+ "0x01791D20": [
+  "already found window with id, need to pass in a division level?"
+ ],
+ "0x017920B0": [
+  ")\\)\\)\\)\\",
+  ")\\)\\)\\)\\)\\)\\)\\)\\"
+ ],
+ "0x01792990": [
+  ")\\)\\)\\)\\",
+  ")\\)\\)\\)\\)\\)\\)\\)\\"
+ ],
+ "0x01793310": [
+  "make sure type can be recognised by code at top of function"
+ ],
+ "0x01793AF0": [
+  "invalid days not supported"
+ ],
+ "0x017946E0": [
+  "could not find matching season start date rule for preseason date"
+ ],
+ "0x017955C0": [
+  "Label needs to be an empty string, not a null ptr",
+  "could not find value for string - ",
+  "early_preseason",
+  "early_preseason_for_selected_division",
+  "first_game",
+  "international_comp_post_squad_selection",
+  "international_comp_pre_squad_selection",
+  "late_preseason",
+  "late_preseason_for_selected_division",
+  "should match code at top of function",
+  "start_of_competition",
+  "start_of_season",
+  "start_of_season_for_selected_division",
+  "start_of_training_camp",
+  "transfer_window",
+  "winter_preseason"
+ ],
+ "0x01795E00": [
+  "Label needs to be an empty string, not a null ptr",
+  "could not find value in translations array"
+ ],
+ "0x017960A0": [
+  "time earlier than 4pm not supported as some strings will state support x pm tonight"
+ ],
+ "0x01796850": [
+  "Label needs to be an empty string, not a null ptr",
+  "could not find value for string - ",
+  "exempt",
+  "no_continental_matches",
+  "restrict",
+  "should match code at top of function"
+ ],
+ "0x01799310": [
+  "professional_status"
+ ],
+ "0x0179A6B0": [
+  "domestic and foreign player rules not supported",
+  "domestic/foreign player rules not supported",
+  "only same nation rule supported"
+ ],
+ "0x0179ABC0": [
+  "make sure type can be recognised by code at top of function"
+ ],
+ "0x0179BE10": [
+  "TRANSFER_RULES::add_work_permit_rules - adding a work permit rule with a zero percentage for games played, could cause crash"
+ ],
+ "0x0179C810": [
+  "TRANSFER_WINDOW",
+  "window dates are in wrong order"
+ ],
+ "0x0179DE20": [
+  "window is not used this year, we shouldnt be getting the date"
+ ],
+ "0x0179DFB0": [
+  "window is not used this year, we shouldnt be getting the date"
+ ],
+ "0x0179F200": [
+  ")\\)\\)\\)\\"
+ ],
+ "0x0179FE70": [
+  "Label needs to be an empty string, not a null ptr",
+  "could not find value for string - ",
+  "should match code at top of function"
+ ]
+}

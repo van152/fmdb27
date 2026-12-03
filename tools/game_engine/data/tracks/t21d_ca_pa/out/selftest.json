@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "check": "04C2C810边界",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "34条字符串引用集合现场重建",
+      "ok": true,
+      "detail": "34"
+    },
+    {
+      "check": "位置登记14项",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "分配参数及对象长度对应字符串长度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "插入树键是独立序列",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "无标量浮点算术",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "attribute_score槽无直接RIP读取引用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Player CA/PA editor fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "CA范围0..200、PA范围-100..200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "PATL存在真实权重字段及14个位置字段",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

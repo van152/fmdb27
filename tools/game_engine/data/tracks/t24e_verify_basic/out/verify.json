@@ -1,0 +1,60 @@
+{
+  "method": "independent variable-width parse via marker-0x11 periodicity (T24E strategy); ordinal 0..N-1 global monotonicity as the final consistency check; no attachment/breakpoint/injection.",
+  "evidence": {
+    "data_path": "<BYOG_PATH>",
+    "file_size": 58444216,
+    "header_row_count": 701095,
+    "header_reserved": 0,
+    "records_start_off": 5,
+    "first_record": {
+      "idx": 0,
+      "off": 5,
+      "ptype": 1,
+      "W": 84,
+      "ordinal": 0
+    },
+    "last_record": {
+      "idx": 701094,
+      "off": 58444185,
+      "ptype": 5,
+      "W": 22,
+      "ordinal": 701094
+    }
+  },
+  "my_widths": {
+    "1": 84,
+    "2": 84,
+    "3": 84,
+    "4": 34,
+    "5": 22
+  },
+  "t24a_widths": null,
+  "count_mine": 701095,
+  "count_t24a": null,
+  "sample_match": null,
+  "diff_notes": "T24A out/ is empty (no ptype_widths.json/basic_people.json) => nothing to compare against; T24E parse stands alone.",
+  "parse_summary": {
+    "ptype_counts": {
+      "1": 171034,
+      "2": 517459,
+      "3": 4041,
+      "4": 6917,
+      "5": 1644
+    },
+    "width_counts": {
+      "22": 1644,
+      "34": 6917,
+      "84": 692534
+    },
+    "bad_ordinal": 0,
+    "first_bad": null,
+    "ordinal_first": 0,
+    "ordinal_last": 701094,
+    "tail_gap": 9,
+    "ca_min": 0,
+    "ca_max": 192,
+    "pa_min": 0,
+    "pa_max": 65535,
+    "ca_count": 692534
+  }
+}

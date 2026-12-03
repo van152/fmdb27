@@ -1,0 +1,14860 @@
+{
+ "records": [
+  {
+   "path": [
+    "data_array"
+   ],
+   "array_count": 99
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Penalties"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Corners"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Free Kicks"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Match Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Match Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical And Match Focus Mix"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical And Match Focus Mix"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Tactical And Match Focus Mix"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Development Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Senior - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Chance Conversion"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Chance Conversion"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Aerial Defence"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Ground Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Aerial Defence"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Ground Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Development Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Pro Youth - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - In Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Tactical Focus - Out Of Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Penalties"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Corners"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Free Kicks"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Match Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Match Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Pre-Tournament Camp"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Pre-Tournament Camp"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Pre-Tournament Camp"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "International - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Tactical Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Tactical Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Tactical Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Match Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Match Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Development Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Development Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Development Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Tactical Understanding IP"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Tactical Understanding OOP"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Senior - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Development Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Development Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Development Focus"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Early"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Mid"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Pre-Season - Late"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Club Semi-Pro Youth - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Full Week of Rest"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  }
+ ]
+}

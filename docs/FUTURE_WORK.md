@@ -46,3 +46,16 @@ Do not use total database field counts or a 100% decoding target as the acceptan
 The latest acceptance attempt launched a hash-verified editor copy in a one-time low-integrity sandbox with a kill-on-close job. Frida hooks became ready, but the editor exited with code `0x00000001` before database load or rule testing. All 28 protected file hashes remained unchanged, no editor process remains, and the sandbox was removed.
 
 The four league fields (`Cyfn`, `Csnm`, `cnam`, `kickoff`) remain unverified; no runtime enum results were captured. Earlier attempts also exposed a restricted-token deletion-rights gap, which is why the launch was moved to a sandbox rather than weakening the probe. Do not report L4 acceptance until the early editor exit is diagnosed and the full native verification completes.
+
+## Backlog carried over from the imported W7–W11 research
+
+These are evidence gaps recorded in the source reports, not tasks to start by default:
+
+- Full name-pool join and flattened per-person field export remain partial (W7-01).
+- `pack.cat` exact index format, JSB token 227/228, and TAC tail segment semantics remain held (W8-03).
+- Training growth core and CA/PA native formulas were not established; empirical regression coefficients are not native evidence (W8-05/06, W10-03).
+- Complete xG/runtime dataflow, feature construction, rating updates, and fatigue/injury formulas remain held (W8-07, W9-03).
+- RTTI/vtable atlases are structural indices only; virtual call chains and algorithm semantics need stronger evidence (W9-04/05, W10-02).
+- The experiment solver is verified on synthetic ground truth only; real tagged `multi-diff` samples are required before native claims (W11-02).
+
+See `W7_W11_PROGRESS.md` for the full wave summary and `../reports/research/` for the original completion records.

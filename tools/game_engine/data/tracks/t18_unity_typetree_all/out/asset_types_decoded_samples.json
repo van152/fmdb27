@@ -1,0 +1,608 @@
+{
+  "title": "FM27 real-bundle Unity asset TypeTree samples",
+  "source_root_read_only": "<BYOG_PATH> Manager 27\\fm_Data\\StreamingAssets\\aa\\StandaloneWindows64",
+  "engine": "Unity 6000.3.18f1-custom / SerializedFile v22",
+  "texture_format_labels": "IDs are retained verbatim; known labels are conventional Unity TextureFormat names.",
+  "samples": {
+    "Texture2D": {
+      "asset_type": "Texture2D",
+      "bundle": "ui-backgrounds_assets_.bundle",
+      "cab": "CAB-d4dfddb366121e50e6f91feb55a21597",
+      "path_id": -8742488337804782581,
+      "class_id": 28,
+      "type_index": 0,
+      "file_offset": 5296,
+      "byte_start": 0,
+      "byte_size": 240,
+      "bytes_consumed": 240,
+      "payload_sha256": "8949721d3a66f41a65c27a9aa9f8420a4ed0737349c136eeb68a5d90856f32a3",
+      "object_name": "fm27_skin_uefa-womens-champions league",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_IsAlphaChannelOptional",
+        "m_Width",
+        "m_Height",
+        "m_CompleteImageSize",
+        "m_MipsStripped",
+        "m_TextureFormat",
+        "m_MipCount",
+        "m_IsReadable",
+        "m_IsPreProcessed",
+        "m_IgnoreMipmapLimit",
+        "m_MipmapLimitGroupName",
+        "m_StreamingMipmaps",
+        "m_StreamingMipmapsPriority",
+        "m_ImageCount",
+        "m_TextureDimension",
+        "m_TextureSettings",
+        "m_LightmapFormat",
+        "m_ColorSpace",
+        "m_PlatformBlob",
+        "image data",
+        "m_StreamData"
+      ],
+      "width": 3840,
+      "height": 2160,
+      "texture_format_id": 10,
+      "texture_format": "DXT1",
+      "mip_count": 1,
+      "complete_image_size": 4147200,
+      "inline_image_data": {
+        "length": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hex_prefix": ""
+      },
+      "stream_data": {
+        "path": "archive:/CAB-d4dfddb366121e50e6f91feb55a21597/CAB-d4dfddb366121e50e6f91feb55a21597.resS",
+        "offset": 0,
+        "size": 4147200
+      },
+      "stream_validation": {
+        "entry": "CAB-d4dfddb366121e50e6f91feb55a21597.resS",
+        "entry_size": 130917168,
+        "range_valid": true
+      },
+      "bundle_size": 34063148,
+      "cab_size": 18680,
+      "total_objects_in_sample_cab": 46,
+      "class_id_object_count_in_sample_cab": 45,
+      "reference_type_count": 0
+    },
+    "Sprite": {
+      "asset_type": "Sprite",
+      "bundle": "ui-icons_assets_1x.bundle",
+      "cab": "CAB-a3a70b4698bf88030ad46480ea0c2413",
+      "path_id": -9221275919938358267,
+      "class_id": 213,
+      "type_index": 0,
+      "file_offset": 47072,
+      "byte_start": 0,
+      "byte_size": 484,
+      "bytes_consumed": 484,
+      "payload_sha256": "fd671a21bf99e3ce7da62482c5331096ea7ef5494697ee6db2b94e15451cbb76",
+      "object_name": "proposal-offer-made-transfer-pending_small_1x",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_Rect",
+        "m_Offset",
+        "m_Border",
+        "m_PixelsToUnits",
+        "m_Pivot",
+        "m_Extrude",
+        "m_IsPolygon",
+        "m_RenderDataKey",
+        "m_AtlasTags",
+        "m_SpriteAtlas",
+        "m_RD",
+        "m_PhysicsShape",
+        "m_Bones",
+        "m_ScriptableObjects"
+      ],
+      "rect": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 16.0,
+        "height": 16.0
+      },
+      "border": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "pixels_to_units": 100.0,
+      "atlas_tags": [
+        "FMImages_1x"
+      ],
+      "atlas_pointer": {
+        "file_id": 2,
+        "path_id": -671216938452494957
+      },
+      "render_data_key": [
+        {
+          "data[0]": 3495185783,
+          "data[1]": 1113837307,
+          "data[2]": 989336962,
+          "data[3]": 1818192654
+        },
+        21300000
+      ],
+      "render_data_keys": [
+        "texture",
+        "alphaTexture",
+        "secondaryTextures",
+        "m_SubMeshes",
+        "m_IndexBuffer",
+        "m_VertexData",
+        "m_Bindpose",
+        "textureRect",
+        "textureRectOffset",
+        "atlasRectOffset",
+        "settingsRaw",
+        "uvTransform",
+        "downscaleMultiplier"
+      ],
+      "texture_pointer": {
+        "file_id": 0,
+        "path_id": 0
+      },
+      "alpha_texture_pointer": {
+        "file_id": 0,
+        "path_id": 0
+      },
+      "bundle_size": 344327,
+      "cab_size": 1256096,
+      "total_objects_in_sample_cab": 1426,
+      "class_id_object_count_in_sample_cab": 1417,
+      "reference_type_count": 0
+    },
+    "Font": {
+      "asset_type": "Font",
+      "bundle": "ui-fonts_assets_bundesliga.bundle",
+      "cab": "CAB-c32532b1fdb983e3396d5b535e4cad1d",
+      "path_id": 1609126561607276364,
+      "class_id": 128,
+      "type_index": 4,
+      "file_offset": 1143840,
+      "byte_start": 1122848,
+      "byte_size": 82154,
+      "bytes_consumed": 82154,
+      "payload_sha256": "1404ee367c2721f3930564642d2778ffcc91e13181af4fc9303bae66327f460f",
+      "object_name": "DFLCondensed-bold",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_LineSpacing",
+        "m_DefaultMaterial",
+        "m_FontSize",
+        "m_Texture",
+        "m_AsciiStartOffset",
+        "m_Tracking",
+        "m_CharacterSpacing",
+        "m_CharacterPadding",
+        "m_ConvertCase",
+        "m_CharacterRects",
+        "m_KerningValues",
+        "m_PixelScale",
+        "m_FontData",
+        "m_Ascent",
+        "m_Descent",
+        "m_DefaultStyle",
+        "m_FontNames",
+        "m_FallbackFonts",
+        "m_FontRenderingMode",
+        "m_UseLegacyBoundsCalculation",
+        "m_ShouldRoundAdvanceValue"
+      ],
+      "m_FontSize": 16.0,
+      "m_LineSpacing": 19.520000457763672,
+      "m_CharacterSpacing": 0,
+      "m_CharacterPadding": 1,
+      "m_Ascent": 12.000000953674316,
+      "m_Descent": -4.0,
+      "m_Tracking": 1.0,
+      "m_FontRenderingMode": 0,
+      "font_data": {
+        "length": 82016,
+        "sha256": "5fcd84cc8bff87a0681484b7c144936b039006c5299e1457417b1e93a3ff3188",
+        "hex_prefix": "00010000001201000004002042415345174727b30000db2800000034445349475557558b000140380000002847504f537252770b0000db5c00004d7047535542"
+      },
+      "character_rect_count": 0,
+      "kerning_pair_count": 0,
+      "font_names": [
+        "DFL Condensed"
+      ],
+      "bundle_size": 135112,
+      "cab_size": 1226860,
+      "total_objects_in_sample_cab": 7,
+      "class_id_object_count_in_sample_cab": 1,
+      "reference_type_count": 0
+    },
+    "AudioClip": {
+      "asset_type": "AudioClip",
+      "bundle": "audio_assets_all.bundle",
+      "cab": "CAB-4872e92357ef4a1a3d0e31ec6ba1d7bc",
+      "path_id": -9212467709342287753,
+      "class_id": 83,
+      "type_index": 0,
+      "file_offset": 28512,
+      "byte_start": 0,
+      "byte_size": 172,
+      "bytes_consumed": 172,
+      "payload_sha256": "ae2cf8146150ff158731c7f7c80d5b73b508d563e72b485f5c8fb1fea3ca1796",
+      "object_name": "FM_crowd_boos_strong",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_LoadType",
+        "m_Channels",
+        "m_Frequency",
+        "m_BitsPerSample",
+        "m_Length",
+        "m_IsTrackerFormat",
+        "m_Ambisonic",
+        "m_SubsoundIndex",
+        "m_PreloadAudioData",
+        "m_LoadInBackground",
+        "m_Legacy3D",
+        "m_Resource",
+        "m_CompressionFormat"
+      ],
+      "m_LoadType": 1,
+      "m_Channels": 1,
+      "m_Frequency": 48000,
+      "m_BitsPerSample": 16,
+      "m_Length": 11.769332885742188,
+      "m_CompressionFormat": 2,
+      "m_IsTrackerFormat": false,
+      "resource": {
+        "path": "archive:/CAB-4872e92357ef4a1a3d0e31ec6ba1d7bc/CAB-4872e92357ef4a1a3d0e31ec6ba1d7bc.resource",
+        "offset": 0,
+        "size": 317888
+      },
+      "resource_validation": {
+        "entry": "CAB-4872e92357ef4a1a3d0e31ec6ba1d7bc.resource",
+        "entry_size": 48512160,
+        "range_valid": true,
+        "magic_hex": "46534235",
+        "magic_ascii": "FSB5",
+        "is_fsb5": true
+      },
+      "bundle_size": 45581448,
+      "cab_size": 108716,
+      "total_objects_in_sample_cab": 370,
+      "class_id_object_count_in_sample_cab": 205,
+      "reference_type_count": 0
+    },
+    "Mesh": {
+      "asset_type": "Mesh",
+      "bundle": "art-characters-male-player_assets_all.bundle",
+      "cab": "CAB-72ac3faca5bd75f2738d6d51c889138e",
+      "path_id": -9149830993916063500,
+      "class_id": 43,
+      "type_index": 3,
+      "file_offset": 299104,
+      "byte_start": 4656,
+      "byte_size": 85460,
+      "bytes_consumed": 85460,
+      "payload_sha256": "526947711d6ce8595cf670ec5619ae204aa7fd6138837534a47ecab381a79c66",
+      "object_name": "TrackTopSubstitute_Male_01_LOD0",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_SubMeshes",
+        "m_Shapes",
+        "m_BindPose",
+        "m_BoneNameHashes",
+        "m_RootBoneNameHash",
+        "m_BonesAABB",
+        "m_VariableBoneCountWeights",
+        "m_MeshCompression",
+        "m_IsReadable",
+        "m_KeepVertices",
+        "m_KeepIndices",
+        "m_IndexFormat",
+        "m_IndexBuffer",
+        "m_VertexData",
+        "m_CompressedMesh",
+        "m_LocalAABB",
+        "m_MeshUsageFlags",
+        "m_CookingOptions",
+        "m_BakedConvexCollisionMesh",
+        "m_BakedTriangleCollisionMesh",
+        "m_MeshMetrics[0]",
+        "m_MeshMetrics[1]",
+        "m_StreamData",
+        "m_MeshLodInfo"
+      ],
+      "vertex_count": 898,
+      "vertex_data_size": {
+        "length": 68256,
+        "sha256": "9aed5c1ad8a068812af765e674b0dfa7a241ba82f2cc2bca715e78235dd33e19",
+        "hex_prefix": "e51e38be1bc2a03f40c519bde78b77bf1d6781be994e063db74f063d2a7f80be1aaa77bf000080bfe18c43beb78ca33f76ab11bd839034bf698228bf0db7863e"
+      },
+      "vertex_channels": [
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 3
+        },
+        {
+          "stream": 0,
+          "offset": 12,
+          "format": 0,
+          "dimension": 3
+        },
+        {
+          "stream": 0,
+          "offset": 24,
+          "format": 0,
+          "dimension": 4
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 1,
+          "offset": 0,
+          "format": 1,
+          "dimension": 2
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 2,
+          "offset": 0,
+          "format": 0,
+          "dimension": 4
+        },
+        {
+          "stream": 2,
+          "offset": 16,
+          "format": 10,
+          "dimension": 4
+        }
+      ],
+      "submesh_count": 1,
+      "submeshes": [
+        {
+          "firstByte": 0,
+          "indexCount": 4416,
+          "topology": 0,
+          "baseVertex": 0,
+          "firstVertex": 0,
+          "vertexCount": 898,
+          "localAABB": {
+            "m_Center": {
+              "x": 0.0028214454650878906,
+              "y": 1.258239984512329,
+              "z": -0.022906474769115448
+            },
+            "m_Extent": {
+              "x": 0.5624911785125732,
+              "y": 0.3322654366493225,
+              "z": 0.14436748623847961
+            }
+          }
+        }
+      ],
+      "bind_pose_count": 86,
+      "bone_name_hash_count": 86,
+      "compressed_bone_weights": {
+        "num_items": 0,
+        "data_count": 0,
+        "bit_size": 0
+      },
+      "variable_bone_weight_data_count": 0,
+      "stream_data": {
+        "offset": 0,
+        "size": 0,
+        "path": ""
+      },
+      "bundle_size": 74361918,
+      "cab_size": 27328356,
+      "total_objects_in_sample_cab": 10614,
+      "class_id_object_count_in_sample_cab": 208,
+      "reference_type_count": 0
+    },
+    "Shader": {
+      "asset_type": "Shader",
+      "bundle": "match-crowd_assets_assets_data_match_crowd_fm27_runtime.bundle",
+      "cab": "CAB-f0849ee8a36686f3cddc6dd82ab98e6b",
+      "path_id": -8792893046554719599,
+      "class_id": 48,
+      "type_index": 3,
+      "file_offset": 3992416,
+      "byte_start": 3880256,
+      "byte_size": 90728,
+      "bytes_consumed": 90728,
+      "payload_sha256": "23b06cac483d7f0277f1f8252cd7df9d71a1d4d5a6ddb0d9362c896ea070f256",
+      "object_name": "",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_ParsedForm",
+        "platforms",
+        "offsets",
+        "compressedLengths",
+        "decompressedLengths",
+        "compressedBlob",
+        "stageCounts",
+        "m_Dependencies",
+        "m_NonModifiableTextures",
+        "m_ShaderIsBaked",
+        "m_AssetGUID",
+        "m_AssetLocalIdentifierInFile"
+      ],
+      "platform_count": 1,
+      "platforms": [
+        4
+      ],
+      "dependency_count": 2,
+      "property_count": 13,
+      "property_samples": [
+        {
+          "name": "_ReceiveShadows",
+          "type": 2,
+          "flags": 0,
+          "default": 1.0
+        },
+        {
+          "name": "_MOSS",
+          "type": 4,
+          "flags": 132,
+          "default": 0.0
+        },
+        {
+          "name": "_BumpMap",
+          "type": 4,
+          "flags": 12,
+          "default": 0.0
+        },
+        {
+          "name": "_AnimationMap",
+          "type": 4,
+          "flags": 4,
+          "default": 0.0
+        },
+        {
+          "name": "_BonesPerRow",
+          "type": 2,
+          "flags": 0,
+          "default": 0.0
+        },
+        {
+          "name": "_PatternMask",
+          "type": 4,
+          "flags": 4,
+          "default": 0.0
+        },
+        {
+          "name": "_HomePrimaryColor",
+          "type": 0,
+          "flags": 0,
+          "default": 1.0
+        },
+        {
+          "name": "_HomeSecondaryColor",
+          "type": 0,
+          "flags": 0,
+          "default": 1.0
+        },
+        {
+          "name": "_AwayPrimaryColor",
+          "type": 0,
+          "flags": 0,
+          "default": 1.0
+        },
+        {
+          "name": "_AwaySecondaryColor",
+          "type": 0,
+          "flags": 0,
+          "default": 1.0
+        },
+        {
+          "name": "_PoleColor",
+          "type": 0,
+          "flags": 0,
+          "default": 0.0
+        },
+        {
+          "name": "_HomeLogoMap",
+          "type": 4,
+          "flags": 4,
+          "default": 0.0
+        },
+        {
+          "name": "_AwayLogoMap",
+          "type": 4,
+          "flags": 4,
+          "default": 0.0
+        }
+      ],
+      "compressed_blob_size": 76731,
+      "stage_counts": [
+        2
+      ],
+      "shader_is_baked": true,
+      "bundle_size": 90282689,
+      "cab_size": 116167020,
+      "total_objects_in_sample_cab": 131,
+      "class_id_object_count_in_sample_cab": 2,
+      "reference_type_count": 0
+    },
+    "TextAsset": {
+      "asset_type": "TextAsset",
+      "bundle": "initscene-assets_assets_all.bundle",
+      "cab": "CAB-9bc17ec2b5f65f96be1fcf3f09830526",
+      "path_id": -5385084587632863328,
+      "class_id": 49,
+      "type_index": 5,
+      "file_offset": 29040,
+      "byte_start": 1088,
+      "byte_size": 136,
+      "bytes_consumed": 136,
+      "payload_sha256": "ed7456b8000739975fa0b8368776271896cdbe7ff81c923eb3f0eefa1d59a4e8",
+      "object_name": "LineBreaking Leading Characters",
+      "decoded_top_level_fields": [
+        "m_Name",
+        "m_Script"
+      ],
+      "text_asset_fields": {
+        "m_Name": "LineBreaking Leading Characters",
+        "m_Script": "﻿([｛〔〈《「『【〘〖〝‘“｟«$—…‥〳〴〵\\［（{£¥\"々〇＄￥￦ #"
+      },
+      "text_preview": "﻿([｛〔〈《「『【〘〖〝‘“｟«$—…‥〳〴〵\\［（{£¥\"々〇＄￥￦ #",
+      "text_character_count": 38,
+      "bundle_size": 11356,
+      "cab_size": 36716,
+      "total_objects_in_sample_cab": 30,
+      "class_id_object_count_in_sample_cab": 2,
+      "reference_type_count": 0
+    }
+  }
+}

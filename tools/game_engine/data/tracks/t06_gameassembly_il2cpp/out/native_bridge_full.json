@@ -1,0 +1,6722 @@
+{
+  "pe": {
+    "summary": {
+      "file": "<BYOG_PATH> Manager 27\\GameAssembly.dll",
+      "size": 59904472,
+      "sha256": "8b5707a924a6c8cb493cd67bc620be25a456ae5dc6b6f313f3f1d4f70fdeb552",
+      "machine": "0x8664",
+      "pe_offset": 288,
+      "optional_magic": "0x20B",
+      "image_base": "0x180000000",
+      "section_count": 8,
+      "size_of_image": "0x3BD0000",
+      "directory_count": 16,
+      "sections": [
+        {
+          "name": ".text",
+          "virtual_address": 4096,
+          "virtual_size": 2778796,
+          "raw_offset": 1024,
+          "raw_size": 2779136,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": "il2cpp",
+          "virtual_address": 2785280,
+          "virtual_size": 35051900,
+          "raw_offset": 2780160,
+          "raw_size": 35052032,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "virtual_address": 37838848,
+          "virtual_size": 14822820,
+          "raw_offset": 37832192,
+          "raw_size": 14822912,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "virtual_address": 52662272,
+          "virtual_size": 6487008,
+          "raw_offset": 52655104,
+          "raw_size": 3678208,
+          "characteristics": "0xC0000040"
+        },
+        {
+          "name": ".pdata",
+          "virtual_address": 59150336,
+          "virtual_size": 2129268,
+          "raw_offset": 56333312,
+          "raw_size": 2129408,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": "_RDATA",
+          "virtual_address": 61280256,
+          "virtual_size": 48,
+          "raw_offset": 58462720,
+          "raw_size": 512,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".fptable",
+          "virtual_address": 61284352,
+          "virtual_size": 256,
+          "raw_offset": 58463232,
+          "raw_size": 512,
+          "characteristics": "0xC0000040"
+        },
+        {
+          "name": ".reloc",
+          "virtual_address": 61288448,
+          "virtual_size": 1425424,
+          "raw_offset": 58463744,
+          "raw_size": 1425920,
+          "characteristics": "0x42000040"
+        }
+      ]
+    },
+    "exports": {
+      "dll_name": "GameAssembly.dll",
+      "ordinal_base": 1,
+      "count": 373,
+      "named_exports": [
+        {
+          "name": "CloseNLSocket",
+          "ordinal": 1,
+          "rva": 2227520,
+          "rva_hex": "0x21FD40"
+        },
+        {
+          "name": "CloseZStream",
+          "ordinal": 2,
+          "rva": 2227552,
+          "rva_hex": "0x21FD60"
+        },
+        {
+          "name": "CreateNLSocket",
+          "ordinal": 3,
+          "rva": 2227728,
+          "rva_hex": "0x21FE10"
+        },
+        {
+          "name": "CreateZStream",
+          "ordinal": 4,
+          "rva": 2227760,
+          "rva_hex": "0x21FE30"
+        },
+        {
+          "name": "DllCanUnloadNow",
+          "ordinal": 5,
+          "rva": 2128560,
+          "rva_hex": "0x207AB0"
+        },
+        {
+          "name": "DllGetActivationFactory",
+          "ordinal": 6,
+          "rva": 2128576,
+          "rva_hex": "0x207AC0"
+        },
+        {
+          "name": "Flush",
+          "ordinal": 7,
+          "rva": 2228064,
+          "rva_hex": "0x21FF60"
+        },
+        {
+          "name": "ReadEvents",
+          "ordinal": 8,
+          "rva": 2228144,
+          "rva_hex": "0x21FFB0"
+        },
+        {
+          "name": "ReadZStream",
+          "ordinal": 9,
+          "rva": 2228176,
+          "rva_hex": "0x21FFD0"
+        },
+        {
+          "name": "SI_GcOccupancyDump",
+          "ordinal": 10,
+          "rva": 24064,
+          "rva_hex": "0x5E00"
+        },
+        {
+          "name": "WriteZStream",
+          "ordinal": 11,
+          "rva": 2228432,
+          "rva_hex": "0x2200D0"
+        },
+        {
+          "name": "check_for_supported_cpu",
+          "ordinal": 12,
+          "rva": 11120,
+          "rva_hex": "0x2B70"
+        },
+        {
+          "name": "il2cpp_add_internal_call",
+          "ordinal": 13,
+          "rva": 2330192,
+          "rva_hex": "0x238E50"
+        },
+        {
+          "name": "il2cpp_alloc",
+          "ordinal": 14,
+          "rva": 2330208,
+          "rva_hex": "0x238E60"
+        },
+        {
+          "name": "il2cpp_allocation_granularity",
+          "ordinal": 15,
+          "rva": 2330224,
+          "rva_hex": "0x238E70"
+        },
+        {
+          "name": "il2cpp_array_class_get",
+          "ordinal": 16,
+          "rva": 2330240,
+          "rva_hex": "0x238E80"
+        },
+        {
+          "name": "il2cpp_array_element_size",
+          "ordinal": 17,
+          "rva": 2330256,
+          "rva_hex": "0x238E90"
+        },
+        {
+          "name": "il2cpp_array_get_byte_length",
+          "ordinal": 18,
+          "rva": 2330272,
+          "rva_hex": "0x238EA0"
+        },
+        {
+          "name": "il2cpp_array_length",
+          "ordinal": 19,
+          "rva": 2330288,
+          "rva_hex": "0x238EB0"
+        },
+        {
+          "name": "il2cpp_array_new",
+          "ordinal": 20,
+          "rva": 2330304,
+          "rva_hex": "0x238EC0"
+        },
+        {
+          "name": "il2cpp_array_new_full",
+          "ordinal": 21,
+          "rva": 2330320,
+          "rva_hex": "0x238ED0"
+        },
+        {
+          "name": "il2cpp_array_new_specific",
+          "ordinal": 22,
+          "rva": 2330336,
+          "rva_hex": "0x238EE0"
+        },
+        {
+          "name": "il2cpp_array_object_header_size",
+          "ordinal": 23,
+          "rva": 2330352,
+          "rva_hex": "0x238EF0"
+        },
+        {
+          "name": "il2cpp_assembly_get_image",
+          "ordinal": 24,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_bounded_array_class_get",
+          "ordinal": 25,
+          "rva": 2330368,
+          "rva_hex": "0x238F00"
+        },
+        {
+          "name": "il2cpp_capture_memory_snapshot",
+          "ordinal": 26,
+          "rva": 2330384,
+          "rva_hex": "0x238F10"
+        },
+        {
+          "name": "il2cpp_class_array_element_size",
+          "ordinal": 27,
+          "rva": 2330400,
+          "rva_hex": "0x238F20"
+        },
+        {
+          "name": "il2cpp_class_enum_basetype",
+          "ordinal": 28,
+          "rva": 2330416,
+          "rva_hex": "0x238F30"
+        },
+        {
+          "name": "il2cpp_class_for_each",
+          "ordinal": 29,
+          "rva": 2330432,
+          "rva_hex": "0x238F40"
+        },
+        {
+          "name": "il2cpp_class_from_il2cpp_type",
+          "ordinal": 30,
+          "rva": 1971856,
+          "rva_hex": "0x1E1690"
+        },
+        {
+          "name": "il2cpp_class_from_name",
+          "ordinal": 31,
+          "rva": 2330448,
+          "rva_hex": "0x238F50"
+        },
+        {
+          "name": "il2cpp_class_from_system_type",
+          "ordinal": 32,
+          "rva": 2330464,
+          "rva_hex": "0x238F60"
+        },
+        {
+          "name": "il2cpp_class_from_type",
+          "ordinal": 33,
+          "rva": 1971856,
+          "rva_hex": "0x1E1690"
+        },
+        {
+          "name": "il2cpp_class_get_assemblyname",
+          "ordinal": 34,
+          "rva": 2330480,
+          "rva_hex": "0x238F70"
+        },
+        {
+          "name": "il2cpp_class_get_data_size",
+          "ordinal": 35,
+          "rva": 2330496,
+          "rva_hex": "0x238F80"
+        },
+        {
+          "name": "il2cpp_class_get_declaring_type",
+          "ordinal": 36,
+          "rva": 2330512,
+          "rva_hex": "0x238F90"
+        },
+        {
+          "name": "il2cpp_class_get_element_class",
+          "ordinal": 37,
+          "rva": 2330528,
+          "rva_hex": "0x238FA0"
+        },
+        {
+          "name": "il2cpp_class_get_events",
+          "ordinal": 38,
+          "rva": 2330544,
+          "rva_hex": "0x238FB0"
+        },
+        {
+          "name": "il2cpp_class_get_field_from_name",
+          "ordinal": 39,
+          "rva": 2330560,
+          "rva_hex": "0x238FC0"
+        },
+        {
+          "name": "il2cpp_class_get_fields",
+          "ordinal": 40,
+          "rva": 2330576,
+          "rva_hex": "0x238FD0"
+        },
+        {
+          "name": "il2cpp_class_get_flags",
+          "ordinal": 41,
+          "rva": 2330592,
+          "rva_hex": "0x238FE0"
+        },
+        {
+          "name": "il2cpp_class_get_image",
+          "ordinal": 42,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_class_get_interfaces",
+          "ordinal": 43,
+          "rva": 2330608,
+          "rva_hex": "0x238FF0"
+        },
+        {
+          "name": "il2cpp_class_get_method_from_name",
+          "ordinal": 44,
+          "rva": 2330624,
+          "rva_hex": "0x239000"
+        },
+        {
+          "name": "il2cpp_class_get_methods",
+          "ordinal": 45,
+          "rva": 2330640,
+          "rva_hex": "0x239010"
+        },
+        {
+          "name": "il2cpp_class_get_name",
+          "ordinal": 46,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "il2cpp_class_get_namespace",
+          "ordinal": 47,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "il2cpp_class_get_nested_types",
+          "ordinal": 48,
+          "rva": 2330688,
+          "rva_hex": "0x239040"
+        },
+        {
+          "name": "il2cpp_class_get_parent",
+          "ordinal": 49,
+          "rva": 2330704,
+          "rva_hex": "0x239050"
+        },
+        {
+          "name": "il2cpp_class_get_properties",
+          "ordinal": 50,
+          "rva": 2330720,
+          "rva_hex": "0x239060"
+        },
+        {
+          "name": "il2cpp_class_get_property_from_name",
+          "ordinal": 51,
+          "rva": 2330736,
+          "rva_hex": "0x239070"
+        },
+        {
+          "name": "il2cpp_class_get_rank",
+          "ordinal": 52,
+          "rva": 2330752,
+          "rva_hex": "0x239080"
+        },
+        {
+          "name": "il2cpp_class_get_static_field_data",
+          "ordinal": 53,
+          "rva": 7968,
+          "rva_hex": "0x1F20"
+        },
+        {
+          "name": "il2cpp_class_get_type",
+          "ordinal": 54,
+          "rva": 2094912,
+          "rva_hex": "0x1FF740"
+        },
+        {
+          "name": "il2cpp_class_get_type_token",
+          "ordinal": 55,
+          "rva": 2330768,
+          "rva_hex": "0x239090"
+        },
+        {
+          "name": "il2cpp_class_get_userdata_offset",
+          "ordinal": 56,
+          "rva": 2330784,
+          "rva_hex": "0x2390A0"
+        },
+        {
+          "name": "il2cpp_class_has_attribute",
+          "ordinal": 57,
+          "rva": 2330800,
+          "rva_hex": "0x2390B0"
+        },
+        {
+          "name": "il2cpp_class_has_parent",
+          "ordinal": 58,
+          "rva": 2330816,
+          "rva_hex": "0x2390C0"
+        },
+        {
+          "name": "il2cpp_class_has_references",
+          "ordinal": 59,
+          "rva": 2330832,
+          "rva_hex": "0x2390D0"
+        },
+        {
+          "name": "il2cpp_class_instance_size",
+          "ordinal": 60,
+          "rva": 2330848,
+          "rva_hex": "0x2390E0"
+        },
+        {
+          "name": "il2cpp_class_is_abstract",
+          "ordinal": 61,
+          "rva": 2330864,
+          "rva_hex": "0x2390F0"
+        },
+        {
+          "name": "il2cpp_class_is_assignable_from",
+          "ordinal": 62,
+          "rva": 1971872,
+          "rva_hex": "0x1E16A0"
+        },
+        {
+          "name": "il2cpp_class_is_blittable",
+          "ordinal": 63,
+          "rva": 2330880,
+          "rva_hex": "0x239100"
+        },
+        {
+          "name": "il2cpp_class_is_enum",
+          "ordinal": 64,
+          "rva": 2330896,
+          "rva_hex": "0x239110"
+        },
+        {
+          "name": "il2cpp_class_is_generic",
+          "ordinal": 65,
+          "rva": 2330912,
+          "rva_hex": "0x239120"
+        },
+        {
+          "name": "il2cpp_class_is_inflated",
+          "ordinal": 66,
+          "rva": 2330928,
+          "rva_hex": "0x239130"
+        },
+        {
+          "name": "il2cpp_class_is_inited",
+          "ordinal": 67,
+          "rva": 2330944,
+          "rva_hex": "0x239140"
+        },
+        {
+          "name": "il2cpp_class_is_interface",
+          "ordinal": 68,
+          "rva": 2330960,
+          "rva_hex": "0x239150"
+        },
+        {
+          "name": "il2cpp_class_is_subclass_of",
+          "ordinal": 69,
+          "rva": 2330992,
+          "rva_hex": "0x239170"
+        },
+        {
+          "name": "il2cpp_class_is_valuetype",
+          "ordinal": 70,
+          "rva": 24880,
+          "rva_hex": "0x6130"
+        },
+        {
+          "name": "il2cpp_class_num_fields",
+          "ordinal": 71,
+          "rva": 2331008,
+          "rva_hex": "0x239180"
+        },
+        {
+          "name": "il2cpp_class_set_userdata",
+          "ordinal": 72,
+          "rva": 2331024,
+          "rva_hex": "0x239190"
+        },
+        {
+          "name": "il2cpp_class_value_size",
+          "ordinal": 73,
+          "rva": 2331040,
+          "rva_hex": "0x2391A0"
+        },
+        {
+          "name": "il2cpp_current_thread_get_frame_at",
+          "ordinal": 74,
+          "rva": 2331056,
+          "rva_hex": "0x2391B0"
+        },
+        {
+          "name": "il2cpp_current_thread_get_stack_depth",
+          "ordinal": 75,
+          "rva": 2331072,
+          "rva_hex": "0x2391C0"
+        },
+        {
+          "name": "il2cpp_current_thread_get_top_frame",
+          "ordinal": 76,
+          "rva": 2331104,
+          "rva_hex": "0x2391E0"
+        },
+        {
+          "name": "il2cpp_current_thread_walk_frame_stack",
+          "ordinal": 77,
+          "rva": 2331120,
+          "rva_hex": "0x2391F0"
+        },
+        {
+          "name": "il2cpp_custom_attrs_construct",
+          "ordinal": 78,
+          "rva": 2331136,
+          "rva_hex": "0x239200"
+        },
+        {
+          "name": "il2cpp_custom_attrs_free",
+          "ordinal": 79,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "il2cpp_custom_attrs_from_class",
+          "ordinal": 80,
+          "rva": 2331152,
+          "rva_hex": "0x239210"
+        },
+        {
+          "name": "il2cpp_custom_attrs_from_field",
+          "ordinal": 81,
+          "rva": 2331168,
+          "rva_hex": "0x239220"
+        },
+        {
+          "name": "il2cpp_custom_attrs_from_method",
+          "ordinal": 82,
+          "rva": 2331184,
+          "rva_hex": "0x239230"
+        },
+        {
+          "name": "il2cpp_custom_attrs_get_attr",
+          "ordinal": 83,
+          "rva": 2331200,
+          "rva_hex": "0x239240"
+        },
+        {
+          "name": "il2cpp_custom_attrs_has_attr",
+          "ordinal": 84,
+          "rva": 2331216,
+          "rva_hex": "0x239250"
+        },
+        {
+          "name": "il2cpp_debug_foreach_method",
+          "ordinal": 85,
+          "rva": 2331232,
+          "rva_hex": "0x239260"
+        },
+        {
+          "name": "il2cpp_debug_get_method_info",
+          "ordinal": 86,
+          "rva": 2331248,
+          "rva_hex": "0x239270"
+        },
+        {
+          "name": "il2cpp_debugger_set_agent_options",
+          "ordinal": 87,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "il2cpp_domain_assembly_open",
+          "ordinal": 88,
+          "rva": 2331264,
+          "rva_hex": "0x239280"
+        },
+        {
+          "name": "il2cpp_domain_get",
+          "ordinal": 89,
+          "rva": 2331280,
+          "rva_hex": "0x239290"
+        },
+        {
+          "name": "il2cpp_domain_get_assemblies",
+          "ordinal": 90,
+          "rva": 2331296,
+          "rva_hex": "0x2392A0"
+        },
+        {
+          "name": "il2cpp_exception_from_name_msg",
+          "ordinal": 91,
+          "rva": 2331344,
+          "rva_hex": "0x2392D0"
+        },
+        {
+          "name": "il2cpp_field_get_flags",
+          "ordinal": 92,
+          "rva": 2331360,
+          "rva_hex": "0x2392E0"
+        },
+        {
+          "name": "il2cpp_field_get_from_reflection",
+          "ordinal": 93,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "il2cpp_field_get_name",
+          "ordinal": 94,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_field_get_object",
+          "ordinal": 95,
+          "rva": 2331376,
+          "rva_hex": "0x2392F0"
+        },
+        {
+          "name": "il2cpp_field_get_offset",
+          "ordinal": 96,
+          "rva": 2331392,
+          "rva_hex": "0x239300"
+        },
+        {
+          "name": "il2cpp_field_get_parent",
+          "ordinal": 97,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "il2cpp_field_get_type",
+          "ordinal": 98,
+          "rva": 2331408,
+          "rva_hex": "0x239310"
+        },
+        {
+          "name": "il2cpp_field_get_value",
+          "ordinal": 99,
+          "rva": 2331424,
+          "rva_hex": "0x239320"
+        },
+        {
+          "name": "il2cpp_field_get_value_object",
+          "ordinal": 100,
+          "rva": 2331440,
+          "rva_hex": "0x239330"
+        },
+        {
+          "name": "il2cpp_field_has_attribute",
+          "ordinal": 101,
+          "rva": 2331456,
+          "rva_hex": "0x239340"
+        },
+        {
+          "name": "il2cpp_field_is_literal",
+          "ordinal": 102,
+          "rva": 2331472,
+          "rva_hex": "0x239350"
+        },
+        {
+          "name": "il2cpp_field_set_value",
+          "ordinal": 103,
+          "rva": 2331488,
+          "rva_hex": "0x239360"
+        },
+        {
+          "name": "il2cpp_field_set_value_object",
+          "ordinal": 104,
+          "rva": 2331504,
+          "rva_hex": "0x239370"
+        },
+        {
+          "name": "il2cpp_field_static_get_value",
+          "ordinal": 105,
+          "rva": 2331520,
+          "rva_hex": "0x239380"
+        },
+        {
+          "name": "il2cpp_field_static_set_value",
+          "ordinal": 106,
+          "rva": 2331536,
+          "rva_hex": "0x239390"
+        },
+        {
+          "name": "il2cpp_format_exception",
+          "ordinal": 107,
+          "rva": 2331552,
+          "rva_hex": "0x2393A0"
+        },
+        {
+          "name": "il2cpp_format_stack_trace",
+          "ordinal": 108,
+          "rva": 2331680,
+          "rva_hex": "0x239420"
+        },
+        {
+          "name": "il2cpp_free",
+          "ordinal": 109,
+          "rva": 2094880,
+          "rva_hex": "0x1FF720"
+        },
+        {
+          "name": "il2cpp_free_captured_memory_snapshot",
+          "ordinal": 110,
+          "rva": 2331808,
+          "rva_hex": "0x2394A0"
+        },
+        {
+          "name": "il2cpp_gc_alloc_fixed",
+          "ordinal": 111,
+          "rva": 2331824,
+          "rva_hex": "0x2394B0"
+        },
+        {
+          "name": "il2cpp_gc_collect",
+          "ordinal": 112,
+          "rva": 2189536,
+          "rva_hex": "0x2168E0"
+        },
+        {
+          "name": "il2cpp_gc_collect_a_little",
+          "ordinal": 113,
+          "rva": 2331840,
+          "rva_hex": "0x2394C0"
+        },
+        {
+          "name": "il2cpp_gc_disable",
+          "ordinal": 114,
+          "rva": 2331856,
+          "rva_hex": "0x2394D0"
+        },
+        {
+          "name": "il2cpp_gc_enable",
+          "ordinal": 115,
+          "rva": 2331872,
+          "rva_hex": "0x2394E0"
+        },
+        {
+          "name": "il2cpp_gc_foreach_heap",
+          "ordinal": 116,
+          "rva": 2331888,
+          "rva_hex": "0x2394F0"
+        },
+        {
+          "name": "il2cpp_gc_free_fixed",
+          "ordinal": 117,
+          "rva": 2331936,
+          "rva_hex": "0x239520"
+        },
+        {
+          "name": "il2cpp_gc_get_heap_size",
+          "ordinal": 118,
+          "rva": 2331952,
+          "rva_hex": "0x239530"
+        },
+        {
+          "name": "il2cpp_gc_get_max_time_slice_ns",
+          "ordinal": 119,
+          "rva": 2331968,
+          "rva_hex": "0x239540"
+        },
+        {
+          "name": "il2cpp_gc_get_used_size",
+          "ordinal": 120,
+          "rva": 2331984,
+          "rva_hex": "0x239550"
+        },
+        {
+          "name": "il2cpp_gc_has_strict_wbarriers",
+          "ordinal": 121,
+          "rva": 1987200,
+          "rva_hex": "0x1E5280"
+        },
+        {
+          "name": "il2cpp_gc_is_disabled",
+          "ordinal": 122,
+          "rva": 2332000,
+          "rva_hex": "0x239560"
+        },
+        {
+          "name": "il2cpp_gc_is_incremental",
+          "ordinal": 123,
+          "rva": 2332016,
+          "rva_hex": "0x239570"
+        },
+        {
+          "name": "il2cpp_gc_set_external_allocation_tracker",
+          "ordinal": 124,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "il2cpp_gc_set_external_wbarrier_tracker",
+          "ordinal": 125,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "il2cpp_gc_set_max_time_slice_ns",
+          "ordinal": 126,
+          "rva": 2332032,
+          "rva_hex": "0x239580"
+        },
+        {
+          "name": "il2cpp_gc_set_mode",
+          "ordinal": 127,
+          "rva": 2332048,
+          "rva_hex": "0x239590"
+        },
+        {
+          "name": "il2cpp_gc_start_incremental_collection",
+          "ordinal": 128,
+          "rva": 2332064,
+          "rva_hex": "0x2395A0"
+        },
+        {
+          "name": "il2cpp_gc_wbarrier_set_field",
+          "ordinal": 129,
+          "rva": 2332080,
+          "rva_hex": "0x2395B0"
+        },
+        {
+          "name": "il2cpp_gchandle_foreach_get_target",
+          "ordinal": 130,
+          "rva": 2332096,
+          "rva_hex": "0x2395C0"
+        },
+        {
+          "name": "il2cpp_gchandle_free",
+          "ordinal": 131,
+          "rva": 2130176,
+          "rva_hex": "0x208100"
+        },
+        {
+          "name": "il2cpp_gchandle_get_target",
+          "ordinal": 132,
+          "rva": 2130368,
+          "rva_hex": "0x2081C0"
+        },
+        {
+          "name": "il2cpp_gchandle_new",
+          "ordinal": 133,
+          "rva": 2332144,
+          "rva_hex": "0x2395F0"
+        },
+        {
+          "name": "il2cpp_gchandle_new_weakref",
+          "ordinal": 134,
+          "rva": 2332160,
+          "rva_hex": "0x239600"
+        },
+        {
+          "name": "il2cpp_get_corlib",
+          "ordinal": 135,
+          "rva": 2332208,
+          "rva_hex": "0x239630"
+        },
+        {
+          "name": "il2cpp_get_exception_argument_null",
+          "ordinal": 136,
+          "rva": 1972224,
+          "rva_hex": "0x1E1800"
+        },
+        {
+          "name": "il2cpp_image_get_assembly",
+          "ordinal": 137,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "il2cpp_image_get_class",
+          "ordinal": 138,
+          "rva": 2332224,
+          "rva_hex": "0x239640"
+        },
+        {
+          "name": "il2cpp_image_get_class_count",
+          "ordinal": 139,
+          "rva": 2332240,
+          "rva_hex": "0x239650"
+        },
+        {
+          "name": "il2cpp_image_get_entry_point",
+          "ordinal": 140,
+          "rva": 2332256,
+          "rva_hex": "0x239660"
+        },
+        {
+          "name": "il2cpp_image_get_filename",
+          "ordinal": 141,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_image_get_name",
+          "ordinal": 142,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_init",
+          "ordinal": 143,
+          "rva": 2332272,
+          "rva_hex": "0x239670"
+        },
+        {
+          "name": "il2cpp_init_utf16",
+          "ordinal": 144,
+          "rva": 2332320,
+          "rva_hex": "0x2396A0"
+        },
+        {
+          "name": "il2cpp_is_debugger_attached",
+          "ordinal": 145,
+          "rva": 2153472,
+          "rva_hex": "0x20DC00"
+        },
+        {
+          "name": "il2cpp_is_vm_thread",
+          "ordinal": 146,
+          "rva": 2332464,
+          "rva_hex": "0x239730"
+        },
+        {
+          "name": "il2cpp_memory_pool_get_region_size",
+          "ordinal": 147,
+          "rva": 2332480,
+          "rva_hex": "0x239740"
+        },
+        {
+          "name": "il2cpp_memory_pool_set_region_size",
+          "ordinal": 148,
+          "rva": 2332496,
+          "rva_hex": "0x239750"
+        },
+        {
+          "name": "il2cpp_method_get_class",
+          "ordinal": 149,
+          "rva": 1973568,
+          "rva_hex": "0x1E1D40"
+        },
+        {
+          "name": "il2cpp_method_get_declaring_type",
+          "ordinal": 150,
+          "rva": 1973568,
+          "rva_hex": "0x1E1D40"
+        },
+        {
+          "name": "il2cpp_method_get_flags",
+          "ordinal": 151,
+          "rva": 2332512,
+          "rva_hex": "0x239760"
+        },
+        {
+          "name": "il2cpp_method_get_from_reflection",
+          "ordinal": 152,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "il2cpp_method_get_name",
+          "ordinal": 153,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "il2cpp_method_get_object",
+          "ordinal": 154,
+          "rva": 2332560,
+          "rva_hex": "0x239790"
+        },
+        {
+          "name": "il2cpp_method_get_param",
+          "ordinal": 155,
+          "rva": 2332576,
+          "rva_hex": "0x2397A0"
+        },
+        {
+          "name": "il2cpp_method_get_param_count",
+          "ordinal": 156,
+          "rva": 2332592,
+          "rva_hex": "0x2397B0"
+        },
+        {
+          "name": "il2cpp_method_get_param_name",
+          "ordinal": 157,
+          "rva": 2332608,
+          "rva_hex": "0x2397C0"
+        },
+        {
+          "name": "il2cpp_method_get_return_type",
+          "ordinal": 158,
+          "rva": 2332624,
+          "rva_hex": "0x2397D0"
+        },
+        {
+          "name": "il2cpp_method_get_token",
+          "ordinal": 159,
+          "rva": 2332640,
+          "rva_hex": "0x2397E0"
+        },
+        {
+          "name": "il2cpp_method_has_attribute",
+          "ordinal": 160,
+          "rva": 2332656,
+          "rva_hex": "0x2397F0"
+        },
+        {
+          "name": "il2cpp_method_is_generic",
+          "ordinal": 161,
+          "rva": 2332672,
+          "rva_hex": "0x239800"
+        },
+        {
+          "name": "il2cpp_method_is_inflated",
+          "ordinal": 162,
+          "rva": 2332688,
+          "rva_hex": "0x239810"
+        },
+        {
+          "name": "il2cpp_method_is_instance",
+          "ordinal": 163,
+          "rva": 2332704,
+          "rva_hex": "0x239820"
+        },
+        {
+          "name": "il2cpp_monitor_enter",
+          "ordinal": 164,
+          "rva": 2332720,
+          "rva_hex": "0x239830"
+        },
+        {
+          "name": "il2cpp_monitor_exit",
+          "ordinal": 165,
+          "rva": 2332736,
+          "rva_hex": "0x239840"
+        },
+        {
+          "name": "il2cpp_monitor_pulse",
+          "ordinal": 166,
+          "rva": 2332752,
+          "rva_hex": "0x239850"
+        },
+        {
+          "name": "il2cpp_monitor_pulse_all",
+          "ordinal": 167,
+          "rva": 2332768,
+          "rva_hex": "0x239860"
+        },
+        {
+          "name": "il2cpp_monitor_try_enter",
+          "ordinal": 168,
+          "rva": 2332784,
+          "rva_hex": "0x239870"
+        },
+        {
+          "name": "il2cpp_monitor_try_wait",
+          "ordinal": 169,
+          "rva": 2332800,
+          "rva_hex": "0x239880"
+        },
+        {
+          "name": "il2cpp_monitor_wait",
+          "ordinal": 170,
+          "rva": 2332816,
+          "rva_hex": "0x239890"
+        },
+        {
+          "name": "il2cpp_native_stack_trace",
+          "ordinal": 171,
+          "rva": 2332832,
+          "rva_hex": "0x2398A0"
+        },
+        {
+          "name": "il2cpp_object_get_class",
+          "ordinal": 172,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_object_get_size",
+          "ordinal": 173,
+          "rva": 2333040,
+          "rva_hex": "0x239970"
+        },
+        {
+          "name": "il2cpp_object_get_virtual_method",
+          "ordinal": 174,
+          "rva": 2333056,
+          "rva_hex": "0x239980"
+        },
+        {
+          "name": "il2cpp_object_header_size",
+          "ordinal": 175,
+          "rva": 2330224,
+          "rva_hex": "0x238E70"
+        },
+        {
+          "name": "il2cpp_object_new",
+          "ordinal": 176,
+          "rva": 2333072,
+          "rva_hex": "0x239990"
+        },
+        {
+          "name": "il2cpp_object_unbox",
+          "ordinal": 177,
+          "rva": 1970432,
+          "rva_hex": "0x1E1100"
+        },
+        {
+          "name": "il2cpp_offset_of_array_bounds_in_array_object_header",
+          "ordinal": 178,
+          "rva": 2330224,
+          "rva_hex": "0x238E70"
+        },
+        {
+          "name": "il2cpp_offset_of_array_length_in_array_object_header",
+          "ordinal": 179,
+          "rva": 2333104,
+          "rva_hex": "0x2399B0"
+        },
+        {
+          "name": "il2cpp_override_stack_backtrace",
+          "ordinal": 180,
+          "rva": 2333120,
+          "rva_hex": "0x2399C0"
+        },
+        {
+          "name": "il2cpp_profiler_install",
+          "ordinal": 181,
+          "rva": 2333136,
+          "rva_hex": "0x2399D0"
+        },
+        {
+          "name": "il2cpp_profiler_install_allocation",
+          "ordinal": 182,
+          "rva": 2333152,
+          "rva_hex": "0x2399E0"
+        },
+        {
+          "name": "il2cpp_profiler_install_enter_leave",
+          "ordinal": 183,
+          "rva": 2333168,
+          "rva_hex": "0x2399F0"
+        },
+        {
+          "name": "il2cpp_profiler_install_fileio",
+          "ordinal": 184,
+          "rva": 2333184,
+          "rva_hex": "0x239A00"
+        },
+        {
+          "name": "il2cpp_profiler_install_gc",
+          "ordinal": 185,
+          "rva": 2333200,
+          "rva_hex": "0x239A10"
+        },
+        {
+          "name": "il2cpp_profiler_install_thread",
+          "ordinal": 186,
+          "rva": 2333216,
+          "rva_hex": "0x239A20"
+        },
+        {
+          "name": "il2cpp_profiler_set_events",
+          "ordinal": 187,
+          "rva": 2333232,
+          "rva_hex": "0x239A30"
+        },
+        {
+          "name": "il2cpp_property_get_flags",
+          "ordinal": 188,
+          "rva": 2333248,
+          "rva_hex": "0x239A40"
+        },
+        {
+          "name": "il2cpp_property_get_get_method",
+          "ordinal": 189,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "il2cpp_property_get_name",
+          "ordinal": 190,
+          "rva": 2331408,
+          "rva_hex": "0x239310"
+        },
+        {
+          "name": "il2cpp_property_get_parent",
+          "ordinal": 191,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "il2cpp_property_get_set_method",
+          "ordinal": 192,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "il2cpp_raise_exception",
+          "ordinal": 193,
+          "rva": 2333264,
+          "rva_hex": "0x239A50"
+        },
+        {
+          "name": "il2cpp_register_debugger_agent_transport",
+          "ordinal": 194,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "il2cpp_register_log_callback",
+          "ordinal": 195,
+          "rva": 2333280,
+          "rva_hex": "0x239A60"
+        },
+        {
+          "name": "il2cpp_resolve_icall",
+          "ordinal": 196,
+          "rva": 2333296,
+          "rva_hex": "0x239A70"
+        },
+        {
+          "name": "il2cpp_runtime_class_init",
+          "ordinal": 197,
+          "rva": 1973888,
+          "rva_hex": "0x1E1E80"
+        },
+        {
+          "name": "il2cpp_runtime_invoke",
+          "ordinal": 198,
+          "rva": 2333312,
+          "rva_hex": "0x239A80"
+        },
+        {
+          "name": "il2cpp_runtime_invoke_convert_args",
+          "ordinal": 199,
+          "rva": 2333328,
+          "rva_hex": "0x239A90"
+        },
+        {
+          "name": "il2cpp_runtime_object_init",
+          "ordinal": 200,
+          "rva": 2333344,
+          "rva_hex": "0x239AA0"
+        },
+        {
+          "name": "il2cpp_runtime_object_init_exception",
+          "ordinal": 201,
+          "rva": 2333360,
+          "rva_hex": "0x239AB0"
+        },
+        {
+          "name": "il2cpp_runtime_unhandled_exception_policy_set",
+          "ordinal": 202,
+          "rva": 2333376,
+          "rva_hex": "0x239AC0"
+        },
+        {
+          "name": "il2cpp_set_commandline_arguments",
+          "ordinal": 203,
+          "rva": 2333392,
+          "rva_hex": "0x239AD0"
+        },
+        {
+          "name": "il2cpp_set_commandline_arguments_utf16",
+          "ordinal": 204,
+          "rva": 2333408,
+          "rva_hex": "0x239AE0"
+        },
+        {
+          "name": "il2cpp_set_config",
+          "ordinal": 205,
+          "rva": 2333424,
+          "rva_hex": "0x239AF0"
+        },
+        {
+          "name": "il2cpp_set_config_dir",
+          "ordinal": 206,
+          "rva": 2333440,
+          "rva_hex": "0x239B00"
+        },
+        {
+          "name": "il2cpp_set_config_utf16",
+          "ordinal": 207,
+          "rva": 2333456,
+          "rva_hex": "0x239B10"
+        },
+        {
+          "name": "il2cpp_set_data_dir",
+          "ordinal": 208,
+          "rva": 2333472,
+          "rva_hex": "0x239B20"
+        },
+        {
+          "name": "il2cpp_set_default_thread_affinity",
+          "ordinal": 209,
+          "rva": 2101568,
+          "rva_hex": "0x201140"
+        },
+        {
+          "name": "il2cpp_set_find_plugin_callback",
+          "ordinal": 210,
+          "rva": 2333488,
+          "rva_hex": "0x239B30"
+        },
+        {
+          "name": "il2cpp_set_memory_callbacks",
+          "ordinal": 211,
+          "rva": 2333504,
+          "rva_hex": "0x239B40"
+        },
+        {
+          "name": "il2cpp_set_temp_dir",
+          "ordinal": 212,
+          "rva": 2333520,
+          "rva_hex": "0x239B50"
+        },
+        {
+          "name": "il2cpp_shutdown",
+          "ordinal": 213,
+          "rva": 2333536,
+          "rva_hex": "0x239B60"
+        },
+        {
+          "name": "il2cpp_start_gc_world",
+          "ordinal": 214,
+          "rva": 2333552,
+          "rva_hex": "0x239B70"
+        },
+        {
+          "name": "il2cpp_stats_dump_to_file",
+          "ordinal": 215,
+          "rva": 2333568,
+          "rva_hex": "0x239B80"
+        },
+        {
+          "name": "il2cpp_stats_get_value",
+          "ordinal": 216,
+          "rva": 2334528,
+          "rva_hex": "0x239F40"
+        },
+        {
+          "name": "il2cpp_stop_gc_world",
+          "ordinal": 217,
+          "rva": 2334656,
+          "rva_hex": "0x239FC0"
+        },
+        {
+          "name": "il2cpp_string_chars",
+          "ordinal": 218,
+          "rva": 2334672,
+          "rva_hex": "0x239FD0"
+        },
+        {
+          "name": "il2cpp_string_intern",
+          "ordinal": 219,
+          "rva": 2334688,
+          "rva_hex": "0x239FE0"
+        },
+        {
+          "name": "il2cpp_string_is_interned",
+          "ordinal": 220,
+          "rva": 2334704,
+          "rva_hex": "0x239FF0"
+        },
+        {
+          "name": "il2cpp_string_length",
+          "ordinal": 221,
+          "rva": 2334720,
+          "rva_hex": "0x23A000"
+        },
+        {
+          "name": "il2cpp_string_new",
+          "ordinal": 222,
+          "rva": 2334736,
+          "rva_hex": "0x23A010"
+        },
+        {
+          "name": "il2cpp_string_new_len",
+          "ordinal": 223,
+          "rva": 2334752,
+          "rva_hex": "0x23A020"
+        },
+        {
+          "name": "il2cpp_string_new_utf16",
+          "ordinal": 224,
+          "rva": 2334768,
+          "rva_hex": "0x23A030"
+        },
+        {
+          "name": "il2cpp_string_new_wrapper",
+          "ordinal": 225,
+          "rva": 2334736,
+          "rva_hex": "0x23A010"
+        },
+        {
+          "name": "il2cpp_thread_attach",
+          "ordinal": 226,
+          "rva": 2334784,
+          "rva_hex": "0x23A040"
+        },
+        {
+          "name": "il2cpp_thread_current",
+          "ordinal": 227,
+          "rva": 2334800,
+          "rva_hex": "0x23A050"
+        },
+        {
+          "name": "il2cpp_thread_detach",
+          "ordinal": 228,
+          "rva": 2334816,
+          "rva_hex": "0x23A060"
+        },
+        {
+          "name": "il2cpp_thread_get_frame_at",
+          "ordinal": 229,
+          "rva": 2334832,
+          "rva_hex": "0x23A070"
+        },
+        {
+          "name": "il2cpp_thread_get_stack_depth",
+          "ordinal": 230,
+          "rva": 2334848,
+          "rva_hex": "0x23A080"
+        },
+        {
+          "name": "il2cpp_thread_get_top_frame",
+          "ordinal": 231,
+          "rva": 2334864,
+          "rva_hex": "0x23A090"
+        },
+        {
+          "name": "il2cpp_thread_walk_frame_stack",
+          "ordinal": 232,
+          "rva": 2334880,
+          "rva_hex": "0x23A0A0"
+        },
+        {
+          "name": "il2cpp_type_equals",
+          "ordinal": 233,
+          "rva": 2334896,
+          "rva_hex": "0x23A0B0"
+        },
+        {
+          "name": "il2cpp_type_get_assembly_qualified_name",
+          "ordinal": 234,
+          "rva": 2334912,
+          "rva_hex": "0x23A0C0"
+        },
+        {
+          "name": "il2cpp_type_get_attrs",
+          "ordinal": 235,
+          "rva": 2335072,
+          "rva_hex": "0x23A160"
+        },
+        {
+          "name": "il2cpp_type_get_class_or_element_class",
+          "ordinal": 236,
+          "rva": 2335088,
+          "rva_hex": "0x23A170"
+        },
+        {
+          "name": "il2cpp_type_get_name",
+          "ordinal": 237,
+          "rva": 2335104,
+          "rva_hex": "0x23A180"
+        },
+        {
+          "name": "il2cpp_type_get_name_chunked",
+          "ordinal": 238,
+          "rva": 2335264,
+          "rva_hex": "0x23A220"
+        },
+        {
+          "name": "il2cpp_type_get_object",
+          "ordinal": 239,
+          "rva": 2335280,
+          "rva_hex": "0x23A230"
+        },
+        {
+          "name": "il2cpp_type_get_reflection_name",
+          "ordinal": 240,
+          "rva": 2335296,
+          "rva_hex": "0x23A240"
+        },
+        {
+          "name": "il2cpp_type_get_type",
+          "ordinal": 241,
+          "rva": 2335456,
+          "rva_hex": "0x23A2E0"
+        },
+        {
+          "name": "il2cpp_type_is_byref",
+          "ordinal": 242,
+          "rva": 2335472,
+          "rva_hex": "0x23A2F0"
+        },
+        {
+          "name": "il2cpp_type_is_pointer_type",
+          "ordinal": 243,
+          "rva": 2335488,
+          "rva_hex": "0x23A300"
+        },
+        {
+          "name": "il2cpp_type_is_static",
+          "ordinal": 244,
+          "rva": 2335504,
+          "rva_hex": "0x23A310"
+        },
+        {
+          "name": "il2cpp_unhandled_exception",
+          "ordinal": 245,
+          "rva": 2098800,
+          "rva_hex": "0x200670"
+        },
+        {
+          "name": "il2cpp_unity_install_unitytls_interface",
+          "ordinal": 246,
+          "rva": 2335520,
+          "rva_hex": "0x23A320"
+        },
+        {
+          "name": "il2cpp_unity_liveness_allocate_struct",
+          "ordinal": 247,
+          "rva": 2335536,
+          "rva_hex": "0x23A330"
+        },
+        {
+          "name": "il2cpp_unity_liveness_calculation_from_root",
+          "ordinal": 248,
+          "rva": 2335552,
+          "rva_hex": "0x23A340"
+        },
+        {
+          "name": "il2cpp_unity_liveness_calculation_from_statics",
+          "ordinal": 249,
+          "rva": 2335568,
+          "rva_hex": "0x23A350"
+        },
+        {
+          "name": "il2cpp_unity_liveness_finalize",
+          "ordinal": 250,
+          "rva": 2335584,
+          "rva_hex": "0x23A360"
+        },
+        {
+          "name": "il2cpp_unity_liveness_free_struct",
+          "ordinal": 251,
+          "rva": 2335600,
+          "rva_hex": "0x23A370"
+        },
+        {
+          "name": "il2cpp_unity_set_android_network_up_state_func",
+          "ordinal": 252,
+          "rva": 2335616,
+          "rva_hex": "0x23A380"
+        },
+        {
+          "name": "il2cpp_value_box",
+          "ordinal": 253,
+          "rva": 1969920,
+          "rva_hex": "0x1E0F00"
+        },
+        {
+          "name": "jinfo_get_method",
+          "ordinal": 254,
+          "rva": 24896,
+          "rva_hex": "0x6140"
+        },
+        {
+          "name": "mini_get_interp_callbacks",
+          "ordinal": 255,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mini_jit_info_table_find",
+          "ordinal": 256,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_arch_clear_breakpoint",
+          "ordinal": 257,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_context_get_int_reg",
+          "ordinal": 258,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_arch_context_set_int_reg",
+          "ordinal": 259,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_set_breakpoint",
+          "ordinal": 260,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_setup_resume_sighandler_ctx",
+          "ordinal": 261,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_skip_breakpoint",
+          "ordinal": 262,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_skip_single_step",
+          "ordinal": 263,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_start_single_stepping",
+          "ordinal": 264,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_arch_stop_single_stepping",
+          "ordinal": 265,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_array_element_size",
+          "ordinal": 266,
+          "rva": 2251568,
+          "rva_hex": "0x225B30"
+        },
+        {
+          "name": "mono_array_length",
+          "ordinal": 267,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_class_get_byref_type",
+          "ordinal": 268,
+          "rva": 2335632,
+          "rva_hex": "0x23A390"
+        },
+        {
+          "name": "mono_class_get_checked",
+          "ordinal": 269,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_class_get_context",
+          "ordinal": 270,
+          "rva": 2335648,
+          "rva_hex": "0x23A3A0"
+        },
+        {
+          "name": "mono_class_get_element_class",
+          "ordinal": 271,
+          "rva": 2330528,
+          "rva_hex": "0x238FA0"
+        },
+        {
+          "name": "mono_class_get_flags",
+          "ordinal": 272,
+          "rva": 2330592,
+          "rva_hex": "0x238FE0"
+        },
+        {
+          "name": "mono_class_get_image",
+          "ordinal": 273,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "mono_class_get_interfaces",
+          "ordinal": 274,
+          "rva": 2330608,
+          "rva_hex": "0x238FF0"
+        },
+        {
+          "name": "mono_class_get_methods",
+          "ordinal": 275,
+          "rva": 2330640,
+          "rva_hex": "0x239010"
+        },
+        {
+          "name": "mono_class_get_name",
+          "ordinal": 276,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "mono_class_get_namespace",
+          "ordinal": 277,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "mono_class_get_nested_types",
+          "ordinal": 278,
+          "rva": 2335664,
+          "rva_hex": "0x23A3B0"
+        },
+        {
+          "name": "mono_class_get_parent",
+          "ordinal": 279,
+          "rva": 2330704,
+          "rva_hex": "0x239050"
+        },
+        {
+          "name": "mono_class_get_properties",
+          "ordinal": 280,
+          "rva": 2330720,
+          "rva_hex": "0x239060"
+        },
+        {
+          "name": "mono_class_get_rank",
+          "ordinal": 281,
+          "rva": 2330752,
+          "rva_hex": "0x239080"
+        },
+        {
+          "name": "mono_class_get_type",
+          "ordinal": 282,
+          "rva": 2094912,
+          "rva_hex": "0x1FF740"
+        },
+        {
+          "name": "mono_class_get_type_token",
+          "ordinal": 283,
+          "rva": 2330768,
+          "rva_hex": "0x239090"
+        },
+        {
+          "name": "mono_class_has_parent",
+          "ordinal": 284,
+          "rva": 2335680,
+          "rva_hex": "0x23A3C0"
+        },
+        {
+          "name": "mono_class_instance_size",
+          "ordinal": 285,
+          "rva": 2335712,
+          "rva_hex": "0x23A3E0"
+        },
+        {
+          "name": "mono_class_is_enum",
+          "ordinal": 286,
+          "rva": 2335744,
+          "rva_hex": "0x23A400"
+        },
+        {
+          "name": "mono_class_is_valuetype",
+          "ordinal": 287,
+          "rva": 24880,
+          "rva_hex": "0x6130"
+        },
+        {
+          "name": "mono_class_num_fields",
+          "ordinal": 288,
+          "rva": 2331008,
+          "rva_hex": "0x239180"
+        },
+        {
+          "name": "mono_class_num_methods",
+          "ordinal": 289,
+          "rva": 2335760,
+          "rva_hex": "0x23A410"
+        },
+        {
+          "name": "mono_class_num_properties",
+          "ordinal": 290,
+          "rva": 2335776,
+          "rva_hex": "0x23A420"
+        },
+        {
+          "name": "mono_class_value_size",
+          "ordinal": 291,
+          "rva": 2331040,
+          "rva_hex": "0x2391A0"
+        },
+        {
+          "name": "mono_debug_find_method",
+          "ordinal": 292,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_debug_free_locals",
+          "ordinal": 293,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_debug_il_offset_from_address",
+          "ordinal": 294,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_debug_lookup_locals",
+          "ordinal": 295,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_domain_foreach",
+          "ordinal": 296,
+          "rva": 2335792,
+          "rva_hex": "0x23A430"
+        },
+        {
+          "name": "mono_domain_get",
+          "ordinal": 297,
+          "rva": 2331280,
+          "rva_hex": "0x239290"
+        },
+        {
+          "name": "mono_domain_get_assemblies_iter",
+          "ordinal": 298,
+          "rva": 2335840,
+          "rva_hex": "0x23A460"
+        },
+        {
+          "name": "mono_domain_get_corlib",
+          "ordinal": 299,
+          "rva": 2336016,
+          "rva_hex": "0x23A510"
+        },
+        {
+          "name": "mono_domain_is_unloading",
+          "ordinal": 300,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_environment_exitcode_get",
+          "ordinal": 301,
+          "rva": 2336032,
+          "rva_hex": "0x23A520"
+        },
+        {
+          "name": "mono_environment_exitcode_set",
+          "ordinal": 302,
+          "rva": 2336048,
+          "rva_hex": "0x23A530"
+        },
+        {
+          "name": "mono_field_get_name",
+          "ordinal": 303,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "mono_field_get_offset",
+          "ordinal": 304,
+          "rva": 2331392,
+          "rva_hex": "0x239300"
+        },
+        {
+          "name": "mono_field_get_parent",
+          "ordinal": 305,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "mono_field_get_type",
+          "ordinal": 306,
+          "rva": 2331408,
+          "rva_hex": "0x239310"
+        },
+        {
+          "name": "mono_field_set_value",
+          "ordinal": 307,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_find_prev_seq_point_for_native_offset",
+          "ordinal": 308,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_free_method_signatures",
+          "ordinal": 309,
+          "rva": 2336064,
+          "rva_hex": "0x23A540"
+        },
+        {
+          "name": "mono_gc_register_root",
+          "ordinal": 310,
+          "rva": 2336144,
+          "rva_hex": "0x23A590"
+        },
+        {
+          "name": "mono_get_byte_class",
+          "ordinal": 311,
+          "rva": 2336176,
+          "rva_hex": "0x23A5B0"
+        },
+        {
+          "name": "mono_get_lmf_addr",
+          "ordinal": 312,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_get_root_domain",
+          "ordinal": 313,
+          "rva": 2331280,
+          "rva_hex": "0x239290"
+        },
+        {
+          "name": "mono_get_runtime_build_info",
+          "ordinal": 314,
+          "rva": 2336192,
+          "rva_hex": "0x23A5C0"
+        },
+        {
+          "name": "mono_get_string_class",
+          "ordinal": 315,
+          "rva": 2336208,
+          "rva_hex": "0x23A5D0"
+        },
+        {
+          "name": "mono_image_get_assembly",
+          "ordinal": 316,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "mono_image_get_entry_point",
+          "ordinal": 317,
+          "rva": 2336224,
+          "rva_hex": "0x23A5E0"
+        },
+        {
+          "name": "mono_image_get_filename",
+          "ordinal": 318,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "mono_image_get_guid",
+          "ordinal": 319,
+          "rva": 2336256,
+          "rva_hex": "0x23A600"
+        },
+        {
+          "name": "mono_image_get_name",
+          "ordinal": 320,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "mono_image_is_dynamic",
+          "ordinal": 321,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_jit_find_compiled_method_with_jit_info",
+          "ordinal": 322,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_jit_info_get_method",
+          "ordinal": 323,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_jit_info_table_find",
+          "ordinal": 324,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_marshal_method_from_wrapper",
+          "ordinal": 325,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_metadata_free_mh",
+          "ordinal": 326,
+          "rva": 2094880,
+          "rva_hex": "0x1FF720"
+        },
+        {
+          "name": "mono_metadata_generic_class_is_valuetype",
+          "ordinal": 327,
+          "rva": 2336272,
+          "rva_hex": "0x23A610"
+        },
+        {
+          "name": "mono_method_full_name",
+          "ordinal": 328,
+          "rva": 2336288,
+          "rva_hex": "0x23A620"
+        },
+        {
+          "name": "mono_method_get_class",
+          "ordinal": 329,
+          "rva": 1973568,
+          "rva_hex": "0x1E1D40"
+        },
+        {
+          "name": "mono_method_get_context",
+          "ordinal": 330,
+          "rva": 2336304,
+          "rva_hex": "0x23A630"
+        },
+        {
+          "name": "mono_method_get_declaring_generic_method",
+          "ordinal": 331,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_method_get_flags",
+          "ordinal": 332,
+          "rva": 2332512,
+          "rva_hex": "0x239760"
+        },
+        {
+          "name": "mono_method_get_generic_container",
+          "ordinal": 333,
+          "rva": 2336336,
+          "rva_hex": "0x23A650"
+        },
+        {
+          "name": "mono_method_get_header_checked",
+          "ordinal": 334,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_method_get_name",
+          "ordinal": 335,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "mono_method_get_param_names",
+          "ordinal": 336,
+          "rva": 2336368,
+          "rva_hex": "0x23A670"
+        },
+        {
+          "name": "mono_method_get_token",
+          "ordinal": 337,
+          "rva": 2332640,
+          "rva_hex": "0x2397E0"
+        },
+        {
+          "name": "mono_method_is_generic",
+          "ordinal": 338,
+          "rva": 2332672,
+          "rva_hex": "0x239800"
+        },
+        {
+          "name": "mono_method_is_inflated",
+          "ordinal": 339,
+          "rva": 2332688,
+          "rva_hex": "0x239810"
+        },
+        {
+          "name": "mono_object_get_type",
+          "ordinal": 340,
+          "rva": 2336432,
+          "rva_hex": "0x23A6B0"
+        },
+        {
+          "name": "mono_object_unbox_internal",
+          "ordinal": 341,
+          "rva": 1970432,
+          "rva_hex": "0x1E1100"
+        },
+        {
+          "name": "mono_property_get_get_method",
+          "ordinal": 342,
+          "rva": 2330656,
+          "rva_hex": "0x239020"
+        },
+        {
+          "name": "mono_property_get_name",
+          "ordinal": 343,
+          "rva": 2331408,
+          "rva_hex": "0x239310"
+        },
+        {
+          "name": "mono_property_get_parent",
+          "ordinal": 344,
+          "rva": 2061872,
+          "rva_hex": "0x1F7630"
+        },
+        {
+          "name": "mono_property_get_set_method",
+          "ordinal": 345,
+          "rva": 2330672,
+          "rva_hex": "0x239030"
+        },
+        {
+          "name": "mono_restore_context",
+          "ordinal": 346,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_runtime_is_shutting_down",
+          "ordinal": 347,
+          "rva": 2336448,
+          "rva_hex": "0x23A6C0"
+        },
+        {
+          "name": "mono_runtime_quit",
+          "ordinal": 348,
+          "rva": 2333536,
+          "rva_hex": "0x239B60"
+        },
+        {
+          "name": "mono_set_is_debugger_attached",
+          "ordinal": 349,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_set_lmf",
+          "ordinal": 350,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_string_chars",
+          "ordinal": 351,
+          "rva": 2286336,
+          "rva_hex": "0x22E300"
+        },
+        {
+          "name": "mono_string_free",
+          "ordinal": 352,
+          "rva": 2336480,
+          "rva_hex": "0x23A6E0"
+        },
+        {
+          "name": "mono_string_length",
+          "ordinal": 353,
+          "rva": 2286352,
+          "rva_hex": "0x22E310"
+        },
+        {
+          "name": "mono_string_new",
+          "ordinal": 354,
+          "rva": 2336496,
+          "rva_hex": "0x23A6F0"
+        },
+        {
+          "name": "mono_thread_attach",
+          "ordinal": 355,
+          "rva": 2334784,
+          "rva_hex": "0x23A040"
+        },
+        {
+          "name": "mono_thread_current",
+          "ordinal": 356,
+          "rva": 2334800,
+          "rva_hex": "0x23A050"
+        },
+        {
+          "name": "mono_thread_detach",
+          "ordinal": 357,
+          "rva": 2334816,
+          "rva_hex": "0x23A060"
+        },
+        {
+          "name": "mono_thread_get_main",
+          "ordinal": 358,
+          "rva": 2336512,
+          "rva_hex": "0x23A700"
+        },
+        {
+          "name": "mono_thread_set_name",
+          "ordinal": 359,
+          "rva": 2336528,
+          "rva_hex": "0x23A710"
+        },
+        {
+          "name": "mono_thread_state_init_from_current",
+          "ordinal": 360,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_thread_state_init_from_monoctx",
+          "ordinal": 361,
+          "rva": 2101920,
+          "rva_hex": "0x2012A0"
+        },
+        {
+          "name": "mono_thread_suspend_all_other_threads",
+          "ordinal": 362,
+          "rva": 10688,
+          "rva_hex": "0x29C0"
+        },
+        {
+          "name": "mono_type_full_name",
+          "ordinal": 363,
+          "rva": 2336576,
+          "rva_hex": "0x23A740"
+        },
+        {
+          "name": "mono_type_generic_inst_is_valuetype",
+          "ordinal": 364,
+          "rva": 2336704,
+          "rva_hex": "0x23A7C0"
+        },
+        {
+          "name": "mono_type_get_attrs",
+          "ordinal": 365,
+          "rva": 2335072,
+          "rva_hex": "0x23A160"
+        },
+        {
+          "name": "mono_type_get_class",
+          "ordinal": 366,
+          "rva": 2336720,
+          "rva_hex": "0x23A7D0"
+        },
+        {
+          "name": "mono_type_get_name_full",
+          "ordinal": 367,
+          "rva": 2336736,
+          "rva_hex": "0x23A7E0"
+        },
+        {
+          "name": "mono_type_get_type",
+          "ordinal": 368,
+          "rva": 2335456,
+          "rva_hex": "0x23A2E0"
+        },
+        {
+          "name": "mono_type_is_byref",
+          "ordinal": 369,
+          "rva": 2336864,
+          "rva_hex": "0x23A860"
+        },
+        {
+          "name": "mono_type_is_generic_parameter",
+          "ordinal": 370,
+          "rva": 2336880,
+          "rva_hex": "0x23A870"
+        },
+        {
+          "name": "mono_type_is_reference",
+          "ordinal": 371,
+          "rva": 2336912,
+          "rva_hex": "0x23A890"
+        },
+        {
+          "name": "mono_type_is_struct",
+          "ordinal": 372,
+          "rva": 2336960,
+          "rva_hex": "0x23A8C0"
+        },
+        {
+          "name": "mono_type_size",
+          "ordinal": 373,
+          "rva": 2336992,
+          "rva_hex": "0x23A8E0"
+        }
+      ]
+    },
+    "imports": [
+      {
+        "dll": "KERNEL32.dll",
+        "by_name_count": 157,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "RemoveDirectoryW",
+          "SetEndOfFile",
+          "SetFileAttributesW",
+          "SetFileInformationByHandle",
+          "SetFilePointerEx",
+          "WriteFile",
+          "CloseHandle",
+          "DuplicateHandle",
+          "SetThreadErrorMode",
+          "GetOverlappedResult",
+          "CancelIoEx",
+          "GetCurrentProcessId",
+          "GetCurrentThread",
+          "GetThreadDescription",
+          "GetNativeSystemInfo",
+          "LocalAlloc",
+          "LocalReAlloc",
+          "LocalFree",
+          "FormatMessageW",
+          "CopyFileExW",
+          "CopyFile2",
+          "MoveFileExW",
+          "ReplaceFileW",
+          "GetTimeZoneInformation",
+          "GetDynamicTimeZoneInformation",
+          "GetTimeZoneInformationForYear",
+          "GetFileInformationByHandleEx",
+          "MultiByteToWideChar",
+          "GetConsoleMode",
+          "GetLongPathNameW",
+          "GetTempPathW",
+          "GetModuleFileNameA",
+          "GetModuleFileNameW",
+          "WideCharToMultiByte",
+          "GetACP",
+          "GetLocaleInfoW",
+          "GetThreadLocale",
+          "InitializeSRWLock",
+          "ReleaseSRWLockExclusive",
+          "ReleaseSRWLockShared",
+          "AcquireSRWLockExclusive",
+          "AcquireSRWLockShared",
+          "InitializeCriticalSection",
+          "EnterCriticalSection",
+          "LeaveCriticalSection",
+          "DeleteCriticalSection",
+          "GetCurrentDirectoryW",
+          "FindClose",
+          "IsDebuggerPresent",
+          "Sleep",
+          "GetCurrentProcess",
+          "GetExitCodeProcess",
+          "SwitchToThread",
+          "GetSystemInfo",
+          "VirtualAlloc",
+          "VirtualQuery",
+          "CreateFileMappingW",
+          "OpenFileMappingW",
+          "MapViewOfFile",
+          "UnmapViewOfFile",
+          "K32GetModuleBaseNameW",
+          "RtlCaptureStackBackTrace",
+          "RaiseException",
+          "SetLastError",
+          "CreateThread",
+          "GetCurrentThreadId",
+          "SetThreadPriority",
+          "SetThreadDescription",
+          "GlobalFree",
+          "GetEnvironmentStringsW",
+          "FreeEnvironmentStringsW",
+          "GetEnvironmentVariableW",
+          "SetEnvironmentVariableW",
+          "QueryPerformanceCounter",
+          "QueryPerformanceFrequency",
+          "InitializeConditionVariable",
+          "WakeAllConditionVariable",
+          "SleepConditionVariableCS",
+          "GetSystemTimes",
+          "GetSystemTimeAsFileTime",
+          "GetVersionExW",
+          "GetComputerNameW",
+          "SetFilePointer",
+          "SuspendThread",
+          "ResumeThread",
+          "GetThreadContext",
+          "VirtualFree",
+          "GetModuleHandleW",
+          "WriteConsoleW",
+          "SetStdHandle",
+          "GetProcessHeap",
+          "GetCommandLineW",
+          "GetCommandLineA",
+          "HeapQueryInformation",
+          "HeapSize",
+          "ReadConsoleW",
+          "GetLogicalDrives",
+          "GetFullPathNameW",
+          "GetFileType",
+          "GetFileSizeEx",
+          "GetFileAttributesExW",
+          "FlushFileBuffers",
+          "FindNextFileW",
+          "FindFirstFileExW",
+          "DeleteVolumeMountPointW",
+          "DeleteFileW",
+          "CreateFileW",
+          "CreateDirectoryW",
+          "GetStdHandle",
+          "GetConsoleOutputCP",
+          "GetOEMCP",
+          "IsValidCodePage",
+          "EnumSystemLocalesW",
+          "GetUserDefaultLCID",
+          "IsValidLocale",
+          "LCMapStringW",
+          "RtlUnwind",
+          "CompareStringW",
+          "LoadLibraryExW",
+          "VirtualProtect",
+          "UnhandledExceptionFilter",
+          "RtlVirtualUnwind",
+          "RtlCaptureContext",
+          "HeapReAlloc",
+          "HeapAlloc",
+          "HeapFree",
+          "IsProcessorFeaturePresent",
+          "FreeLibrary",
+          "TerminateProcess",
+          "ExitProcess",
+          "GetLastError",
+          "TlsFree",
+          "TlsSetValue",
+          "TlsGetValue",
+          "TlsAlloc",
+          "FlsFree",
+          "FlsSetValue",
+          "FlsGetValue",
+          "FlsAlloc",
+          "InterlockedFlushSList",
+          "RtlUnwindEx",
+          "RtlLookupFunctionEntry",
+          "GetStartupInfoW",
+          "SetUnhandledExceptionFilter",
+          "InitializeSListHead",
+          "SleepConditionVariableSRW",
+          "GetCPInfo",
+          "GetStringTypeW",
+          "LCMapStringEx",
+          "DecodePointer",
+          "EncodePointer",
+          "InitializeCriticalSectionEx",
+          "RtlPcToFileHeader",
+          "ReadFile",
+          "GetProcAddress",
+          "GlobalAlloc",
+          "GetModuleHandleExW"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "USER32.dll",
+        "by_name_count": 2,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "MessageBoxA",
+          "MessageBoxW"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "ADVAPI32.dll",
+        "by_name_count": 12,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "EventActivityIdControl",
+          "GetDynamicTimeZoneInformationEffectiveYears",
+          "EventRegister",
+          "EventUnregister",
+          "EventSetInformation",
+          "EventWrite",
+          "EventWriteTransfer",
+          "EventWriteEx",
+          "GetUserNameW",
+          "EnumerateTraceGuidsEx",
+          "EnumDynamicTimeZoneInformation",
+          "EventWriteString"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "ole32.dll",
+        "by_name_count": 6,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "CoCreateFreeThreadedMarshaler",
+          "CoTaskMemFree",
+          "CoUninitialize",
+          "CoInitializeEx",
+          "CoTaskMemAlloc",
+          "CoGetApartmentType"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "OLEAUT32.dll",
+        "by_name_count": 0,
+        "by_ordinal_count": 10,
+        "by_name": [],
+        "by_ordinal": [
+          6,
+          7,
+          15,
+          77,
+          24,
+          23,
+          20,
+          19,
+          17,
+          16
+        ]
+      },
+      {
+        "dll": "SHELL32.dll",
+        "by_name_count": 2,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "SHGetKnownFolderPath",
+          "SHGetFolderPathW"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "WS2_32.dll",
+        "by_name_count": 9,
+        "by_ordinal_count": 27,
+        "by_name": [
+          "inet_ntop",
+          "inet_pton",
+          "getnameinfo",
+          "freeaddrinfo",
+          "getaddrinfo",
+          "WSAPoll",
+          "WSASend",
+          "WSARecv",
+          "WSAIoctl"
+        ],
+        "by_ordinal": [
+          23,
+          51,
+          57,
+          115,
+          111,
+          116,
+          151,
+          1,
+          2,
+          3,
+          4,
+          10,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          22,
+          21,
+          19,
+          18,
+          17,
+          15,
+          14,
+          13,
+          12
+        ]
+      },
+      {
+        "dll": "IPHLPAPI.DLL",
+        "by_name_count": 3,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "GetIfEntry",
+          "GetAdaptersAddresses",
+          "GetNetworkParams"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "api-ms-win-core-winrt-robuffer-l1-1-0.dll",
+        "by_name_count": 1,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "RoGetBufferMarshaler"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "api-ms-win-core-winrt-l1-1-0.dll",
+        "by_name_count": 1,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "RoGetActivationFactory"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "api-ms-win-core-winrt-string-l1-1-0.dll",
+        "by_name_count": 4,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "WindowsDeleteString",
+          "WindowsCreateStringReference",
+          "WindowsDuplicateString",
+          "WindowsGetStringRawBuffer"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "api-ms-win-core-winrt-error-l1-1-0.dll",
+        "by_name_count": 2,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "GetRestrictedErrorInfo",
+          "RoSetErrorReportingFlags"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "bcrypt.dll",
+        "by_name_count": 1,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "BCryptGenRandom"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "dbghelp.dll",
+        "by_name_count": 2,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "SymInitialize",
+          "SymFromAddr"
+        ],
+        "by_ordinal": []
+      },
+      {
+        "dll": "baselib.dll",
+        "by_name_count": 12,
+        "by_ordinal_count": 0,
+        "by_name": [
+          "?Baselib_Thread_GetCurrentThreadId@il2cpp_baselib@@YA_JXZ",
+          "?Baselib_SystemFutex_Notify@il2cpp_baselib@@YAXPEAHIW4Baselib_WakeupFallbackStrategy@1@@Z",
+          "?Detail_Baselib_Cpu_FeatureData_CpuIdArray@il2cpp_baselib@@3QBUDetail_Baselib_Cpu_FeatureData_CpuId@1@B",
+          "?Baselib_Timer_GetHighPrecisionTimerTicks@il2cpp_baselib@@YA_KXZ",
+          "?Baselib_DynamicLibrary_Close@il2cpp_baselib@@YAXUBaselib_DynamicLibrary_Handle@1@@Z",
+          "?Baselib_Thread_YieldExecution@il2cpp_baselib@@YAXXZ",
+          "?Baselib_Timer_TickToNanosecondsConversionFactor@il2cpp_baselib@@3NB",
+          "?Baselib_ErrorState_Explain@il2cpp_baselib@@YAIPEBUBaselib_ErrorState@1@QEADIW4Baselib_ErrorState_ExplainVerbosity@1@@Z",
+          "?Baselib_DynamicLibrary_FromNativeHandle@il2cpp_baselib@@YA?AUBaselib_DynamicLibrary_Handle@1@_KIPEAUBaselib_ErrorState@1@@Z",
+          "?Baselib_DynamicLibrary_OpenUtf16@il2cpp_baselib@@YA?AUBaselib_DynamicLibrary_Handle@1@PEBGPEAUBaselib_ErrorState@1@@Z",
+          "?Baselib_DynamicLibrary_GetFunction@il2cpp_baselib@@YAPEAXUBaselib_DynamicLibrary_Handle@1@PEBDPEAUBaselib_ErrorState@1@@Z",
+          "?Baselib_SystemFutex_Wait@il2cpp_baselib@@YAXPEAHHI@Z"
+        ],
+        "by_ordinal": []
+      }
+    ]
+  },
+  "native_library": {
+    "name": "game_plugin.dll",
+    "present_in_game_directory": false,
+    "evidence": "GameAssembly.dll imports baselib.dll (not game_plugin.dll); FM.GamePlugin.dll assembly and USYM com.fm.gameplugin source paths exist."
+  },
+  "metadata_evidence": {
+    "DllImportAttribute": true,
+    "MonoPInvokeCallbackAttribute": true,
+    "UnmanagedFunctionPointer": true,
+    "MarshalAs": true,
+    "PreserveSig": true,
+    "CallingConvention": true,
+    "NativeArray": true,
+    "game_plugin_plugin_build_timestamp": true,
+    "marshalling_init_game_plugin": true,
+    "marshalling_shutdown_game_plugin": true
+  },
+  "metadata_evidence_samples": {
+    "DllImportAttribute": [
+      "DllImportAttribute",
+      "GetDllImportAttributeData"
+    ],
+    "MonoPInvokeCallbackAttribute": [
+      "MonoPInvokeCallbackAttribute"
+    ],
+    "UnmanagedFunctionPointer": [
+      "UnmanagedFunctionPointerAttribute"
+    ],
+    "MarshalAs": [
+      "MarshalAsAttribute",
+      "AutoMarshalAssemblyAttribute"
+    ],
+    "PreserveSig": [
+      "PreserveSigAttribute",
+      "PreserveSig"
+    ],
+    "CallingConvention": [
+      "CallingConvention",
+      "CallingConventions",
+      "get_CallingConvention",
+      "GetCallingConvention"
+    ],
+    "NativeArray": [
+      "m_NativeArray",
+      "NativeArrayAllocator",
+      "NativeArrayOptions",
+      "NativeArray`1",
+      "NativeArrayDispose",
+      "NativeArrayDisposeJob",
+      "RegisterNativeArrayDisposeJobReflectionData",
+      "NativeArrayUnsafeUtility",
+      "ConvertExistingDataToNativeArray",
+      "SetIndicesNativeArrayImpl",
+      "SetNativeArrayForChannelImpl",
+      "SetBindposesFromScript_NativeArray",
+      "SetAllSubMeshesAtOnceFromNativeArray",
+      "SetLodsFromNativeArray",
+      "SetSizedNativeArrayForChannel",
+      "SetIndicesNativeArrayImpl_Injected",
+      "SetNativeArrayForChannelImpl_Injected",
+      "SetBindposesFromScript_NativeArray_Injected",
+      "SetAllSubMeshesAtOnceFromNativeArray_Injected",
+      "SetLodsFromNativeArray_Injected",
+      "CreateNativeArrayLengthOverflowException",
+      "AsyncRequestNativeArrayData",
+      "GetNativeArray",
+      "ResizeNativeArray",
+      "NativeArrayExtensions",
+      "GetPositionNativeArray",
+      "GetAttributeNativeArray",
+      "ToNativeArray",
+      "ExNativeArray`1",
+      "ExSimpleNativeArray`1"
+    ],
+    "game_plugin_plugin_build_timestamp": [
+      "game_plugin_plugin_build_timestamp"
+    ],
+    "marshalling_init_game_plugin": [
+      "marshalling_init_game_plugin"
+    ],
+    "marshalling_shutdown_game_plugin": [
+      "marshalling_shutdown_game_plugin"
+    ]
+  },
+  "native_entrypoints": [
+    "game_plugin_plugin_build_timestamp",
+    "marshalling_init_game_plugin",
+    "marshalling_shutdown_game_plugin"
+  ],
+  "lifecycle_methods": [
+    "InitialisePlugin",
+    "ShutdownPlugin",
+    "SetManagedCallbacks",
+    "FreeCsharpObject_SetFuncPtr",
+    "ReportNativeError_SetFuncPtr"
+  ],
+  "native_methods": [
+    {
+      "method_index": 118193,
+      "name": "Marshal_FM_GamePlugin_InputType_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118194,
+      "name": "Marshal_SI_Anim_CharacterID_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340500"
+    },
+    {
+      "method_index": 118195,
+      "name": "Marshal_SI_Anim_CharacterID_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340500"
+    },
+    {
+      "method_index": 118196,
+      "name": "Marshal_SI_Anim_LOD_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118197,
+      "name": "Marshal_SI_Core_PluginLogLevel_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118198,
+      "name": "Marshal_SI_Match_MatchPeriod_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118199,
+      "name": "Marshal_SI_Match_MatchStopReason_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118200,
+      "name": "Marshal_SI_Match_Anim_MatchID_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118201,
+      "name": "Marshal_SI_Match_Anim_MatchID_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118202,
+      "name": "Marshal_UnityEngine_Vector3_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340780"
+    },
+    {
+      "method_index": 118203,
+      "name": "Marshal_Unity_Mathematics_float3_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340780"
+    },
+    {
+      "method_index": 118204,
+      "name": "Marshal_Unity_Mathematics_quaternion_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340960"
+    },
+    {
+      "method_index": 118205,
+      "name": "Marshal_Unity_Mathematics_RigidTransform_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118206,
+      "name": "Marshal_FM_GamePlugin_ChannelAction_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118207,
+      "name": "Marshal_SI_Anim_Sample_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340510"
+    },
+    {
+      "method_index": 118208,
+      "name": "Marshal_SI_Anim_HeldObjects_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340510"
+    },
+    {
+      "method_index": 118209,
+      "name": "Marshal_SI_Match_MatchBallData_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3406D0"
+    },
+    {
+      "method_index": 118210,
+      "name": "Marshal_SI_Match_MatchHandle_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3406D0"
+    },
+    {
+      "method_index": 118211,
+      "name": "Marshal_SI_Match_MatchState_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3406D0"
+    },
+    {
+      "method_index": 118212,
+      "name": "Marshal_SI_Match_MatchEventsUpdate_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3406D0"
+    },
+    {
+      "method_index": 118213,
+      "name": "Marshal_SI_Match_PluginMatchSetupConfig_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118214,
+      "name": "Marshal_SI_Match_PluginMatchSetup_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118215,
+      "name": "Marshal_SI_Match_UniqueIds_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118216,
+      "name": "Marshal_SI_Match_MatchInfo_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118217,
+      "name": "Marshal_SI_Match_HawkeyeReplayInfo_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340610"
+    },
+    {
+      "method_index": 118218,
+      "name": "Marshal_SI_Match_OffsideReplayInfo_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340610"
+    },
+    {
+      "method_index": 118219,
+      "name": "Marshal_SI_Match_CameraFocalPoint_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3406E0"
+    },
+    {
+      "method_index": 118220,
+      "name": "Marshal_SI_Match_MatchEnvironmentSetup_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3406E0"
+    },
+    {
+      "method_index": 118221,
+      "name": "Marshal_SI_Match_MatchOutsideEnvironmentSetup_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340780"
+    },
+    {
+      "method_index": 118222,
+      "name": "Marshal_SI_Match_MatchStadiumSetup_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340610"
+    },
+    {
+      "method_index": 118223,
+      "name": "Marshal_SI_Match_MatchStadiumLocationSetup_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340610"
+    },
+    {
+      "method_index": 118224,
+      "name": "Marshal_SI_Match_MatchLightingAndWeatherSetup_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340760"
+    },
+    {
+      "method_index": 118225,
+      "name": "Marshal_SI_Match_StadiumColouringData_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118226,
+      "name": "Marshal_SI_Match_Anim_BallVelocity_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340470"
+    },
+    {
+      "method_index": 118227,
+      "name": "Marshal_Span_byte__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3408B6"
+    },
+    {
+      "method_index": 118228,
+      "name": "Marshal_Span_byte__FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3408F0"
+    },
+    {
+      "method_index": 118229,
+      "name": "Marshal_Span_ulong__FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3408F0"
+    },
+    {
+      "method_index": 118230,
+      "name": "Marshal_Span_uint__FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3408B0"
+    },
+    {
+      "method_index": 118231,
+      "name": "Marshal_Span_FM_GamePlugin_ChannelData__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3408B0"
+    },
+    {
+      "method_index": 118232,
+      "name": "Marshal_Span_FM_GamePlugin_ChannelAction__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118233,
+      "name": "Marshal_NativeArray_SI_Anim_CharacterID__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118234,
+      "name": "Marshal_NativeArray_Unity_Mathematics_RigidTransform__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118235,
+      "name": "Marshal_NativeArray_Unity_Mathematics_float4__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118236,
+      "name": "Marshal_NativeArray_Unity_Mathematics_float3__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118237,
+      "name": "Marshal_Span_SI_Translation_Marshalling_AddVariableData__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118238,
+      "name": "Marshal_NativeArray_SI_Match_MatchEvent__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118239,
+      "name": "Marshal_NativeArray_SI_Match_StopTimeInfo__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118240,
+      "name": "Marshal_Span_SI_Match_MatchEntitySetup__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118241,
+      "name": "Marshal_NativeArray_SI_Match_EntityInfo__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118242,
+      "name": "Marshal_NativeArray_SI_Match_Anim_MatchObjectState__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118243,
+      "name": "Marshal_NativeArray_SI_Match_Anim_BallContact__ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404E0"
+    },
+    {
+      "method_index": 118244,
+      "name": "Marshal_SI_Match_CrowdKitSetup_Array_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340550"
+    },
+    {
+      "method_index": 118245,
+      "name": "Marshal_SI_Match_CrowdInfoSetup_Array_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118246,
+      "name": "Marshal_sbyte_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118247,
+      "name": "Marshal_sbyte_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118248,
+      "name": "Marshal_byte_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340540"
+    },
+    {
+      "method_index": 118249,
+      "name": "Marshal_byte_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118250,
+      "name": "Marshal_uint_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118251,
+      "name": "Marshal_uint_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118252,
+      "name": "Marshal_System_IntPtr_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118253,
+      "name": "Marshal_int_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118254,
+      "name": "Marshal_int_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3404D0"
+    },
+    {
+      "method_index": 118255,
+      "name": "Marshal_float_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": null
+    },
+    {
+      "method_index": 118256,
+      "name": "Marshal_float_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340490"
+    },
+    {
+      "method_index": 118257,
+      "name": "Marshal_FM_GamePlugin_IPluginDataReceiver_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340490"
+    },
+    {
+      "method_index": 118258,
+      "name": "Marshal_SI_Translation_IFormatter_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340490"
+    },
+    {
+      "method_index": 118259,
+      "name": "Marshal_SI_Translation_Marshalling_IEmbeddedDataCallback_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340490"
+    },
+    {
+      "method_index": 118260,
+      "name": "Marshal_SI_Core_ICrashReporter_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340490"
+    },
+    {
+      "method_index": 118261,
+      "name": "Marshal_SI_Core_IPluginLogger_ToNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x34049C"
+    },
+    {
+      "method_index": 118262,
+      "name": "Marshal_SI_Match_IPluginMatchPlaybackInterface_FromNative",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x34062A"
+    },
+    {
+      "method_index": 118263,
+      "name": "game_plugin_plugin_build_timestamp",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x34034C"
+    },
+    {
+      "method_index": 118264,
+      "name": "marshalling_init_game_plugin",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3403D0"
+    },
+    {
+      "method_index": 118265,
+      "name": "marshalling_shutdown_game_plugin",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340340"
+    },
+    {
+      "method_index": 118266,
+      "name": "InitialisePlugin",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x34034C"
+    },
+    {
+      "method_index": 118267,
+      "name": "ShutdownPlugin",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3402B0"
+    },
+    {
+      "method_index": 118268,
+      "name": "FreeCsharpObject_SetFuncPtr",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3402B6"
+    },
+    {
+      "method_index": 118269,
+      "name": "ReportNativeError_SetFuncPtr",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340986"
+    },
+    {
+      "method_index": 118270,
+      "name": "SetManagedCallbacks",
+      "declaring_type": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x340A1A"
+    },
+    {
+      "method_index": 118423,
+      "name": "Marshal_FromNative",
+      "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3531A0"
+    },
+    {
+      "method_index": 118445,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Anim_ICharacters_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x354CEE"
+    },
+    {
+      "method_index": 118529,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Anim_IAnimationPackOracle_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x35430E"
+    },
+    {
+      "method_index": 118533,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Translation_Marshalling_ITranslator_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x36B25E"
+    },
+    {
+      "method_index": 118547,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Core_ISIDeviceInfoInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3581DE"
+    },
+    {
+      "method_index": 118555,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Debug_IDebugDrawPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x35867E"
+    },
+    {
+      "method_index": 118559,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Debug_IImGuiPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x35890E"
+    },
+    {
+      "method_index": 118563,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Match_IPluginMatchPlaybackInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x34062D"
+    },
+    {
+      "method_index": 118621,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Match_IPluginMatchInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x35B3AE"
+    },
+    {
+      "method_index": 118671,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Match_Rec_IRecPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x371EAE"
+    },
+    {
+      "method_index": 118675,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Match_Anim_IMatches_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x370A0E"
+    },
+    {
+      "method_index": 118707,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_MatchDevUI_IInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3701DE"
+    },
+    {
+      "method_index": 118711,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_MatchDevUI_IMatchDevUIPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x37047E"
+    },
+    {
+      "method_index": 118715,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Services_IAudit_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x37224E"
+    },
+    {
+      "method_index": 118724,
+      "name": "Marshal_FromNative",
+      "declaring_type": "FM_GamePlugin_IPluginDataReceiver_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x36E985"
+    },
+    {
+      "method_index": 118725,
+      "name": "Marshal_ToNative",
+      "declaring_type": "FM_GamePlugin_IPluginDataReceiver_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x353AB3"
+    },
+    {
+      "method_index": 118738,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Translation_IFormatter_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x3729D6"
+    },
+    {
+      "method_index": 118739,
+      "name": "Marshal_ToNative",
+      "declaring_type": "SI_Translation_IFormatter_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x36B6C7"
+    },
+    {
+      "method_index": 118744,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Translation_Marshalling_IEmbeddedDataCallback_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x372E16"
+    },
+    {
+      "method_index": 118745,
+      "name": "Marshal_ToNative",
+      "declaring_type": "SI_Translation_Marshalling_IEmbeddedDataCallback_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x36B5D9"
+    },
+    {
+      "method_index": 118750,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Core_ICrashReporter_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x36F4E6"
+    },
+    {
+      "method_index": 118751,
+      "name": "Marshal_ToNative",
+      "declaring_type": "SI_Core_ICrashReporter_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x353A89"
+    },
+    {
+      "method_index": 118756,
+      "name": "Marshal_FromNative",
+      "declaring_type": "SI_Core_IPluginLogger_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x36FC46"
+    },
+    {
+      "method_index": 118757,
+      "name": "Marshal_ToNative",
+      "declaring_type": "SI_Core_IPluginLogger_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "native_rva": "0x34049C"
+    },
+    {
+      "method_index": 143164,
+      "name": "Marshal_string_FromNative",
+      "declaring_type": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "native_rva": "0x36E9AD"
+    },
+    {
+      "method_index": 143165,
+      "name": "Marshal_string_FromNative",
+      "declaring_type": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "native_rva": "0x33B296"
+    },
+    {
+      "method_index": 143166,
+      "name": "Marshal_string_ToNative",
+      "declaring_type": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "native_rva": "0x353AD7"
+    },
+    {
+      "method_index": 143167,
+      "name": "Marshal_bool_ToNative",
+      "declaring_type": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "native_rva": null
+    },
+    {
+      "method_index": 143168,
+      "name": "Marshal_bool_FromNative",
+      "declaring_type": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "native_rva": "0x1954100"
+    },
+    {
+      "method_index": 143187,
+      "name": "ShutdownPlugin",
+      "declaring_type": "SI.Marshalling.Plugin",
+      "assembly": "SI.Marshalling",
+      "native_rva": "0x1953B90"
+    }
+  ],
+  "native_method_count": 108,
+  "marshal_method_count": 99,
+  "bridge_types": [
+    {
+      "type_index": 130,
+      "namespace": "FM.Game",
+      "name": "PluginContextMenuContributor",
+      "full_name": "FM.Game.PluginContextMenuContributor",
+      "assembly": "FM.UI",
+      "token": "0x0200007A",
+      "method_count": 22,
+      "field_count": 27,
+      "property_count": 1
+    },
+    {
+      "type_index": 1283,
+      "namespace": "FM.UI",
+      "name": "InteropChannels",
+      "full_name": "FM.UI.InteropChannels",
+      "assembly": "FM.UI",
+      "token": "0x02000503",
+      "method_count": 4,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 1284,
+      "namespace": "FM.UI",
+      "name": "InteropDataHandler",
+      "full_name": "FM.UI.InteropDataHandler",
+      "assembly": "FM.UI",
+      "token": "0x02000505",
+      "method_count": 11,
+      "field_count": 6,
+      "property_count": 2
+    },
+    {
+      "type_index": 1733,
+      "namespace": "",
+      "name": "EventToPluginHandler",
+      "full_name": "EventToPluginHandler",
+      "assembly": "FM.UI",
+      "token": "0x020006C7",
+      "method_count": 0,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 1997,
+      "namespace": "",
+      "name": "<SendEventToPluginAndOpenPanelWithDelay>d__114",
+      "full_name": "<SendEventToPluginAndOpenPanelWithDelay>d__114",
+      "assembly": "FM.UI",
+      "token": "0x020007CF",
+      "method_count": 6,
+      "field_count": 6,
+      "property_count": 2
+    },
+    {
+      "type_index": 2187,
+      "namespace": "FM.UI",
+      "name": "GameUISkin",
+      "full_name": "FM.UI.GameUISkin",
+      "assembly": "FM.UI",
+      "token": "0x0200088C",
+      "method_count": 0,
+      "field_count": 3,
+      "property_count": 0
+    },
+    {
+      "type_index": 2188,
+      "namespace": "FM.UI",
+      "name": "GameUISkinManager",
+      "full_name": "FM.UI.GameUISkinManager",
+      "assembly": "FM.UI",
+      "token": "0x0200088D",
+      "method_count": 6,
+      "field_count": 1,
+      "property_count": 1
+    },
+    {
+      "type_index": 7068,
+      "namespace": "SI.Bindable.Events",
+      "name": "ReloadSkinEvent",
+      "full_name": "SI.Bindable.Events.ReloadSkinEvent",
+      "assembly": "SI.Bindable",
+      "token": "0x02000458",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 7069,
+      "namespace": "SI.Bindable.Events",
+      "name": "ReloadSkinEventContext",
+      "full_name": "SI.Bindable.Events.ReloadSkinEventContext",
+      "assembly": "SI.Bindable",
+      "token": "0x02000459",
+      "method_count": 4,
+      "field_count": 0,
+      "property_count": 1
+    },
+    {
+      "type_index": 14931,
+      "namespace": "SI.Core",
+      "name": "IPluginLogger",
+      "full_name": "SI.Core.IPluginLogger",
+      "assembly": "SI.Core",
+      "token": "0x02000156",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 14933,
+      "namespace": "SI.Core",
+      "name": "PluginLogger",
+      "full_name": "SI.Core.PluginLogger",
+      "assembly": "SI.Core",
+      "token": "0x02000158",
+      "method_count": 3,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15712,
+      "namespace": "SI.Bindable.Reference.Core",
+      "name": "FM_GamePlugin_ReferenceRegistration",
+      "full_name": "SI.Bindable.Reference.Core.FM_GamePlugin_ReferenceRegistration",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000004",
+      "method_count": 1,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 15715,
+      "namespace": "FM.GamePlugin",
+      "name": "CashTranslatable",
+      "full_name": "FM.GamePlugin.CashTranslatable",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000006",
+      "method_count": 5,
+      "field_count": 2,
+      "property_count": 2
+    },
+    {
+      "type_index": 15717,
+      "namespace": "FM.GamePlugin",
+      "name": "DistanceTranslatable",
+      "full_name": "FM.GamePlugin.DistanceTranslatable",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000008",
+      "method_count": 6,
+      "field_count": 4,
+      "property_count": 3
+    },
+    {
+      "type_index": 15718,
+      "namespace": "FM.GamePlugin",
+      "name": "EventToPlugin",
+      "full_name": "FM.GamePlugin.EventToPlugin",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200000A",
+      "method_count": 8,
+      "field_count": 3,
+      "property_count": 3
+    },
+    {
+      "type_index": 15719,
+      "namespace": "FM.GamePlugin",
+      "name": "EventToPluginContext",
+      "full_name": "FM.GamePlugin.EventToPluginContext",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200000B",
+      "method_count": 8,
+      "field_count": 5,
+      "property_count": 1
+    },
+    {
+      "type_index": 15720,
+      "namespace": "FM.GamePlugin",
+      "name": "EventToPluginBoundIdContext",
+      "full_name": "FM.GamePlugin.EventToPluginBoundIdContext",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200000C",
+      "method_count": 9,
+      "field_count": 6,
+      "property_count": 1
+    },
+    {
+      "type_index": 15721,
+      "namespace": "FM.GamePlugin",
+      "name": "ActionID",
+      "full_name": "FM.GamePlugin.ActionID",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200000D",
+      "method_count": 0,
+      "field_count": 237,
+      "property_count": 0
+    },
+    {
+      "type_index": 15722,
+      "namespace": "FM.GamePlugin",
+      "name": "InteropEventIDs",
+      "full_name": "FM.GamePlugin.InteropEventIDs",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200000E",
+      "method_count": 0,
+      "field_count": 883,
+      "property_count": 0
+    },
+    {
+      "type_index": 15723,
+      "namespace": "FM.GamePlugin",
+      "name": "FMAudit",
+      "full_name": "FM.GamePlugin.FMAudit",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200000F",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15724,
+      "namespace": "FM.GamePlugin",
+      "name": "GameDate",
+      "full_name": "FM.GamePlugin.GameDate",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000010",
+      "method_count": 16,
+      "field_count": 1,
+      "property_count": 2
+    },
+    {
+      "type_index": 15725,
+      "namespace": "FM.GamePlugin",
+      "name": "ValueChangedWithSizeCallback",
+      "full_name": "FM.GamePlugin.ValueChangedWithSizeCallback",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000011",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15728,
+      "namespace": "FM.GamePlugin",
+      "name": "GameInteropSubsystem",
+      "full_name": "FM.GamePlugin.GameInteropSubsystem",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000012",
+      "method_count": 25,
+      "field_count": 7,
+      "property_count": 1
+    },
+    {
+      "type_index": 15729,
+      "namespace": "FM.GamePlugin",
+      "name": "ChannelData",
+      "full_name": "FM.GamePlugin.ChannelData",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000015",
+      "method_count": 1,
+      "field_count": 3,
+      "property_count": 0
+    },
+    {
+      "type_index": 15730,
+      "namespace": "FM.GamePlugin",
+      "name": "ChannelActionMode",
+      "full_name": "FM.GamePlugin.ChannelActionMode",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000016",
+      "method_count": 0,
+      "field_count": 11,
+      "property_count": 0
+    },
+    {
+      "type_index": 15731,
+      "namespace": "FM.GamePlugin",
+      "name": "ChannelAction",
+      "full_name": "FM.GamePlugin.ChannelAction",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000017",
+      "method_count": 1,
+      "field_count": 3,
+      "property_count": 0
+    },
+    {
+      "type_index": 15732,
+      "namespace": "FM.GamePlugin",
+      "name": "InputType",
+      "full_name": "FM.GamePlugin.InputType",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000018",
+      "method_count": 0,
+      "field_count": 4,
+      "property_count": 0
+    },
+    {
+      "type_index": 15733,
+      "namespace": "FM.GamePlugin",
+      "name": "IPluginDataReceiver",
+      "full_name": "FM.GamePlugin.IPluginDataReceiver",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000019",
+      "method_count": 3,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15734,
+      "namespace": "FM.GamePlugin",
+      "name": "GameReceiver",
+      "full_name": "FM.GamePlugin.GameReceiver",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200001A",
+      "method_count": 7,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 15735,
+      "namespace": "FM.GamePlugin",
+      "name": "IGamePlugin",
+      "full_name": "FM.GamePlugin.IGamePlugin",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200001B",
+      "method_count": 9,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15737,
+      "namespace": "FM.GamePlugin",
+      "name": "GamePlugin",
+      "full_name": "FM.GamePlugin.GamePlugin",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200001C",
+      "method_count": 15,
+      "field_count": 4,
+      "property_count": 1
+    },
+    {
+      "type_index": 15739,
+      "namespace": "FM.GamePlugin",
+      "name": "GameRecordSerialisation",
+      "full_name": "FM.GamePlugin.GameRecordSerialisation",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200001E",
+      "method_count": 9,
+      "field_count": 1,
+      "property_count": 1
+    },
+    {
+      "type_index": 15741,
+      "namespace": "FM.GamePlugin",
+      "name": "GenderSplitTranslatable",
+      "full_name": "FM.GamePlugin.GenderSplitTranslatable",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000020",
+      "method_count": 5,
+      "field_count": 1,
+      "property_count": 2
+    },
+    {
+      "type_index": 15742,
+      "namespace": "FM.GamePlugin",
+      "name": "HeightUnit",
+      "full_name": "FM.GamePlugin.HeightUnit",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000022",
+      "method_count": 0,
+      "field_count": 4,
+      "property_count": 0
+    },
+    {
+      "type_index": 15744,
+      "namespace": "FM.GamePlugin",
+      "name": "HeightTranslatable",
+      "full_name": "FM.GamePlugin.HeightTranslatable",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000023",
+      "method_count": 6,
+      "field_count": 2,
+      "property_count": 3
+    },
+    {
+      "type_index": 15745,
+      "namespace": "FM.GamePlugin",
+      "name": "InAppEvents",
+      "full_name": "FM.GamePlugin.InAppEvents",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000025",
+      "method_count": 3,
+      "field_count": 1,
+      "property_count": 1
+    },
+    {
+      "type_index": 15747,
+      "namespace": "FM.GamePlugin",
+      "name": "PositionTranslatable",
+      "full_name": "FM.GamePlugin.PositionTranslatable",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000026",
+      "method_count": 4,
+      "field_count": 1,
+      "property_count": 2
+    },
+    {
+      "type_index": 15749,
+      "namespace": "FM.GamePlugin",
+      "name": "TacticalStyleTranslatable",
+      "full_name": "FM.GamePlugin.TacticalStyleTranslatable",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000028",
+      "method_count": 4,
+      "field_count": 1,
+      "property_count": 2
+    },
+    {
+      "type_index": 15750,
+      "namespace": "FM.GamePlugin",
+      "name": "UiRecordID",
+      "full_name": "FM.GamePlugin.UiRecordID",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200002A",
+      "method_count": 0,
+      "field_count": 147,
+      "property_count": 0
+    },
+    {
+      "type_index": 15751,
+      "namespace": "FM.GamePlugin",
+      "name": "UIRecordUtils",
+      "full_name": "FM.GamePlugin.UIRecordUtils",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200002B",
+      "method_count": 1,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15762,
+      "namespace": "",
+      "name": "FM_GamePlugin_ChannelData_Extras",
+      "full_name": "FM_GamePlugin_ChannelData_Extras",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000037",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15763,
+      "namespace": "",
+      "name": "FM_GamePlugin_ChannelAction_Extras",
+      "full_name": "FM_GamePlugin_ChannelAction_Extras",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000038",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15820,
+      "namespace": "",
+      "name": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+      "full_name": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000071",
+      "method_count": 22,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 15834,
+      "namespace": "",
+      "name": "FM_GamePlugin_IPluginDataReceiver_SendEvent_Delegate",
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_SendEvent_Delegate",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000080",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15835,
+      "namespace": "",
+      "name": "FM_GamePlugin_IPluginDataReceiver_SendDataResponse_Delegate",
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_SendDataResponse_Delegate",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000081",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15836,
+      "namespace": "",
+      "name": "FM_GamePlugin_IPluginDataReceiver_LanguageChanged_Delegate",
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_LanguageChanged_Delegate",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000082",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15837,
+      "namespace": "",
+      "name": "FM_GamePlugin_IPluginDataReceiver_NativeWrapper",
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200007F",
+      "method_count": 8,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15844,
+      "namespace": "",
+      "name": "SI_Core_IPluginLogger_Log_Delegate",
+      "full_name": "SI_Core_IPluginLogger_Log_Delegate",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200008A",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15845,
+      "namespace": "",
+      "name": "SI_Core_IPluginLogger_LogExceptions_Delegate",
+      "full_name": "SI_Core_IPluginLogger_LogExceptions_Delegate",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200008B",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15846,
+      "namespace": "",
+      "name": "SI_Core_IPluginLogger_NativeWrapper",
+      "full_name": "SI_Core_IPluginLogger_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "token": "0x02000089",
+      "method_count": 6,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 15848,
+      "namespace": "FM.GamePlugin.Bindings",
+      "name": "MarshallingWrappers",
+      "full_name": "FM.GamePlugin.Bindings.MarshallingWrappers",
+      "assembly": "FM.GamePlugin",
+      "token": "0x0200002C",
+      "method_count": 78,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 18023,
+      "namespace": "",
+      "name": "EventToPluginHandler",
+      "full_name": "EventToPluginHandler",
+      "assembly": "FMGame",
+      "token": "0x02000009",
+      "method_count": 0,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 19691,
+      "namespace": "SI.Lattice.uss",
+      "name": "ConfinedSkinResolver",
+      "full_name": "SI.Lattice.uss.ConfinedSkinResolver",
+      "assembly": "SI.Lattice",
+      "token": "0x02000002",
+      "method_count": 3,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 19692,
+      "namespace": "SI.Lattice.uss",
+      "name": "FileSkinAssetLoader",
+      "full_name": "SI.Lattice.uss.FileSkinAssetLoader",
+      "assembly": "SI.Lattice",
+      "token": "0x02000004",
+      "method_count": 8,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 19695,
+      "namespace": "SI.Lattice.uss",
+      "name": "SIStylesheetParser",
+      "full_name": "SI.Lattice.uss.SIStylesheetParser",
+      "assembly": "SI.Lattice",
+      "token": "0x02000007",
+      "method_count": 4,
+      "field_count": 1,
+      "property_count": 1
+    },
+    {
+      "type_index": 19889,
+      "namespace": "SI.Marshalling",
+      "name": "SpecialCaseMarshallingWrappers",
+      "full_name": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "token": "0x0200000F",
+      "method_count": 5,
+      "field_count": 0,
+      "property_count": 0
+    }
+  ],
+  "marshalling_structs": [
+    {
+      "type_index": 15820,
+      "full_name": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15821,
+      "full_name": "SI_Anim_ICharacters_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15822,
+      "full_name": "SI_Anim_IAnimationPackOracle_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15823,
+      "full_name": "SI_Translation_Marshalling_ITranslator_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15824,
+      "full_name": "SI_Core_ISIDeviceInfoInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15827,
+      "full_name": "SI_Match_IPluginMatchPlaybackInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15828,
+      "full_name": "SI_Match_IPluginMatchInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15829,
+      "full_name": "SI_Match_Rec_IRecPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15830,
+      "full_name": "SI_Match_Anim_IMatches_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "field_count": 1,
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    }
+  ],
+  "autogen_marshalling_types": [
+    {
+      "type_index": 15752,
+      "full_name": "UnityEngine_Quaternion_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_UnityEngine_Quaternion_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15753,
+      "full_name": "UnityEngine_Vector3_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_UnityEngine_Vector3_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15754,
+      "full_name": "UnityEngine_Color_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_UnityEngine_Color_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15755,
+      "full_name": "Unity_Mathematics_float2_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_float2_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15756,
+      "full_name": "Unity_Mathematics_float3_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_float3_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15757,
+      "full_name": "Unity_Mathematics_float4_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_float4_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15758,
+      "full_name": "Unity_Mathematics_int2_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_int2_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15759,
+      "full_name": "Unity_Mathematics_float4x4_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_float4x4_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15760,
+      "full_name": "Unity_Mathematics_quaternion_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_quaternion_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15761,
+      "full_name": "Unity_Mathematics_RigidTransform_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_Unity_Mathematics_RigidTransform_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15762,
+      "full_name": "FM_GamePlugin_ChannelData_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_FM_GamePlugin_ChannelData_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15763,
+      "full_name": "FM_GamePlugin_ChannelAction_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_FM_GamePlugin_ChannelAction_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15764,
+      "full_name": "SI_Anim_Sample_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Anim_Sample_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15765,
+      "full_name": "SI_Anim_HeldObjects_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Anim_HeldObjects_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15766,
+      "full_name": "SI_Translation_Marshalling_AddVariableData_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Translation_Marshalling_AddVariableData_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15767,
+      "full_name": "SI_Debug_Vertex2d_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Debug_Vertex2d_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15768,
+      "full_name": "SI_Debug_VertexText2d_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Debug_VertexText2d_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15769,
+      "full_name": "SI_Debug_Vertex3d_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Debug_Vertex3d_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15770,
+      "full_name": "SI_Debug_ImDrawCmd_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Debug_ImDrawCmd_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15771,
+      "full_name": "SI_Debug_ImDrawVert_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Debug_ImDrawVert_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15772,
+      "full_name": "SI_Match_MatchBallData_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchBallData_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15773,
+      "full_name": "SI_Match_MatchHandle_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchHandle_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15774,
+      "full_name": "SI_Match_MatchState_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchState_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15775,
+      "full_name": "SI_Match_MatchEventsUpdate_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchEventsUpdate_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15776,
+      "full_name": "SI_Match_PluginMatchSetupConfig_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_PluginMatchSetupConfig_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15777,
+      "full_name": "SI_Match_AppearanceData_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_AppearanceData_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15778,
+      "full_name": "SI_Match_MatchEntitySetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchEntitySetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15779,
+      "full_name": "SI_Match_PluginMatchSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_PluginMatchSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15780,
+      "full_name": "SI_Match_MatchEvent_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchEvent_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15781,
+      "full_name": "SI_Match_StopTimeInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_StopTimeInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15782,
+      "full_name": "SI_Match_UniqueIds_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_UniqueIds_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15783,
+      "full_name": "SI_Match_MatchInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15784,
+      "full_name": "SI_Match_HawkeyeReplayInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_HawkeyeReplayInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15785,
+      "full_name": "SI_Match_OffsideReplayInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_OffsideReplayInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15786,
+      "full_name": "SI_Match_CameraFocalPoint_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_CameraFocalPoint_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15787,
+      "full_name": "SI_Match_EntityInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_EntityInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15788,
+      "full_name": "SI_Match_PlayerKitSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_PlayerKitSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15789,
+      "full_name": "SI_Match_CrowdKitSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_CrowdKitSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15790,
+      "full_name": "SI_Match_CrowdInfoSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_CrowdInfoSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15791,
+      "full_name": "SI_Match_RefereeKitSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_RefereeKitSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15792,
+      "full_name": "SI_Match_TeamKitSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_TeamKitSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15793,
+      "full_name": "SI_Match_MatchEnvironmentSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchEnvironmentSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15794,
+      "full_name": "SI_Match_MatchOutsideEnvironmentSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchOutsideEnvironmentSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15795,
+      "full_name": "SI_Match_PitchSetupInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_PitchSetupInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15796,
+      "full_name": "SI_Match_StandSetupInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_StandSetupInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15797,
+      "full_name": "SI_Match_StadiumSetupInfo_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_StadiumSetupInfo_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15798,
+      "full_name": "SI_Match_MatchStadiumSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchStadiumSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15799,
+      "full_name": "SI_Match_MatchStadiumLocationSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchStadiumLocationSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15800,
+      "full_name": "SI_Match_MatchLightingAndWeatherSetup_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_MatchLightingAndWeatherSetup_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15801,
+      "full_name": "SI_Match_StadiumColouringData_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_StadiumColouringData_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15802,
+      "full_name": "SI_Match_Anim_MatchObjectState_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_Anim_MatchObjectState_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15803,
+      "full_name": "SI_Match_Anim_BallContact_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_Anim_BallContact_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15804,
+      "full_name": "SI_Match_Anim_BallVelocity_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        "Get_SI_Match_Anim_BallVelocity_LayoutSignature",
+        "CheckLayoutSignature"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15805,
+      "full_name": "BlittableBool_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_BlittableBool_Signature",
+        "Get_BlittableBool_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15806,
+      "full_name": "char_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_char_Signature",
+        "Get_char_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15807,
+      "full_name": "BlittableChar_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_BlittableChar_Signature",
+        "Get_BlittableChar_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15808,
+      "full_name": "sbyte_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_sbyte_Signature",
+        "Get_sbyte_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15809,
+      "full_name": "byte_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_byte_Signature",
+        "Get_byte_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15810,
+      "full_name": "ushort_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_ushort_Signature",
+        "Get_ushort_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15811,
+      "full_name": "uint_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_uint_Signature",
+        "Get_uint_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15812,
+      "full_name": "ulong_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_ulong_Signature",
+        "Get_ulong_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15813,
+      "full_name": "System_IntPtr_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_System_IntPtr_Signature",
+        "Get_System_IntPtr_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15814,
+      "full_name": "short_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_short_Signature",
+        "Get_short_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15815,
+      "full_name": "int_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_int_Signature",
+        "Get_int_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15816,
+      "full_name": "long_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_long_Signature",
+        "Get_long_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15817,
+      "full_name": "float_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_float_Signature",
+        "Get_float_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15818,
+      "full_name": "double_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_double_Signature",
+        "Get_double_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15819,
+      "full_name": "BlittableString_Extras",
+      "assembly": "FM.GamePlugin",
+      "method_count": 3,
+      "field_count": 0,
+      "methods": [
+        "Get_BlittableString_Signature",
+        "Get_BlittableString_PODSignature",
+        "CheckSize"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15820,
+      "full_name": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 22,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "FM_GamePlugin_IGamePlugin_GetInstance",
+        "GetInstance",
+        "FM_GamePlugin_IGamePlugin_Initialise",
+        "Initialise",
+        "FM_GamePlugin_IGamePlugin_Shutdown",
+        "Shutdown",
+        "FM_GamePlugin_IGamePlugin_Tick",
+        "Tick",
+        "FM_GamePlugin_IGamePlugin_SendEvent",
+        "SendEvent",
+        "FM_GamePlugin_IGamePlugin_SendSicoreEvent",
+        "SendSicoreEvent",
+        "FM_GamePlugin_IGamePlugin_OpenChannels",
+        "OpenChannels",
+        "FM_GamePlugin_IGamePlugin_PerformChannelActions",
+        "PerformChannelActions",
+        "FM_GamePlugin_IGamePlugin_UpdateChannelData",
+        "UpdateChannelData",
+        "FM_GamePlugin_IGamePlugin_HandleInputMethodChange",
+        "HandleInputMethodChange"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15821,
+      "full_name": "SI_Anim_ICharacters_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 84,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Anim_ICharacters_GetInstance",
+        "GetInstance",
+        "SI_Anim_ICharacters_Create",
+        "Create",
+        "SI_Anim_ICharacters_Release",
+        "Release",
+        "SI_Anim_ICharacters_Clear",
+        "Clear",
+        "SI_Anim_ICharacters_SetSkeleton",
+        "SetSkeleton",
+        "SI_Anim_ICharacters_SetHeightAndWeight",
+        "SetHeightAndWeight",
+        "SI_Anim_ICharacters_SetLOD",
+        "SetLOD",
+        "SI_Anim_ICharacters_SetLocalTransformsEnabled",
+        "SetLocalTransformsEnabled",
+        "SI_Anim_ICharacters_SetUniformScalesEnabled",
+        "SetUniformScalesEnabled",
+        "SI_Anim_ICharacters_SetFaceOffsets",
+        "SetFaceOffsets",
+        "SI_Anim_ICharacters_SetBodyShape",
+        "SetBodyShape"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15822,
+      "full_name": "SI_Anim_IAnimationPackOracle_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Anim_IAnimationPackOracle_GetInstance",
+        "GetInstance"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15823,
+      "full_name": "SI_Translation_Marshalling_ITranslator_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 14,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Translation_Marshalling_ITranslator_GetInstance",
+        "GetInstance",
+        "SI_Translation_Marshalling_ITranslator_GetTranslationFromID",
+        "GetTranslationFromID",
+        "SI_Translation_Marshalling_ITranslator_GetTranslationFromString",
+        "GetTranslationFromString",
+        "SI_Translation_Marshalling_ITranslator_RegisterFormatter",
+        "RegisterFormatter",
+        "SI_Translation_Marshalling_ITranslator_RegisterEmbeddedDataCallback",
+        "RegisterEmbeddedDataCallback",
+        "SI_Translation_Marshalling_ITranslator_RemoveEmbeddedData",
+        "RemoveEmbeddedData"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15824,
+      "full_name": "SI_Core_ISIDeviceInfoInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 8,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Core_ISIDeviceInfoInterface_GetInstance",
+        "GetInstance",
+        "SI_Core_ISIDeviceInfoInterface_GetApplicationDocumentsFolder",
+        "GetApplicationDocumentsFolder",
+        "SI_Core_ISIDeviceInfoInterface_ShowAndWaitNativeErrorDialog",
+        "ShowAndWaitNativeErrorDialog"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15825,
+      "full_name": "SI_Debug_IDebugDrawPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Debug_IDebugDrawPlugin_GetInstance",
+        "GetInstance"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15826,
+      "full_name": "SI_Debug_IImGuiPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Debug_IImGuiPlugin_GetInstance",
+        "GetInstance"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15827,
+      "full_name": "SI_Match_IPluginMatchPlaybackInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 58,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Match_IPluginMatchPlaybackInterface_OnPlaybackInitialization",
+        "OnPlaybackInitialization",
+        "SI_Match_IPluginMatchPlaybackInterface_PluginDataUpdate",
+        "PluginDataUpdate",
+        "SI_Match_IPluginMatchPlaybackInterface_Tick",
+        "Tick",
+        "SI_Match_IPluginMatchPlaybackInterface_GetMaxMatchTime",
+        "GetMaxMatchTime",
+        "SI_Match_IPluginMatchPlaybackInterface_GetClearSyncRequest",
+        "GetClearSyncRequest",
+        "SI_Match_IPluginMatchPlaybackInterface_SetClearSyncRequest",
+        "SetClearSyncRequest",
+        "SI_Match_IPluginMatchPlaybackInterface_GetResendSyncRequest",
+        "GetResendSyncRequest",
+        "SI_Match_IPluginMatchPlaybackInterface_SetResendSyncRequest",
+        "SetResendSyncRequest",
+        "SI_Match_IPluginMatchPlaybackInterface_GetHighlightPeriodEndTime",
+        "GetHighlightPeriodEndTime",
+        "SI_Match_IPluginMatchPlaybackInterface_SendServerSyncRequest",
+        "SendServerSyncRequest",
+        "SI_Match_IPluginMatchPlaybackInterface_RemoveControlFromUser",
+        "RemoveControlFromUser"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15828,
+      "full_name": "SI_Match_IPluginMatchInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 50,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Match_IPluginMatchInterface_GetInstance",
+        "GetInstance",
+        "SI_Match_IPluginMatchInterface_Setup",
+        "Setup",
+        "SI_Match_IPluginMatchInterface_GetEntitySetup",
+        "GetEntitySetup",
+        "SI_Match_IPluginMatchInterface_GetHomeCrowdKits",
+        "GetHomeCrowdKits",
+        "SI_Match_IPluginMatchInterface_GetAwayCrowdKits",
+        "GetAwayCrowdKits",
+        "SI_Match_IPluginMatchInterface_GetCrowdInfoSetups",
+        "GetCrowdInfoSetups",
+        "SI_Match_IPluginMatchInterface_GetStadiumSetup",
+        "GetStadiumSetup",
+        "SI_Match_IPluginMatchInterface_GetEnvironmentSetup",
+        "GetEnvironmentSetup",
+        "SI_Match_IPluginMatchInterface_GetStadiumLocationSetup",
+        "GetStadiumLocationSetup",
+        "SI_Match_IPluginMatchInterface_GetStadiumLightingAndWeatherSetup",
+        "GetStadiumLightingAndWeatherSetup",
+        "SI_Match_IPluginMatchInterface_GetBallData",
+        "GetBallData"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15829,
+      "full_name": "SI_Match_Rec_IRecPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Match_Rec_IRecPlugin_GetInstance",
+        "GetInstance"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15830,
+      "full_name": "SI_Match_Anim_IMatches_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 32,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Match_Anim_IMatches_GetInstance",
+        "GetInstance",
+        "SI_Match_Anim_IMatches_Create",
+        "Create",
+        "SI_Match_Anim_IMatches_Release",
+        "Release",
+        "SI_Match_Anim_IMatches_ClearData",
+        "ClearData",
+        "SI_Match_Anim_IMatches_UpdateToTime",
+        "UpdateToTime",
+        "SI_Match_Anim_IMatches_UpdateLinesmanFlagToTime",
+        "UpdateLinesmanFlagToTime",
+        "SI_Match_Anim_IMatches_UpdateNetsToTime",
+        "UpdateNetsToTime",
+        "SI_Match_Anim_IMatches_GetObjectsStates",
+        "GetObjectsStates",
+        "SI_Match_Anim_IMatches_InitialiseNets",
+        "InitialiseNets",
+        "SI_Match_Anim_IMatches_InitialiseLinesmanFlag",
+        "InitialiseLinesmanFlag",
+        "SI_Match_Anim_IMatches_ResetLinesmanFlag",
+        "ResetLinesmanFlag"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15831,
+      "full_name": "SI_MatchDevUI_IInterface_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_MatchDevUI_IInterface_GetInstance",
+        "GetInstance"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15832,
+      "full_name": "SI_MatchDevUI_IMatchDevUIPlugin_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_MatchDevUI_IMatchDevUIPlugin_GetInstance",
+        "GetInstance"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15833,
+      "full_name": "SI_Services_IAudit_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 10,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "Marshal_FromNative",
+        "SI_Services_IAudit_GetInstance",
+        "GetInstance",
+        "SI_Services_IAudit_RegisterFeature",
+        "RegisterFeature",
+        "SI_Services_IAudit_AuditFeature",
+        "AuditFeature",
+        "SI_Services_IAudit_SetStoredProperty",
+        "SetStoredProperty"
+      ],
+      "fields_in_declaration_order": [
+        "nativeRef"
+      ]
+    },
+    {
+      "type_index": 15834,
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_SendEvent_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15835,
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_SendDataResponse_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15836,
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_LanguageChanged_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15837,
+      "full_name": "FM_GamePlugin_IPluginDataReceiver_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 8,
+      "field_count": 0,
+      "methods": [
+        "Marshal_FromNative",
+        "Marshal_ToNative",
+        "FM_GamePlugin_IPluginDataReceiver_SendEvent_ManagedCall",
+        "FM_GamePlugin_IPluginDataReceiver_SendEvent_SetFuncPtr",
+        "FM_GamePlugin_IPluginDataReceiver_SendDataResponse_ManagedCall",
+        "FM_GamePlugin_IPluginDataReceiver_SendDataResponse_SetFuncPtr",
+        "FM_GamePlugin_IPluginDataReceiver_LanguageChanged_ManagedCall",
+        "FM_GamePlugin_IPluginDataReceiver_LanguageChanged_SetFuncPtr"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15838,
+      "full_name": "SI_Translation_IFormatter_Format_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15839,
+      "full_name": "SI_Translation_IFormatter_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 0,
+      "methods": [
+        "Marshal_FromNative",
+        "Marshal_ToNative",
+        "SI_Translation_IFormatter_Format_ManagedCall",
+        "SI_Translation_IFormatter_Format_SetFuncPtr"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15840,
+      "full_name": "SI_Translation_Marshalling_IEmbeddedDataCallback_GetEmbeddedData_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15841,
+      "full_name": "SI_Translation_Marshalling_IEmbeddedDataCallback_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 0,
+      "methods": [
+        "Marshal_FromNative",
+        "Marshal_ToNative",
+        "SI_Translation_Marshalling_IEmbeddedDataCallback_GetEmbeddedData_ManagedCall",
+        "SI_Translation_Marshalling_IEmbeddedDataCallback_GetEmbeddedData_SetFuncPtr"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15842,
+      "full_name": "SI_Core_ICrashReporter_SetAttribute_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15843,
+      "full_name": "SI_Core_ICrashReporter_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 4,
+      "field_count": 0,
+      "methods": [
+        "Marshal_FromNative",
+        "Marshal_ToNative",
+        "SI_Core_ICrashReporter_SetAttribute_ManagedCall",
+        "SI_Core_ICrashReporter_SetAttribute_SetFuncPtr"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15844,
+      "full_name": "SI_Core_IPluginLogger_Log_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15845,
+      "full_name": "SI_Core_IPluginLogger_LogExceptions_Delegate",
+      "assembly": "FM.GamePlugin",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 15846,
+      "full_name": "SI_Core_IPluginLogger_NativeWrapper",
+      "assembly": "FM.GamePlugin",
+      "method_count": 6,
+      "field_count": 0,
+      "methods": [
+        "Marshal_FromNative",
+        "Marshal_ToNative",
+        "SI_Core_IPluginLogger_Log_ManagedCall",
+        "SI_Core_IPluginLogger_Log_SetFuncPtr",
+        "SI_Core_IPluginLogger_LogExceptions_ManagedCall",
+        "SI_Core_IPluginLogger_LogExceptions_SetFuncPtr"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 19876,
+      "full_name": "SI.Marshalling.PluginType",
+      "assembly": "SI.Marshalling",
+      "method_count": 0,
+      "field_count": 3,
+      "methods": [],
+      "fields_in_declaration_order": [
+        "value__",
+        "Primary",
+        "Shared"
+      ]
+    },
+    {
+      "type_index": 19877,
+      "full_name": "SI.Marshalling.AutoMarshalAssemblyAttribute",
+      "assembly": "SI.Marshalling",
+      "method_count": 5,
+      "field_count": 3,
+      "methods": [
+        "get_Type",
+        "get_PluginName",
+        "set_AssemblyDependencies",
+        ".ctor",
+        ".ctor"
+      ],
+      "fields_in_declaration_order": [
+        "m_assemblyDependencies",
+        "m_pluginName",
+        "<Type>k__BackingField"
+      ]
+    },
+    {
+      "type_index": 19878,
+      "full_name": "SI.Marshalling.Assert",
+      "assembly": "SI.Marshalling",
+      "method_count": 1,
+      "field_count": 0,
+      "methods": [
+        "IsTrue"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 19879,
+      "full_name": "SI.Marshalling.RegisterAutoGeneratedTypeAttribute",
+      "assembly": "SI.Marshalling",
+      "method_count": 2,
+      "field_count": 1,
+      "methods": [
+        "get_Type",
+        ".ctor"
+      ],
+      "fields_in_declaration_order": [
+        "<Type>k__BackingField"
+      ]
+    },
+    {
+      "type_index": 19880,
+      "full_name": "SI.Marshalling.BlittableBool",
+      "assembly": "SI.Marshalling",
+      "method_count": 2,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "op_Implicit"
+      ],
+      "fields_in_declaration_order": [
+        "value"
+      ]
+    },
+    {
+      "type_index": 19881,
+      "full_name": "SI.Marshalling.BlittableChar",
+      "assembly": "SI.Marshalling",
+      "method_count": 0,
+      "field_count": 1,
+      "methods": [],
+      "fields_in_declaration_order": [
+        "value"
+      ]
+    },
+    {
+      "type_index": 19882,
+      "full_name": "SI.Marshalling.BlittableString",
+      "assembly": "SI.Marshalling",
+      "method_count": 3,
+      "field_count": 1,
+      "methods": [
+        ".ctor",
+        "op_Implicit",
+        "ToString"
+      ],
+      "fields_in_declaration_order": [
+        "c_string"
+      ]
+    },
+    {
+      "type_index": 19887,
+      "full_name": "ReportNativeError_Delegate",
+      "assembly": "SI.Marshalling",
+      "method_count": 2,
+      "field_count": 0,
+      "methods": [
+        ".ctor",
+        "Invoke"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 19888,
+      "full_name": "SI.Marshalling.MarshallingHelpers",
+      "assembly": "SI.Marshalling",
+      "method_count": 8,
+      "field_count": 0,
+      "methods": [
+        "FreeCSharpObjectCallback",
+        "ReportNativeError",
+        "ObjectFromID",
+        "IDFromObject",
+        "GetNativeArray",
+        "GetNativeArray",
+        "GetCppArray",
+        "GetCppArray"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 19889,
+      "full_name": "SI.Marshalling.SpecialCaseMarshallingWrappers",
+      "assembly": "SI.Marshalling",
+      "method_count": 5,
+      "field_count": 0,
+      "methods": [
+        "Marshal_string_FromNative",
+        "Marshal_string_FromNative",
+        "Marshal_string_ToNative",
+        "Marshal_bool_ToNative",
+        "Marshal_bool_FromNative"
+      ],
+      "fields_in_declaration_order": []
+    },
+    {
+      "type_index": 19890,
+      "full_name": "SI.Marshalling.ExceptionData",
+      "assembly": "SI.Marshalling",
+      "method_count": 0,
+      "field_count": 2,
+      "methods": [],
+      "fields_in_declaration_order": [
+        "ExceptCode",
+        "exceptMsg"
+      ]
+    },
+    {
+      "type_index": 19891,
+      "full_name": "SI.Marshalling.NativeExceptionsQueue",
+      "assembly": "SI.Marshalling",
+      "method_count": 7,
+      "field_count": 2,
+      "methods": [
+        "get_Instance",
+        "Initialise",
+        "Deinitialise",
+        "ReportNativeException",
+        "WasAnExceptionRaisedSinceLastUpdate",
+        "GetFirstException",
+        ".ctor"
+      ],
+      "fields_in_declaration_order": [
+        "s_Instance",
+        "m_exceptions"
+      ]
+    },
+    {
+      "type_index": 19892,
+      "full_name": "SI.Marshalling.Plugin",
+      "assembly": "SI.Marshalling",
+      "method_count": 15,
+      "field_count": 6,
+      "methods": [
+        "add_PluginAboutToShutdownCallback",
+        "remove_PluginAboutToShutdownCallback",
+        "get_Disposed",
+        "set_Disposed",
+        ".ctor",
+        "GetSingletonInstance",
+        "GetOptionalSingletonInstance",
+        "Dispose",
+        "GetPluginMarshallingWrapper",
+        "OnPreShutdown",
+        "InitPlugin",
+        "ShutdownPlugin",
+        "StorePrimaryAssembly",
+        "CallGetInstance",
+        ".cctor"
+      ],
+      "fields_in_declaration_order": [
+        "DefaultAutoMarshalledExternalTypes",
+        "m_name",
+        "m_primaryAssembly",
+        "s_loadedPrimaryAssemblies",
+        "PluginAboutToShutdownCallback",
+        "<Disposed>k__BackingField"
+      ]
+    },
+    {
+      "type_index": 19893,
+      "full_name": "SI.Marshalling.Profiling",
+      "assembly": "SI.Marshalling",
+      "method_count": 1,
+      "field_count": 11,
+      "methods": [
+        ".cctor"
+      ],
+      "fields_in_declaration_order": [
+        "counterOptions",
+        "NativeArrayToNativeCounter",
+        "NativeArrayFromNativeCounter",
+        "ArrayToNativeCounter",
+        "ArrayFromNativeCounter",
+        "InterfaceToNativeCounter",
+        "InterfaceFromNativeCounter",
+        "StringToNativeCounter",
+        "StringFromNativeCounter",
+        "OverheadCounter",
+        "OverheadSampler"
+      ]
+    }
+  ],
+  "autogen_marshalling_type_count": 109,
+  "callback_types": [
+    {
+      "type_index": 2209,
+      "namespace": "",
+      "name": "ProvideHandleCallback",
+      "full_name": "ProvideHandleCallback",
+      "assembly": "FM.UI",
+      "token": "0x020008A3",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 2684,
+      "namespace": "",
+      "name": "MonthsReadyDelegate",
+      "full_name": "MonthsReadyDelegate",
+      "assembly": "FM.UI",
+      "token": "0x02000A7E",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 2793,
+      "namespace": "Mono.Interop",
+      "name": "MonoPInvokeCallbackAttribute",
+      "full_name": "Mono.Interop.MonoPInvokeCallbackAttribute",
+      "assembly": "mscorlib",
+      "token": "0x0200004B",
+      "method_count": 1,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 2852,
+      "namespace": "Internal.Runtime.Augments",
+      "name": "TaskTraceCallbacks",
+      "full_name": "Internal.Runtime.Augments.TaskTraceCallbacks",
+      "assembly": "mscorlib",
+      "token": "0x02000086",
+      "method_count": 5,
+      "field_count": 0,
+      "property_count": 1
+    },
+    {
+      "type_index": 2854,
+      "namespace": "Internal.Runtime.Augments",
+      "name": "ReflectionExecutionDomainCallbacks",
+      "full_name": "Internal.Runtime.Augments.ReflectionExecutionDomainCallbacks",
+      "assembly": "mscorlib",
+      "token": "0x02000088",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 2902,
+      "namespace": "System",
+      "name": "AsyncCallback",
+      "full_name": "System.AsyncCallback",
+      "assembly": "mscorlib",
+      "token": "0x020000B8",
+      "method_count": 4,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 2931,
+      "namespace": "System",
+      "name": "Gen2GcCallback",
+      "full_name": "System.Gen2GcCallback",
+      "assembly": "mscorlib",
+      "token": "0x020000D5",
+      "method_count": 4,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 2933,
+      "namespace": "",
+      "name": "MatchNumberDelegate",
+      "full_name": "MatchNumberDelegate",
+      "assembly": "mscorlib",
+      "token": "0x020000D8",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3137,
+      "namespace": "System",
+      "name": "DelegateData",
+      "full_name": "System.DelegateData",
+      "assembly": "mscorlib",
+      "token": "0x020001A3",
+      "method_count": 1,
+      "field_count": 3,
+      "property_count": 0
+    },
+    {
+      "type_index": 3138,
+      "namespace": "System",
+      "name": "Delegate",
+      "full_name": "System.Delegate",
+      "assembly": "mscorlib",
+      "token": "0x020001A4",
+      "method_count": 34,
+      "field_count": 13,
+      "property_count": 2
+    },
+    {
+      "type_index": 3139,
+      "namespace": "",
+      "name": "DelegateEntry",
+      "full_name": "DelegateEntry",
+      "assembly": "mscorlib",
+      "token": "0x020001A6",
+      "method_count": 2,
+      "field_count": 7,
+      "property_count": 0
+    },
+    {
+      "type_index": 3140,
+      "namespace": "System",
+      "name": "DelegateSerializationHolder",
+      "full_name": "System.DelegateSerializationHolder",
+      "assembly": "mscorlib",
+      "token": "0x020001A5",
+      "method_count": 4,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 3159,
+      "namespace": "System",
+      "name": "MulticastDelegate",
+      "full_name": "System.MulticastDelegate",
+      "assembly": "mscorlib",
+      "token": "0x020001B9",
+      "method_count": 9,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 3218,
+      "namespace": "System.Threading",
+      "name": "SendOrPostCallback",
+      "full_name": "System.Threading.SendOrPostCallback",
+      "assembly": "mscorlib",
+      "token": "0x020001F4",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3238,
+      "namespace": "System.Threading",
+      "name": "CancellationCallbackCoreWorkArguments",
+      "full_name": "System.Threading.CancellationCallbackCoreWorkArguments",
+      "assembly": "mscorlib",
+      "token": "0x02000208",
+      "method_count": 1,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 3240,
+      "namespace": "System.Threading",
+      "name": "CancellationCallbackInfo",
+      "full_name": "System.Threading.CancellationCallbackInfo",
+      "assembly": "mscorlib",
+      "token": "0x02000209",
+      "method_count": 3,
+      "field_count": 5,
+      "property_count": 0
+    },
+    {
+      "type_index": 3256,
+      "namespace": "System.Threading",
+      "name": "ContextCallback",
+      "full_name": "System.Threading.ContextCallback",
+      "assembly": "mscorlib",
+      "token": "0x0200021A",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3257,
+      "namespace": "System.Threading",
+      "name": "ContextCallback`1",
+      "full_name": "System.Threading.ContextCallback`1",
+      "assembly": "mscorlib",
+      "token": "0x0200021B",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3267,
+      "namespace": "",
+      "name": "InvocationEntryDelegate",
+      "full_name": "InvocationEntryDelegate",
+      "assembly": "mscorlib",
+      "token": "0x02000226",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3277,
+      "namespace": "System.Threading",
+      "name": "WaitCallback",
+      "full_name": "System.Threading.WaitCallback",
+      "assembly": "mscorlib",
+      "token": "0x0200022F",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3278,
+      "namespace": "System.Threading",
+      "name": "WaitOrTimerCallback",
+      "full_name": "System.Threading.WaitOrTimerCallback",
+      "assembly": "mscorlib",
+      "token": "0x02000230",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3285,
+      "namespace": "System.Threading",
+      "name": "_ThreadPoolWaitCallback",
+      "full_name": "System.Threading._ThreadPoolWaitCallback",
+      "assembly": "mscorlib",
+      "token": "0x02000237",
+      "method_count": 1,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3286,
+      "namespace": "System.Threading",
+      "name": "QueueUserWorkItemCallback",
+      "full_name": "System.Threading.QueueUserWorkItemCallback",
+      "assembly": "mscorlib",
+      "token": "0x02000238",
+      "method_count": 5,
+      "field_count": 4,
+      "property_count": 0
+    },
+    {
+      "type_index": 3301,
+      "namespace": "System.Threading",
+      "name": "TimerCallback",
+      "full_name": "System.Threading.TimerCallback",
+      "assembly": "mscorlib",
+      "token": "0x02000247",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3547,
+      "namespace": "System.Runtime.Remoting.Contexts",
+      "name": "ContextCallbackObject",
+      "full_name": "System.Runtime.Remoting.Contexts.ContextCallbackObject",
+      "assembly": "mscorlib",
+      "token": "0x0200033D",
+      "method_count": 0,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3566,
+      "namespace": "System.Runtime.Serialization",
+      "name": "IDeserializationCallback",
+      "full_name": "System.Runtime.Serialization.IDeserializationCallback",
+      "assembly": "mscorlib",
+      "token": "0x02000350",
+      "method_count": 1,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3753,
+      "namespace": "",
+      "name": "CreateValueCallback",
+      "full_name": "CreateValueCallback",
+      "assembly": "mscorlib",
+      "token": "0x0200040C",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 3939,
+      "namespace": "",
+      "name": "OnCultureInfoChangedDelegate",
+      "full_name": "OnCultureInfoChangedDelegate",
+      "assembly": "mscorlib",
+      "token": "0x020004C6",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4181,
+      "namespace": "",
+      "name": "ReadDelegate",
+      "full_name": "ReadDelegate",
+      "assembly": "mscorlib",
+      "token": "0x020005B8",
+      "method_count": 4,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4182,
+      "namespace": "",
+      "name": "WriteDelegate",
+      "full_name": "WriteDelegate",
+      "assembly": "mscorlib",
+      "token": "0x020005B9",
+      "method_count": 4,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4200,
+      "namespace": "",
+      "name": "DelegateEnumerator",
+      "full_name": "DelegateEnumerator",
+      "assembly": "mscorlib",
+      "token": "0x020005CB",
+      "method_count": 4,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 4385,
+      "namespace": "",
+      "name": "WriteDelegate",
+      "full_name": "WriteDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x02000074",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4738,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallback`1",
+      "full_name": "UnityEngine.UIElements.EventCallback`1",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001D3",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4739,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallback`2",
+      "full_name": "UnityEngine.UIElements.EventCallback`2",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001D4",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4740,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallbackFunctorBase",
+      "full_name": "UnityEngine.UIElements.EventCallbackFunctorBase",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001D5",
+      "method_count": 5,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 4741,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallbackFunctor`1",
+      "full_name": "UnityEngine.UIElements.EventCallbackFunctor`1",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001D6",
+      "method_count": 6,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 4742,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallbackFunctor`2",
+      "full_name": "UnityEngine.UIElements.EventCallbackFunctor`2",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001D7",
+      "method_count": 8,
+      "field_count": 2,
+      "property_count": 1
+    },
+    {
+      "type_index": 4744,
+      "namespace": "UnityEngine.UIElements",
+      "name": "CallbackOptions",
+      "full_name": "UnityEngine.UIElements.CallbackOptions",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001D9",
+      "method_count": 0,
+      "field_count": 6,
+      "property_count": 0
+    },
+    {
+      "type_index": 4745,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallbackListPool",
+      "full_name": "UnityEngine.UIElements.EventCallbackListPool",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001DA",
+      "method_count": 3,
+      "field_count": 1,
+      "property_count": 0
+    },
+    {
+      "type_index": 4746,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallbackList",
+      "full_name": "UnityEngine.UIElements.EventCallbackList",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001DB",
+      "method_count": 9,
+      "field_count": 4,
+      "property_count": 1
+    },
+    {
+      "type_index": 4747,
+      "namespace": "",
+      "name": "DynamicCallbackList",
+      "full_name": "DynamicCallbackList",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001DD",
+      "method_count": 7,
+      "field_count": 5,
+      "property_count": 0
+    },
+    {
+      "type_index": 4748,
+      "namespace": "UnityEngine.UIElements",
+      "name": "EventCallbackRegistry",
+      "full_name": "UnityEngine.UIElements.EventCallbackRegistry",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001DC",
+      "method_count": 9,
+      "field_count": 3,
+      "property_count": 0
+    },
+    {
+      "type_index": 4752,
+      "namespace": "UnityEngine.UIElements",
+      "name": "CallbackEventHandler",
+      "full_name": "UnityEngine.UIElements.CallbackEventHandler",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020001E1",
+      "method_count": 27,
+      "field_count": 6,
+      "property_count": 0
+    },
+    {
+      "type_index": 4875,
+      "namespace": "",
+      "name": "PrepareMaterialPropertyBlockDelegate",
+      "full_name": "PrepareMaterialPropertyBlockDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x0200025D",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4876,
+      "namespace": "",
+      "name": "ApplyFilterPassSettingsDelegate",
+      "full_name": "ApplyFilterPassSettingsDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x0200025E",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 4877,
+      "namespace": "",
+      "name": "ComputeRequiredMarginsDelegate",
+      "full_name": "ComputeRequiredMarginsDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x0200025F",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 5010,
+      "namespace": "UnityEngine.UIElements",
+      "name": "MeshGenerationCallbackType",
+      "full_name": "UnityEngine.UIElements.MeshGenerationCallbackType",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020002E3",
+      "method_count": 0,
+      "field_count": 4,
+      "property_count": 0
+    },
+    {
+      "type_index": 5515,
+      "namespace": "",
+      "name": "CreateRuntimePanelDelegate",
+      "full_name": "CreateRuntimePanelDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020004DD",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 5744,
+      "namespace": "UnityEngine.UIElements.UIR",
+      "name": "MeshGenerationCallback",
+      "full_name": "UnityEngine.UIElements.UIR.MeshGenerationCallback",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020005C1",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 5745,
+      "namespace": "",
+      "name": "CallbackInfo",
+      "full_name": "CallbackInfo",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x020005C3",
+      "method_count": 0,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 5825,
+      "namespace": "UnityEngine.UIElements.Layout",
+      "name": "InvokeMeasureFunctionDelegate",
+      "full_name": "UnityEngine.UIElements.Layout.InvokeMeasureFunctionDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x02000612",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 5826,
+      "namespace": "UnityEngine.UIElements.Layout",
+      "name": "InvokeBaselineFunctionDelegate",
+      "full_name": "UnityEngine.UIElements.Layout.InvokeBaselineFunctionDelegate",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x02000613",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 5827,
+      "namespace": "UnityEngine.UIElements.Layout",
+      "name": "LayoutDelegates",
+      "full_name": "UnityEngine.UIElements.Layout.LayoutDelegates",
+      "assembly": "UnityEngine.UIElementsModule",
+      "token": "0x02000614",
+      "method_count": 3,
+      "field_count": 6,
+      "property_count": 0
+    },
+    {
+      "type_index": 6002,
+      "namespace": "",
+      "name": "ChangeCallback",
+      "full_name": "ChangeCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000030",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6010,
+      "namespace": "",
+      "name": "CallbackFlags",
+      "full_name": "CallbackFlags",
+      "assembly": "SI.Bindable",
+      "token": "0x02000037",
+      "method_count": 0,
+      "field_count": 4,
+      "property_count": 0
+    },
+    {
+      "type_index": 6011,
+      "namespace": "",
+      "name": "NodeCallback",
+      "full_name": "NodeCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000038",
+      "method_count": 2,
+      "field_count": 2,
+      "property_count": 1
+    },
+    {
+      "type_index": 6012,
+      "namespace": "",
+      "name": "ResolvedCallback",
+      "full_name": "ResolvedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000039",
+      "method_count": 1,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 6027,
+      "namespace": "",
+      "name": "ValueChangedCallback",
+      "full_name": "ValueChangedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000048",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6028,
+      "namespace": "",
+      "name": "ValueChangedWithArgCallback",
+      "full_name": "ValueChangedWithArgCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000049",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6029,
+      "namespace": "",
+      "name": "GroupChangedCallback",
+      "full_name": "GroupChangedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x0200004A",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6103,
+      "namespace": "",
+      "name": "DialogCallback",
+      "full_name": "DialogCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000094",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6106,
+      "namespace": "",
+      "name": "OnButtonClickedCallback",
+      "full_name": "OnButtonClickedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000097",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6434,
+      "namespace": "",
+      "name": "ChangedCallback",
+      "full_name": "ChangedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x020001DF",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6547,
+      "namespace": "",
+      "name": "OnClickedCallback",
+      "full_name": "OnClickedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000250",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6561,
+      "namespace": "",
+      "name": "TransitionCompleteCallback",
+      "full_name": "TransitionCompleteCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x0200025E",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6564,
+      "namespace": "",
+      "name": "OnLoadedCallback",
+      "full_name": "OnLoadedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000261",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6575,
+      "namespace": "",
+      "name": "PanelOpeningDelegate",
+      "full_name": "PanelOpeningDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x0200026C",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6576,
+      "namespace": "",
+      "name": "PanelOpenedDelegate",
+      "full_name": "PanelOpenedDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x0200026D",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6577,
+      "namespace": "",
+      "name": "PanelReadyDelegate",
+      "full_name": "PanelReadyDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x0200026E",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6578,
+      "namespace": "",
+      "name": "NewHighestPanelAfterClosingDelegate",
+      "full_name": "NewHighestPanelAfterClosingDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x0200026F",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6579,
+      "namespace": "",
+      "name": "PanelClosingDelegate",
+      "full_name": "PanelClosingDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x02000270",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6580,
+      "namespace": "",
+      "name": "PanelClosedDelegate",
+      "full_name": "PanelClosedDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x02000271",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6581,
+      "namespace": "",
+      "name": "PanelIDLoadedCallback",
+      "full_name": "PanelIDLoadedCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x02000272",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6590,
+      "namespace": "",
+      "name": "ICallback",
+      "full_name": "ICallback",
+      "assembly": "SI.Bindable",
+      "token": "0x0200027C",
+      "method_count": 1,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6591,
+      "namespace": "",
+      "name": "Callback`1",
+      "full_name": "Callback`1",
+      "assembly": "SI.Bindable",
+      "token": "0x0200027D",
+      "method_count": 1,
+      "field_count": 2,
+      "property_count": 0
+    },
+    {
+      "type_index": 6649,
+      "namespace": "SI.Bindable",
+      "name": "InputActionCallbackData",
+      "full_name": "SI.Bindable.InputActionCallbackData",
+      "assembly": "SI.Bindable",
+      "token": "0x020002B5",
+      "method_count": 10,
+      "field_count": 5,
+      "property_count": 4
+    },
+    {
+      "type_index": 6750,
+      "namespace": "",
+      "name": "CompleteDelegate",
+      "full_name": "CompleteDelegate",
+      "assembly": "SI.Bindable",
+      "token": "0x0200031B",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6752,
+      "namespace": "",
+      "name": "QueueBindingPathCallback",
+      "full_name": "QueueBindingPathCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x0200031D",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6753,
+      "namespace": "",
+      "name": "QueueAssetReferenceCallback",
+      "full_name": "QueueAssetReferenceCallback",
+      "assembly": "SI.Bindable",
+      "token": "0x0200031E",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    },
+    {
+      "type_index": 6764,
+      "namespace": "SI.Bindable",
+      "name": "BindingHandlerValueChangedCallback`1",
+      "full_name": "SI.Bindable.BindingHandlerValueChangedCallback`1",
+      "assembly": "SI.Bindable",
+      "token": "0x02000328",
+      "method_count": 2,
+      "field_count": 0,
+      "property_count": 0
+    }
+  ],
+  "limitations": [
+    "metadata 中的 custom attribute 表无法仅凭名称把每个 DllImport 精确归属到方法；此处以原生入口点 / Marshal_* 命名族 / 相关字符串证据给出可核实边界。",
+    "game_plugin.dll 本体不在可见文件集中，不声称其导出函数清单。",
+    "StructLayout 字段偏移需要完整类型信息（含字段类型索引）才能计算，故此处给出字段声明顺序，不臆测偏移。"
+  ]
+}

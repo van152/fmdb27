@@ -1,0 +1,92 @@
+{
+ "records": [
+  {
+   "path": [
+    "root",
+    "Crowd Mood Thresholds",
+    "SUPPORTER_BAD_MOOD_THRESHOLD"
+   ],
+   "value": 400
+  },
+  {
+   "path": [
+    "SUPPORTER_GOOD_MOOD_THRESHOLD"
+   ],
+   "value": 600
+  },
+  {
+   "path": [
+    "SUPPORTER_IMPORTANT_MATCH_THRESHOLD"
+   ],
+   "value": 1.5
+  },
+  {
+   "path": [
+    "Extra Crowd Kits",
+    "DERBY_MATCH"
+   ],
+   "value": 25
+  },
+  {
+   "path": [
+    "IMPORTANT_NON_RIVALRY_MATCH"
+   ],
+   "value": 10
+  },
+  {
+   "path": [
+    "INTERNATIONAL_MATCH"
+   ],
+   "value": 10
+  },
+  {
+   "path": [
+    "NON_DERBY_RIVALRY_MATCH"
+   ],
+   "value": 20
+  },
+  {
+   "path": [
+    "PASSIONATE_FANS"
+   ],
+   "value": 5
+  },
+  {
+   "path": [
+    "Fewer Crowd Kits",
+    "FRIENDLY_MATCH"
+   ],
+   "value": 20
+  },
+  {
+   "path": [
+    "LOW_REP"
+   ],
+   "value": 10
+  },
+  {
+   "path": [
+    "LOW_FRACTION_OF_HOME_FANS_AT_FULL_TIME"
+   ],
+   "value": 0.7
+  },
+  {
+   "path": [
+    "MINIMUM_STADIUM_SIZE_FOR_SURFER_FLAG"
+   ],
+   "value": 10000
+  },
+  {
+   "path": [
+    "MINIMUM_SUPPORTER_CONFIDENCE_FOR_SURFER_FLAG"
+   ],
+   "value": 650
+  },
+  {
+   "path": [
+    "NORMAL_PERCENTAGE_OF_KITS_IN_CROWD"
+   ],
+   "value": 50
+  }
+ ]
+}

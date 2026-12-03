@@ -1,0 +1,1694 @@
+[
+  {
+    "name": "DllMain",
+    "rva": 138006672,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "ExportProductMetadata",
+    "rva": 395786363,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "SiPluginPrepareForUnload",
+    "rva": 169274096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "UnityPluginLoad",
+    "rva": 186443776,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "UnityPluginUnload",
+    "rva": 286333472,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "WaitForActivation",
+    "rva": 321689824,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "free_csharp_object_managed_function_set_func_ptr",
+    "rva": 123191904,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_handle_input_method_change",
+    "rva": 119726208,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_initialise",
+    "rva": 336333776,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_open_channels",
+    "rva": 322467632,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_perform_channel_actions",
+    "rva": 262929328,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_send_event",
+    "rva": 382610192,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_send_sicore_event",
+    "rva": 232619696,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_shutdown",
+    "rva": 223671728,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_tick",
+    "rva": 235312416,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_game_plugin_update_channel_data",
+    "rva": 368512400,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_language_changed_set_func_ptr",
+    "rva": 273676112,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_send_data_response_set_func_ptr",
+    "rva": 354693600,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_send_event_set_func_ptr",
+    "rva": 135527184,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "game_plugin_plugin_build_timestamp",
+    "rva": 224711232,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_blittablebool_pod_signature",
+    "rva": 267366272,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_blittablebool_signature",
+    "rva": 318813072,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_blittablechar_pod_signature",
+    "rva": 236130944,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_blittablechar_signature",
+    "rva": 123385920,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_blittablestring_pod_signature",
+    "rva": 202087632,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_blittablestring_signature",
+    "rva": 347607136,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_byte_pod_signature",
+    "rva": 260220272,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_byte_signature",
+    "rva": 106776576,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_char_pod_signature",
+    "rva": 133662560,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_char_signature",
+    "rva": 280978992,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_double_pod_signature",
+    "rva": 104919152,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_double_signature",
+    "rva": 201762272,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_float_pod_signature",
+    "rva": 245715744,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_float_signature",
+    "rva": 183856192,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_game_plugin__fm__gameplugin__channel_action_layout_signature",
+    "rva": 240340800,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_game_plugin__fm__gameplugin__channel_data_layout_signature",
+    "rva": 297993520,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_int_pod_signature",
+    "rva": 244083520,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_int_signature",
+    "rva": 111281728,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_long_pod_signature",
+    "rva": 152370064,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_long_signature",
+    "rva": 259237232,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sbyte_pod_signature",
+    "rva": 341918096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sbyte_signature",
+    "rva": 281167872,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_short_pod_signature",
+    "rva": 357258144,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_short_signature",
+    "rva": 356864432,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sianim__si__anim__held_objects_layout_signature",
+    "rva": 383900880,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sianim__si__anim__sample_layout_signature",
+    "rva": 362724864,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sicore__si__translation__marshalling__add_variable_data_layout_signature",
+    "rva": 106903280,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sidebug__si__debug__im_draw_cmd_layout_signature",
+    "rva": 336333760,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sidebug__si__debug__im_draw_vert_layout_signature",
+    "rva": 133448400,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sidebug__si__debug__vertex2d_layout_signature",
+    "rva": 281874512,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sidebug__si__debug__vertex3d_layout_signature",
+    "rva": 351226176,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_sidebug__si__debug__vertex_text2d_layout_signature",
+    "rva": 316757424,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__anim__ball_contact_layout_signature",
+    "rva": 346228768,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__anim__ball_velocity_layout_signature",
+    "rva": 369825168,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__anim__match_object_state_layout_signature",
+    "rva": 180305520,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__appearance_data_layout_signature",
+    "rva": 255225856,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__crowd_info_setup_layout_signature",
+    "rva": 164523040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__crowd_kit_setup_layout_signature",
+    "rva": 189553472,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__entity_info_layout_signature",
+    "rva": 261168592,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__hawkeye_replay_info_layout_signature",
+    "rva": 353245808,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_ball_data_layout_signature",
+    "rva": 243808880,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_entity_setup_layout_signature",
+    "rva": 139152016,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_environment_setup_layout_signature",
+    "rva": 188925408,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_event_layout_signature",
+    "rva": 288064080,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_events_update_layout_signature",
+    "rva": 268404928,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_handle_layout_signature",
+    "rva": 156585360,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_info_layout_signature",
+    "rva": 209572032,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_lighting_and_weather_setup_layout_signature",
+    "rva": 344271920,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_outside_environment_setup_layout_signature",
+    "rva": 374249216,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_stadium_location_setup_layout_signature",
+    "rva": 198913888,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_stadium_setup_layout_signature",
+    "rva": 375831888,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__match_state_layout_signature",
+    "rva": 304876384,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__offside_replay_info_layout_signature",
+    "rva": 242433136,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__pitch_setup_info_layout_signature",
+    "rva": 146070544,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__player_kit_setup_layout_signature",
+    "rva": 320814240,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__plugin_match_setup_config_layout_signature",
+    "rva": 123825696,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__plugin_match_setup_layout_signature",
+    "rva": 298369360,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__referee_kit_setup_layout_signature",
+    "rva": 359210400,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__stadium_colouring_data_layout_signature",
+    "rva": 372030064,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__stadium_setup_info_layout_signature",
+    "rva": 376034160,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__stand_setup_info_layout_signature",
+    "rva": 118253904,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__stop_time_info_layout_signature",
+    "rva": 293761728,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__team_kit_setup_layout_signature",
+    "rva": 202637872,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_simatchplayback__si__match__unique_ids_layout_signature",
+    "rva": 284642384,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_system_intptr_pod_signature",
+    "rva": 203425040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_system_intptr_signature",
+    "rva": 266013536,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_uint_pod_signature",
+    "rva": 114322912,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_uint_signature",
+    "rva": 216493216,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_ulong_pod_signature",
+    "rva": 112597856,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_ulong_signature",
+    "rva": 164068512,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__float2_layout_signature",
+    "rva": 301146880,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__float3_layout_signature",
+    "rva": 264285920,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__float4_layout_signature",
+    "rva": 214664112,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__float4x4_layout_signature",
+    "rva": 374218512,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__int2_layout_signature",
+    "rva": 165718080,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__quaternion_layout_signature",
+    "rva": 202225152,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unity__mathematics__rigid_transform_layout_signature",
+    "rva": 246620192,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unityengine__color_layout_signature",
+    "rva": 266055920,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unityengine__quaternion_layout_signature",
+    "rva": 168108672,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_unityengine__vector3_layout_signature",
+    "rva": 264528832,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_ushort_pod_signature",
+    "rva": 231897824,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "get_ushort_signature",
+    "rva": 338503648,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_animation_pack_oracle_get_instance",
+    "rva": 178394640,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_audit_get_instance",
+    "rva": 283944592,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_characters_get_instance",
+    "rva": 284357040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_debug_draw_plugin_get_instance",
+    "rva": 351027552,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_game_plugin_get_instance",
+    "rva": 169361872,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_im_gui_plugin_get_instance",
+    "rva": 209741456,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_interface_get_instance",
+    "rva": 228761392,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_match_dev_uiplugin_get_instance",
+    "rva": 190222896,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_matches_get_instance",
+    "rva": 343476416,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_plugin_match_interface_get_instance",
+    "rva": 339344080,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_rec_plugin_get_instance",
+    "rva": 301028768,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_sidevice_info_interface_get_instance",
+    "rva": 152954720,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "i_translator_get_instance",
+    "rva": 318810928,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "marshalling_debug_bootstrap",
+    "rva": 164433696,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "marshalling_init_game_plugin",
+    "rva": 130197120,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "marshalling_shutdown_game_plugin",
+    "rva": 335983952,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "report_native_error_set_func_ptr",
+    "rva": 196870256,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_animation_pack_oracle_pack_animations",
+    "rva": 342798944,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_append_sample",
+    "rva": 335280176,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_clear",
+    "rva": 200170096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_close_loop",
+    "rva": 171058000,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_create",
+    "rva": 272826352,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_cut_animation_tracks_end",
+    "rva": 176873504,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_discard_animation_tracks_past",
+    "rva": 315868096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_animation_tracks_duration",
+    "rva": 302725312,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_bones_count",
+    "rva": 214542592,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_bones_scales",
+    "rva": 268858256,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_height_scale",
+    "rva": 286205712,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_held_objects",
+    "rva": 370659568,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_time",
+    "rva": 140458592,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_get_transforms",
+    "rva": 340821328,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_load_scene_clip_json",
+    "rva": 149617888,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_release",
+    "rva": 104146080,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_body_shape",
+    "rva": 371950576,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_face_offsets",
+    "rva": 352397904,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_height_and_weight",
+    "rva": 168491616,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_left_foot_model_position",
+    "rva": 371266384,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_left_foot_model_rotation",
+    "rva": 376363056,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_left_hand_model_position",
+    "rva": 297606064,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_left_hand_model_rotation",
+    "rva": 280059568,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_local_transforms_enabled",
+    "rva": 286128736,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_lod",
+    "rva": 223585600,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_looping",
+    "rva": 104037600,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_neutralise_joint_rotations",
+    "rva": 210907280,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_override_left_arm_ik_weight",
+    "rva": 127001376,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_override_left_leg_ik_weight",
+    "rva": 244652928,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_override_right_arm_ik_weight",
+    "rva": 349212816,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_override_right_leg_ik_weight",
+    "rva": 365769296,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_override_uplegs_ik_weight",
+    "rva": 363521504,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_right_foot_model_position",
+    "rva": 309374512,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_right_foot_model_rotation",
+    "rva": 342194608,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_right_hand_model_position",
+    "rva": 308579952,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_right_hand_model_rotation",
+    "rva": 178857824,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_skeleton",
+    "rva": 311356448,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_uniform_scales_enabled",
+    "rva": 329437264,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_uplegs_model_position",
+    "rva": 353852096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_set_uplegs_model_rotation",
+    "rva": 307899104,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sianim__si__anim__i_characters_update_to_time",
+    "rva": 163558832,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_crash_reporter_set_attribute_set_func_ptr",
+    "rva": 306147408,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_plugin_logger_log_exceptions_set_func_ptr",
+    "rva": 231953744,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_plugin_logger_log_set_func_ptr",
+    "rva": 146550832,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_sidevice_info_interface_get_application_documents_folder",
+    "rva": 194958544,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_sidevice_info_interface_get_ios_type",
+    "rva": 371706256,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_sidevice_info_interface_is_steam_deck",
+    "rva": 233279200,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_sidevice_info_interface_is_windows_gaming_handheld",
+    "rva": 154900672,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_sidevice_info_interface_open_url",
+    "rva": 286128752,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__core__i_sidevice_info_interface_show_and_wait_native_error_dialog",
+    "rva": 152861328,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__i_formatter_format_set_func_ptr",
+    "rva": 114000096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_embedded_data_callback_get_embedded_data_set_func_ptr",
+    "rva": 191910560,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_change_language",
+    "rva": 138649408,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_get_available_languages",
+    "rva": 348304576,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_get_language_display_name",
+    "rva": 272826336,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_get_translation_from_id",
+    "rva": 302536336,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_get_translation_from_string",
+    "rva": 148558256,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_register_embedded_data_callback",
+    "rva": 173909120,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_register_formatter",
+    "rva": 302363440,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sicore__si__translation__marshalling__i_translator_remove_embedded_data",
+    "rva": 212836256,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_flush",
+    "rva": 369407584,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_font_texture_alpha8",
+    "rva": 359028608,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_font_texture_size",
+    "rva": 203220656,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_lines2d",
+    "rva": 200809888,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_lines3d",
+    "rva": 326598704,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_text2d",
+    "rva": 379481424,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_tris2d",
+    "rva": 225144352,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_get_tris3d",
+    "rva": 156200256,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_debug_draw_plugin_set_screen_params",
+    "rva": 255225872,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_cmd_buffer",
+    "rva": 363293968,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_flags",
+    "rva": 332306624,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_index_buffer",
+    "rva": 274303248,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_vertex_buffer",
+    "rva": 335263040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_begin_rendering",
+    "rva": 376656928,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_end_rendering",
+    "rva": 129518624,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_get_draw_cmd_list_size",
+    "rva": 181973936,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_get_font_texture_alpha8",
+    "rva": 328409920,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_get_font_texture_size",
+    "rva": 217240896,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_is_enabled",
+    "rva": 216145408,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_is_font_texture_dirty",
+    "rva": 319891168,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_new_frame",
+    "rva": 364732800,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_next_command",
+    "rva": 281230832,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_dev_ui",
+    "rva": 147485504,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_keyboard_input",
+    "rva": 300878320,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_button_state",
+    "rva": 381866848,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_pos",
+    "rva": 164939904,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_wheel_pos",
+    "rva": 191786048,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_string_input",
+    "rva": 120841584,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "sidebug__si__debug__i_im_gui_plugin_set_view_port",
+    "rva": 200531712,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatch__dev_ui__si__matchdevui__i_interface_set_debug_capture",
+    "rva": 151136912,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatch__dev_ui__si__matchdevui__i_match_dev_uiplugin_set_debug_capture",
+    "rva": 355180464,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_clear_data",
+    "rva": 342326592,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_create",
+    "rva": 302834336,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_get_ball_contacts",
+    "rva": 286418240,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_get_ball_velocity",
+    "rva": 320327808,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_get_linesman_flag_particle_positions",
+    "rva": 350631504,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_get_net_particle_positions",
+    "rva": 215345680,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_get_objects_states",
+    "rva": 370542000,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_initialise_linesman_flag",
+    "rva": 249600336,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_initialise_nets",
+    "rva": 220239120,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_release",
+    "rva": 181532128,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_reset_linesman_flag",
+    "rva": 222089888,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_reset_nets",
+    "rva": 204062400,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_update_linesman_flag_to_time",
+    "rva": 308735536,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_update_nets_to_time",
+    "rva": 331344800,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__anim__i_matches_update_to_time",
+    "rva": 266013552,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_away_crowd_kits",
+    "rva": 360943792,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_ball_data",
+    "rva": 219447520,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_celebration_end_time_slice",
+    "rva": 115883456,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_crowd_info_setups",
+    "rva": 217450864,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_entities_info",
+    "rva": 142133088,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_entity_setup",
+    "rva": 258490608,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_environment_setup",
+    "rva": 370895040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_hawkeye_replay_info",
+    "rva": 135516016,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_home_crowd_kits",
+    "rva": 302090864,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_match_info",
+    "rva": 328877728,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_match_unique_ids",
+    "rva": 230987040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_offside_replay_info",
+    "rva": 235553488,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_outside_environment_setup",
+    "rva": 217850384,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_playback_interface",
+    "rva": 102288800,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_simulation_period",
+    "rva": 196657040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_colouring_data",
+    "rva": 208026368,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_lighting_and_weather_setup",
+    "rva": 314497424,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_location_setup",
+    "rva": 124280160,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_setup",
+    "rva": 175507984,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_is_handle_valid",
+    "rva": 211895424,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_is_team_kicking_upfield",
+    "rva": 191625664,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_on_clicked_person",
+    "rva": 354608432,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_setup",
+    "rva": 264080080,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_interface_shutdown",
+    "rva": 207419008,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_ball_position",
+    "rva": 353898592,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_ball_world_transform",
+    "rva": 227335744,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_clear_sync_request",
+    "rva": 310368912,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_commentary_string",
+    "rva": 215532096,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_commentary_string_count",
+    "rva": 254535824,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_current_match_time_slice",
+    "rva": 211370912,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_entity_world_transform",
+    "rva": 382105024,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_highlight_period_end_time",
+    "rva": 139579456,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_max_match_time",
+    "rva": 297008912,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_next_auto_highlight_time_slice",
+    "rva": 196090832,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_previous_auto_highlight_time_slice",
+    "rva": 175192048,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_resend_sync_request",
+    "rva": 273817328,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_on_playback_initialization",
+    "rva": 309374528,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_play_match_event_at_time",
+    "rva": 153769632,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_plugin_data_update",
+    "rva": 280568416,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_remove_control_from_user",
+    "rva": 381475264,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_request_match_events_update",
+    "rva": 111124704,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_request_match_stop_time_infos_update",
+    "rva": 272885072,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_seek",
+    "rva": 282442960,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_highlight_mode",
+    "rva": 122039760,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_match_speed_between_highlights",
+    "rva": 213144048,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_match_speed_during_highlight",
+    "rva": 220146976,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_server_sync_request",
+    "rva": 188925424,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_show_replays",
+    "rva": 290609136,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_set_clear_sync_request",
+    "rva": 307302336,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_set_resend_sync_request",
+    "rva": 191899216,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_skip_dead_sim_time",
+    "rva": 221227088,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__i_plugin_match_playback_interface_tick",
+    "rva": 367118960,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__rec__i_rec_plugin_is_playing",
+    "rva": 144355040,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "simatchplayback__si__match__rec__i_rec_plugin_set_rec_play_path",
+    "rva": 170669152,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "siservices__si__services__i_audit_audit_feature",
+    "rva": 301182368,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "siservices__si__services__i_audit_register_feature",
+    "rva": 291253920,
+    "string": null,
+    "str_rva": null
+  },
+  {
+    "name": "siservices__si__services__i_audit_set_stored_property",
+    "rva": 367118976,
+    "string": null,
+    "str_rva": null
+  }
+]

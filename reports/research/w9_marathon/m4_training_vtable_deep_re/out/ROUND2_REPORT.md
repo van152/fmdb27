@@ -1,0 +1,7001 @@
+# M4 第2轮：核心训练虚函数反汇编与 O4 图谱
+
+- 核心虚表：74；类：73
+- 唯一虚函数：131
+- DLL SHA-256：`f79b0a3413dd0e3f461b0afbc3ff397003f4a26d7525a30717428de6a8b91196`
+
+## 重点锚点
+
+- `0x16E7800` → `0x16E7800`；callers=9 callees=41 strings=4
+- `0x1702100` → `0x1702100`；callers=0 callees=40 strings=39
+
+## 方法清单与图谱
+
+### 0x3BC34C0 — .?AVPLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：HAPPI, TRAIN。
+```asm
+0x3BC34C0: push rsi
+0x3BC34C1: sub rsp, 0x20
+0x3BC34C5: mov eax, dword ptr [rip + 0x1cbc865]
+0x3BC34CB: mov ecx, dword ptr [rip + 0x1c52327]
+0x3BC34D1: mov rdx, qword ptr gs:[0x58]
+0x3BC34DA: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC34DE: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC34E4: jg 0x3bc34f3
+0x3BC34E6: lea rax, [rip + 0x1cbc82b]
+0x3BC34ED: add rsp, 0x20
+0x3BC34F1: pop rsi
+0x3BC34F2: ret 
+0x3BC34F3: lea rcx, [rip + 0x1cbc836]
+0x3BC34FA: call 0x4940df0
+0x3BC34FF: cmp dword ptr [rip + 0x1cbc82a], -1
+0x3BC3506: jne 0x3bc34e6
+0x3BC3508: lea rax, [rip + 0x134d149]
+0x3BC350F: mov qword ptr [rip + 0x1cbc802], rax
+0x3BC3516: lea rsi, [rip + 0x1cbc7fb]
+0x3BC351D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC3527: mov qword ptr [rip + 0x1cbc7f2], rax
+0x3BC352E: call 0x12be10
+0x3BC3533: mov rax, qword ptr [rax + 0x10]
+0x3BC3537: mov qword ptr [rip + 0x1cbc7ea], rax
+0x3BC353E: lea r9, [rip + 0x14d3fe7]
+0x3BC3545: mov rcx, rsi
+0x3BC3548: mov edx, 0x70746873
+0x3BC354D: mov r8d, 0x6261736f
+0x3BC3553: call 0x24bfcf0
+0x3BC3558: lea rax, [rip + 0x14d4009]
+0x3BC355F: mov qword ptr [rip + 0x1cbc7b2], rax
+0x3BC3566: lea rcx, [rip + 0x1cbc7c3]
+0x3BC356D: call 0x4940f90
+0x3BC3572: jmp 0x3bc34e6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION
+
+### 0x3BEA110 — .?AVPLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：INTENSITY, TRAIN。
+```asm
+0x3BEA110: push rsi
+0x3BEA111: sub rsp, 0x20
+0x3BEA115: mov eax, dword ptr [rip + 0x1c96145]
+0x3BEA11B: mov ecx, dword ptr [rip + 0x1c2b6d7]
+0x3BEA121: mov rdx, qword ptr gs:[0x58]
+0x3BEA12A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BEA12E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BEA134: jg 0x3bea143
+0x3BEA136: lea rax, [rip + 0x1c9610b]
+0x3BEA13D: add rsp, 0x20
+0x3BEA141: pop rsi
+0x3BEA142: ret 
+0x3BEA143: lea rcx, [rip + 0x1c96116]
+0x3BEA14A: call 0x4940df0
+0x3BEA14F: cmp dword ptr [rip + 0x1c9610a], -1
+0x3BEA156: jne 0x3bea136
+0x3BEA158: lea rax, [rip + 0x13264f9]
+0x3BEA15F: mov qword ptr [rip + 0x1c960e2], rax
+0x3BEA166: lea rsi, [rip + 0x1c960db]
+0x3BEA16D: movabs rax, 0x4e554c4c4e554c4c
+0x3BEA177: mov qword ptr [rip + 0x1c960d2], rax
+0x3BEA17E: call 0x12be10
+0x3BEA183: mov rax, qword ptr [rax + 0x10]
+0x3BEA187: mov qword ptr [rip + 0x1c960ca], rax
+0x3BEA18E: lea r9, [rip + 0x14b3827]
+0x3BEA195: mov rcx, rsi
+0x3BEA198: mov edx, 0x7074696e
+0x3BEA19D: mov r8d, 0x6261736f
+0x3BEA1A3: call 0x24bfcf0
+0x3BEA1A8: lea rax, [rip + 0x14b3849]
+0x3BEA1AF: mov qword ptr [rip + 0x1c96092], rax
+0x3BEA1B6: lea rcx, [rip + 0x1c960a3]
+0x3BEA1BD: call 0x4940f90
+0x3BEA1C2: jmp 0x3bea136
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION
+
+### 0x3BC2480 — .?AVPLAYER_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：HAPPI。
+```asm
+0x3BC2480: push rsi
+0x3BC2481: sub rsp, 0x20
+0x3BC2485: mov eax, dword ptr [rip + 0x1cbd805]
+0x3BC248B: mov ecx, dword ptr [rip + 0x1c53367]
+0x3BC2491: mov rdx, qword ptr gs:[0x58]
+0x3BC249A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC249E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC24A4: jg 0x3bc24b3
+0x3BC24A6: lea rax, [rip + 0x1cbd7cb]
+0x3BC24AD: add rsp, 0x20
+0x3BC24B1: pop rsi
+0x3BC24B2: ret 
+0x3BC24B3: lea rcx, [rip + 0x1cbd7d6]
+0x3BC24BA: call 0x4940df0
+0x3BC24BF: cmp dword ptr [rip + 0x1cbd7ca], -1
+0x3BC24C6: jne 0x3bc24a6
+0x3BC24C8: lea rax, [rip + 0x134e189]
+0x3BC24CF: mov qword ptr [rip + 0x1cbd7a2], rax
+0x3BC24D6: lea rsi, [rip + 0x1cbd79b]
+0x3BC24DD: movabs rax, 0x4e554c4c4e554c4c
+0x3BC24E7: mov qword ptr [rip + 0x1cbd792], rax
+0x3BC24EE: call 0x12be10
+0x3BC24F3: mov rax, qword ptr [rax + 0x10]
+0x3BC24F7: mov qword ptr [rip + 0x1cbd78a], rax
+0x3BC24FE: lea r9, [rip + 0x14d4637]
+0x3BC2505: mov rcx, rsi
+0x3BC2508: mov edx, 0x70686173
+0x3BC250D: mov r8d, 0x6261736f
+0x3BC2513: call 0x24bfcf0
+0x3BC2518: lea rax, [rip + 0x14d4649]
+0x3BC251F: mov qword ptr [rip + 0x1cbd752], rax
+0x3BC2526: lea rcx, [rip + 0x1cbd763]
+0x3BC252D: call 0x4940f90
+0x3BC2532: jmp 0x3bc24a6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_HAPPINESS_ADVICE_SUGGESTION
+
+### 0x3BC2660 — .?AVPLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：HAPPI。
+```asm
+0x3BC2660: push rsi
+0x3BC2661: sub rsp, 0x20
+0x3BC2665: mov eax, dword ptr [rip + 0x1cbd645]
+0x3BC266B: mov ecx, dword ptr [rip + 0x1c53187]
+0x3BC2671: mov rdx, qword ptr gs:[0x58]
+0x3BC267A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC267E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC2684: jg 0x3bc2693
+0x3BC2686: lea rax, [rip + 0x1cbd60b]
+0x3BC268D: add rsp, 0x20
+0x3BC2691: pop rsi
+0x3BC2692: ret 
+0x3BC2693: lea rcx, [rip + 0x1cbd616]
+0x3BC269A: call 0x4940df0
+0x3BC269F: cmp dword ptr [rip + 0x1cbd60a], -1
+0x3BC26A6: jne 0x3bc2686
+0x3BC26A8: lea rax, [rip + 0x134dfa9]
+0x3BC26AF: mov qword ptr [rip + 0x1cbd5e2], rax
+0x3BC26B6: lea rsi, [rip + 0x1cbd5db]
+0x3BC26BD: movabs rax, 0x4e554c4c4e554c4c
+0x3BC26C7: mov qword ptr [rip + 0x1cbd5d2], rax
+0x3BC26CE: call 0x12be10
+0x3BC26D3: mov rax, qword ptr [rax + 0x10]
+0x3BC26D7: mov qword ptr [rip + 0x1cbd5ca], rax
+0x3BC26DE: lea r9, [rip + 0x14d4637]
+0x3BC26E5: mov rcx, rsi
+0x3BC26E8: mov edx, 0x70686c64
+0x3BC26ED: mov r8d, 0x6261736f
+0x3BC26F3: call 0x24bfcf0
+0x3BC26F8: lea rax, [rip + 0x14d4669]
+0x3BC26FF: mov qword ptr [rip + 0x1cbd592], rax
+0x3BC2706: lea rcx, [rip + 0x1cbd5a3]
+0x3BC270D: call 0x4940f90
+0x3BC2712: jmp 0x3bc2686
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION
+
+### 0x3BC2A20 — .?AVPLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：HAPPI。
+```asm
+0x3BC2A20: push rsi
+0x3BC2A21: sub rsp, 0x20
+0x3BC2A25: mov eax, dword ptr [rip + 0x1cbd2a5]
+0x3BC2A2B: mov ecx, dword ptr [rip + 0x1c52dc7]
+0x3BC2A31: mov rdx, qword ptr gs:[0x58]
+0x3BC2A3A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC2A3E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC2A44: jg 0x3bc2a53
+0x3BC2A46: lea rax, [rip + 0x1cbd26b]
+0x3BC2A4D: add rsp, 0x20
+0x3BC2A51: pop rsi
+0x3BC2A52: ret 
+0x3BC2A53: lea rcx, [rip + 0x1cbd276]
+0x3BC2A5A: call 0x4940df0
+0x3BC2A5F: cmp dword ptr [rip + 0x1cbd26a], -1
+0x3BC2A66: jne 0x3bc2a46
+0x3BC2A68: lea rax, [rip + 0x134dbe9]
+0x3BC2A6F: mov qword ptr [rip + 0x1cbd242], rax
+0x3BC2A76: lea rsi, [rip + 0x1cbd23b]
+0x3BC2A7D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC2A87: mov qword ptr [rip + 0x1cbd232], rax
+0x3BC2A8E: call 0x12be10
+0x3BC2A93: mov rax, qword ptr [rax + 0x10]
+0x3BC2A97: mov qword ptr [rip + 0x1cbd22a], rax
+0x3BC2A9E: lea r9, [rip + 0x14d4477]
+0x3BC2AA5: mov rcx, rsi
+0x3BC2AA8: mov edx, 0x70687074
+0x3BC2AAD: mov r8d, 0x6261736f
+0x3BC2AB3: call 0x24bfcf0
+0x3BC2AB8: lea rax, [rip + 0x14d44a9]
+0x3BC2ABF: mov qword ptr [rip + 0x1cbd1f2], rax
+0x3BC2AC6: lea rcx, [rip + 0x1cbd203]
+0x3BC2ACD: call 0x4940f90
+0x3BC2AD2: jmp 0x3bc2a46
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION
+
+### 0x3BE67A0 — .?AVPLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：PROGRESS。
+```asm
+0x3BE67A0: push rsi
+0x3BE67A1: sub rsp, 0x20
+0x3BE67A5: mov eax, dword ptr [rip + 0x1c99a15]
+0x3BE67AB: mov ecx, dword ptr [rip + 0x1c2f047]
+0x3BE67B1: mov rdx, qword ptr gs:[0x58]
+0x3BE67BA: mov rcx, qword ptr [rdx + rcx*8]
+0x3BE67BE: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BE67C4: jg 0x3be67d3
+0x3BE67C6: lea rax, [rip + 0x1c999db]
+0x3BE67CD: add rsp, 0x20
+0x3BE67D1: pop rsi
+0x3BE67D2: ret 
+0x3BE67D3: lea rcx, [rip + 0x1c999e6]
+0x3BE67DA: call 0x4940df0
+0x3BE67DF: cmp dword ptr [rip + 0x1c999da], -1
+0x3BE67E6: jne 0x3be67c6
+0x3BE67E8: lea rax, [rip + 0x1329e69]
+0x3BE67EF: mov qword ptr [rip + 0x1c999b2], rax
+0x3BE67F6: lea rsi, [rip + 0x1c999ab]
+0x3BE67FD: movabs rax, 0x4e554c4c4e554c4c
+0x3BE6807: mov qword ptr [rip + 0x1c999a2], rax
+0x3BE680E: call 0x12be10
+0x3BE6813: mov rax, qword ptr [rax + 0x10]
+0x3BE6817: mov qword ptr [rip + 0x1c9999a], rax
+0x3BE681E: lea r9, [rip + 0x14b6757]
+0x3BE6825: mov rcx, rsi
+0x3BE6828: mov edx, 0x70706f73
+0x3BE682D: mov r8d, 0x6261736f
+0x3BE6833: call 0x24bfcf0
+0x3BE6838: lea rax, [rip + 0x14b6779]
+0x3BE683F: mov qword ptr [rip + 0x1c99962], rax
+0x3BE6846: lea rcx, [rip + 0x1c99973]
+0x3BE684D: call 0x4940f90
+0x3BE6852: jmp 0x3be67c6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION
+
+### 0x3BC3010 — .?AVPLAYER_REST_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：REST。
+```asm
+0x3BC3010: push rsi
+0x3BC3011: sub rsp, 0x20
+0x3BC3015: mov eax, dword ptr [rip + 0x1cbccf5]
+0x3BC301B: mov ecx, dword ptr [rip + 0x1c527d7]
+0x3BC3021: mov rdx, qword ptr gs:[0x58]
+0x3BC302A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC302E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC3034: jg 0x3bc3043
+0x3BC3036: lea rax, [rip + 0x1cbccbb]
+0x3BC303D: add rsp, 0x20
+0x3BC3041: pop rsi
+0x3BC3042: ret 
+0x3BC3043: lea rcx, [rip + 0x1cbccc6]
+0x3BC304A: call 0x4940df0
+0x3BC304F: cmp dword ptr [rip + 0x1cbccba], -1
+0x3BC3056: jne 0x3bc3036
+0x3BC3058: lea rax, [rip + 0x134d5f9]
+0x3BC305F: mov qword ptr [rip + 0x1cbcc92], rax
+0x3BC3066: lea rsi, [rip + 0x1cbcc8b]
+0x3BC306D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC3077: mov qword ptr [rip + 0x1cbcc82], rax
+0x3BC307E: call 0x12be10
+0x3BC3083: mov rax, qword ptr [rax + 0x10]
+0x3BC3087: mov qword ptr [rip + 0x1cbcc7a], rax
+0x3BC308E: lea r9, [rip + 0x14d4277]
+0x3BC3095: mov rcx, rsi
+0x3BC3098: mov edx, 0x70726973
+0x3BC309D: mov r8d, 0x6261736f
+0x3BC30A3: call 0x24bfcf0
+0x3BC30A8: lea rax, [rip + 0x14d4299]
+0x3BC30AF: mov qword ptr [rip + 0x1cbcc42], rax
+0x3BC30B6: lea rcx, [rip + 0x1cbcc53]
+0x3BC30BD: call 0x4940f90
+0x3BC30C2: jmp 0x3bc3036
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_REST_INTERACTION_ADVICE_SUGGESTION
+
+### 0x3BE7520 — .?AVPLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：TRAIN。
+```asm
+0x3BE7520: push rsi
+0x3BE7521: sub rsp, 0x20
+0x3BE7525: mov eax, dword ptr [rip + 0x1c98cb5]
+0x3BE752B: mov ecx, dword ptr [rip + 0x1c2e2c7]
+0x3BE7531: mov rdx, qword ptr gs:[0x58]
+0x3BE753A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BE753E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BE7544: jg 0x3be7553
+0x3BE7546: lea rax, [rip + 0x1c98c7b]
+0x3BE754D: add rsp, 0x20
+0x3BE7551: pop rsi
+0x3BE7552: ret 
+0x3BE7553: lea rcx, [rip + 0x1c98c86]
+0x3BE755A: call 0x4940df0
+0x3BE755F: cmp dword ptr [rip + 0x1c98c7a], -1
+0x3BE7566: jne 0x3be7546
+0x3BE7568: lea rax, [rip + 0x13290e9]
+0x3BE756F: mov qword ptr [rip + 0x1c98c52], rax
+0x3BE7576: lea rsi, [rip + 0x1c98c4b]
+0x3BE757D: movabs rax, 0x4e554c4c4e554c4c
+0x3BE7587: mov qword ptr [rip + 0x1c98c42], rax
+0x3BE758E: call 0x12be10
+0x3BE7593: mov rax, qword ptr [rax + 0x10]
+0x3BE7597: mov qword ptr [rip + 0x1c98c3a], rax
+0x3BE759E: lea r9, [rip + 0x14b5c23]
+0x3BE75A5: mov rcx, rsi
+0x3BE75A8: mov edx, 0x70737473
+0x3BE75AD: mov r8d, 0x6261736f
+0x3BE75B3: call 0x24bfcf0
+0x3BE75B8: lea rax, [rip + 0x14b5c49]
+0x3BE75BF: mov qword ptr [rip + 0x1c98c02], rax
+0x3BE75C6: lea rcx, [rip + 0x1c98c13]
+0x3BE75CD: call 0x4940f90
+0x3BE75D2: jmp 0x3be7546
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION
+
+### 0x3BE8040 — .?AVPLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：TRAIN。
+```asm
+0x3BE8040: push rsi
+0x3BE8041: sub rsp, 0x20
+0x3BE8045: mov eax, dword ptr [rip + 0x1c981b5]
+0x3BE804B: mov ecx, dword ptr [rip + 0x1c2d7a7]
+0x3BE8051: mov rdx, qword ptr gs:[0x58]
+0x3BE805A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BE805E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BE8064: jg 0x3be8073
+0x3BE8066: lea rax, [rip + 0x1c9817b]
+0x3BE806D: add rsp, 0x20
+0x3BE8071: pop rsi
+0x3BE8072: ret 
+0x3BE8073: lea rcx, [rip + 0x1c98186]
+0x3BE807A: call 0x4940df0
+0x3BE807F: cmp dword ptr [rip + 0x1c9817a], -1
+0x3BE8086: jne 0x3be8066
+0x3BE8088: lea rax, [rip + 0x13285c9]
+0x3BE808F: mov qword ptr [rip + 0x1c98152], rax
+0x3BE8096: lea rsi, [rip + 0x1c9814b]
+0x3BE809D: movabs rax, 0x4e554c4c4e554c4c
+0x3BE80A7: mov qword ptr [rip + 0x1c98142], rax
+0x3BE80AE: call 0x12be10
+0x3BE80B3: mov rax, qword ptr [rax + 0x10]
+0x3BE80B7: mov qword ptr [rip + 0x1c9813a], rax
+0x3BE80BE: lea r9, [rip + 0x14b5307]
+0x3BE80C5: mov rcx, rsi
+0x3BE80C8: mov edx, 0x70737073
+0x3BE80CD: mov r8d, 0x6261736f
+0x3BE80D3: call 0x24bfcf0
+0x3BE80D8: lea rax, [rip + 0x14b5329]
+0x3BE80DF: mov qword ptr [rip + 0x1c98102], rax
+0x3BE80E6: lea rcx, [rip + 0x1c98113]
+0x3BE80ED: call 0x4940f90
+0x3BE80F2: jmp 0x3be8066
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION
+
+### 0x2E9A6D0 — .?AVPLAYER_TRAINING_FOCUS_NEWS_RESPONSE@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：TRAIN。
+```asm
+0x2E9A6D0: push rsi
+0x2E9A6D1: sub rsp, 0x20
+0x2E9A6D5: mov eax, dword ptr [rip + 0x29941f5]
+0x2E9A6DB: mov ecx, dword ptr [rip + 0x297b117]
+0x2E9A6E1: mov rdx, qword ptr gs:[0x58]
+0x2E9A6EA: mov rcx, qword ptr [rdx + rcx*8]
+0x2E9A6EE: cmp eax, dword ptr [rcx + 0x4b4]
+0x2E9A6F4: jg 0x2e9a703
+0x2E9A6F6: lea rax, [rip + 0x29941bb]
+0x2E9A6FD: add rsp, 0x20
+0x2E9A701: pop rsi
+0x2E9A702: ret 
+0x2E9A703: lea rcx, [rip + 0x29941c6]
+0x2E9A70A: call 0x4940df0
+0x2E9A70F: cmp dword ptr [rip + 0x29941ba], -1
+0x2E9A716: jne 0x2e9a6f6
+0x2E9A718: lea rax, [rip + 0x2075f39]
+0x2E9A71F: mov qword ptr [rip + 0x2994192], rax
+0x2E9A726: lea rsi, [rip + 0x299418b]
+0x2E9A72D: movabs rax, 0x4e554c4c4e554c4c
+0x2E9A737: mov qword ptr [rip + 0x2994182], rax
+0x2E9A73E: call 0x12be10
+0x2E9A743: mov rax, qword ptr [rax + 0x10]
+0x2E9A747: mov qword ptr [rip + 0x299417a], rax
+0x2E9A74E: lea r9, [rip + 0x21326fb]
+0x2E9A755: mov rcx, rsi
+0x2E9A758: mov edx, 0x70746672
+0x2E9A75D: mov r8d, 0x72657370
+0x2E9A763: call 0x24bfcf0
+0x2E9A768: lea rax, [rip + 0x2132719]
+0x2E9A76F: mov qword ptr [rip + 0x2994142], rax
+0x2E9A776: lea rcx, [rip + 0x2994153]
+0x2E9A77D: call 0x4940f90
+0x2E9A782: jmp 0x2e9a6f6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_TRAINING_FOCUS_NEWS_RESPONSE
+
+### 0x57F600 — .?AVPLAYER_TRAINING_UI_HANDLER_SERVER@game_plugin@@
+Callers 0；callees 418；RIP refs 11；字面字符串 0；线索：无。
+```asm
+0x57F600: push r15
+0x57F602: push r14
+0x57F604: push r13
+0x57F606: push r12
+0x57F608: push rsi
+0x57F609: push rdi
+0x57F60A: push rbp
+0x57F60B: push rbx
+0x57F60C: sub rsp, 0x1d8
+0x57F613: mov r15, r9
+0x57F616: mov rsi, r8
+0x57F619: mov ebx, edx
+0x57F61B: mov r14, rcx
+0x57F61E: mov rax, qword ptr [rip + 0x522e01b]
+0x57F625: xor rax, rsp
+0x57F628: mov qword ptr [rsp + 0x1d0], rax
+0x57F630: add r14, 0x10
+0x57F634: mov rcx, r14
+0x57F637: mov edx, 0x50657273
+0x57F63C: call 0x763d60
+0x57F641: test rax, rax
+0x57F644: je 0x580ec4
+0x57F64A: mov rdx, qword ptr [rax]
+0x57F64D: mov rcx, rax
+0x57F650: call qword ptr [rdx + 0x678]
+0x57F656: test rax, rax
+0x57F659: je 0x580ec4
+0x57F65F: mov rdi, rax
+0x57F662: mov rcx, r14
+0x57F665: mov edx, 0x50625059
+0x57F66A: call 0x763d60
+0x57F66F: test rax, rax
+0x57F672: je 0x580ec4
+0x57F678: mov rdx, qword ptr [rax]
+0x57F67B: mov rcx, rax
+0x57F67E: call qword ptr [rdx + 0x698]
+0x57F684: test rax, rax
+0x57F687: je 0x580ec4
+0x57F68D: cmp ebx, 0x57314673
+0x57F693: jg 0x57f6d2
+0x57F695: cmp ebx, 0x50424238
+0x57F69B: jle 0x57f713
+0x57F69D: cmp ebx, 0x50546965
+0x57F6A3: jle 0x57f7c0
+0x57F6A9: cmp ebx, 0x5367304d
+0x57F6AF: jg 0x57f952
+0x57F6B5: cmp ebx, 0x50546966
+0x57F6BB: je 0x57fa3b
+0x57F6C1: cmp ebx, 0x50747263
+0x57F6C7: je 0x57f96a
+0x57F6CD: jmp 0x580ec4
+0x57F6D2: cmp ebx, 0x71517575
+0x57F6D8: jle 0x57f78b
+0x57F6DE: cmp ebx, 0x74656f78
+0x57F6E4: jle 0x57f855
+0x57F6EA: cmp ebx, 0x77364b4c
+0x57F6F0: jg 0x57f9dd
+0x57F6F6: cmp ebx, 0x74656f79
+0x57F6FC: je 0x57fa0d
+0x57F702: cmp ebx, 0x7472656e
+0x57F708: je 0x57f96a
+0x57F70E: jmp 0x580ec4
+0x57F713: cmp ebx, 0x4878776f
+0x57F719: jg 0x57f900
+0x57F71F: cmp ebx, 0x42615577
+0x57F725: je 0x57fa0d
+0x57F72B: cmp ebx, 0x4658706f
+0x57F731: je 0x580794
+0x57F737: cmp ebx, 0x47696d34
+0x57F73D: jne 0x580ec4
+0x57F743: mov dword ptr [rsp + 0x190], 0x76c0001
+0x57F74E: lea rdx, [rsp + 0x190]
+0x57F756: mov rcx, rdi
+0x57F759: call 0x16392b0
+0x57F75E: test al, al
+0x57F760: je 0x580ec4
+0x57F766: call 0xfd8c40
+0x57F76B: lea rdi, [rsp + 0x1a8]
+0x57F773: lea r8, [rsp + 0x190]
+0x57F77B: mov rcx, rax
+0x57F77E: mov rdx, rdi
+0x57F781: call 0xfd8d30
+0x57F786: jmp 0x580eb1
+0x57F78B: cmp ebx, 0x69747562
+0x57F791: jg 0x57f929
+0x57F797: cmp ebx, 0x57314674
+0x57F79D: je 0x57fa0d
+0x57F7A3: cmp ebx, 0x63595471
+0x57F7A9: je 0x57fa0d
+0x57F7AF: cmp ebx, 0x63756c68
+0x57F7B5: je 0x57f96a
+0x57F7BB: jmp 0x580ec4
+0x57F7C0: cmp ebx, 0x50424239
+0x57F7C6: je 0x57f96a
+0x57F7CC: cmp ebx, 0x50546166
+0x57F7D2: je 0x58070e
+0x57F7D8: cmp ebx, 0x50546952
+0x57F7DE: jne 0x580ec4
+0x57F7E4: add rax, 0x440
+0x57F7EA: mov rcx, rax
+0x57F7ED: call 0xf1d0b0
+0x57F7F2: mov rcx, r15
+0x57F7F5: mov edx, 0x54746561
+0x57F7FA: mov r8b, 1
+0x57F7FD: call 0x764b10
+0x57F802: mov rcx, rax
+0x57F805: call 0xf1d340
+0x57F80A: mov rax, qword ptr [rdi + 8]
+0x57F80E: movsxd rax, dword ptr [rax + 4]
+0x57F812: lea rcx, [rdi + rax + 8]
+0x57F817: lea rdi, [rsp + 0x190]
+0x57F81F: mov rdx, rdi
+0x57F822: mov r8d, 0x50546952
+0x57F828: call 0x13edbd0
+0x57F82D: lea rbx, [rsp + 0x1a8]
+0x57F835: mov rcx, rbx
+0x57F838: mov rdx, rdi
+0x57F83B: call 0xa1bd60
+0x57F840: mov rcx, rdi
+0x57F843: call 0xa124e0
+0x57F848: lea rdi, [rsp + 0x190]
+0x57F850: jmp 0x581145
+0x57F855: cmp ebx, 0x71517576
+0x57F85B: je 0x57f96a
+0x57F861: cmp ebx, 0x72727474
+0x57F867: je 0x58074b
+0x57F86D: cmp ebx, 0x73595232
+0x57F873: jne 0x580ec4
+0x57F879: mov rbx, rax
+0x57F87C: mov rcx, r15
+0x57F87F: mov edx, 0x4a7a4a7a
+0x57F884: xor r8d, r8d
+0x57F887: call 0x7647a0
+0x57F88C: mov r14, rax
+0x57F88F: lea rcx, [rsp + 0x1a8]
+0x57F897: call 0xc2aa0
+0x57F89C: test r14, r14
+0x57F89F: je 0x580ef4
+0x57F8A5: mov rcx, rbx
+0x57F8A8: add rcx, 0x440
+0x57F8AF: call 0xf1d0b0
+0x57F8B4: mov byte ptr [rsp + 0x78], 0
+0x57F8B9: mov rax, qword ptr [rdi + 8]
+0x57F8BD: movsxd rax, dword ptr [rax + 4]
+0x57F8C1: lea rdx, [rdi + rax + 8]
+0x57F8C6: lea rax, [rsp + 0x70]
+0x57F8CB: mov qword ptr [rsp + 0x20], rax
+0x57F8D0: lea r9, [rsp + 0x158]
+0x57F8D8: mov rcx, rbx
+0x57F8DB: mov r8b, 0x52
+0x57F8DE: call 0x3096790
+0x57F8E3: cmp al, 2
+0x57F8E5: jne 0x580ffe
+0x57F8EB: mov rcx, qword ptr [rdi + 8]
+0x57F8EF: movsxd rcx, dword ptr [rcx + 8]
+0x57F8F3: mov r15, qword ptr [rdi + rcx + 0xa0]
+0x57F8FB: jmp 0x581001
+0x57F900: cmp ebx, 0x48787770
+0x57F906: je 0x57fa0d
+0x57F90C: cmp ebx, 0x49735669
+0x57F912: je 0x580e52
+0x57F918: cmp ebx, 0x4c4d366c
+0x57F91E: je 0x57fa0d
+0x57F924: jmp 0x580ec4
+0x57F929: cmp ebx, 0x69747563
+0x57F92F: je 0x57fe30
+0x57F935: cmp ebx, 0x6e336339
+0x57F93B: je 0x57fa0d
+0x57F941: cmp ebx, 0x706b6150
+0x57F947: je 0x57fa0d
+0x57F94D: jmp 0x580ec4
+0x57F952: cmp ebx, 0x5367304e
+0x57F958: je 0x57fa0d
+0x57F95E: cmp ebx, 0x54476b61
+0x57F964: jne 0x580ec4
+0x57F96A: mov rax, qword ptr [rdi + 8]
+0x57F96E: movsxd rax, dword ptr [rax + 4]
+0x57F972: lea rcx, [rdi + rax + 8]
+0x57F977: cmp ebx, 0x63756c67
+0x57F97D: jg 0x57f9ae
+0x57F97F: cmp ebx, 0x50424239
+0x57F985: je 0x580e7b
+0x57F98B: cmp ebx, 0x50747263
+0x57F991: je 0x580e93
+0x57F997: cmp ebx, 0x54476b61
+0x57F99D: jne 0x580e8b
+0x57F9A3: mov r8d, 0x50696177
+0x57F9A9: jmp 0x580ea1
+0x57F9AE: cmp ebx, 0x63756c68
+0x57F9B4: je 0x580e83
+0x57F9BA: cmp ebx, 0x71517576
+0x57F9C0: je 0x580e9b
+0x57F9C6: cmp ebx, 0x7472656e
+0x57F9CC: jne 0x580e8b
+0x57F9D2: mov r8d, 0x5054576c
+0x57F9D8: jmp 0x580ea1
+0x57F9DD: cmp ebx, 0x77364b4d
+0x57F9E3: je 0x57fa0d
+0x57F9E5: cmp ebx, 0x7a4c5373
+0x57F9EB: jne 0x580ec4
+0x57F9F1: lea rdx, [rip + 0x524a9c0]
+0x57F9F8: mov rcx, rdi
+0x57F9FB: xor r8d, r8d
+0x57F9FE: xor r9d, r9d
+0x57FA01: call 0x1639b20
+0x57FA06: xor al, 1
+0x57FA08: jmp 0x580e67
+0x57FA0D: mov rcx, rdi
+0x57FA10: mov edx, ebx
+0x57FA12: call 0x57f2a0
+0x57FA17: mov byte ptr [rsp + 0x190], al
+0x57FA1E: lea rdi, [rsp + 0x1a8]
+0x57FA26: lea rdx, [rsp + 0x190]
+0x57FA2E: mov rcx, rdi
+0x57FA31: call 0xa13960
+0x57FA36: jmp 0x580eb1
+0x57FA3B: mov r14, qword ptr [rdi + 0x130]
+0x57FA42: test r14, r14
+0x57FA45: je 0x580ec4
+0x57FA4B: mov rcx, qword ptr [rdi + 8]
+0x57FA4F: movsxd rcx, dword ptr [rcx + 4]
+0x57FA53: lea rcx, [rdi + rcx + 8]
+0x57FA58: mov rdx, rax
+0x57FA5B: mov rbx, rax
+0x57FA5E: call 0xfa7c70
+0x57FA63: test al, al
+0x57FA65: je 0x580ec4
+0x57FA6B: mov rcx, r15
+0x57FA6E: mov edx, 0x4a7a4a7a
+0x57FA73: xor r8d, r8d
+0x57FA76: call 0x7647a0
+0x57FA7B: mov qword ptr [rsp + 0x50], rax
+0x57FA80: lea r12, [rsp + 0x158]
+0x57FA88: mov rcx, r12
+0x57FA8B: call 0xa12480
+0x57FA90: mov rax, qword ptr [rdi + 8]
+0x57FA94: movsxd rax, dword ptr [rax + 4]
+0x57FA98: lea rcx, [rdi + rax + 8]
+0x57FA9D: mov rdx, rbx
+0x57FAA0: mov r8, r12
+0x57FAA3: call 0x2537740
+0x57FAA8: mov rcx, r12
+0x57FAAB: call 0xa13100
+0x57FAB0: mov rbx, rax
+0x57FAB3: mov rcx, rax
+0x57FAB6: mov edx, 0x69747563
+0x57FABB: call 0xa1ce30
+0x57FAC0: mov rcx, rax
+0x57FAC3: call 0xa12fe0
+0x57FAC8: mov r13d, eax
+0x57FACB: mov rcx, rbx
+0x57FACE: mov edx, 0x69744363
+0x57FAD3: call 0xa1ce30
+0x57FAD8: mov rcx, rax
+0x57FADB: call 0xa12fe0
+0x57FAE0: mov r15d, eax
+0x57FAE3: lea eax, [r15 + r15]
+0x57FAE7: movzx eax, al
+0x57FAEA: test r13b, r13b
+0x57FAED: mov ebp, 1
+0x57FAF2: cmove ebp, eax
+0x57FAF5: lea r12, [rsp + 0x1a8]
+0x57FAFD: mov rcx, r12
+0x57FB00: call 0xc2aa0
+0x57FB05: or r13b, r15b
+0x57FB08: xor r13b, 1
+0x57FB0C: lea r15, [rsp + 0x190]
+0x57FB14: mov rcx, r15
+0x57FB17: mov edx, r13d
+0x57FB1A: call 0xa126a0
+0x57FB1F: mov rcx, r12
+0x57FB22: mov edx, 0x59726156
+0x57FB27: mov r8, r15
+0x57FB2A: call 0xa1bfe0
+0x57FB2F: mov rcx, r15
+0x57FB32: call 0xa124e0
+0x57FB37: mov rcx, rbx
+0x57FB3A: mov edx, 0x69747265
+0x57FB3F: call 0xa1ce30
+0x57FB44: mov rcx, r12
+0x57FB47: mov edx, 0x4d7a6279
+0x57FB4C: mov r8, rax
+0x57FB4F: call 0xa1d310
+0x57FB54: mov rcx, rbx
+0x57FB57: mov edx, 0x736c7464
+0x57FB5C: call 0xa1ce30
+0x57FB61: mov rcx, r12
+0x57FB64: mov edx, 0x4875436f
+0x57FB69: mov r8, rax
+0x57FB6C: call 0xa1d310
+0x57FB71: mov rcx, rbx
+0x57FB74: mov edx, 0x4e504c5a
+0x57FB79: call 0xa1ce30
+0x57FB7E: mov rcx, r12
+0x57FB81: mov edx, 0x4e504c5a
+0x57FB86: mov r8, rax
+0x57FB89: call 0xa1d310
+0x57FB8E: mov rcx, rbx
+0x57FB91: mov edx, 0x54746561
+0x57FB96: call 0xa1ce30
+0x57FB9B: mov rcx, r12
+0x57FB9E: mov edx, 0x54746561
+0x57FBA3: mov r8, rax
+0x57FBA6: call 0xa1d310
+0x57FBAB: mov rcx, rbx
+0x57FBAE: mov edx, 0x696e7472
+0x57FBB3: call 0xa1ce30
+0x57FBB8: mov rcx, rax
+0x57FBBB: call 0xa12ff0
+0x57FBC0: mov r13d, eax
+0x57FBC3: mov rax, qword ptr [rdi]
+0x57FBC6: mov rcx, rdi
+0x57FBC9: call qword ptr [rax + 0x348]
+0x57FBCF: mov r15d, eax
+0x57FBD2: mov word ptr [rsp + 0xf8], 0
+0x57FBDC: mov rcx, qword ptr [rip + 0x528f80d]
+0x57FBE3: lea rax, [rsp + 0xf8]
+0x57FBEB: mov qword ptr [rsp + 0x20], rax
+0x57FBF0: mov qword ptr [rsp + 0x38], 0
+0x57FBF9: mov byte ptr [rsp + 0x30], 0
+0x57FBFE: mov byte ptr [rsp + 0x28], 1
+0x57FC03: mov rdx, rdi
+0x57FC06: mov r8, qword ptr [rsp + 0x50]
+0x57FC0B: mov r9, r14
+0x57FC0E: call 0x16d7670
+0x57FC13: cmp r15b, 0xf
+0x57FC17: mov byte ptr [rsp + 0x140], al
+0x57FC1E: mov byte ptr [rsp + 0x141], r13b
+0x57FC26: setge byte ptr [rsp + 0x142]
+0x57FC2E: mov qword ptr [rsp + 0x148], rdi
+0x57FC36: lea r14, [rsp + 0x140]
+0x57FC3E: lea rdi, [rsp + 0x190]
+0x57FC46: mov rcx, r14
+0x57FC49: mov rdx, rdi
+0x57FC4C: mov r8d, r13d
+0x57FC4F: call 0x5816c0
+0x57FC54: lea r15, [rsp + 0x170]
+0x57FC5C: mov rcx, r15
+0x57FC5F: mov rdx, rdi
+0x57FC62: call 0xa12cf0
+0x57FC67: mov rcx, r12
+0x57FC6A: mov edx, 0x72396d4c
+0x57FC6F: mov r8, r15
+0x57FC72: call 0xa1bfe0
+0x57FC77: mov rcx, r15
+0x57FC7A: call 0xa124e0
+0x57FC7F: mov rcx, rdi
+0x57FC82: call 0xa1bce0
+0x57FC87: lea rdi, [rsp + 0x190]
+0x57FC8F: mov rcx, rdi
+0x57FC92: mov edx, ebp
+0x57FC94: call 0xa126d0
+0x57FC99: mov rcx, r12
+0x57FC9C: mov edx, 0x34636462
+0x57FCA1: mov r8, rdi
+0x57FCA4: call 0xa1bfe0
+0x57FCA9: mov rcx, rdi
+0x57FCAC: call 0xa124e0
+0x57FCB1: mov rcx, rbx
+0x57FCB4: mov edx, 0x69747074
+0x57FCB9: call 0xa1ce30
+0x57FCBE: mov rcx, rax
+0x57FCC1: call 0xa130e0
+0x57FCC6: mov rdi, rax
+0x57FCC9: lea rbx, [rsp + 0x190]
+0x57FCD1: mov rcx, rbx
+0x57FCD4: call 0x150990
+0x57FCD9: mov rdx, qword ptr [rdi + 8]
+0x57FCDD: sub rdx, qword ptr [rdi]
+0x57FCE0: sar rdx, 3
+0x57FCE4: inc rdx
+0x57FCE7: mov rcx, rbx
+0x57FCEA: call 0x21dc30
+0x57FCEF: lea r15, [rsp + 0x170]
+0x57FCF7: mov rcx, r14
+0x57FCFA: mov rdx, r15
+0x57FCFD: mov r8b, 0xff
+0x57FD00: call 0x5816c0
+0x57FD05: lea r14, [rsp + 0x128]
+0x57FD0D: mov rcx, r14
+0x57FD10: mov rdx, r15
+0x57FD13: call 0xa12cf0
+0x57FD18: mov rcx, rbx
+0x57FD1B: mov rdx, r14
+0x57FD1E: call 0x150a70
+0x57FD23: mov rcx, r14
+0x57FD26: call 0xa124e0
+0x57FD2B: mov rcx, r15
+0x57FD2E: call 0xa1bce0
+0x57FD33: mov rax, qword ptr [rdi]
+0x57FD36: cmp qword ptr [rdi + 8], rax
+0x57FD3A: je 0x57fdb2
+0x57FD3C: xor r13d, r13d
+0x57FD3F: lea rbx, [rsp + 0x140]
+0x57FD47: lea r14, [rsp + 0x170]
+0x57FD4F: lea r15, [rsp + 0x128]
+0x57FD57: lea r12, [rsp + 0x190]
+0x57FD5F: mov rcx, qword ptr [rax + r13*8]
+0x57FD63: call 0xa12ff0
+0x57FD68: mov rcx, rbx
+0x57FD6B: mov rdx, r14
+0x57FD6E: mov r8d, eax
+0x57FD71: call 0x5816c0
+0x57FD76: mov rcx, r15
+0x57FD79: mov rdx, r14
+0x57FD7C: call 0xa12cf0
+0x57FD81: mov rcx, r12
+0x57FD84: mov rdx, r15
+0x57FD87: call 0x150a70
+0x57FD8C: mov rcx, r15
+0x57FD8F: call 0xa124e0
+0x57FD94: mov rcx, r14
+0x57FD97: call 0xa1bce0
+0x57FD9C: inc r13
+0x57FD9F: mov rax, qword ptr [rdi]
+0x57FDA2: mov rcx, qword ptr [rdi + 8]
+0x57FDA6: sub rcx, rax
+0x57FDA9: sar rcx, 3
+0x57FDAD: cmp r13, rcx
+0x57FDB0: jb 0x57fd5f
+0x57FDB2: lea rbx, [rsp + 0x170]
+0x57FDBA: lea rdi, [rsp + 0x190]
+0x57FDC2: mov rcx, rbx
+0x57FDC5: mov rdx, rdi
+0x57FDC8: call 0xa12b00
+0x57FDCD: lea r14, [rsp + 0x1a8]
+0x57FDD5: mov rcx, r14
+0x57FDD8: mov edx, 0x44616d43
+0x57FDDD: mov r8, rbx
+0x57FDE0: call 0xa1bfe0
+0x57FDE5: mov rcx, rbx
+0x57FDE8: call 0xa124e0
+0x57FDED: lea rbx, [rsp + 0x170]
+0x57FDF5: mov rcx, rbx
+0x57FDF8: mov rdx, r14
+0x57FDFB: call 0xa12cf0
+0x57FE00: mov rcx, rsi
+0x57FE03: mov rdx, rbx
+0x57FE06: call 0xa12ec0
+0x57FE0B: mov rcx, rbx
+0x57FE0E: call 0xa124e0
+0x57FE13: mov rcx, rdi
+0x57FE16: call 0xa18ed0
+0x57FE1B: mov rcx, r14
+0x57FE1E: call 0xa1bce0
+0x57FE23: lea rcx, [rsp + 0x158]
+0x57FE2B: jmp 0x580ebf
+0x57FE30: mov rcx, r15
+0x57FE33: mov edx, 0x4a7a4a7a
+0x57FE38: mov r8b, 1
+0x57FE3B: mov qword ptr [rsp + 0x50], rax
+0x57FE40: call 0x7647a0
+0x57FE45: test rax, rax
+0x57FE48: je 0x580ec4
+0x57FE4E: mov rbx, rax
+0x57FE51: mov rax, qword ptr [rdi + 8]
+0x57FE55: movsxd rax, dword ptr [rax + 4]
+0x57FE59: lea rcx, [rdi + rax + 8]
+0x57FE5E: call 0xf93a60
+0x57FE63: test rax, rax
+0x57FE66: je 0x580ec4
+0x57FE6C: mov r14, rax
+0x57FE6F: mov rcx, rdi
+0x57FE72: mov rdx, rax
+0x57FE75: call 0x1c23430
+0x57FE7A: test al, al
+0x57FE7C: jne 0x580ec4
+0x57FE82: mov qword ptr [rsp + 0x68], r14
+0x57FE87: mov dword ptr [rsp + 0xf4], 0xff0000
+0x57FE92: mov byte ptr [rsp + 0xf2], 0xff
+0x57FE9A: mov dword ptr [rsp + 0xee], 0xff0000
+0x57FEA5: mov byte ptr [rsp + 0xec], 0xff
+0x57FEAD: mov dword ptr [rsp + 0xe8], 0xff0000
+0x57FEB8: mov byte ptr [rsp + 0xe6], 0xff
+0x57FEC0: mov dword ptr [rsp + 0xe2], 0xff0000
+0x57FECB: mov byte ptr [rsp + 0xe0], 0xff
+0x57FED3: mov word ptr [rsp + 0xde], 0
+0x57FEDD: lea rax, [rsp + 0xde]
+0x57FEE5: mov qword ptr [rsp + 0x40], rax
+0x57FEEA: lea rax, [rsp + 0xe0]
+0x57FEF2: mov qword ptr [rsp + 0x28], rax
+0x57FEF7: lea rax, [rsp + 0xe6]
+0x57FEFF: mov qword ptr [rsp + 0x20], rax
+0x57FF04: mov byte ptr [rsp + 0x38], 0
+0x57FF09: mov byte ptr [rsp + 0x30], 0
+0x57FF0E: lea r8, [rsp + 0xf2]
+0x57FF16: lea r9, [rsp + 0xec]
+0x57FF1E: mov rcx, rdi
+0x57FF21: mov rdx, rbx
+0x57FF24: call 0x16c6f70
+0x57FF29: mov word ptr [rsp + 0x5e], ax
+0x57FF2E: cmp qword ptr [rip + 0x528ebba], 0
+0x57FF36: jne 0x57ff44
+0x57FF38: call 0x1120
+0x57FF3D: mov qword ptr [rip + 0x528ebac], rax
+0x57FF44: xorps xmm0, xmm0
+0x57FF47: movaps xmmword ptr [rsp + 0x170], xmm0
+0x57FF4F: mov qword ptr [rsp + 0x180], 0
+0x57FF5B: lea r8, [rsp + 0x170]
+0x57FF63: mov rcx, rdi
+0x57FF66: mov qword ptr [rsp + 0x60], rbx
+0x57FF6B: mov rdx, rbx
+0x57FF6E: call 0x1663d20
+0x57FF73: lea rcx, [rsp + 0x158]
+0x57FF7B: call 0x150990
+0x57FF80: mov rax, qword ptr [rsp + 0x170]
+0x57FF88: cmp rax, qword ptr [rsp + 0x178]
+0x57FF90: je 0x58150b
+0x57FF96: lea rcx, [rsp + 0x140]
+0x57FF9E: call 0x150990
+0x57FFA3: lea r14, [rsp + 0x128]
+0x57FFAB: mov rcx, r14
+0x57FFAE: call 0x150990
+0x57FFB3: mov r15, qword ptr [rsp + 0x170]
+0x57FFBB: mov rbx, qword ptr [rsp + 0x178]
+0x57FFC3: cmp r15, rbx
+0x57FFC6: je 0x5800e8
+0x57FFCC: lea r13, [rsp + 0x190]
+0x57FFD4: lea rbp, [rsp + 0x1a8]
+0x57FFDC: mov rcx, r13
+0x57FFDF: call 0xc2aa0
+0x57FFE4: mov rcx, rbp
+0x57FFE7: call 0xfd2bf0
+0x57FFEC: mov rcx, rbp
+0x57FFEF: xor edx, edx
+0x57FFF1: call 0xfd3670
+0x57FFF6: mov rcx, r15
+0x57FFF9: lea rdx, [rsp + 0x1c0]
+0x580001: call 0x15fae20
+0x580006: lea r12, [rsp + 0xf8]
+0x58000E: mov rcx, r12
+0x580011: call 0xa12480
+0x580016: call 0xa33810
+0x58001B: mov rcx, rax
+0x58001E: mov rdx, r12
+0x580021: mov r8, rbp
+0x580024: call 0xa34830
+0x580029: mov rcx, rbp
+0x58002C: call 0xfd3bd0
+0x580031: mov rcx, r13
+0x580034: mov edx, 0x61747472
+0x580039: mov r8, r12
+0x58003C: call 0xa1bfe0
+0x580041: mov rcx, r12
+0x580044: call 0xa124e0
+0x580049: movzx edx, byte ptr [r15 + 4]
+0x58004E: mov rcx, rdi
+0x580051: call 0x161e370
+0x580056: mov rcx, rbp
+0x580059: mov edx, eax
+0x58005B: call 0xa126d0
+0x580060: mov rcx, r13
+0x580063: mov edx, 0x76616c75
+0x580068: mov r8, rbp
+0x58006B: call 0xa1bfe0
+0x580070: mov rcx, rbp
+0x580073: call 0xa124e0
+0x580078: movzx edx, word ptr [r15 + 2]
+0x58007D: mov rcx, rbp
+0x580080: call 0xa12730
+0x580085: mov rcx, r13
+0x580088: mov edx, 0x7372746f
+0x58008D: mov r8, rbp
+0x580090: call 0xa1bfe0
+0x580095: mov rcx, rbp
+0x580098: call 0xa124e0
+0x58009D: cmp word ptr [r15 + 2], 0
+0x5800A3: mov r12, r14
+0x5800A6: lea rax, [rsp + 0x140]
+0x5800AE: cmovg r14, rax
+0x5800B2: mov rcx, rbp
+0x5800B5: mov rdx, r13
+0x5800B8: call 0xa12cf0
+0x5800BD: mov rcx, r14
+0x5800C0: mov r14, r12
+0x5800C3: mov rdx, rbp
+0x5800C6: call 0x150a70
+0x5800CB: mov rcx, rbp
+0x5800CE: call 0xa124e0
+0x5800D3: mov rcx, r13
+0x5800D6: call 0xa1bce0
+0x5800DB: add r15, 6
+0x5800DF: cmp r15, rbx
+0x5800E2: jne 0x57ffdc
+0x5800E8: mov rcx, qword ptr [rsp + 0x140]
+0x5800F0: mov rdx, qword ptr [rsp + 0x148]
+0x5800F8: mov r8, rdx
+0x5800FB: sub r8, rcx
+0x5800FE: sar r8, 3
+0x580102: call 0x5823b0
+0x580107: mov rcx, qword ptr [rsp + 0x128]
+0x58010F: mov rdx, qword ptr [rsp + 0x130]
+0x580117: mov r8, rdx
+0x58011A: sub r8, rcx
+0x58011D: sar r8, 3
+0x580121: call 0x5830e0
+0x580126: lea rbx, [rsp + 0x1a8]
+0x58012E: mov rcx, rbx
+0x580131: call 0xc2aa0
+0x580136: lea r14, [rsp + 0x190]
+0x58013E: lea rdx, [rsp + 0x140]
+0x580146: mov rcx, r14
+0x580149: call 0xa12b00
+0x58014E: mov rcx, rbx
+0x580151: mov edx, 0x69744363
+0x580156: mov r8, r14
+0x580159: call 0xa1bfe0
+0x58015E: mov rcx, r14
+0x580161: call 0xa124e0
+0x580166: lea r14, [rsp + 0x190]
+0x58016E: lea rdx, [rsp + 0x128]
+0x580176: mov rcx, r14
+0x580179: call 0xa12b00
+0x58017E: mov rcx, rbx
+0x580181: mov edx, 0x4b71574a
+0x580186: mov r8, r14
+0x580189: call 0xa1bfe0
+0x58018E: mov rcx, r14
+0x580191: call 0xa124e0
+0x580196: lea r14, [rsp + 0x190]
+0x58019E: lea rdx, [rsp + 0x158]
+0x5801A6: mov rcx, r14
+0x5801A9: call 0xa12b00
+0x5801AE: mov rcx, rbx
+0x5801B1: mov edx, 0x644d7049
+0x5801B6: mov r8, r14
+0x5801B9: call 0xa1bfe0
+0x5801BE: mov rcx, r14
+0x5801C1: call 0xa124e0
+0x5801C6: movzx edx, word ptr [rsp + 0xde]
+0x5801CE: lea r14, [rsp + 0x190]
+0x5801D6: mov rcx, r14
+0x5801D9: call 0xa12730
+0x5801DE: mov rcx, rbx
+0x5801E1: mov edx, 0x70554654
+0x5801E6: mov r8, r14
+0x5801E9: call 0xa1bfe0
+0x5801EE: mov rcx, r14
+0x5801F1: call 0xa124e0
+0x5801F6: lea r14, [rsp + 0x190]
+0x5801FE: mov rcx, r14
+0x580201: movzx edx, word ptr [rsp + 0x5e]
+0x580206: call 0xa12730
+0x58020B: mov rcx, rbx
+0x58020E: mov edx, 0x4e466a51
+0x580213: mov r8, r14
+0x580216: call 0xa1bfe0
+0x58021B: mov rcx, r14
+0x58021E: call 0xa124e0
+0x580223: mov rbx, qword ptr [rdi + 0x1b0]
+0x58022A: test rbx, rbx
+0x58022D: je 0x5803ab
+0x580233: mov rcx, rbx
+0x580236: mov dl, 8
+0x580238: call 0x2e7da50
+0x58023D: test rax, rax
+0x580240: jne 0x580365
+0x580246: mov rcx, rbx
+0x580249: mov dl, 0x15
+0x58024B: call 0x2e7da50
+0x580250: test rax, rax
+0x580253: jne 0x580365
+0x580259: mov rcx, rbx
+0x58025C: mov dl, 0x26
+0x58025E: call 0x2e7da50
+0x580263: test rax, rax
+0x580266: jne 0x580365
+0x58026C: mov rcx, rbx
+0x58026F: mov dl, 0xa
+0x580271: call 0x2e7da50
+0x580276: test rax, rax
+0x580279: jne 0x580365
+0x58027F: mov rcx, rbx
+0x580282: mov dl, 9
+0x580284: call 0x2e7da50
+0x580289: test rax, rax
+0x58028C: jne 0x580365
+0x580292: mov rcx, rbx
+0x580295: mov dl, 0xb
+0x580297: call 0x2e7da50
+0x58029C: test rax, rax
+0x58029F: jne 0x580365
+0x5802A5: mov rcx, rbx
+0x5802A8: mov dl, 0xc
+0x5802AA: call 0x2e7da50
+0x5802AF: test rax, rax
+0x5802B2: jne 0x580365
+0x5802B8: mov rcx, rbx
+0x5802BB: mov dl, 6
+0x5802BD: call 0x2e7da50
+0x5802C2: test rax, rax
+0x5802C5: jne 0x580365
+0x5802CB: mov rcx, rbx
+0x5802CE: mov dl, 7
+0x5802D0: call 0x2e7da50
+0x5802D5: test rax, rax
+0x5802D8: jne 0x580365
+0x5802DE: mov rcx, rbx
+0x5802E1: mov dl, 0xd
+0x5802E3: call 0x2e7da50
+0x5802E8: test rax, rax
+0x5802EB: jne 0x580365
+0x5802ED: mov rcx, rbx
+0x5802F0: mov dl, 0x25
+0x5802F2: call 0x2e7da50
+0x5802F7: test rax, rax
+0x5802FA: jne 0x580365
+0x5802FC: mov rcx, rbx
+0x5802FF: mov dl, 0x10
+0x580301: call 0x2e7da50
+0x580306: test rax, rax
+0x580309: jne 0x580365
+0x58030B: mov rcx, rbx
+0x58030E: mov dl, 0xe
+0x580310: call 0x2e7da50
+0x580315: test rax, rax
+0x580318: jne 0x580365
+0x58031A: mov rcx, rbx
+0x58031D: mov dl, 0xf
+0x58031F: call 0x2e7da50
+0x580324: test rax, rax
+0x580327: jne 0x580365
+0x580329: mov rcx, rbx
+0x58032C: mov dl, 0x1f
+0x58032E: call 0x2e7da50
+0x580333: test rax, rax
+0x580336: jne 0x580365
+0x580338: mov rcx, rbx
+0x58033B: mov dl, 0x27
+0x58033D: call 0x2e7da50
+0x580342: test rax, rax
+0x580345: jne 0x580365
+0x580347: mov rcx, rbx
+0x58034A: mov dl, 0x20
+0x58034C: call 0x2e7da50
+0x580351: test rax, rax
+0x580354: jne 0x580365
+0x580356: mov rcx, rbx
+0x580359: mov dl, 1
+0x58035B: call 0x2e7da50
+0x580360: test rax, rax
+0x580363: je 0x5803ab
+0x580365: mov dword ptr [rsp + 0xf8], 0
+0x580370: lea rbx, [rsp + 0x190]
+0x580378: lea r9, [rsp + 0xf8]
+0x580380: mov rcx, rbx
+0x580383: mov rdx, rax
+0x580386: xor r8d, r8d
+0x580389: call 0x55ccf0
+0x58038E: lea rcx, [rsp + 0x1a8]
+0x580396: mov edx, 0x6974726d
+0x58039B: mov r8, rbx
+0x58039E: call 0xa1bfe0
+0x5803A3: mov rcx, rbx
+0x5803A6: call 0xa124e0
+0x5803AB: lea rbx, [rsp + 0x190]
+0x5803B3: mov rcx, rbx
+0x5803B6: call 0x150990
+0x5803BB: mov rcx, rdi
+0x5803BE: mov rdx, rbx
+0x5803C1: call 0x1653e40
+0x5803C6: lea r14, [rsp + 0xf8]
+0x5803CE: mov rcx, r14
+0x5803D1: mov rdx, rbx
+0x5803D4: call 0xa12b00
+0x5803D9: lea rbx, [rsp + 0x1a8]
+0x5803E1: mov rcx, rbx
+0x5803E4: mov edx, 0x41507248
+0x5803E9: mov r8, r14
+0x5803EC: call 0xa1bfe0
+0x5803F1: mov rcx, r14
+0x5803F4: call 0xa124e0
+0x5803F9: mov rcx, rdi
+0x5803FC: call 0x1c3bfc0
+0x580401: mov rcx, qword ptr [rsp + 0x68]
+0x580406: mov edx, eax
+0x580408: call 0x10db510
+0x58040D: mov r14, rax
+0x580410: call 0xfd8c40
+0x580415: lea r15, [rsp + 0xf8]
+0x58041D: mov rcx, rax
+0x580420: mov rdx, r15
+0x580423: mov r8, r14
+0x580426: call 0xfd8d30
+0x58042B: mov rcx, rbx
+0x58042E: mov edx, 0x50635364
+0x580433: mov r8, r15
+0x580436: call 0xa1bfe0
+0x58043B: mov rcx, r15
+0x58043E: call 0xa124e0
+0x580443: mov r15, qword ptr [rip + 0x5292c0e]
+0x58044A: lea rcx, [rsp + 0xf8]
+0x580452: call 0x150990
+0x580457: lea rcx, [rsp + 0xc0]
+0x58045F: call 0x150990
+0x580464: mov byte ptr [rsp + 0xbf], 0
+0x58046C: mov qword ptr [rsp + 0xa0], 0x2f
+0x580478: mov rax, qword ptr [rsp + 0x108]
+0x580480: sub rax, qword ptr [rsp + 0xf8]
+0x580488: cmp rax, 0x177
+0x58048E: ja 0x5804a5
+0x580490: lea rcx, [rsp + 0xf8]
+0x580498: lea rdx, [rsp + 0xa0]
+0x5804A0: call 0x224f30
+0x5804A5: add qword ptr [rsp + 0x50], 0x440
+0x5804AE: xor ebp, ebp
+0x5804B0: lea r12, [rsp + 0xa0]
+0x5804B8: lea rbx, [rsp + 0x110]
+0x5804C0: lea r14, [rsp + 0xc0]
+0x5804C8: lea r13, [rsp + 0xf8]
+0x5804D0: jmp 0x5805bb
+0x5804D5: mov rcx, rbx
+0x5804D8: xor edx, edx
+0x5804DA: call 0xa12790
+0x5804DF: mov rcx, r12
+0x5804E2: mov edx, 0x7074766c
+0x5804E7: mov r8, rbx
+0x5804EA: call 0xa1bfe0
+0x5804EF: mov rcx, rbx
+0x5804F2: call 0xa124e0
+0x5804F7: mov rcx, rbx
+0x5804FA: xor edx, edx
+0x5804FC: call 0xa12790
+0x580501: mov rcx, r12
+0x580504: mov edx, 0x44667a45
+0x580509: mov r8, rbx
+0x58050C: call 0xa1bfe0
+0x580511: mov rcx, rbx
+0x580514: call 0xa124e0
+0x580519: mov rcx, rbx
+0x58051C: xor edx, edx
+0x58051E: call 0xa12790
+0x580523: mov rcx, r12
+0x580526: mov edx, 0x31784d38
+0x58052B: mov r8, rbx
+0x58052E: call 0xa1bfe0
+0x580533: mov rcx, rbx
+0x580536: call 0xa124e0
+0x58053B: mov byte ptr [rsp + 0x80], bpl
+0x580543: mov rcx, rbx
+0x580546: lea rdx, [rsp + 0x80]
+0x58054E: call 0xa13960
+0x580553: mov rcx, r12
+0x580556: mov edx, 0x74797065
+0x58055B: mov r8, rbx
+0x58055E: call 0xa1bfe0
+0x580563: mov rcx, rbx
+0x580566: call 0xa124e0
+0x58056B: mov rcx, rbx
+0x58056E: mov dl, 0x14
+0x580570: call 0xa126d0
+0x580575: mov rcx, r14
+0x580578: mov rdx, rbx
+0x58057B: call 0x150a70
+0x580580: mov rcx, rbx
+0x580583: call 0xa124e0
+0x580588: mov rcx, rbx
+0x58058B: mov rdx, r12
+0x58058E: call 0xa12cf0
+0x580593: mov rcx, r13
+0x580596: mov rdx, rbx
+0x580599: call 0x150a70
+0x58059E: mov rcx, rbx
+0x5805A1: call 0xa124e0
+0x5805A6: mov rcx, r12
+0x5805A9: call 0xa1bce0
+0x5805AE: inc bpl
+0x5805B1: cmp bpl, 0x2f
+0x5805B5: je 0x581170
+0x5805BB: mov rcx, r12
+0x5805BE: call 0xc2aa0
+0x5805C3: lea rax, [rsp + 0xbf]
+0x5805CB: mov qword ptr [rsp + 0x20], rax
+0x5805D0: mov rcx, r15
+0x5805D3: mov rdx, qword ptr [rsp + 0x50]
+0x5805D8: mov r8, rdi
+0x5805DB: mov r9d, ebp
+0x5805DE: call 0x315f100
+0x5805E3: cmp al, 2
+0x5805E5: jne 0x5804d5
+0x5805EB: mov word ptr [rsp + 0x80], 0xffff
+0x5805F5: mov byte ptr [rsp + 0x82], 0xff
+0x5805FD: mov byte ptr [rsp + 0x98], 0
+0x580605: mov rcx, qword ptr [rsp + 0x60]
+0x58060A: mov rax, qword ptr [rcx]
+0x58060D: movsxd rax, dword ptr [rax + 4]
+0x580611: add rax, rcx
+0x580614: lea rcx, [rsp + 0x90]
+0x58061C: mov qword ptr [rsp + 0x30], rcx
+0x580621: mov qword ptr [rsp + 0x28], rax
+0x580626: mov byte ptr [rsp + 0x20], bpl
+0x58062B: mov rcx, r15
+0x58062E: lea rdx, [rsp + 0x80]
+0x580636: mov r8, qword ptr [rsp + 0x50]
+0x58063B: mov r9, rdi
+0x58063E: call 0x315f1f0
+0x580643: movzx edx, byte ptr [rsp + 0x82]
+0x58064B: mov rcx, rbx
+0x58064E: call 0xa126d0
+0x580653: mov rcx, r12
+0x580656: mov edx, 0x7074766c
+0x58065B: mov r8, rbx
+0x58065E: call 0xa1bfe0
+0x580663: mov rcx, rbx
+0x580666: call 0xa124e0
+0x58066B: movzx edx, byte ptr [rsp + 0x80]
+0x580673: mov rcx, rbx
+0x580676: call 0xa126d0
+0x58067B: mov rcx, r12
+0x58067E: mov edx, 0x44667a45
+0x580683: mov r8, rbx
+0x580686: call 0xa1bfe0
+0x58068B: mov rcx, rbx
+0x58068E: call 0xa124e0
+0x580693: movzx edx, byte ptr [rsp + 0x81]
+0x58069B: mov rcx, rbx
+0x58069E: call 0xa126d0
+0x5806A3: mov rcx, r12
+0x5806A6: mov edx, 0x31784d38
+0x5806AB: mov r8, rbx
+0x5806AE: call 0xa1bfe0
+0x5806B3: mov rcx, rbx
+0x5806B6: call 0xa124e0
+0x5806BB: mov byte ptr [rsp + 0x1cf], bpl
+0x5806C3: mov rcx, rbx
+0x5806C6: lea rdx, [rsp + 0x1cf]
+0x5806CE: call 0xa13960
+0x5806D3: mov rcx, r12
+0x5806D6: mov edx, 0x74797065
+0x5806DB: mov r8, rbx
+0x5806DE: call 0xa1bfe0
+0x5806E3: mov rcx, rbx
+0x5806E6: call 0xa124e0
+0x5806EB: movsx r8d, word ptr [rsp + 0xde]
+0x5806F4: mov rcx, rdi
+0x5806F7: mov edx, ebp
+0x5806F9: call 0x16e17f0
+0x5806FE: mov rcx, rbx
+0x580701: movaps xmm1, xmm0
+0x580704: call 0xa12850
+0x580709: jmp 0x580575
+0x58070E: mov rcx, qword ptr [rdi + 8]
+0x580712: movsxd rcx, dword ptr [rcx + 4]
+0x580716: lea rcx, [rdi + rcx + 8]
+0x58071B: mov rdx, rax
+0x58071E: mov rbx, rax
+0x580721: call 0xfa7c70
+0x580726: test al, al
+0x580728: je 0x580ec4
+0x58072E: mov rdx, rbx
+0x580731: mov rax, qword ptr [rdi + 8]
+0x580735: movsxd rax, dword ptr [rax + 4]
+0x580739: lea rcx, [rdi + rax + 8]
+0x58073E: mov r8, rsi
+0x580741: call 0x2537740
+0x580746: jmp 0x580ec4
+0x58074B: add rax, 0x440
+0x580751: mov rcx, rax
+0x580754: call 0xfa3300
+0x580759: mov rcx, qword ptr [rip + 0x528ec90]
+0x580760: mov qword ptr [rsp + 0x20], rax
+0x580765: mov qword ptr [rsp + 0x28], 0
+0x58076E: mov rdx, rdi
+0x580771: xor r8d, r8d
+0x580774: xor r9d, r9d
+0x580777: call 0x16839f0
+0x58077C: lea rdi, [rsp + 0x1a8]
+0x580784: mov rcx, rdi
+0x580787: movaps xmm1, xmm0
+0x58078A: call 0xa12850
+0x58078F: jmp 0x580eb1
+0x580794: mov r14, qword ptr [rdi + 0x130]
+0x58079B: test r14, r14
+0x58079E: je 0x580ec4
+0x5807A4: mov rcx, r15
+0x5807A7: mov edx, 0x4a7a4a7a
+0x5807AC: xor r8d, r8d
+0x5807AF: mov r12, rax
+0x5807B2: call 0x7647a0
+0x5807B7: mov qword ptr [rsp + 0x50], rax
+0x5807BC: lea rcx, [rsp + 0xc0]
+0x5807C4: call 0xa12480
+0x5807C9: mov rax, qword ptr [rdi + 8]
+0x5807CD: movsxd rax, dword ptr [rax + 4]
+0x5807D1: lea rcx, [rdi + rax + 8]
+0x5807D6: mov rbx, r12
+0x5807D9: mov rdx, r12
+0x5807DC: call 0xfa7c70
+0x5807E1: test al, al
+0x5807E3: je 0x580802
+0x5807E5: mov rax, qword ptr [rdi + 8]
+0x5807E9: movsxd rax, dword ptr [rax + 4]
+0x5807ED: lea rcx, [rdi + rax + 8]
+0x5807F2: lea r8, [rsp + 0xc0]
+0x5807FA: mov rdx, rbx
+0x5807FD: call 0x2537740
+0x580802: lea rcx, [rsp + 0xc0]
+0x58080A: call 0xa13100
+0x58080F: mov rbx, rax
+0x580812: mov rcx, rax
+0x580815: mov edx, 0x69747563
+0x58081A: call 0xa1ce30
+0x58081F: mov rcx, rax
+0x580822: call 0xa12fe0
+0x580827: mov r13d, eax
+0x58082A: mov rcx, rbx
+0x58082D: mov edx, 0x69744363
+0x580832: call 0xa1ce30
+0x580837: mov rcx, rax
+0x58083A: call 0xa12fe0
+0x58083F: mov r15d, eax
+0x580842: lea eax, [r15 + r15]
+0x580846: movzx eax, al
+0x580849: test r13b, r13b
+0x58084C: mov ebp, 1
+0x580851: cmove ebp, eax
+0x580854: lea r12, [rsp + 0x1a8]
+0x58085C: mov rcx, r12
+0x58085F: call 0xc2aa0
+0x580864: or r13b, r15b
+0x580867: xor r13b, 1
+0x58086B: lea r15, [rsp + 0x190]
+0x580873: mov rcx, r15
+0x580876: mov edx, r13d
+0x580879: call 0xa126a0
+0x58087E: mov rcx, r12
+0x580881: mov edx, 0x59726156
+0x580886: mov r8, r15
+0x580889: call 0xa1bfe0
+0x58088E: mov rcx, r15
+0x580891: call 0xa124e0
+0x580896: mov rcx, rbx
+0x580899: mov edx, 0x69747265
+0x58089E: call 0xa1ce30
+0x5808A3: mov rcx, r12
+0x5808A6: mov edx, 0x4d7a6279
+0x5808AB: mov r8, rax
+0x5808AE: call 0xa1d310
+0x5808B3: mov rcx, rbx
+0x5808B6: mov edx, 0x736c7464
+0x5808BB: call 0xa1ce30
+0x5808C0: mov rcx, r12
+0x5808C3: mov edx, 0x4875436f
+0x5808C8: mov r8, rax
+0x5808CB: call 0xa1d310
+0x5808D0: mov rcx, rbx
+0x5808D3: mov edx, 0x4e504c5a
+0x5808D8: call 0xa1ce30
+0x5808DD: mov rcx, r12
+0x5808E0: mov edx, 0x4e504c5a
+0x5808E5: mov r8, rax
+0x5808E8: call 0xa1d310
+0x5808ED: mov rcx, rbx
+0x5808F0: mov edx, 0x54746561
+0x5808F5: call 0xa1ce30
+0x5808FA: mov rcx, r12
+0x5808FD: mov edx, 0x54746561
+0x580902: mov r8, rax
+0x580905: call 0xa1d310
+0x58090A: mov rcx, rbx
+0x58090D: mov edx, 0x696e4f4f
+0x580912: call 0xa1ce30
+0x580917: mov rcx, rax
+0x58091A: call 0xa13010
+0x58091F: mov r15d, eax
+0x580922: mov rcx, qword ptr [rip + 0x528eac7]
+0x580929: mov byte ptr [rsp + 0x28], 0
+0x58092E: mov byte ptr [rsp + 0x20], 1
+0x580933: mov rdx, rdi
+0x580936: mov r8, qword ptr [rsp + 0x50]
+0x58093B: mov r9, r14
+0x58093E: call 0x16d90b0
+0x580943: mov word ptr [rsp + 0xa0], ax
+0x58094B: mov word ptr [rsp + 0xa2], r15w
+0x580954: mov qword ptr [rsp + 0xa8], rdi
+0x58095C: lea rcx, [rsp + 0xa0]
+0x580964: lea r14, [rsp + 0x190]
+0x58096C: mov rdx, r14
+0x58096F: mov r8d, r15d
+0x580972: call 0x5818e0
+0x580977: lea r15, [rsp + 0x170]
+0x58097F: mov rcx, r15
+0x580982: mov rdx, r14
+0x580985: call 0xa12cf0
+0x58098A: mov rcx, r12
+0x58098D: mov edx, 0x304d4732
+0x580992: mov r8, r15
+0x580995: call 0xa1bfe0
+0x58099A: mov rcx, r15
+0x58099D: call 0xa124e0
+0x5809A2: mov rcx, r14
+0x5809A5: call 0xa1bce0
+0x5809AA: lea r14, [rsp + 0x190]
+0x5809B2: mov rcx, r14
+0x5809B5: mov edx, ebp
+0x5809B7: call 0xa126d0
+0x5809BC: mov rcx, r12
+0x5809BF: mov edx, 0x34636462
+0x5809C4: mov r8, r14
+0x5809C7: call 0xa1bfe0
+0x5809CC: mov rcx, r14
+0x5809CF: call 0xa124e0
+0x5809D4: lea rcx, [rsp + 0x190]
+0x5809DC: call 0xc2aa0
+0x5809E1: lea rcx, [rsp + 0x170]
+0x5809E9: call 0x150990
+0x5809EE: lea rcx, [rsp + 0x158]
+0x5809F6: call 0x150990
+0x5809FB: lea rcx, [rsp + 0x140]
+0x580A03: call 0x150990
+0x580A08: lea rcx, [rsp + 0x128]
+0x580A10: call 0x150990
+0x580A15: mov rcx, rbx
+0x580A18: mov edx, 0x69744f4f
+0x580A1D: call 0xa1ce30
+0x580A22: mov rcx, rax
+0x580A25: call 0xa13100
+0x580A2A: mov qword ptr [rsp + 0x50], rax
+0x580A2F: mov rcx, rax
+0x580A32: mov edx, 0x4f50474b
+0x580A37: call 0xa1ce30
+0x580A3C: mov rcx, rax
+0x580A3F: call 0xa130e0
+0x580A44: mov rbp, qword ptr [rax]
+0x580A47: mov rbx, qword ptr [rax + 8]
+0x580A4B: cmp rbp, rbx
+0x580A4E: je 0x580ab6
+0x580A50: lea r14, [rsp + 0xa0]
+0x580A58: lea r15, [rsp + 0xf8]
+0x580A60: lea r12, [rsp + 0x110]
+0x580A68: lea r13, [rsp + 0x170]
+0x580A70: mov rcx, qword ptr [rbp]
+0x580A74: call 0xa13010
+0x580A79: mov rcx, r14
+0x580A7C: mov rdx, r15
+0x580A7F: mov r8d, eax
+0x580A82: call 0x5818e0
+0x580A87: mov rcx, r12
+0x580A8A: mov rdx, r15
+0x580A8D: call 0xa12cf0
+0x580A92: mov rcx, r13
+0x580A95: mov rdx, r12
+0x580A98: call 0x150a70
+0x580A9D: mov rcx, r12
+0x580AA0: call 0xa124e0
+0x580AA5: mov rcx, r15
+0x580AA8: call 0xa1bce0
+0x580AAD: add rbp, 8
+0x580AB1: cmp rbp, rbx
+0x580AB4: jne 0x580a70
+0x580AB6: mov rcx, qword ptr [rsp + 0x50]
+0x580ABB: mov edx, 0x4f504446
+0x580AC0: call 0xa1ce30
+0x580AC5: mov rcx, rax
+0x580AC8: call 0xa130e0
+0x580ACD: mov rbp, qword ptr [rax]
+0x580AD0: mov rbx, qword ptr [rax + 8]
+0x580AD4: cmp rbp, rbx
+0x580AD7: je 0x580b3f
+0x580AD9: lea r14, [rsp + 0xa0]
+0x580AE1: lea r15, [rsp + 0xf8]
+0x580AE9: lea r12, [rsp + 0x110]
+0x580AF1: lea r13, [rsp + 0x158]
+0x580AF9: mov rcx, qword ptr [rbp]
+0x580AFD: call 0xa13010
+0x580B02: mov rcx, r14
+0x580B05: mov rdx, r15
+0x580B08: mov r8d, eax
+0x580B0B: call 0x5818e0
+0x580B10: mov rcx, r12
+0x580B13: mov rdx, r15
+0x580B16: call 0xa12cf0
+0x580B1B: mov rcx, r13
+0x580B1E: mov rdx, r12
+0x580B21: call 0x150a70
+0x580B26: mov rcx, r12
+0x580B29: call 0xa124e0
+0x580B2E: mov rcx, r15
+0x580B31: call 0xa1bce0
+0x580B36: add rbp, 8
+0x580B3A: cmp rbp, rbx
+0x580B3D: jne 0x580af9
+0x580B3F: mov rcx, qword ptr [rsp + 0x50]
+0x580B44: mov edx, 0x4f504d46
+0x580B49: call 0xa1ce30
+0x580B4E: mov rcx, rax
+0x580B51: call 0xa130e0
+0x580B56: mov rbp, qword ptr [rax]
+0x580B59: mov rbx, qword ptr [rax + 8]
+0x580B5D: cmp rbp, rbx
+0x580B60: je 0x580bc8
+0x580B62: lea r14, [rsp + 0xa0]
+0x580B6A: lea r15, [rsp + 0xf8]
+0x580B72: lea r12, [rsp + 0x110]
+0x580B7A: lea r13, [rsp + 0x140]
+0x580B82: mov rcx, qword ptr [rbp]
+0x580B86: call 0xa13010
+0x580B8B: mov rcx, r14
+0x580B8E: mov rdx, r15
+0x580B91: mov r8d, eax
+0x580B94: call 0x5818e0
+0x580B99: mov rcx, r12
+0x580B9C: mov rdx, r15
+0x580B9F: call 0xa12cf0
+0x580BA4: mov rcx, r13
+0x580BA7: mov rdx, r12
+0x580BAA: call 0x150a70
+0x580BAF: mov rcx, r12
+0x580BB2: call 0xa124e0
+0x580BB7: mov rcx, r15
+0x580BBA: call 0xa1bce0
+0x580BBF: add rbp, 8
+0x580BC3: cmp rbp, rbx
+0x580BC6: jne 0x580b82
+0x580BC8: mov rcx, qword ptr [rsp + 0x50]
+0x580BCD: mov edx, 0x4f504154
+0x580BD2: call 0xa1ce30
+0x580BD7: mov rcx, rax
+0x580BDA: call 0xa130e0
+0x580BDF: mov r13, qword ptr [rax]
+0x580BE2: mov rbp, qword ptr [rax + 8]
+0x580BE6: cmp r13, rbp
+0x580BE9: je 0x580c51
+0x580BEB: lea rbx, [rsp + 0xa0]
+0x580BF3: lea r14, [rsp + 0xf8]
+0x580BFB: lea r15, [rsp + 0x110]
+0x580C03: lea r12, [rsp + 0x128]
+0x580C0B: mov rcx, qword ptr [r13]
+0x580C0F: call 0xa13010
+0x580C14: mov rcx, rbx
+0x580C17: mov rdx, r14
+0x580C1A: mov r8d, eax
+0x580C1D: call 0x5818e0
+0x580C22: mov rcx, r15
+0x580C25: mov rdx, r14
+0x580C28: call 0xa12cf0
+0x580C2D: mov rcx, r12
+0x580C30: mov rdx, r15
+0x580C33: call 0x150a70
+0x580C38: mov rcx, r15
+0x580C3B: call 0xa124e0
+0x580C40: mov rcx, r14
+0x580C43: call 0xa1bce0
+0x580C48: add r13, 8
+0x580C4C: cmp r13, rbp
+0x580C4F: jne 0x580c0b
+0x580C51: lea r15, [rsp + 0xf8]
+0x580C59: lea rdx, [rsp + 0x170]
+0x580C61: mov rcx, r15
+0x580C64: call 0xa12b00
+0x580C69: lea r14, [rsp + 0x190]
+0x580C71: mov rcx, r14
+0x580C74: mov edx, 0x4f50474b
+0x580C79: mov r8, r15
+0x580C7C: call 0xa1bfe0
+0x580C81: mov rcx, r15
+0x580C84: call 0xa124e0
+0x580C89: lea r12, [rsp + 0xf8]
+0x580C91: lea r15, [rsp + 0x158]
+0x580C99: mov rcx, r12
+0x580C9C: mov rdx, r15
+0x580C9F: call 0xa12b00
+0x580CA4: mov rcx, r14
+0x580CA7: mov edx, 0x4f504446
+0x580CAC: mov r8, r12
+0x580CAF: call 0xa1bfe0
+0x580CB4: mov rcx, r12
+0x580CB7: call 0xa124e0
+0x580CBC: lea r13, [rsp + 0xf8]
+0x580CC4: lea r12, [rsp + 0x140]
+0x580CCC: mov rcx, r13
+0x580CCF: mov rdx, r12
+0x580CD2: call 0xa12b00
+0x580CD7: mov rcx, r14
+0x580CDA: mov edx, 0x4f504d46
+0x580CDF: mov r8, r13
+0x580CE2: call 0xa1bfe0
+0x580CE7: mov rcx, r13
+0x580CEA: call 0xa124e0
+0x580CEF: lea rbp, [rsp + 0xf8]
+0x580CF7: lea r13, [rsp + 0x128]
+0x580CFF: mov rcx, rbp
+0x580D02: mov rdx, r13
+0x580D05: call 0xa12b00
+0x580D0A: mov rcx, r14
+0x580D0D: mov edx, 0x4f504154
+0x580D12: mov r8, rbp
+0x580D15: call 0xa1bfe0
+0x580D1A: mov rcx, rbp
+0x580D1D: call 0xa124e0
+0x580D22: lea rcx, [rsp + 0xa0]
+0x580D2A: lea rbp, [rsp + 0xf8]
+0x580D32: mov rdx, rbp
+0x580D35: mov r8w, 0x32
+0x580D3A: call 0x5818e0
+0x580D3F: lea rbx, [rsp + 0x110]
+0x580D47: mov rcx, rbx
+0x580D4A: mov rdx, rbp
+0x580D4D: call 0xa12cf0
+0x580D52: mov rcx, r14
+0x580D55: mov edx, 0x4f504e4f
+0x580D5A: mov r8, rbx
+0x580D5D: call 0xa1bfe0
+0x580D62: mov rcx, rbx
+0x580D65: call 0xa124e0
+0x580D6A: mov rcx, rbp
+0x580D6D: call 0xa1bce0
+0x580D72: lea rbx, [rsp + 0xf8]
+0x580D7A: mov rcx, rbx
+0x580D7D: mov rdx, r14
+0x580D80: call 0xa12cf0
+0x580D85: lea rbp, [rsp + 0x1a8]
+0x580D8D: mov rcx, rbp
+0x580D90: mov edx, 0x73374443
+0x580D95: mov r8, rbx
+0x580D98: call 0xa1bfe0
+0x580D9D: mov rcx, rbx
+0x580DA0: call 0xa124e0
+0x580DA5: mov rax, qword ptr [rdi + 8]
+0x580DA9: movsxd rax, dword ptr [rax + 4]
+0x580DAD: mov eax, dword ptr [rdi + rax + 0x20]
+0x580DB1: shr eax, 0xc
+0x580DB4: and al, 1
+0x580DB6: mov byte ptr [rsp + 0x110], al
+0x580DBD: lea rdi, [rsp + 0xf8]
+0x580DC5: lea rdx, [rsp + 0x110]
+0x580DCD: mov rcx, rdi
+0x580DD0: call 0xa13930
+0x580DD5: mov rcx, rbp
+0x580DD8: mov edx, 0x6d67656e
+0x580DDD: mov r8, rdi
+0x580DE0: call 0xa1bfe0
+0x580DE5: mov rcx, rdi
+0x580DE8: call 0xa124e0
+0x580DED: lea rdi, [rsp + 0xf8]
+0x580DF5: mov rcx, rdi
+0x580DF8: mov rdx, rbp
+0x580DFB: call 0xa12cf0
+0x580E00: mov rcx, rsi
+0x580E03: mov rdx, rdi
+0x580E06: call 0xa12ec0
+0x580E0B: mov rcx, rdi
+0x580E0E: call 0xa124e0
+0x580E13: mov rcx, r13
+0x580E16: call 0xa18ed0
+0x580E1B: mov rcx, r12
+0x580E1E: call 0xa18ed0
+0x580E23: mov rcx, r15
+0x580E26: call 0xa18ed0
+0x580E2B: lea rcx, [rsp + 0x170]
+0x580E33: call 0xa18ed0
+0x580E38: mov rcx, r14
+0x580E3B: call 0xa1bce0
+0x580E40: mov rcx, rbp
+0x580E43: call 0xa1bce0
+0x580E48: lea rcx, [rsp + 0xc0]
+0x580E50: jmp 0x580ebf
+0x580E52: mov rcx, qword ptr [rdi + 8]
+0x580E56: movsxd rcx, dword ptr [rcx + 4]
+0x580E5A: lea rcx, [rdi + rcx + 8]
+0x580E5F: mov rdx, rax
+0x580E62: call 0xfa7c70
+0x580E67: lea rdi, [rsp + 0x1a8]
+0x580E6F: mov rcx, rdi
+0x580E72: mov edx, eax
+0x580E74: call 0xa126a0
+0x580E79: jmp 0x580eb1
+0x580E7B: mov r8d, 0x63747766
+0x580E81: jmp 0x580ea1
+0x580E83: mov r8d, 0x69747766
+0x580E89: jmp 0x580ea1
+0x580E8B: mov r8d, 0x4e554c4c
+0x580E91: jmp 0x580ea1
+0x580E93: mov r8d, 0x50747263
+0x580E99: jmp 0x580ea1
+0x580E9B: mov r8d, 0x54725754
+0x580EA1: lea rdi, [rsp + 0x1a8]
+0x580EA9: mov rdx, rdi
+0x580EAC: call 0x13edbd0
+0x580EB1: mov rcx, rsi
+0x580EB4: mov rdx, rdi
+0x580EB7: call 0xa12ec0
+0x580EBC: mov rcx, rdi
+0x580EBF: call 0xa124e0
+0x580EC4: mov rcx, qword ptr [rsp + 0x1d0]
+0x580ECC: xor rcx, rsp
+0x580ECF: cmp rcx, qword ptr [rip + 0x522c76a]
+0x580ED6: jne 0x580eee
+0x580ED8: mov al, 1
+0x580EDA: add rsp, 0x1d8
+0x580EE1: pop rbx
+0x580EE2: pop rbp
+0x580EE3: pop rdi
+0x580EE4: pop rsi
+0x580EE5: pop r12
+0x580EE7: pop r13
+0x580EE9: pop r14
+0x580EEB: pop r15
+0x580EED: ret 
+0x580EEE: call 0x49411c0
+0x580EF3: int3 
+0x580EF4: lea rbx, [rsp + 0x190]
+0x580EFC: mov rcx, rbx
+0x580EFF: xor edx, edx
+0x580F01: call 0xa12820
+0x580F06: lea rdi, [rsp + 0x1a8]
+0x580F0E: mov rcx, rdi
+0x580F11: mov edx, 0x6f416a58
+0x580F16: mov r8, rbx
+0x580F19: call 0xa1bfe0
+0x580F1E: mov rcx, rbx
+0x580F21: call 0xa124e0
+0x580F26: lea rbx, [rsp + 0x190]
+0x580F2E: mov rcx, rbx
+0x580F31: xor edx, edx
+0x580F33: call 0xa126a0
+0x580F38: mov rcx, rdi
+0x580F3B: mov edx, 0x43347350
+0x580F40: mov r8, rbx
+0x580F43: call 0xa1bfe0
+0x580F48: mov rcx, rbx
+0x580F4B: call 0xa124e0
+0x580F50: lea rbx, [rip + 0x529b0b1]
+0x580F57: lea r14, [rsp + 0x190]
+0x580F5F: mov rcx, r14
+0x580F62: mov rdx, rbx
+0x580F65: call 0xa12a10
+0x580F6A: mov rcx, rdi
+0x580F6D: mov edx, 0x376d4d78
+0x580F72: mov r8, r14
+0x580F75: call 0xa1bfe0
+0x580F7A: mov rcx, r14
+0x580F7D: call 0xa124e0
+0x580F82: lea r14, [rsp + 0x190]
+0x580F8A: mov rcx, r14
+0x580F8D: mov rdx, rbx
+0x580F90: call 0xa12a10
+0x580F95: mov rcx, rdi
+0x580F98: mov edx, 0x47365675
+0x580F9D: mov r8, r14
+0x580FA0: call 0xa1bfe0
+0x580FA5: mov rcx, r14
+0x580FA8: call 0xa124e0
+0x580FAD: lea rbx, [rsp + 0x190]
+0x580FB5: mov rcx, rbx
+0x580FB8: xor edx, edx
+0x580FBA: call 0xa12820
+0x580FBF: mov rcx, rdi
+0x580FC2: mov edx, 0x4d676f4e
+0x580FC7: mov r8, rbx
+0x580FCA: call 0xa1bfe0
+0x580FCF: mov rcx, rbx
+0x580FD2: call 0xa124e0
+0x580FD7: lea rbx, [rsp + 0x190]
+0x580FDF: mov rcx, rbx
+0x580FE2: xor edx, edx
+0x580FE4: call 0xa12790
+0x580FE9: mov rcx, rdi
+0x580FEC: mov edx, 0x58516c47
+0x580FF1: mov r8, rbx
+0x580FF4: call 0xa1bfe0
+0x580FF9: jmp 0x58112d
+0x580FFE: xor r15d, r15d
+0x581001: cmp al, 2
+0x581003: sete bpl
+0x581007: lea rbx, [rsp + 0x190]
+0x58100F: mov rcx, rbx
+0x581012: call 0xa12480
+0x581017: mov rax, qword ptr [rdi + 8]
+0x58101B: movsxd rax, dword ptr [rax + 4]
+0x58101F: lea rcx, [rdi + rax + 8]
+0x581024: mov rax, qword ptr [r14]
+0x581027: movsxd rax, dword ptr [rax + 4]
+0x58102B: add r14, rax
+0x58102E: mov rdx, r14
+0x581031: mov r8, rbx
+0x581034: call 0xfc8aa0
+0x581039: lea r14, [rsp + 0x170]
+0x581041: mov rcx, r14
+0x581044: mov rdx, r15
+0x581047: call 0xa12820
+0x58104C: lea rdi, [rsp + 0x1a8]
+0x581054: mov rcx, rdi
+0x581057: mov edx, 0x6f416a58
+0x58105C: mov r8, r14
+0x58105F: call 0xa1bfe0
+0x581064: mov rcx, r14
+0x581067: call 0xa124e0
+0x58106C: lea r14, [rsp + 0x170]
+0x581074: mov rcx, r14
+0x581077: mov edx, ebp
+0x581079: call 0xa126a0
+0x58107E: mov rcx, rdi
+0x581081: mov edx, 0x43347350
+0x581086: mov r8, r14
+0x581089: call 0xa1bfe0
+0x58108E: mov rcx, r14
+0x581091: call 0xa124e0
+0x581096: mov rcx, rbx
+0x581099: call 0xa13100
+0x58109E: mov r14, rax
+0x5810A1: mov rcx, rax
+0x5810A4: mov edx, 0x506d6d52
+0x5810A9: call 0xa1ce30
+0x5810AE: mov rcx, rdi
+0x5810B1: mov edx, 0x376d4d78
+0x5810B6: mov r8, rax
+0x5810B9: call 0xa1d310
+0x5810BE: mov rcx, r14
+0x5810C1: mov edx, 0x506d6d41
+0x5810C6: call 0xa1ce30
+0x5810CB: mov rcx, rdi
+0x5810CE: mov edx, 0x47365675
+0x5810D3: mov r8, rax
+0x5810D6: call 0xa1d310
+0x5810DB: mov rcx, r14
+0x5810DE: mov edx, 0x5054706d
+0x5810E3: call 0xa1ce30
+0x5810E8: mov rcx, rax
+0x5810EB: call 0xa13100
+0x5810F0: mov r14, rax
+0x5810F3: mov rcx, rax
+0x5810F6: mov edx, 0x706d6974
+0x5810FB: call 0xa1ce30
+0x581100: mov rcx, rdi
+0x581103: mov edx, 0x4d676f4e
+0x581108: mov r8, rax
+0x58110B: call 0xa1d310
+0x581110: mov rcx, r14
+0x581113: mov edx, 0x706d6172
+0x581118: call 0xa1ce30
+0x58111D: mov rcx, rdi
+0x581120: mov edx, 0x58516c47
+0x581125: mov r8, rax
+0x581128: call 0xa1d310
+0x58112D: mov rcx, rbx
+0x581130: call 0xa124e0
+0x581135: lea rdi, [rsp + 0x190]
+0x58113D: lea rbx, [rsp + 0x1a8]
+0x581145: mov rcx, rdi
+0x581148: mov rdx, rbx
+0x58114B: call 0xa12cf0
+0x581150: mov rcx, rsi
+0x581153: mov rdx, rdi
+0x581156: call 0xa12ec0
+0x58115B: mov rcx, rdi
+0x58115E: call 0xa124e0
+0x581163: mov rcx, rbx
+0x581166: call 0xa1bce0
+0x58116B: jmp 0x580ec4
+0x581170: lea r14, [rsp + 0xa0]
+0x581178: lea rdx, [rsp + 0xf8]
+0x581180: mov rcx, r14
+0x581183: call 0xa12b00
+0x581188: lea rbx, [rsp + 0x1a8]
+0x581190: mov rcx, rbx
+0x581193: mov edx, 0x50766152
+0x581198: mov r8, r14
+0x58119B: call 0xa1bfe0
+0x5811A0: mov rcx, r14
+0x5811A3: call 0xa124e0
+0x5811A8: lea r14, [rsp + 0xa0]
+0x5811B0: lea rdx, [rsp + 0xc0]
+0x5811B8: mov rcx, r14
+0x5811BB: call 0xa12b00
+0x5811C0: mov rcx, rbx
+0x5811C3: mov edx, 0x50764f66
+0x5811C8: mov r8, r14
+0x5811CB: call 0xa1bfe0
+0x5811D0: mov rcx, r14
+0x5811D3: call 0xa124e0
+0x5811D8: mov rax, qword ptr [rdi + 8]
+0x5811DC: movsxd rax, dword ptr [rax + 4]
+0x5811E0: lea rcx, [rdi + rax + 8]
+0x5811E5: lea r14, [rsp + 0xa0]
+0x5811ED: mov rdx, r14
+0x5811F0: mov r8d, 0x784d6563
+0x5811F6: call 0x13edbd0
+0x5811FB: mov rcx, r14
+0x5811FE: call 0xa12ff0
+0x581203: mov ebp, eax
+0x581205: mov rcx, r14
+0x581208: call 0xa124e0
+0x58120D: cmp bpl, 4
+0x581211: sete dl
+0x581214: lea r14, [rsp + 0xa0]
+0x58121C: mov rcx, r14
+0x58121F: call 0xa126a0
+0x581224: mov rcx, rbx
+0x581227: mov edx, 0x53515876
+0x58122C: mov r8, r14
+0x58122F: call 0xa1bfe0
+0x581234: mov rcx, r14
+0x581237: call 0xa124e0
+0x58123C: mov rcx, rdi
+0x58123F: call 0x1666400
+0x581244: mov byte ptr [rsp + 0x20], 1
+0x581249: mov rcx, rdi
+0x58124C: mov edx, eax
+0x58124E: mov r8, qword ptr [rsp + 0x60]
+0x581253: xor r9d, r9d
+0x581256: call 0x162a090
+0x58125B: mov r14, rax
+0x58125E: mov rax, qword ptr [rdi]
+0x581261: mov rcx, rdi
+0x581264: call qword ptr [rax + 0x348]
+0x58126A: cmp al, 0xf
+0x58126C: setge bpl
+0x581270: movabs rax, 0x20000000001001
+0x58127A: movabs rcx, 0x3db7b49a90fcefe
+0x581284: cmovge rcx, rax
+0x581288: mov qword ptr [rsp + 0x110], rcx
+0x581290: lea r15, [rsp + 0xa0]
+0x581298: lea rdx, [rsp + 0x110]
+0x5812A0: mov rcx, r15
+0x5812A3: call 0xa13a80
+0x5812A8: mov rcx, rbx
+0x5812AB: mov edx, 0x50505072
+0x5812B0: mov r8, r15
+0x5812B3: call 0xa1bfe0
+0x5812B8: mov rcx, r15
+0x5812BB: call 0xa124e0
+0x5812C0: mov qword ptr [rsp + 0x110], r14
+0x5812C8: lea r14, [rsp + 0xa0]
+0x5812D0: lea rdx, [rsp + 0x110]
+0x5812D8: mov rcx, r14
+0x5812DB: call 0xa13a80
+0x5812E0: mov rcx, rbx
+0x5812E3: mov edx, 0x62544372
+0x5812E8: mov r8, r14
+0x5812EB: call 0xa1bfe0
+0x5812F0: mov rcx, r14
+0x5812F3: call 0xa124e0
+0x5812F8: lea r14, [rsp + 0xa0]
+0x581300: mov rcx, r14
+0x581303: mov edx, ebp
+0x581305: call 0xa126a0
+0x58130A: mov rcx, rbx
+0x58130D: mov edx, 0x676c6b70
+0x581312: mov r8, r14
+0x581315: call 0xa1bfe0
+0x58131A: mov rcx, r14
+0x58131D: call 0xa124e0
+0x581322: lea r14, [rsp + 0xa0]
+0x58132A: mov rcx, rdi
+0x58132D: mov rdx, r14
+0x581330: call 0x1c3a070
+0x581335: mov rcx, rbx
+0x581338: mov edx, 0x6852666f
+0x58133D: mov r8, r14
+0x581340: call 0xa1bfe0
+0x581345: mov rcx, r14
+0x581348: call 0xa124e0
+0x58134D: lea r14, [rsp + 0xa0]
+0x581355: mov rcx, rdi
+0x581358: mov rdx, r14
+0x58135B: call 0x1c3a710
+0x581360: mov rcx, rbx
+0x581363: mov edx, 0x6f6f3857
+0x581368: mov r8, r14
+0x58136B: call 0xa1bfe0
+0x581370: mov rcx, r14
+0x581373: call 0xa124e0
+0x581378: mov rcx, rdi
+0x58137B: call 0x16d3640
+0x581380: xorps xmm0, xmm0
+0x581383: movaps xmmword ptr [rsp + 0x110], xmm0
+0x58138B: lea rdx, [rsp + 0x110]
+0x581393: mov ecx, eax
+0x581395: mov r8d, ebp
+0x581398: call 0x2ea56d0
+0x58139D: lea rdi, [rsp + 0xa0]
+0x5813A5: mov rcx, rdi
+0x5813A8: call 0x150990
+0x5813AD: mov rdx, qword ptr [rsp + 0x118]
+0x5813B5: mov rcx, rdi
+0x5813B8: call 0x21dc30
+0x5813BD: mov r15, qword ptr [rsp + 0x118]
+0x5813C5: test r15, r15
+0x5813C8: je 0x58141f
+0x5813CA: mov r12, qword ptr [rsp + 0x110]
+0x5813D2: xor r13d, r13d
+0x5813D5: lea rdi, [rsp + 0x80]
+0x5813DD: lea rbx, [rsp + 0x1cf]
+0x5813E5: lea r14, [rsp + 0xa0]
+0x5813ED: movzx eax, byte ptr [r12 + r13]
+0x5813F2: mov byte ptr [rsp + 0x1cf], al
+0x5813F9: mov rcx, rdi
+0x5813FC: mov rdx, rbx
+0x5813FF: call 0xa13960
+0x581404: mov rcx, r14
+0x581407: mov rdx, rdi
+0x58140A: call 0x150a70
+0x58140F: mov rcx, rdi
+0x581412: call 0xa124e0
+0x581417: inc r13
+0x58141A: cmp r15, r13
+0x58141D: jne 0x5813ed
+0x58141F: lea r14, [rsp + 0x80]
+0x581427: lea rbx, [rsp + 0xa0]
+0x58142F: mov rcx, r14
+0x581432: mov rdx, rbx
+0x581435: call 0xa12b00
+0x58143A: lea rdi, [rsp + 0x1a8]
+0x581442: mov rcx, rdi
+0x581445: mov edx, 0x744b415a
+0x58144A: mov r8, r14
+0x58144D: call 0xa1bfe0
+0x581452: mov rcx, r14
+0x581455: call 0xa124e0
+0x58145A: lea r14, [rsp + 0x80]
+0x581462: mov rcx, r14
+0x581465: mov rdx, rdi
+0x581468: call 0xa12cf0
+0x58146D: mov rcx, rsi
+0x581470: mov rdx, r14
+0x581473: call 0xa12ec0
+0x581478: mov rcx, r14
+0x58147B: call 0xa124e0
+0x581480: mov rcx, rbx
+0x581483: call 0xa18ed0
+0x581488: lea rcx, [rsp + 0xc0]
+0x581490: call 0xa18ed0
+0x581495: lea rcx, [rsp + 0xf8]
+0x58149D: call 0xa18ed0
+0x5814A2: lea rcx, [rsp + 0x190]
+0x5814AA: call 0xa18ed0
+0x5814AF: mov rcx, rdi
+0x5814B2: call 0xa1bce0
+0x5814B7: lea rcx, [rsp + 0x128]
+0x5814BF: call 0xa18ed0
+0x5814C4: lea rcx, [rsp + 0x140]
+0x5814CC: call 0xa18ed0
+0x5814D1: lea rcx, [rsp + 0x158]
+0x5814D9: call 0xa18ed0
+0x5814DE: mov rdx, qword ptr [rsp + 0x170]
+0x5814E6: test rdx, rdx
+0x5814E9: je 0x580ec4
+0x5814EF: mov r8, qword ptr [rsp + 0x180]
+0x5814F7: sub r8, rdx
+0x5814FA: mov rcx, qword ptr [rip + 0x528d5ef]
+0x581501: call 0x1080
+0x581506: jmp 0x580ec4
+0x58150B: mov rax, qword ptr [rdi]
+0x58150E: mov rcx, rdi
+0x581511: call qword ptr [rax + 0x348]
+0x581517: mov ebx, eax
+0x581519: mov qword ptr [rsp + 0x140], 0
+0x581525: cmp al, 0xe
+0x581527: jg 0x58154e
+0x581529: mov rax, qword ptr [rdi + 8]
+0x58152D: movsxd rax, dword ptr [rax + 4]
+0x581531: lea rdx, [rdi + rax + 8]
+0x581536: lea rcx, [rsp + 0x1a8]
+0x58153E: lea r9, [rsp + 0x140]
+0x581546: xor r8d, r8d
+0x581549: call 0x16b9160
+0x58154E: xor r14d, r14d
+0x581551: lea r12, [rsp + 0x1a8]
+0x581559: lea r13, [rsp + 0x190]
+0x581561: jmp 0x58165f
+0x581566: mov byte ptr [rsp + 0x12c], r14b
+0x58156E: mov word ptr [rsp + 0x12a], 0
+0x581578: mov byte ptr [rsp + 0x128], bpl
+0x581580: mov byte ptr [rsp + 0x12d], 0
+0x581588: mov rcx, r12
+0x58158B: call 0xc2aa0
+0x581590: movzx edx, byte ptr [rsp + 0x12c]
+0x581598: mov rcx, rdi
+0x58159B: call 0x161e370
+0x5815A0: mov r15d, eax
+0x5815A3: mov dword ptr [rsp + 0xf8], 0
+0x5815AE: mov rcx, r13
+0x5815B1: lea rdx, [rsp + 0x128]
+0x5815B9: xor r8d, r8d
+0x5815BC: lea r9, [rsp + 0xf8]
+0x5815C4: call 0x581b20
+0x5815C9: mov rcx, r12
+0x5815CC: mov edx, 0x61747472
+0x5815D1: mov r8, r13
+0x5815D4: call 0xa1bfe0
+0x5815D9: mov rcx, r13
+0x5815DC: call 0xa124e0
+0x5815E1: mov rcx, r13
+0x5815E4: mov edx, r15d
+0x5815E7: call 0xa126d0
+0x5815EC: mov rcx, r12
+0x5815EF: mov edx, 0x76616c75
+0x5815F4: mov r8, r13
+0x5815F7: call 0xa1bfe0
+0x5815FC: mov rcx, r13
+0x5815FF: call 0xa124e0
+0x581604: mov rcx, r13
+0x581607: mov edx, r15d
+0x58160A: call 0xa126d0
+0x58160F: mov rcx, r12
+0x581612: mov edx, 0x7372746f
+0x581617: mov r8, r13
+0x58161A: call 0xa1bfe0
+0x58161F: mov rcx, r13
+0x581622: call 0xa124e0
+0x581627: mov rcx, r13
+0x58162A: mov rdx, r12
+0x58162D: call 0xa12cf0
+0x581632: lea rcx, [rsp + 0x158]
+0x58163A: mov rdx, r13
+0x58163D: call 0x150a70
+0x581642: mov rcx, r13
+0x581645: call 0xa124e0
+0x58164A: mov rcx, r12
+0x58164D: call 0xa1bce0
+0x581652: inc r14b
+0x581655: cmp r14b, 0x2f
+0x581659: je 0x57ff96
+0x58165F: cmp bl, 0xf
+0x581662: setge bpl
+0x581666: mov ecx, r14d
+0x581669: call 0x17125b0
+0x58166E: mov r15d, eax
+0x581671: mov ecx, eax
+0x581673: call 0x581b00
+0x581678: xor al, bpl
+0x58167B: jne 0x581652
+0x58167D: cmp bl, 0xf
+0x581680: setge dl
+0x581683: mov ecx, r15d
+0x581686: call 0x2e7c5f0
+0x58168B: mov ebp, eax
+0x58168D: cmp bl, 0xe
+0x581690: jg 0x581566
+0x581696: mov rdx, qword ptr [rsp + 0x140]
+0x58169E: mov ecx, r15d
+0x5816A1: mov r8, r12
+0x5816A4: call 0x493cb00
+0x5816A9: test al, al
+0x5816AB: je 0x581652
+0x5816AD: cmp byte ptr [rsp + 0x1a8], 1
+0x5816B5: je 0x581566
+0x5816BB: jmp 0x581652
+```
+Callees: 0x763D60, 0x763D60, 0x16392B0, 0xFD8C40, 0xFD8D30, 0xF1D0B0, 0x764B10, 0xF1D340, 0x13EDBD0, 0xA1BD60, 0xA124E0, 0x7647A0, 0xC2AA0, 0xF1D0B0, 0x3096790, 0x1639B20, 0x57F2A0, 0xA13960, 0xFA7C70, 0x7647A0, 0xA12480, 0x2537740, 0xA13100, 0xA1CE30, 0xA12FE0, 0xA1CE30, 0xA12FE0, 0xC2AA0, 0xA126A0, 0xA1BFE0, 0xA124E0, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA12FF0, 0x16D7670, 0x5816C0, 0xA12CF0, 0xA1BFE0, 0xA124E0, 0xA1BCE0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA1CE30, 0xA130E0, 0x150990, 0x21DC30, 0x5816C0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xA12FF0, 0x5816C0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12CF0, 0xA12EC0, 0xA124E0, 0xA18ED0, 0xA1BCE0, 0x7647A0, 0xF93A60, 0x1C23430, 0x16C6F70, 0x1120, 0x1663D20, 0x150990, 0x150990, 0x150990, 0xC2AA0, 0xFD2BF0, 0xFD3670, 0x15FAE20, 0xA12480, 0xA33810, 0xA34830, 0xFD3BD0, 0xA1BFE0, 0xA124E0, 0x161E370, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA12730, 0xA1BFE0, 0xA124E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0x5823B0, 0x5830E0, 0xC2AA0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12730, 0xA1BFE0, 0xA124E0, 0xA12730, 0xA1BFE0, 0xA124E0, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x2E7DA50, 0x55CCF0, 0xA1BFE0, 0xA124E0, 0x150990, 0x1653E40, 0xA12B00, 0xA1BFE0, 0xA124E0, 0x1C3BFC0, 0x10DB510, 0xFD8C40, 0xFD8D30, 0xA1BFE0, 0xA124E0, 0x150990, 0x150990, 0x224F30, 0xA12790, 0xA1BFE0, 0xA124E0, 0xA12790, 0xA1BFE0, 0xA124E0, 0xA12790, 0xA1BFE0, 0xA124E0, 0xA13960, 0xA1BFE0, 0xA124E0, 0xA126D0, 0x150A70, 0xA124E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xC2AA0, 0x315F100, 0x315F1F0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA13960, 0xA1BFE0, 0xA124E0, 0x16E17F0, 0xA12850, 0xFA7C70, 0x2537740, 0xFA3300, 0x16839F0, 0xA12850, 0x7647A0, 0xA12480, 0xFA7C70, 0x2537740, 0xA13100, 0xA1CE30, 0xA12FE0, 0xA1CE30, 0xA12FE0, 0xC2AA0, 0xA126A0, 0xA1BFE0, 0xA124E0, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA13010, 0x16D90B0, 0x5818E0, 0xA12CF0, 0xA1BFE0, 0xA124E0, 0xA1BCE0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xC2AA0, 0x150990, 0x150990, 0x150990, 0x150990, 0xA1CE30, 0xA13100, 0xA1CE30, 0xA130E0, 0xA13010, 0x5818E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xA1CE30, 0xA130E0, 0xA13010, 0x5818E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xA1CE30, 0xA130E0, 0xA13010, 0x5818E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xA1CE30, 0xA130E0, 0xA13010, 0x5818E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0x5818E0, 0xA12CF0, 0xA1BFE0, 0xA124E0, 0xA1BCE0, 0xA12CF0, 0xA1BFE0, 0xA124E0, 0xA13930, 0xA1BFE0, 0xA124E0, 0xA12CF0, 0xA12EC0, 0xA124E0, 0xA18ED0, 0xA18ED0, 0xA18ED0, 0xA18ED0, 0xA1BCE0, 0xA1BCE0, 0xFA7C70, 0xA126A0, 0x13EDBD0, 0xA12EC0, 0xA124E0, 0x49411C0, 0xA12820, 0xA1BFE0, 0xA124E0, 0xA126A0, 0xA1BFE0, 0xA124E0, 0xA12A10, 0xA1BFE0, 0xA124E0, 0xA12A10, 0xA1BFE0, 0xA124E0, 0xA12820, 0xA1BFE0, 0xA124E0, 0xA12790, 0xA1BFE0, 0xA12480, 0xFC8AA0, 0xA12820, 0xA1BFE0, 0xA124E0, 0xA126A0, 0xA1BFE0, 0xA124E0, 0xA13100, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA13100, 0xA1CE30, 0xA1D310, 0xA1CE30, 0xA1D310, 0xA124E0, 0xA12CF0, 0xA12EC0, 0xA124E0, 0xA1BCE0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0x13EDBD0, 0xA12FF0, 0xA124E0, 0xA126A0, 0xA1BFE0, 0xA124E0, 0x1666400, 0x162A090, 0xA13A80, 0xA1BFE0, 0xA124E0, 0xA13A80, 0xA1BFE0, 0xA124E0, 0xA126A0, 0xA1BFE0, 0xA124E0, 0x1C3A070, 0xA1BFE0, 0xA124E0, 0x1C3A710, 0xA1BFE0, 0xA124E0, 0x16D3640, 0x2EA56D0, 0x150990, 0x21DC30, 0xA13960, 0x150A70, 0xA124E0, 0xA12B00, 0xA1BFE0, 0xA124E0, 0xA12CF0, 0xA12EC0, 0xA124E0, 0xA18ED0, 0xA18ED0, 0xA18ED0, 0xA18ED0, 0xA1BCE0, 0xA18ED0, 0xA18ED0, 0xA18ED0, 0x1080, 0x16B9160, 0xC2AA0, 0x161E370, 0x581B20, 0xA1BFE0, 0xA124E0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA126D0, 0xA1BFE0, 0xA124E0, 0xA12CF0, 0x150A70, 0xA124E0, 0xA1BCE0, 0x17125B0, 0x581B00, 0x2E7C5F0, 0x493CB00
+
+### 0x581BB0 — .?AVPLAYER_TRAINING_UI_HANDLER_SERVER@game_plugin@@
+Callers 0；callees 63；RIP refs 28；字面字符串 3；线索：无。
+```asm
+0x581BB0: push r15
+0x581BB2: push r14
+0x581BB4: push r13
+0x581BB6: push r12
+0x581BB8: push rsi
+0x581BB9: push rdi
+0x581BBA: push rbp
+0x581BBB: push rbx
+0x581BBC: sub rsp, 0xd8
+0x581BC3: mov r15, r8
+0x581BC6: mov ebp, edx
+0x581BC8: mov rdi, rcx
+0x581BCB: mov rax, qword ptr [rip + 0x522ba6e]
+0x581BD2: xor rax, rsp
+0x581BD5: mov qword ptr [rsp + 0xd0], rax
+0x581BDD: add rdi, 0x10
+0x581BE1: mov rcx, rdi
+0x581BE4: mov edx, 0x50657273
+0x581BE9: call 0x763d60
+0x581BEE: test rax, rax
+0x581BF1: je 0x582341
+0x581BF7: mov rdx, qword ptr [rax]
+0x581BFA: mov rcx, rax
+0x581BFD: call qword ptr [rdx + 0x678]
+0x581C03: test rax, rax
+0x581C06: je 0x582341
+0x581C0C: mov r14, rax
+0x581C0F: mov rcx, rdi
+0x581C12: mov edx, 0x50625059
+0x581C17: call 0x763d60
+0x581C1C: test rax, rax
+0x581C1F: je 0x582341
+0x581C25: mov rdx, qword ptr [rax]
+0x581C28: mov rcx, rax
+0x581C2B: call qword ptr [rdx + 0x698]
+0x581C31: test rax, rax
+0x581C34: je 0x582341
+0x581C3A: cmp ebp, 0x4c555133
+0x581C40: jle 0x581c5f
+0x581C42: cmp ebp, 0x6b336c34
+0x581C48: jg 0x581c7c
+0x581C4A: cmp ebp, 0x4c555134
+0x581C50: je 0x581c90
+0x581C52: cmp ebp, 0x67787731
+0x581C58: je 0x581c90
+0x581C5A: jmp 0x582341
+0x581C5F: cmp ebp, 0x31685249
+0x581C65: je 0x581c90
+0x581C67: cmp ebp, 0x3669364d
+0x581C6D: je 0x581c90
+0x581C6F: cmp ebp, 0x4620366d
+0x581C75: je 0x581c90
+0x581C77: jmp 0x582341
+0x581C7C: cmp ebp, 0x7a4f514f
+0x581C82: je 0x581c90
+0x581C84: cmp ebp, 0x6b336c35
+0x581C8A: jne 0x582341
+0x581C90: mov qword ptr [rsp + 0x40], rax
+0x581C95: mov rcx, r15
+0x581C98: call 0xa13100
+0x581C9D: mov r12, rax
+0x581CA0: mov rcx, rax
+0x581CA3: mov edx, 0x74797065
+0x581CA8: call 0xa1ce30
+0x581CAD: mov rcx, rax
+0x581CB0: call 0xa12ff0
+0x581CB5: mov r13d, eax
+0x581CB8: mov rcx, qword ptr [rip + 0x528ce31]
+0x581CBF: test rcx, rcx
+0x581CC2: jne 0x581cd3
+0x581CC4: call 0x1120
+0x581CC9: mov rcx, rax
+0x581CCC: mov qword ptr [rip + 0x528ce1d], rax
+0x581CD3: mov edx, 0xc
+0x581CD8: call 0xc03d0
+0x581CDD: mov rsi, rax
+0x581CE0: mov rbx, rax
+0x581CE3: cmp r13b, 3
+0x581CE7: ja 0x582164
+0x581CED: movzx eax, r13b
+0x581CF1: lea rcx, [rip + 0x46b4924]
+0x581CF8: movsxd rax, dword ptr [rcx + rax*4]
+0x581CFC: add rax, rcx
+0x581CFF: jmp rax
+0x581D01: mov rcx, r12
+0x581D04: mov edx, 0x726f6c65
+0x581D09: call 0xa1ce30
+0x581D0E: mov rcx, rax
+0x581D11: call 0xa13060
+0x581D16: mov r15, rax
+0x581D19: mov rcx, r12
+0x581D1C: mov edx, 0x706f736e
+0x581D21: call 0xa1ce30
+0x581D26: mov rcx, rax
+0x581D29: call 0xa13040
+0x581D2E: mov r12d, eax
+0x581D31: test eax, eax
+0x581D33: je 0x581d60
+0x581D35: mov rax, qword ptr [r14 + 8]
+0x581D39: movsxd rax, dword ptr [rax + 4]
+0x581D3D: lea rdx, [r14 + rax + 8]
+0x581D42: lea rcx, [rsp + 0xb0]
+0x581D4A: call 0x16e7f00
+0x581D4F: mov rbx, rsi
+0x581D52: test dword ptr [rsp + 0xb0], r12d
+0x581D5A: je 0x582164
+0x581D60: mov rcx, qword ptr [rip + 0x528d689]
+0x581D67: mov dword ptr [rsp + 0xb0], r12d
+0x581D6F: mov dword ptr [rsp + 0x30], 0
+0x581D77: mov word ptr [rsp + 0x28], 0x53b
+0x581D7E: mov byte ptr [rsp + 0x20], 0
+0x581D83: lea r8, [rsp + 0xb0]
+0x581D8B: mov rdx, r14
+0x581D8E: mov r9, r15
+0x581D91: call 0x16d4690
+0x581D96: mov dword ptr [rsi], 0x50546166
+0x581D9C: lea rbx, [rsi + 4]
+0x581DA0: jmp 0x582164
+0x581DA5: mov rcx, r12
+0x581DA8: mov edx, 0x726f6c65
+0x581DAD: call 0xa1ce30
+0x581DB2: mov rcx, rax
+0x581DB5: call 0xa13010
+0x581DBA: mov r15d, eax
+0x581DBD: cmp ax, 0x32
+0x581DC1: je 0x581dd9
+0x581DC3: mov rcx, r14
+0x581DC6: mov edx, r15d
+0x581DC9: call 0x16f1cf0
+0x581DCE: mov rbx, rsi
+0x581DD1: test al, al
+0x581DD3: je 0x582164
+0x581DD9: mov rcx, r14
+0x581DDC: mov edx, r15d
+0x581DDF: xor r8d, r8d
+0x581DE2: xor r9d, r9d
+0x581DE5: call 0x16d34d0
+0x581DEA: mov dword ptr [rsi], 0x4658706f
+0x581DF0: lea rbx, [rsi + 4]
+0x581DF4: jmp 0x582164
+0x581DF9: mov rcx, r15
+0x581DFC: call 0xa13100
+0x581E01: mov rcx, rax
+0x581E04: mov edx, 0x7074766c
+0x581E09: call 0xa1ce30
+0x581E0E: mov rcx, rax
+0x581E11: call 0xa12ff0
+0x581E16: mov r15d, eax
+0x581E19: mov rcx, rdi
+0x581E1C: mov edx, 0x54697363
+0x581E21: call 0x76eb50
+0x581E26: mov r13d, eax
+0x581E29: mov rbx, qword ptr [rsp + 0x40]
+0x581E2E: lea rcx, [rbx + 0x100]
+0x581E35: test al, al
+0x581E37: je 0x581e9f
+0x581E39: call 0x18108d0
+0x581E3E: mov r12, rax
+0x581E41: mov r9, qword ptr [r14 + 0x130]
+0x581E48: jmp 0x581eaa
+0x581E4A: mov rcx, r12
+0x581E4D: mov edx, 0x63617467
+0x581E52: call 0xa1ce30
+0x581E57: mov rcx, rax
+0x581E5A: call 0xa12ff0
+0x581E5F: mov r15d, eax
+0x581E62: cmp al, 0xff
+0x581E64: je 0x581e7c
+0x581E66: mov rcx, r14
+0x581E69: mov edx, r15d
+0x581E6C: call 0x16f28e0
+0x581E71: mov rbx, rsi
+0x581E74: test al, al
+0x581E76: je 0x582164
+0x581E7C: mov rcx, r14
+0x581E7F: mov edx, r15d
+0x581E82: xor r8d, r8d
+0x581E85: xor r9d, r9d
+0x581E88: call 0x16d3360
+0x581E8D: movabs rax, 0x6974756350546966
+0x581E97: mov qword ptr [rsi], rax
+0x581E9A: jmp 0x582160
+0x581E9F: call 0x1810910
+0x581EA4: mov r12, rax
+0x581EA7: mov r9, rax
+0x581EAA: test r9, r9
+0x581EAD: je 0x581ff0
+0x581EB3: mov rcx, qword ptr [rip + 0x528d536]
+0x581EBA: mov rdx, rbx
+0x581EBD: mov r8, r14
+0x581EC0: call 0x16e1110
+0x581EC5: test al, al
+0x581EC7: je 0x581ff0
+0x581ECD: mov qword ptr [rsp + 0x48], r12
+0x581ED2: lea rcx, [rsp + 0xb0]
+0x581EDA: call 0x150990
+0x581EDF: mov rax, qword ptr [r14 + 8]
+0x581EE3: movsxd rax, dword ptr [rax + 4]
+0x581EE7: lea rcx, [r14 + rax + 8]
+0x581EEC: mov rax, qword ptr [r14 + rax + 8]
+0x581EF1: lea r12, [rsp + 0x80]
+0x581EF9: mov rdx, r12
+0x581EFC: call qword ptr [rax + 0x80]
+0x581F02: mov byte ptr [rsp + 0x3f], r15b
+0x581F07: lea r15, [rsp + 0x98]
+0x581F0F: mov rcx, r12
+0x581F12: mov rdx, r15
+0x581F15: call 0xf08e90
+0x581F1A: lea rcx, [rsp + 0xb0]
+0x581F22: mov rdx, r15
+0x581F25: call 0x150a70
+0x581F2A: mov rcx, r15
+0x581F2D: movzx r15d, byte ptr [rsp + 0x3f]
+0x581F33: call 0xa124e0
+0x581F38: lea rcx, [rsp + 0x88]
+0x581F40: call 0xa124e0
+0x581F45: cmp r15b, 2
+0x581F49: jg 0x581fff
+0x581F4F: test r13b, r13b
+0x581F52: je 0x582061
+0x581F58: mov rax, qword ptr [r14 + 8]
+0x581F5C: movsxd rax, dword ptr [rax + 4]
+0x581F60: lea rcx, [r14 + rax + 8]
+0x581F65: lea r15, [rsp + 0x80]
+0x581F6D: mov rdx, r15
+0x581F70: mov r8d, 0x50545264
+0x581F76: call 0x13edbd0
+0x581F7B: mov rcx, r15
+0x581F7E: call 0xa13010
+0x581F83: mov r12d, eax
+0x581F86: mov rcx, r15
+0x581F89: call 0xa124e0
+0x581F8E: mov rcx, qword ptr [rip + 0x528d45b]
+0x581F95: test r12w, r12w
+0x581F99: jle 0x582371
+0x581F9F: lea rdx, [rbx + 0x440]
+0x581FA6: mov byte ptr [rsp + 0x20], 0x9d
+0x581FAB: lea r9, [rsp + 0xb0]
+0x581FB3: mov r8, qword ptr [rsp + 0x48]
+0x581FB8: call 0x16a35e0
+0x581FBD: mov rcx, qword ptr [rip + 0x528d42c]
+0x581FC4: movzx eax, byte ptr [rsp + 0x3f]
+0x581FC9: cmp al, 3
+0x581FCB: movzx eax, al
+0x581FCE: mov r8d, 0xff
+0x581FD4: cmovb r8d, eax
+0x581FD8: mov dword ptr [rsp + 0x20], 0
+0x581FE0: mov rdx, r14
+0x581FE3: xor r9d, r9d
+0x581FE6: call 0x16c96d0
+0x581FEB: jmp 0x582139
+0x581FF0: mov dword ptr [rsi], 0x50546952
+0x581FF6: lea rbx, [rsi + 4]
+0x581FFA: jmp 0x582164
+0x581FFF: cmp r15b, 0x11
+0x582003: mov r8, qword ptr [rsp + 0x48]
+0x582008: ja 0x5820a0
+0x58200E: test r13b, r13b
+0x582011: je 0x58211f
+0x582017: add r15b, 0xf6
+0x58201B: movzx eax, r15b
+0x58201F: lea ecx, [rax*8]
+0x582026: movabs rdx, 0xf2f9fafbfcfdfeff
+0x582030: shr rdx, cl
+0x582033: cmp al, 8
+0x582035: mov eax, 0x9d
+0x58203A: cmovb eax, edx
+0x58203D: mov rcx, qword ptr [rip + 0x528d3ac]
+0x582044: lea rdx, [rbx + 0x440]
+0x58204B: mov byte ptr [rsp + 0x20], al
+0x58204F: lea r9, [rsp + 0xb0]
+0x582057: call 0x16a35e0
+0x58205C: jmp 0x582139
+0x582061: movzx ebx, byte ptr [r14 + 0x1fd]
+0x582069: mov rcx, qword ptr [rip + 0x528d380]
+0x582070: cmp r15b, 3
+0x582074: movzx eax, r15b
+0x582078: mov r8d, 0xff
+0x58207E: cmovb r8d, eax
+0x582082: mov rdx, r14
+0x582085: call 0x16f0eb0
+0x58208A: mov rcx, r14
+0x58208D: call 0x16e7800
+0x582092: cmp bl, 0xfe
+0x582095: je 0x582139
+0x58209B: jmp 0x582146
+0x5820A0: cmp r15b, 0x17
+0x5820A4: ja 0x582146
+0x5820AA: mov eax, r15d
+0x5820AD: and al, 0x1c
+0x5820AF: add r15b, 0xed
+0x5820B3: xor ecx, ecx
+0x5820B5: cmp al, 0x14
+0x5820B7: movzx ebx, r15b
+0x5820BB: cmovne ebx, ecx
+0x5820BE: lea r15, [rsp + 0x80]
+0x5820C6: mov rcx, r15
+0x5820C9: call 0x150990
+0x5820CE: mov byte ptr [rsp + 0xaf], bl
+0x5820D5: lea r12, [rsp + 0x98]
+0x5820DD: lea rdx, [rsp + 0xaf]
+0x5820E5: mov rcx, r12
+0x5820E8: call 0xa13960
+0x5820ED: mov rcx, r15
+0x5820F0: mov rdx, r12
+0x5820F3: call 0x150a70
+0x5820F8: mov rcx, r12
+0x5820FB: call 0xa124e0
+0x582100: lea rdx, [rsp + 0xb0]
+0x582108: mov rcx, qword ptr [rsp + 0x40]
+0x58210D: mov r8, r15
+0x582110: call 0x16f1d70
+0x582115: mov rcx, r15
+0x582118: call 0xa18ed0
+0x58211D: jmp 0x582139
+0x58211F: mov rcx, qword ptr [rip + 0x528d2ca]
+0x582126: mov rdx, r14
+0x582129: mov r8b, 0xfe
+0x58212C: call 0x16f0eb0
+0x582131: mov rcx, r14
+0x582134: call 0x16e7800
+0x582139: lea rcx, [rsp + 0xb0]
+0x582141: call 0x4b6630
+0x582146: movabs rax, 0x6248613750546952
+0x582150: mov qword ptr [rsi], rax
+0x582153: lea rcx, [rsp + 0xb0]
+0x58215B: call 0xa18ed0
+0x582160: lea rbx, [rsi + 8]
+0x582164: mov dword ptr [rbx], 0x4875436f
+0x58216A: cmp ebp, 0x31685249
+0x582170: je 0x5822a1
+0x582176: cmp ebp, 0x3669364d
+0x58217C: je 0x5821be
+0x58217E: cmp ebp, 0x6b336c35
+0x582184: jne 0x582250
+0x58218A: mov r15, qword ptr [rip + 0x528d25f]
+0x582191: lea rcx, [rip + 0x5248220]
+0x582198: lea r12, [rsp + 0xb0]
+0x5821A0: mov rdx, r12
+0x5821A3: mov r8w, 0x1f
+0x5821A8: call 0x1674d50
+0x5821AD: mov rcx, r15
+0x5821B0: mov rdx, r14
+0x5821B3: mov r8b, 1
+0x5821B6: mov r9, r12
+0x5821B9: jmp 0x5822b5
+0x5821BE: mov r14, qword ptr [r14 + 0x130]
+0x5821C5: test r14, r14
+0x5821C8: je 0x582250
+0x5821CE: mov rcx, r14
+0x5821D1: call 0x11a4530
+0x5821D6: mov rcx, rax
+0x5821D9: call 0x57f570
+0x5821DE: test rax, rax
+0x5821E1: je 0x582250
+0x5821E3: mov rdi, qword ptr [rsp + 0x40]
+0x5821E8: mov rdx, rdi
+0x5821EB: add rdx, 0x440
+0x5821F2: mov rcx, rax
+0x5821F5: mov r8b, 0xa1
+0x5821F8: mov r9, r14
+0x5821FB: call 0x1172630
+0x582200: movups xmm0, xmmword ptr [rip + 0x46b4005]
+0x582207: movups xmmword ptr [rsp + 0xbc], xmm0
+0x58220F: movaps xmm0, xmmword ptr [rip + 0x46b3fea]
+0x582216: movaps xmmword ptr [rsp + 0xb0], xmm0
+0x58221E: mov rcx, qword ptr [rip + 0x528c8e3]
+0x582225: lea r9, [rcx + 0x18]
+0x582229: lea rax, [rsp + 0xb0]
+0x582231: mov qword ptr [rsp + 0x50], rax
+0x582236: mov qword ptr [rsp + 0x58], 7
+0x58223F: lea r8, [rsp + 0x50]
+0x582244: mov dl, 0x4d
+0x582246: call 0x7a8b00
+0x58224B: jmp 0x582317
+0x582250: add rbx, 4
+0x582254: movups xmm0, xmmword ptr [rip + 0x46b3fb1]
+0x58225B: movups xmmword ptr [rsp + 0xbc], xmm0
+0x582263: movaps xmm0, xmmword ptr [rip + 0x46b3f96]
+0x58226A: movaps xmmword ptr [rsp + 0xb0], xmm0
+0x582272: mov rcx, qword ptr [rip + 0x528c88f]
+0x582279: sub rbx, rsi
+0x58227C: sar rbx, 2
+0x582280: mov qword ptr [rsp + 0x70], rsi
+0x582285: mov qword ptr [rsp + 0x78], rbx
+0x58228A: lea r8, [rcx + 0x18]
+0x58228E: lea rax, [rip + 0x5299d8b]
+0x582295: mov qword ptr [rsp + 0x20], rax
+0x58229A: lea r9, [rsp + 0x70]
+0x58229F: jmp 0x58230a
+0x5822A1: mov rcx, qword ptr [rip + 0x528d148]
+0x5822A8: lea r9, [rip + 0x467d58d]
+0x5822AF: mov rdx, r14
+0x5822B2: mov r8b, 1
+0x5822B5: call 0x16c9440
+0x5822BA: movups xmm0, xmmword ptr [rip + 0x46b3f4b]
+0x5822C1: movups xmmword ptr [rsp + 0xbc], xmm0
+0x5822C9: movaps xmm0, xmmword ptr [rip + 0x46b3f30]
+0x5822D0: movaps xmmword ptr [rsp + 0xb0], xmm0
+0x5822D8: mov rcx, qword ptr [rip + 0x528c829]
+0x5822DF: lea rax, [rsp + 0xb0]
+0x5822E7: mov qword ptr [rsp + 0x60], rax
+0x5822EC: mov qword ptr [rsp + 0x68], 7
+0x5822F5: lea r8, [rcx + 0x18]
+0x5822F9: lea rax, [rip + 0x5299d20]
+0x582300: mov qword ptr [rsp + 0x20], rax
+0x582305: lea r9, [rsp + 0x60]
+0x58230A: mov rdx, rdi
+0x58230D: call 0x7a8660
+0x582312: mov rdi, qword ptr [rsp + 0x40]
+0x582317: call 0xa53360
+0x58231C: mov rcx, rax
+0x58231F: mov rdx, rdi
+0x582322: call 0xa8ed90
+0x582327: test rsi, rsi
+0x58232A: je 0x582341
+0x58232C: mov rcx, qword ptr [rip + 0x528c7bd]
+0x582333: mov r8d, 0xc
+0x582339: mov rdx, rsi
+0x58233C: call 0x1080
+0x582341: mov rcx, qword ptr [rsp + 0xd0]
+0x582349: xor rcx, rsp
+0x58234C: cmp rcx, qword ptr [rip + 0x522b2ed]
+0x582353: jne 0x58236b
+0x582355: mov al, 1
+0x582357: add rsp, 0xd8
+0x58235E: pop rbx
+0x58235F: pop rbp
+0x582360: pop rdi
+0x582361: pop rsi
+0x582362: pop r12
+0x582364: pop r13
+0x582366: pop r14
+0x582368: pop r15
+0x58236A: ret 
+0x58236B: call 0x49411c0
+0x582370: int3 
+0x582371: movzx eax, byte ptr [rsp + 0x3f]
+0x582376: cmp al, 3
+0x582378: movzx eax, al
+0x58237B: mov r8d, 0xff
+0x582381: cmovb r8d, eax
+0x582385: mov dword ptr [rsp + 0x20], 0
+0x58238D: mov rdx, r14
+0x582390: xor r9d, r9d
+0x582393: call 0x16c96d0
+0x582398: jmp 0x582146
+```
+Callees: 0x763D60, 0x763D60, 0xA13100, 0xA1CE30, 0xA12FF0, 0x1120, 0xC03D0, 0xA1CE30, 0xA13060, 0xA1CE30, 0xA13040, 0x16E7F00, 0x16D4690, 0xA1CE30, 0xA13010, 0x16F1CF0, 0x16D34D0, 0xA13100, 0xA1CE30, 0xA12FF0, 0x76EB50, 0x18108D0, 0xA1CE30, 0xA12FF0, 0x16F28E0, 0x16D3360, 0x1810910, 0x16E1110, 0x150990, 0xF08E90, 0x150A70, 0xA124E0, 0xA124E0, 0x13EDBD0, 0xA13010, 0xA124E0, 0x16A35E0, 0x16C96D0, 0x16A35E0, 0x16F0EB0, 0x16E7800, 0x150990, 0xA13960, 0x150A70, 0xA124E0, 0x16F1D70, 0xA18ED0, 0x16F0EB0, 0x16E7800, 0x4B6630, 0xA18ED0, 0x1674D50, 0x11A4530, 0x57F570, 0x1172630, 0x7A8B00, 0x16C9440, 0x7A8660, 0xA53360, 0xA8ED90, 0x1080, 0x49411C0, 0x16C96D0
+Strings: faTPfiTPopXFcutiRiTP7aHboCuH | faTPfiTPopXFcutiRiTP7aHboCuH | faTPfiTPopXFcutiRiTP7aHboCuH
+
+### 0x1684E20 — .?AVTRAINING_MANAGER@@
+Callers 0；callees 18；RIP refs 27；字面字符串 0；线索：无。
+```asm
+0x1684E20: push rbp
+0x1684E21: push r14
+0x1684E23: push rsi
+0x1684E24: push rdi
+0x1684E25: push rbx
+0x1684E26: sub rsp, 0x60
+0x1684E2A: lea rbp, [rsp + 0x60]
+0x1684E2F: mov qword ptr [rbp - 8], 0xfffffffffffffffe
+0x1684E37: mov rdi, rdx
+0x1684E3A: mov eax, dword ptr [rdx + 0x20]
+0x1684E3D: cmp eax, 0x63734e43
+0x1684E42: je 0x1684e61
+0x1684E44: cmp eax, 0x4754494d
+0x1684E49: jne 0x1684e88
+0x1684E4B: add rcx, -8
+0x1684E4F: mov rdx, rdi
+0x1684E52: add rsp, 0x60
+0x1684E56: pop rbx
+0x1684E57: pop rdi
+0x1684E58: pop rsi
+0x1684E59: pop r14
+0x1684E5B: pop rbp
+0x1684E5C: jmp 0x1685440
+0x1684E61: mov r14, rcx
+0x1684E64: mov dword ptr [rbp - 0xc], 0
+0x1684E6B: mov rsi, qword ptr [rdi + 0x10]
+0x1684E6F: mov rax, qword ptr [rsi]
+0x1684E72: lea rdx, [rbp - 0xc]
+0x1684E76: mov r8d, 4
+0x1684E7C: mov rcx, rsi
+0x1684E7F: call qword ptr [rax + 0x28]
+0x1684E82: cmp dword ptr [rsi + 0x10], 0
+0x1684E86: je 0x1684e93
+0x1684E88: add rsp, 0x60
+0x1684E8C: pop rbx
+0x1684E8D: pop rdi
+0x1684E8E: pop rsi
+0x1684E8F: pop r14
+0x1684E91: pop rbp
+0x1684E92: ret 
+0x1684E93: movsxd rax, dword ptr [rbp - 0xc]
+0x1684E97: test rax, rax
+0x1684E9A: js 0x1684ee0
+0x1684E9C: mov rdx, qword ptr [rip + 0x419b905]
+0x1684EA3: cmp byte ptr [rip + 0x419bf76], 1
+0x1684EAA: jne 0x1684ebc
+0x1684EAC: mov rdx, qword ptr [rdx + 0x80]
+0x1684EB3: mov rcx, qword ptr [rdx]
+0x1684EB6: mov rdx, qword ptr [rdx + 8]
+0x1684EBA: jmp 0x1684ec4
+0x1684EBC: mov rcx, qword ptr [rdx + 0x60]
+0x1684EC0: mov rdx, qword ptr [rdx + 0x68]
+0x1684EC4: sub rdx, rcx
+0x1684EC7: sar rdx, 3
+0x1684ECB: cmp rdx, rax
+0x1684ECE: jbe 0x1684ee0
+0x1684ED0: mov rsi, qword ptr [rcx + rax*8]
+0x1684ED4: cmp qword ptr [rip + 0x4189c14], 0
+0x1684EDC: jne 0x1684f1f
+0x1684EDE: jmp 0x1684eec
+0x1684EE0: xor esi, esi
+0x1684EE2: cmp qword ptr [rip + 0x4189c06], 0
+0x1684EEA: jne 0x1684f1f
+0x1684EEC: mov eax, dword ptr [rip + 0x419707e]
+0x1684EF2: mov ecx, dword ptr [rip + 0x4190900]
+0x1684EF8: mov rdx, qword ptr gs:[0x58]
+0x1684F01: mov rcx, qword ptr [rdx + rcx*8]
+0x1684F05: cmp eax, dword ptr [rcx + 0x4b4]
+0x1684F0B: jg 0x1685351
+0x1684F11: lea rax, [rip + 0x4197018]
+0x1684F18: mov qword ptr [rip + 0x4189bd1], rax
+0x1684F1F: add rdi, 0x10
+0x1684F23: xorps xmm0, xmm0
+0x1684F26: movups xmmword ptr [rbp - 0x24], xmm0
+0x1684F2A: movaps xmmword ptr [rbp - 0x30], xmm0
+0x1684F2E: movaps xmmword ptr [rbp - 0x40], xmm0
+0x1684F32: lea rcx, [rbp - 0x40]
+0x1684F36: mov rdx, rdi
+0x1684F39: call 0x1708f20
+0x1684F3E: test rsi, rsi
+0x1684F41: je 0x16851c5
+0x1684F47: test al, al
+0x1684F49: je 0x16851c5
+0x1684F4F: cmp byte ptr [rip + 0x4197431], 1
+0x1684F56: jne 0x16851c5
+0x1684F5C: cmp byte ptr [rsi + 0x2f], 0
+0x1684F60: jne 0x1684f68
+0x1684F62: mov rbx, qword ptr [rsi + 0x30]
+0x1684F66: jmp 0x1684f6a
+0x1684F68: xor ebx, ebx
+0x1684F6A: mov rdi, qword ptr [rsi + 0x80]
+0x1684F71: test rdi, rdi
+0x1684F74: je 0x16850bc
+0x1684F7A: mov rax, qword ptr [rdi]
+0x1684F7D: movsxd rax, dword ptr [rax + 4]
+0x1684F81: lea rcx, [rdi + rax]
+0x1684F85: mov rax, qword ptr [rdi + rax]
+0x1684F89: call qword ptr [rax + 0x1a8]
+0x1684F8F: test al, al
+0x1684F91: je 0x16850bc
+0x1684F97: mov rax, qword ptr [rdi]
+0x1684F9A: movsxd rax, dword ptr [rax + 4]
+0x1684F9E: lea rcx, [rdi + rax]
+0x1684FA2: mov rax, qword ptr [rdi + rax]
+0x1684FA6: call qword ptr [rax + 0x698]
+0x1684FAC: test rax, rax
+0x1684FAF: je 0x16850bc
+0x1684FB5: mov rdi, rax
+0x1684FB8: mov eax, dword ptr [rax + 0x44c]
+0x1684FBE: mov rdx, qword ptr [r14 + 0x50]
+0x1684FC2: mov r8, qword ptr [rdx + 8]
+0x1684FC6: cmp byte ptr [r8 + 0x19], 0
+0x1684FCB: mov rcx, rdx
+0x1684FCE: jne 0x1684ff1
+0x1684FD0: mov rcx, rdx
+0x1684FD3: xor r9d, r9d
+0x1684FD6: cmp dword ptr [r8 + 0x20], eax
+0x1684FDA: setl r9b
+0x1684FDE: cmovge rcx, r8
+0x1684FE2: shl r9d, 4
+0x1684FE6: mov r8, qword ptr [r8 + r9]
+0x1684FEA: cmp byte ptr [r8 + 0x19], 0
+0x1684FEF: je 0x1684fd3
+0x1684FF1: cmp byte ptr [rcx + 0x19], 0
+0x1684FF5: je 0x16852ca
+0x1684FFB: mov ecx, 0x30
+0x1685000: call 0x4940da0
+0x1685005: mov rbx, rax
+0x1685008: cmp qword ptr [rip + 0x4189ae0], 0
+0x1685010: jne 0x1685045
+0x1685012: mov eax, dword ptr [rip + 0x4196f58]
+0x1685018: mov ecx, dword ptr [rip + 0x41907da]
+0x168501E: mov rdx, qword ptr gs:[0x58]
+0x1685027: mov rcx, qword ptr [rdx + rcx*8]
+0x168502B: cmp eax, dword ptr [rcx + 0x4b4]
+0x1685031: jg 0x1685393
+0x1685037: lea rax, [rip + 0x4196ef2]
+0x168503E: mov qword ptr [rip + 0x4189aab], rax
+0x1685045: xorps xmm0, xmm0
+0x1685048: movups xmmword ptr [rbx], xmm0
+0x168504B: mov qword ptr [rbx + 0x10], 0
+0x1685053: lea rdx, [rbp - 0x40]
+0x1685057: mov rcx, rbx
+0x168505A: call 0x16f8390
+0x168505F: mov qword ptr [rbx + 0x18], 0
+0x1685067: mov rax, qword ptr [rbp - 0x28]
+0x168506B: test rax, rax
+0x168506E: je 0x1685074
+0x1685070: lock inc dword ptr [rax - 4]
+0x1685074: mov rcx, r14
+0x1685077: add rcx, 0x50
+0x168507B: mov qword ptr [rbx + 0x18], rax
+0x168507F: mov qword ptr [rbx + 0x20], 0
+0x1685087: mov rax, qword ptr [rbp - 0x20]
+0x168508B: test rax, rax
+0x168508E: je 0x1685094
+0x1685090: lock inc dword ptr [rax - 4]
+0x1685094: mov qword ptr [rbx + 0x20], rax
+0x1685098: mov eax, dword ptr [rbp - 0x18]
+0x168509B: mov dword ptr [rbx + 0x28], eax
+0x168509E: mov rdx, rdi
+0x16850A1: mov r8, rsi
+0x16850A4: mov r9, rbx
+0x16850A7: call 0x170a9d0
+0x16850AC: mov rcx, rdi
+0x16850AF: mov rdx, rsi
+0x16850B2: call 0x16a2f50
+0x16850B7: jmp 0x16851c5
+0x16850BC: test rbx, rbx
+0x16850BF: je 0x16851c5
+0x16850C5: mov rax, qword ptr [rbx + 0x18]
+0x16850C9: cmp rax, qword ptr [rbx + 0x20]
+0x16850CD: je 0x168511a
+0x16850CF: mov rax, qword ptr [rax]
+0x16850D2: test rax, rax
+0x16850D5: je 0x168511a
+0x16850D7: mov rdi, qword ptr [rax + 0x80]
+0x16850DE: test rdi, rdi
+0x16850E1: je 0x168511a
+0x16850E3: mov rax, qword ptr [rdi]
+0x16850E6: movsxd rax, dword ptr [rax + 4]
+0x16850EA: lea rcx, [rdi + rax]
+0x16850EE: mov rax, qword ptr [rdi + rax]
+0x16850F2: call qword ptr [rax + 0x1a8]
+0x16850F8: test al, al
+0x16850FA: je 0x168511a
+0x16850FC: mov rax, qword ptr [rdi]
+0x16850FF: movsxd rax, dword ptr [rax + 4]
+0x1685103: lea rcx, [rdi + rax]
+0x1685107: mov rax, qword ptr [rdi + rax]
+0x168510B: call qword ptr [rax + 0x698]
+0x1685111: test rax, rax
+0x1685114: jne 0x1684fb5
+0x168511A: test byte ptr [rbx + 0x163], 0x10
+0x1685121: jne 0x16851c5
+0x1685127: mov rax, qword ptr [rbx + 0x118]
+0x168512E: mov rcx, qword ptr [rbx + 0x120]
+0x1685135: cmp rax, rcx
+0x1685138: je 0x16851c5
+0x168513E: mov edx, 0x1001f0
+0x1685143: jmp 0x168514e
+0x1685145: add rax, 8
+0x1685149: cmp rax, rcx
+0x168514C: je 0x16851c5
+0x168514E: mov r8, qword ptr [rax]
+0x1685151: cmp qword ptr [r8 + 8], rbx
+0x1685155: jne 0x1685145
+0x1685157: movzx r9d, byte ptr [r8 + 0x30]
+0x168515C: cmp r9d, 0x14
+0x1685160: ja 0x1685145
+0x1685162: bt edx, r9d
+0x1685166: jae 0x1685145
+0x1685168: mov rax, qword ptr [r8]
+0x168516B: test rax, rax
+0x168516E: je 0x16851c5
+0x1685170: mov rcx, qword ptr [rax + 0x18]
+0x1685174: cmp rcx, qword ptr [rax + 0x20]
+0x1685178: je 0x16851c5
+0x168517A: mov rax, qword ptr [rcx]
+0x168517D: test rax, rax
+0x1685180: je 0x16851c5
+0x1685182: mov rdi, qword ptr [rax + 0x80]
+0x1685189: test rdi, rdi
+0x168518C: je 0x16851c5
+0x168518E: mov rax, qword ptr [rdi]
+0x1685191: movsxd rax, dword ptr [rax + 4]
+0x1685195: lea rcx, [rdi + rax]
+0x1685199: mov rax, qword ptr [rdi + rax]
+0x168519D: call qword ptr [rax + 0x1a8]
+0x16851A3: test al, al
+0x16851A5: je 0x16851c5
+0x16851A7: mov rax, qword ptr [rdi]
+0x16851AA: movsxd rax, dword ptr [rax + 4]
+0x16851AE: lea rcx, [rdi + rax]
+0x16851B2: mov rax, qword ptr [rdi + rax]
+0x16851B6: call qword ptr [rax + 0x698]
+0x16851BC: test rax, rax
+0x16851BF: jne 0x1684fb5
+0x16851C5: mov rcx, qword ptr [rbp - 0x20]
+0x16851C9: test rcx, rcx
+0x16851CC: je 0x16851dd
+0x16851CE: lock dec dword ptr [rcx - 4]
+0x16851D2: jne 0x16851dd
+0x16851D4: add rcx, -4
+0x16851D8: call 0xf18e0
+0x16851DD: mov rcx, qword ptr [rbp - 0x28]
+0x16851E1: test rcx, rcx
+0x16851E4: je 0x16851f5
+0x16851E6: lock dec dword ptr [rcx - 4]
+0x16851EA: jne 0x16851f5
+0x16851EC: add rcx, -4
+0x16851F0: call 0xf18e0
+0x16851F5: mov rsi, qword ptr [rbp - 0x40]
+0x16851F9: test rsi, rsi
+0x16851FC: je 0x1684e88
+0x1685202: mov rdi, qword ptr [rbp - 0x38]
+0x1685206: cmp rsi, rdi
+0x1685209: jne 0x1685219
+0x168520B: jmp 0x168523a
+0x168520D: nop dword ptr [rax]
+0x1685210: add rsi, 8
+0x1685214: cmp rsi, rdi
+0x1685217: je 0x168522d
+0x1685219: mov rcx, qword ptr [rsi]
+0x168521C: test rcx, rcx
+0x168521F: je 0x1685210
+0x1685221: mov edx, 0x38
+0x1685226: call 0x4940d80
+0x168522B: jmp 0x1685210
+0x168522D: mov rsi, qword ptr [rbp - 0x40]
+0x1685231: test rsi, rsi
+0x1685234: je 0x1684e88
+0x168523A: mov rax, qword ptr [rbp - 0x30]
+0x168523E: sub rax, rsi
+0x1685241: mov rcx, qword ptr [rip + 0x41898a8]
+0x1685248: cmp rax, -1
+0x168524C: jne 0x1685259
+0x168524E: mov eax, dword ptr [rcx + 0x30]
+0x1685251: mov rdx, rsi
+0x1685254: sub rdx, rax
+0x1685257: mov eax, dword ptr [rdx]
+0x1685259: cmp byte ptr [rcx + 0x34], 1
+0x168525D: jne 0x16852b6
+0x168525F: mov rdx, qword ptr [rcx + 0x18]
+0x1685263: mov r8, qword ptr [rcx + 0x20]
+0x1685267: sub r8, rdx
+0x168526A: sar r8, 3
+0x168526E: cmp rax, r8
+0x1685271: jae 0x16852b6
+0x1685273: mov rdi, qword ptr [rdx + rax*8]
+0x1685277: test rdi, rdi
+0x168527A: je 0x16852b6
+0x168527C: mov eax, dword ptr [rdi + 0x78]
+0x168527F: sub rsi, rax
+0x1685282: lea rcx, [rdi + 0x20]
+0x1685286: mov rdx, rsi
+0x1685289: call qword ptr [rip + 0x3bed609]
+0x168528F: cmp byte ptr [rdi + 0x48], 1
+0x1685293: jne 0x168529f
+0x1685295: lock dec dword ptr [rdi + 0x40]
+0x1685299: jne 0x1684e88
+0x168529F: cmp byte ptr [rdi + 0x61], 1
+0x16852A3: jne 0x1684e88
+0x16852A9: mov rcx, rdi
+0x16852AC: call 0x4d30
+0x16852B1: jmp 0x1684e88
+0x16852B6: mov eax, dword ptr [rcx + 0x30]
+0x16852B9: sub rsi, rax
+0x16852BC: mov rcx, rsi
+0x16852BF: call qword ptr [rip + 0x3bee4fb]
+0x16852C5: jmp 0x1684e88
+0x16852CA: cmp rcx, rdx
+0x16852CD: je 0x1684ffb
+0x16852D3: cmp eax, dword ptr [rcx + 0x20]
+0x16852D6: jl 0x1684ffb
+0x16852DC: mov rax, qword ptr [rsi + 0x30]
+0x16852E0: cmp byte ptr [rax + 0xba], 0
+0x16852E7: sete al
+0x16852EA: mov rdx, qword ptr [rcx + 0x28]
+0x16852EE: mov r8, qword ptr [rcx + 0x30]
+0x16852F2: cmp rdx, r8
+0x16852F5: je 0x1684ffb
+0x16852FB: mov r9d, dword ptr [rbp - 0x18]
+0x16852FF: xor ecx, ecx
+0x1685301: jmp 0x168530f
+0x1685303: mov rcx, r10
+0x1685306: add rdx, 8
+0x168530A: cmp rdx, r8
+0x168530D: je 0x168533a
+0x168530F: mov r10, rcx
+0x1685312: mov rcx, qword ptr [rdx]
+0x1685315: cmp byte ptr [rcx + 0x1c], al
+0x1685318: jne 0x1685303
+0x168531A: mov r11, qword ptr [rcx]
+0x168531D: mov rbx, qword ptr [rcx + 8]
+0x1685321: cmp r11, rbx
+0x1685324: je 0x1685303
+0x1685326: mov rcx, qword ptr [r11]
+0x1685329: cmp dword ptr [rcx + 0x28], r9d
+0x168532D: je 0x1685306
+0x168532F: add r11, 8
+0x1685333: cmp r11, rbx
+0x1685336: jne 0x1685326
+0x1685338: jmp 0x1685303
+0x168533A: test rcx, rcx
+0x168533D: je 0x1684ffb
+0x1685343: lea rdx, [rbp - 0x40]
+0x1685347: call 0x1709330
+0x168534C: jmp 0x16850ac
+0x1685351: lea rcx, [rip + 0x4196c18]
+0x1685358: call 0x4940df0
+0x168535D: cmp dword ptr [rip + 0x4196c0c], -1
+0x1685364: jne 0x1684f11
+0x168536A: lea rcx, [rip + 0x4196bbf]
+0x1685371: call 0xa10f40
+0x1685376: lea rcx, [rip - 0xc7393d]
+0x168537D: call 0x4940f50
+0x1685382: lea rcx, [rip + 0x4196be7]
+0x1685389: call 0x4940f90
+0x168538E: jmp 0x1684f11
+0x1685393: lea rcx, [rip + 0x4196bd6]
+0x168539A: call 0x4940df0
+0x168539F: cmp dword ptr [rip + 0x4196bca], -1
+0x16853A6: jne 0x1685037
+0x16853AC: lea rcx, [rip + 0x4196b7d]
+0x16853B3: call 0xa10f40
+0x16853B8: lea rcx, [rip - 0xc7397f]
+0x16853BF: call 0x4940f50
+0x16853C4: lea rcx, [rip + 0x4196ba5]
+0x16853CB: call 0x4940f90
+0x16853D0: jmp 0x1685037
+```
+Callees: 0x1708F20, 0x4940DA0, 0x16F8390, 0x170A9D0, 0x16A2F50, 0xF18E0, 0xF18E0, 0x4940D80, 0x4D30, 0x1709330, 0x4940DF0, 0xA10F40, 0x4940F50, 0x4940F90, 0x4940DF0, 0xA10F40, 0x4940F50, 0x4940F90
+
+### 0x1091330 — .?AVCHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVDRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@, .?AVHIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVMANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@, .?AVPLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_FORM_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVPLAYER_REST_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVPLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVPLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVSEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVTEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVTEAM_MEETING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 7；callees 4；RIP refs 3；字面字符串 0；线索：无。
+```asm
+0x1091330: push rsi
+0x1091331: push rdi
+0x1091332: push rbx
+0x1091333: sub rsp, 0x30
+0x1091337: mov rsi, rdx
+0x109133A: mov rdi, rcx
+0x109133D: mov rax, qword ptr [rip + 0x471c2fc]
+0x1091344: xor rax, rsp
+0x1091347: mov qword ptr [rsp + 0x28], rax
+0x109134C: mov rbx, qword ptr [rdx]
+0x109134F: mov rax, qword ptr [rbx]
+0x1091352: lea rdx, [rsp + 0x27]
+0x1091357: mov r8d, 1
+0x109135D: mov rcx, rbx
+0x1091360: call qword ptr [rax + 0x28]
+0x1091363: cmp dword ptr [rbx + 0x10], 0
+0x1091367: jne 0x1091461
+0x109136D: lea rcx, [rdi + 8]
+0x1091371: mov rdx, rsi
+0x1091374: call 0xd8d3b0
+0x1091379: test al, al
+0x109137B: je 0x1091461
+0x1091381: lea rcx, [rdi + 0x10]
+0x1091385: mov rdx, rsi
+0x1091388: call 0xd8d3b0
+0x109138D: test al, al
+0x109138F: je 0x1091461
+0x1091395: movzx r8d, byte ptr [rip + 0x478f13f]
+0x109139D: add r8b, 3
+0x10913A1: lea rcx, [rdi + 0x18]
+0x10913A5: mov rdx, rsi
+0x10913A8: call 0xd89d60
+0x10913AD: test al, al
+0x10913AF: je 0x1091461
+0x10913B5: mov rbx, qword ptr [rsi]
+0x10913B8: lea rdx, [rdi + 0x20]
+0x10913BC: mov rax, qword ptr [rbx]
+0x10913BF: mov r8d, 2
+0x10913C5: mov rcx, rbx
+0x10913C8: call qword ptr [rax + 0x28]
+0x10913CB: cmp dword ptr [rbx + 0x10], 0
+0x10913CF: jne 0x1091461
+0x10913D5: mov rbx, qword ptr [rsi]
+0x10913D8: lea rdx, [rdi + 0x22]
+0x10913DC: mov rax, qword ptr [rbx]
+0x10913DF: mov r8d, 2
+0x10913E5: mov rcx, rbx
+0x10913E8: call qword ptr [rax + 0x28]
+0x10913EB: cmp dword ptr [rbx + 0x10], 0
+0x10913EF: jne 0x1091461
+0x10913F1: mov rbx, qword ptr [rsi]
+0x10913F4: lea rdx, [rdi + 0x24]
+0x10913F8: mov rax, qword ptr [rbx]
+0x10913FB: mov r8d, 2
+0x1091401: mov rcx, rbx
+0x1091404: call qword ptr [rax + 0x28]
+0x1091407: cmp dword ptr [rbx + 0x10], 0
+0x109140B: jne 0x1091461
+0x109140D: mov rbx, qword ptr [rsi]
+0x1091410: lea rdx, [rdi + 0x26]
+0x1091414: mov rax, qword ptr [rbx]
+0x1091417: mov r8d, 1
+0x109141D: mov rcx, rbx
+0x1091420: call qword ptr [rax + 0x28]
+0x1091423: cmp dword ptr [rbx + 0x10], 0
+0x1091427: jne 0x1091461
+0x1091429: mov rbx, qword ptr [rsi]
+0x109142C: lea rdx, [rdi + 0x27]
+0x1091430: mov rax, qword ptr [rbx]
+0x1091433: mov r8d, 1
+0x1091439: mov rcx, rbx
+0x109143C: call qword ptr [rax + 0x28]
+0x109143F: cmp dword ptr [rbx + 0x10], 0
+0x1091443: jne 0x1091461
+0x1091445: mov rbx, qword ptr [rsi]
+0x1091448: lea rdx, [rdi + 0x28]
+0x109144C: mov rax, qword ptr [rbx]
+0x109144F: mov r8d, 1
+0x1091455: mov rcx, rbx
+0x1091458: call qword ptr [rax + 0x28]
+0x109145B: cmp dword ptr [rbx + 0x10], 0
+0x109145F: je 0x1091482
+0x1091461: xor eax, eax
+0x1091463: mov rcx, qword ptr [rsp + 0x28]
+0x1091468: xor rcx, rsp
+0x109146B: cmp rcx, qword ptr [rip + 0x471c1ce]
+0x1091472: jne 0x109147c
+0x1091474: add rsp, 0x30
+0x1091478: pop rbx
+0x1091479: pop rdi
+0x109147A: pop rsi
+0x109147B: ret 
+0x109147C: call 0x49411c0
+0x1091481: int3 
+0x1091482: movzx r8d, byte ptr [rsp + 0x27]
+0x1091488: mov rax, qword ptr [rdi]
+0x109148B: mov rcx, rdi
+0x109148E: mov rdx, rsi
+0x1091491: call qword ptr [rax + 0x88]
+0x1091497: jmp 0x1091463
+```
+Callers: 0x2FC750, 0x598AA0, 0x5C26A0, 0x729AC0
+Callees: 0xD8D3B0, 0xD8D3B0, 0xD89D60, 0x49411C0
+
+### 0x204620 — .?AVPERSON_TRAINING_FOCUS_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@, .?AVPERSON_TRAINING_INTENSITY_REST_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@, .?AVPLAYER_NATIONAL_TEAM_TRAINING_INTENSITY_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@, .?AVTEAM_SET_RECOMMENDED_TRAINING_INTENSITY_ACTION_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 11；RIP refs 3；字面字符串 0；线索：无。
+```asm
+0x204620: push r15
+0x204622: push r14
+0x204624: push r13
+0x204626: push r12
+0x204628: push rsi
+0x204629: push rdi
+0x20462A: push rbp
+0x20462B: push rbx
+0x20462C: sub rsp, 0x58
+0x204630: mov esi, edx
+0x204632: mov rax, qword ptr [rip + 0x55a9007]
+0x204639: xor rax, rsp
+0x20463C: mov qword ptr [rsp + 0x50], rax
+0x204641: cmp edx, 0x61637470
+0x204647: jne 0x2046e9
+0x20464D: mov rbx, r9
+0x204650: mov rdi, r8
+0x204653: mov r14, rcx
+0x204656: mov rcx, r9
+0x204659: mov edx, 0x64627263
+0x20465E: call 0xa1ce30
+0x204663: mov rcx, rax
+0x204666: call 0xa130e0
+0x20466B: mov r15, rax
+0x20466E: mov rcx, rbx
+0x204671: mov edx, 0x4868756d
+0x204676: xor r8d, r8d
+0x204679: call 0x764900
+0x20467E: mov r12, rax
+0x204681: lea r13, [rsp + 0x38]
+0x204686: mov rcx, r13
+0x204689: call 0xc2aa0
+0x20468E: add r14, 0x10
+0x204692: mov rcx, r14
+0x204695: call 0x1fbcd0
+0x20469A: mov ebp, eax
+0x20469C: mov rcx, qword ptr [rip + 0x560a77d]
+0x2046A3: mov dword ptr [rsp + 0x28], eax
+0x2046A7: mov qword ptr [rsp + 0x20], rbx
+0x2046AC: mov rdx, r15
+0x2046AF: mov r8, r12
+0x2046B2: mov r9, r13
+0x2046B5: call 0x1073540
+0x2046BA: mov rcx, r13
+0x2046BD: mov edx, ebp
+0x2046BF: call 0xa1cdc0
+0x2046C4: test al, al
+0x2046C6: je 0x2046df
+0x2046C8: lea rcx, [rsp + 0x38]
+0x2046CD: mov edx, ebp
+0x2046CF: call 0xa1ce30
+0x2046D4: mov rcx, rdi
+0x2046D7: mov rdx, rax
+0x2046DA: call 0xa12e80
+0x2046DF: lea rcx, [rsp + 0x38]
+0x2046E4: call 0xa1bce0
+0x2046E9: cmp esi, 0x61637470
+0x2046EF: sete al
+0x2046F2: mov rcx, qword ptr [rsp + 0x50]
+0x2046F7: xor rcx, rsp
+0x2046FA: cmp rcx, qword ptr [rip + 0x55a8f3f]
+0x204701: jne 0x204714
+0x204703: add rsp, 0x58
+0x204707: pop rbx
+0x204708: pop rbp
+0x204709: pop rdi
+0x20470A: pop rsi
+0x20470B: pop r12
+0x20470D: pop r13
+0x20470F: pop r14
+0x204711: pop r15
+0x204713: ret 
+0x204714: call 0x49411c0
+0x204719: int3 
+```
+Callees: 0xA1CE30, 0xA130E0, 0x764900, 0xC2AA0, 0x1FBCD0, 0x1073540, 0xA1CDC0, 0xA1CE30, 0xA12E80, 0xA1BCE0, 0x49411C0
+
+### 0x2E93C90 — .?AVPLAYER_TRAINING_FOCUS_NEWS@@
+Callers 0；callees 9；RIP refs 4；字面字符串 0；线索：无。
+```asm
+0x2E93C90: push rsi
+0x2E93C91: push rdi
+0x2E93C92: push rbp
+0x2E93C93: push rbx
+0x2E93C94: sub rsp, 0x68
+0x2E93C98: mov rax, qword ptr [rip + 0x29199a1]
+0x2E93C9F: xor rax, rsp
+0x2E93CA2: mov qword ptr [rsp + 0x60], rax
+0x2E93CA7: test rdx, rdx
+0x2E93CAA: je 0x2e93e24
+0x2E93CB0: mov rsi, rcx
+0x2E93CB3: cmp qword ptr [rcx + 0xe8], 0
+0x2E93CBB: je 0x2e93e24
+0x2E93CC1: cmp byte ptr [rip + 0x29886a2], 1
+0x2E93CC8: jne 0x2e93e24
+0x2E93CCE: mov rdi, rdx
+0x2E93CD1: lea rbx, [rsi + 0xa0]
+0x2E93CD8: mov rcx, rbx
+0x2E93CDB: call 0x1a83a10
+0x2E93CE0: movzx eax, ax
+0x2E93CE3: cmp eax, 0xff38
+0x2E93CE8: je 0x2e93cf7
+0x2E93CEA: mov rcx, rbx
+0x2E93CED: call 0x1a83a10
+0x2E93CF2: test ax, ax
+0x2E93CF5: js 0x2e93d46
+0x2E93CF7: mov rcx, rbx
+0x2E93CFA: call 0x1a83a10
+0x2E93CFF: movzx eax, ax
+0x2E93D02: cmp eax, 0xff38
+0x2E93D07: je 0x2e93d1a
+0x2E93D09: mov rcx, rbx
+0x2E93D0C: call 0x1a83a10
+0x2E93D11: mov bp, 0x3ef
+0x2E93D15: test ax, ax
+0x2E93D18: jg 0x2e93d4a
+0x2E93D1A: mov rax, qword ptr [rsi + 0xd0]
+0x2E93D21: lea rcx, [rax + 0x90]
+0x2E93D28: test rax, rax
+0x2E93D2B: lea rax, [rip + 0x2992d4e]
+0x2E93D32: cmovne rax, rcx
+0x2E93D36: mov bp, 0x3ef
+0x2E93D3A: cmp word ptr [rax + 2], 0
+0x2E93D3F: jg 0x2e93d4a
+0x2E93D41: jmp 0x2e93e24
+0x2E93D46: mov bp, 0x3e9
+0x2E93D4A: mov ecx, 0x68
+0x2E93D4F: call 0x4940da0
+0x2E93D54: mov rbx, rax
+0x2E93D57: mov r9, qword ptr [rsi + 0xe8]
+0x2E93D5E: add rdi, 0x440
+0x2E93D65: xorps xmm0, xmm0
+0x2E93D68: movups xmmword ptr [rsp + 0x28], xmm0
+0x2E93D6D: mov word ptr [rsp + 0x20], bp
+0x2E93D72: mov word ptr [rsp + 0x48], 0xfffd
+0x2E93D79: mov word ptr [rsp + 0x40], 0
+0x2E93D80: mov byte ptr [rsp + 0x38], 1
+0x2E93D85: mov rcx, rax
+0x2E93D88: xor edx, edx
+0x2E93D8A: mov r8, rdi
+0x2E93D8D: call 0x41530f0
+0x2E93D92: mov rax, qword ptr [rbx]
+0x2E93D95: mov rcx, rbx
+0x2E93D98: call qword ptr [rax + 0x70]
+0x2E93D9B: test al, al
+0x2E93D9D: jne 0x2e93dba
+0x2E93D9F: mov rdx, qword ptr [rsi + 0x58]
+0x2E93DA3: mov rax, rdx
+0x2E93DA6: sub rax, qword ptr [rsi + 0x50]
+0x2E93DAA: sar rax, 3
+0x2E93DAE: add rax, -0x7f
+0x2E93DB2: cmp rax, -0x81
+0x2E93DB8: ja 0x2e93de3
+0x2E93DBA: mov rax, qword ptr [rbx]
+0x2E93DBD: mov rsi, qword ptr [rax]
+0x2E93DC0: mov rcx, qword ptr [rsp + 0x60]
+0x2E93DC5: xor rcx, rsp
+0x2E93DC8: call 0x49411c0
+0x2E93DCD: mov rcx, rbx
+0x2E93DD0: mov edx, 1
+0x2E93DD5: mov rax, rsi
+0x2E93DD8: add rsp, 0x68
+0x2E93DDC: pop rbx
+0x2E93DDD: pop rbp
+0x2E93DDE: pop rdi
+0x2E93DDF: pop rsi
+0x2E93DE0: jmp rax
+0x2E93DE3: mov qword ptr [rsp + 0x58], rbx
+0x2E93DE8: cmp rdx, qword ptr [rsi + 0x60]
+0x2E93DEC: je 0x2e93dfb
+0x2E93DEE: mov qword ptr [rdx], rbx
+0x2E93DF1: add rdx, 8
+0x2E93DF5: mov qword ptr [rsi + 0x58], rdx
+0x2E93DF9: jmp 0x2e93e1d
+0x2E93DFB: lea rcx, [rsi + 0x50]
+0x2E93DFF: lea r8, [rsp + 0x58]
+0x2E93E04: call 0x17ebd50
+0x2E93E09: mov rcx, qword ptr [rsp + 0x58]
+0x2E93E0E: test rcx, rcx
+0x2E93E11: je 0x2e93e1d
+0x2E93E13: mov rax, qword ptr [rcx]
+0x2E93E16: mov edx, 1
+0x2E93E1B: call qword ptr [rax]
+0x2E93E1D: or byte ptr [rsi + 0x98], 8
+0x2E93E24: mov rcx, qword ptr [rsp + 0x60]
+0x2E93E29: xor rcx, rsp
+0x2E93E2C: cmp rcx, qword ptr [rip + 0x291980d]
+0x2E93E33: jne 0x2e93e3e
+0x2E93E35: add rsp, 0x68
+0x2E93E39: pop rbx
+0x2E93E3A: pop rbp
+0x2E93E3B: pop rdi
+0x2E93E3C: pop rsi
+0x2E93E3D: ret 
+0x2E93E3E: call 0x49411c0
+0x2E93E43: int3 
+```
+Callees: 0x1A83A10, 0x1A83A10, 0x1A83A10, 0x1A83A10, 0x4940DA0, 0x41530F0, 0x49411C0, 0x17EBD50, 0x49411C0
+
+### 0x10911E0 — .?AVCHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVDRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@, .?AVHIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVMANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@, .?AVPLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_FORM_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVPLAYER_REST_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVPLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVPLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVPLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION@backroom_advice_training_topics@@, .?AVSEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVTEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@, .?AVTEAM_MEETING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 5；callees 3；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x10911E0: push rsi
+0x10911E1: push rdi
+0x10911E2: push rbx
+0x10911E3: sub rsp, 0x20
+0x10911E7: mov rsi, rdx
+0x10911EA: mov rdi, rcx
+0x10911ED: mov rbx, qword ptr [rdx]
+0x10911F0: mov rax, qword ptr [rbx]
+0x10911F3: lea rdx, [rip + 0x3d449f6]
+0x10911FA: mov r8d, 1
+0x1091200: mov rcx, rbx
+0x1091203: call qword ptr [rax + 0x28]
+0x1091206: cmp dword ptr [rbx + 0x10], 0
+0x109120A: jne 0x1091308
+0x1091210: mov rcx, qword ptr [rdi + 8]
+0x1091214: mov rdx, rsi
+0x1091217: call 0xd8c8a0
+0x109121C: test al, al
+0x109121E: je 0x1091308
+0x1091224: mov rcx, qword ptr [rdi + 0x10]
+0x1091228: mov rdx, rsi
+0x109122B: call 0xd8c8a0
+0x1091230: test al, al
+0x1091232: je 0x1091308
+0x1091238: xor eax, eax
+0x109123A: cmp byte ptr [rip + 0x478f29b], 0
+0x1091241: sete al
+0x1091244: lea r8d, [rax + rax*2]
+0x1091248: mov rcx, qword ptr [rdi + 0x18]
+0x109124C: mov rdx, rsi
+0x109124F: call 0xd89840
+0x1091254: test al, al
+0x1091256: je 0x1091308
+0x109125C: mov rbx, qword ptr [rsi]
+0x109125F: lea rdx, [rdi + 0x20]
+0x1091263: mov rax, qword ptr [rbx]
+0x1091266: mov r8d, 2
+0x109126C: mov rcx, rbx
+0x109126F: call qword ptr [rax + 0x28]
+0x1091272: cmp dword ptr [rbx + 0x10], 0
+0x1091276: jne 0x1091308
+0x109127C: mov rbx, qword ptr [rsi]
+0x109127F: lea rdx, [rdi + 0x22]
+0x1091283: mov rax, qword ptr [rbx]
+0x1091286: mov r8d, 2
+0x109128C: mov rcx, rbx
+0x109128F: call qword ptr [rax + 0x28]
+0x1091292: cmp dword ptr [rbx + 0x10], 0
+0x1091296: jne 0x1091308
+0x1091298: mov rbx, qword ptr [rsi]
+0x109129B: lea rdx, [rdi + 0x24]
+0x109129F: mov rax, qword ptr [rbx]
+0x10912A2: mov r8d, 2
+0x10912A8: mov rcx, rbx
+0x10912AB: call qword ptr [rax + 0x28]
+0x10912AE: cmp dword ptr [rbx + 0x10], 0
+0x10912B2: jne 0x1091308
+0x10912B4: mov rbx, qword ptr [rsi]
+0x10912B7: lea rdx, [rdi + 0x26]
+0x10912BB: mov rax, qword ptr [rbx]
+0x10912BE: mov r8d, 1
+0x10912C4: mov rcx, rbx
+0x10912C7: call qword ptr [rax + 0x28]
+0x10912CA: cmp dword ptr [rbx + 0x10], 0
+0x10912CE: jne 0x1091308
+0x10912D0: mov rbx, qword ptr [rsi]
+0x10912D3: lea rdx, [rdi + 0x27]
+0x10912D7: mov rax, qword ptr [rbx]
+0x10912DA: mov r8d, 1
+0x10912E0: mov rcx, rbx
+0x10912E3: call qword ptr [rax + 0x28]
+0x10912E6: cmp dword ptr [rbx + 0x10], 0
+0x10912EA: jne 0x1091308
+0x10912EC: mov rbx, qword ptr [rsi]
+0x10912EF: lea rdx, [rdi + 0x28]
+0x10912F3: mov rax, qword ptr [rbx]
+0x10912F6: mov r8d, 1
+0x10912FC: mov rcx, rbx
+0x10912FF: call qword ptr [rax + 0x28]
+0x1091302: cmp dword ptr [rbx + 0x10], 0
+0x1091306: je 0x1091312
+0x1091308: xor eax, eax
+0x109130A: add rsp, 0x20
+0x109130E: pop rbx
+0x109130F: pop rdi
+0x1091310: pop rsi
+0x1091311: ret 
+0x1091312: mov rax, qword ptr [rdi]
+0x1091315: mov rax, qword ptr [rax + 0x80]
+0x109131C: mov rcx, rdi
+0x109131F: mov rdx, rsi
+0x1091322: add rsp, 0x20
+0x1091326: pop rbx
+0x1091327: pop rdi
+0x1091328: pop rsi
+0x1091329: jmp rax
+```
+Callers: 0x307C70, 0x5A3100, 0x5C1370, 0x74AEF0
+Callees: 0xD8C8A0, 0xD8C8A0, 0xD89840
+
+### 0x3BE6590 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 6；RIP refs 11；字面字符串 0；线索：无。
+```asm
+0x3BE6590: push rbp
+0x3BE6591: push rsi
+0x3BE6592: push rdi
+0x3BE6593: sub rsp, 0x40
+0x3BE6597: lea rbp, [rsp + 0x40]
+0x3BE659C: movaps xmmword ptr [rbp - 0x10], xmm6
+0x3BE65A0: mov qword ptr [rbp - 0x18], 0xfffffffffffffffe
+0x3BE65A8: mov rsi, rdx
+0x3BE65AB: mov ecx, 0x58
+0x3BE65B0: call 0x4940da0
+0x3BE65B5: mov rdi, rax
+0x3BE65B8: xorps xmm6, xmm6
+0x3BE65BB: movups xmmword ptr [rax + 8], xmm6
+0x3BE65BF: mov qword ptr [rax + 0x18], 0
+0x3BE65C7: movabs rax, 0xffff0000ffff
+0x3BE65D1: mov qword ptr [rdi + 0x20], rax
+0x3BE65D5: mov byte ptr [rdi + 0x28], 0
+0x3BE65D9: lea rax, [rip + 0x14b6a58]
+0x3BE65E0: mov qword ptr [rdi], rax
+0x3BE65E3: cmp qword ptr [rip + 0x1c28505], 0
+0x3BE65EB: jne 0x3be661c
+0x3BE65ED: mov eax, dword ptr [rip + 0x1c3597d]
+0x3BE65F3: mov ecx, dword ptr [rip + 0x1c2f1ff]
+0x3BE65F9: mov rdx, qword ptr gs:[0x58]
+0x3BE6602: mov rcx, qword ptr [rdx + rcx*8]
+0x3BE6606: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BE660C: jg 0x3be664c
+0x3BE660E: lea rax, [rip + 0x1c3591b]
+0x3BE6615: mov qword ptr [rip + 0x1c284d4], rax
+0x3BE661C: movups xmmword ptr [rdi + 0x30], xmm6
+0x3BE6620: mov qword ptr [rdi + 0x40], 0
+0x3BE6628: mov byte ptr [rdi + 0x48], 0xff
+0x3BE662C: mov word ptr [rdi + 0x50], 0
+0x3BE6632: mov rcx, rdi
+0x3BE6635: mov rdx, rsi
+0x3BE6638: call 0x24bff60
+0x3BE663D: mov rax, rdi
+0x3BE6640: movaps xmm6, xmmword ptr [rbp - 0x10]
+0x3BE6644: add rsp, 0x40
+0x3BE6648: pop rdi
+0x3BE6649: pop rsi
+0x3BE664A: pop rbp
+0x3BE664B: ret 
+0x3BE664C: lea rcx, [rip + 0x1c3591d]
+0x3BE6653: call 0x4940df0
+0x3BE6658: cmp dword ptr [rip + 0x1c35911], -1
+0x3BE665F: jne 0x3be660e
+0x3BE6661: lea rcx, [rip + 0x1c358c8]
+0x3BE6668: call 0xa10f40
+0x3BE666D: lea rcx, [rip - 0x31d4c34]
+0x3BE6674: call 0x4940f50
+0x3BE6679: lea rcx, [rip + 0x1c358f0]
+0x3BE6680: call 0x4940f90
+0x3BE6685: jmp 0x3be660e
+```
+Callees: 0x4940DA0, 0x24BFF60, 0x4940DF0, 0xA10F40, 0x4940F50, 0x4940F90
+
+### 0x3BE7310 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 6；RIP refs 11；字面字符串 0；线索：无。
+```asm
+0x3BE7310: push rbp
+0x3BE7311: push rsi
+0x3BE7312: push rdi
+0x3BE7313: sub rsp, 0x40
+0x3BE7317: lea rbp, [rsp + 0x40]
+0x3BE731C: movaps xmmword ptr [rbp - 0x10], xmm6
+0x3BE7320: mov qword ptr [rbp - 0x18], 0xfffffffffffffffe
+0x3BE7328: mov rsi, rdx
+0x3BE732B: mov ecx, 0x58
+0x3BE7330: call 0x4940da0
+0x3BE7335: mov rdi, rax
+0x3BE7338: xorps xmm6, xmm6
+0x3BE733B: movups xmmword ptr [rax + 8], xmm6
+0x3BE733F: mov qword ptr [rax + 0x18], 0
+0x3BE7347: movabs rax, 0xffff0000ffff
+0x3BE7351: mov qword ptr [rdi + 0x20], rax
+0x3BE7355: mov byte ptr [rdi + 0x28], 0
+0x3BE7359: lea rax, [rip + 0x14b5f28]
+0x3BE7360: mov qword ptr [rdi], rax
+0x3BE7363: cmp qword ptr [rip + 0x1c27785], 0
+0x3BE736B: jne 0x3be739c
+0x3BE736D: mov eax, dword ptr [rip + 0x1c34bfd]
+0x3BE7373: mov ecx, dword ptr [rip + 0x1c2e47f]
+0x3BE7379: mov rdx, qword ptr gs:[0x58]
+0x3BE7382: mov rcx, qword ptr [rdx + rcx*8]
+0x3BE7386: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BE738C: jg 0x3be73ca
+0x3BE738E: lea rax, [rip + 0x1c34b9b]
+0x3BE7395: mov qword ptr [rip + 0x1c27754], rax
+0x3BE739C: movups xmmword ptr [rdi + 0x30], xmm6
+0x3BE73A0: mov qword ptr [rdi + 0x40], 0
+0x3BE73A8: mov byte ptr [rdi + 0x48], 0xff
+0x3BE73AC: mov byte ptr [rdi + 0x50], 0xff
+0x3BE73B0: mov rcx, rdi
+0x3BE73B3: mov rdx, rsi
+0x3BE73B6: call 0x24bff60
+0x3BE73BB: mov rax, rdi
+0x3BE73BE: movaps xmm6, xmmword ptr [rbp - 0x10]
+0x3BE73C2: add rsp, 0x40
+0x3BE73C6: pop rdi
+0x3BE73C7: pop rsi
+0x3BE73C8: pop rbp
+0x3BE73C9: ret 
+0x3BE73CA: lea rcx, [rip + 0x1c34b9f]
+0x3BE73D1: call 0x4940df0
+0x3BE73D6: cmp dword ptr [rip + 0x1c34b93], -1
+0x3BE73DD: jne 0x3be738e
+0x3BE73DF: lea rcx, [rip + 0x1c34b4a]
+0x3BE73E6: call 0xa10f40
+0x3BE73EB: lea rcx, [rip - 0x31d59b2]
+0x3BE73F2: call 0x4940f50
+0x3BE73F7: lea rcx, [rip + 0x1c34b72]
+0x3BE73FE: call 0x4940f90
+0x3BE7403: jmp 0x3be738e
+```
+Callees: 0x4940DA0, 0x24BFF60, 0x4940DF0, 0xA10F40, 0x4940F50, 0x4940F90
+
+### 0x3BE7E30 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 6；RIP refs 11；字面字符串 0；线索：无。
+```asm
+0x3BE7E30: push rbp
+0x3BE7E31: push rsi
+0x3BE7E32: push rdi
+0x3BE7E33: sub rsp, 0x40
+0x3BE7E37: lea rbp, [rsp + 0x40]
+0x3BE7E3C: movaps xmmword ptr [rbp - 0x10], xmm6
+0x3BE7E40: mov qword ptr [rbp - 0x18], 0xfffffffffffffffe
+0x3BE7E48: mov rsi, rdx
+0x3BE7E4B: mov ecx, 0x50
+0x3BE7E50: call 0x4940da0
+0x3BE7E55: mov rdi, rax
+0x3BE7E58: xorps xmm6, xmm6
+0x3BE7E5B: movups xmmword ptr [rax + 8], xmm6
+0x3BE7E5F: mov qword ptr [rax + 0x18], 0
+0x3BE7E67: movabs rax, 0xffff0000ffff
+0x3BE7E71: mov qword ptr [rdi + 0x20], rax
+0x3BE7E75: mov byte ptr [rdi + 0x28], 0
+0x3BE7E79: lea rax, [rip + 0x14b5608]
+0x3BE7E80: mov qword ptr [rdi], rax
+0x3BE7E83: cmp qword ptr [rip + 0x1c26c65], 0
+0x3BE7E8B: jne 0x3be7ebc
+0x3BE7E8D: mov eax, dword ptr [rip + 0x1c340dd]
+0x3BE7E93: mov ecx, dword ptr [rip + 0x1c2d95f]
+0x3BE7E99: mov rdx, qword ptr gs:[0x58]
+0x3BE7EA2: mov rcx, qword ptr [rdx + rcx*8]
+0x3BE7EA6: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BE7EAC: jg 0x3be7ee6
+0x3BE7EAE: lea rax, [rip + 0x1c3407b]
+0x3BE7EB5: mov qword ptr [rip + 0x1c26c34], rax
+0x3BE7EBC: movups xmmword ptr [rdi + 0x30], xmm6
+0x3BE7EC0: mov qword ptr [rdi + 0x40], 0
+0x3BE7EC8: mov byte ptr [rdi + 0x48], 0xff
+0x3BE7ECC: mov rcx, rdi
+0x3BE7ECF: mov rdx, rsi
+0x3BE7ED2: call 0x24bff60
+0x3BE7ED7: mov rax, rdi
+0x3BE7EDA: movaps xmm6, xmmword ptr [rbp - 0x10]
+0x3BE7EDE: add rsp, 0x40
+0x3BE7EE2: pop rdi
+0x3BE7EE3: pop rsi
+0x3BE7EE4: pop rbp
+0x3BE7EE5: ret 
+0x3BE7EE6: lea rcx, [rip + 0x1c34083]
+0x3BE7EED: call 0x4940df0
+0x3BE7EF2: cmp dword ptr [rip + 0x1c34077], -1
+0x3BE7EF9: jne 0x3be7eae
+0x3BE7EFB: lea rcx, [rip + 0x1c3402e]
+0x3BE7F02: call 0xa10f40
+0x3BE7F07: lea rcx, [rip - 0x31d64ce]
+0x3BE7F0E: call 0x4940f50
+0x3BE7F13: lea rcx, [rip + 0x1c34056]
+0x3BE7F1A: call 0x4940f90
+0x3BE7F1F: jmp 0x3be7eae
+```
+Callees: 0x4940DA0, 0x24BFF60, 0x4940DF0, 0xA10F40, 0x4940F50, 0x4940F90
+
+### 0x2E7F090 — .?AVINDIVIDUAL_TRAINING_DESCRIPTION@@
+Callers 0；callees 5；RIP refs 13；字面字符串 0；线索：无。
+```asm
+0x2E7F090: push rbp
+0x2E7F091: push rsi
+0x2E7F092: push rdi
+0x2E7F093: sub rsp, 0x30
+0x2E7F097: lea rbp, [rsp + 0x30]
+0x2E7F09C: mov qword ptr [rbp - 8], 0xfffffffffffffffe
+0x2E7F0A4: mov rsi, rcx
+0x2E7F0A7: test edx, edx
+0x2E7F0A9: je 0x2e7f140
+0x2E7F0AF: mov eax, dword ptr [rip + 0x299cebb]
+0x2E7F0B5: mov ecx, dword ptr [rip + 0x299673d]
+0x2E7F0BB: mov rdx, qword ptr gs:[0x58]
+0x2E7F0C4: mov rcx, qword ptr [rdx + rcx*8]
+0x2E7F0C8: cmp eax, dword ptr [rcx + 0x4b4]
+0x2E7F0CE: jg 0x2e7f14b
+0x2E7F0D0: cmp byte ptr [rip + 0x299ce8d], 1
+0x2E7F0D7: jne 0x2e7f12e
+0x2E7F0D9: mov rcx, qword ptr [rip + 0x299ce70]
+0x2E7F0E0: mov rax, qword ptr [rip + 0x299ce61]
+0x2E7F0E7: sub rcx, rax
+0x2E7F0EA: cmp rcx, 0xc1
+0x2E7F0F1: jb 0x2e7f12e
+0x2E7F0F3: mov rdi, qword ptr [rax + 0xc0]
+0x2E7F0FA: test rdi, rdi
+0x2E7F0FD: je 0x2e7f12e
+0x2E7F0FF: mov eax, dword ptr [rdi + 0x78]
+0x2E7F102: mov rdx, rsi
+0x2E7F105: sub rdx, rax
+0x2E7F108: lea rcx, [rdi + 0x20]
+0x2E7F10C: call qword ptr [rip + 0x23f3786]
+0x2E7F112: cmp byte ptr [rdi + 0x48], 1
+0x2E7F116: jne 0x2e7f11e
+0x2E7F118: lock dec dword ptr [rdi + 0x40]
+0x2E7F11C: jne 0x2e7f140
+0x2E7F11E: cmp byte ptr [rdi + 0x61], 1
+0x2E7F122: jne 0x2e7f140
+0x2E7F124: mov rcx, rdi
+0x2E7F127: call 0x4d30
+0x2E7F12C: jmp 0x2e7f140
+0x2E7F12E: mov eax, dword ptr [rip + 0x299ce2c]
+0x2E7F134: mov rcx, rsi
+0x2E7F137: sub rcx, rax
+0x2E7F13A: call qword ptr [rip + 0x23f4680]
+0x2E7F140: mov rax, rsi
+0x2E7F143: add rsp, 0x30
+0x2E7F147: pop rdi
+0x2E7F148: pop rsi
+0x2E7F149: pop rbp
+0x2E7F14A: ret 
+0x2E7F14B: lea rcx, [rip + 0x299ce1e]
+0x2E7F152: call 0x4940df0
+0x2E7F157: cmp dword ptr [rip + 0x299ce12], -1
+0x2E7F15E: jne 0x2e7f0d0
+0x2E7F164: lea rcx, [rip + 0x299cdc5]
+0x2E7F16B: call 0xa10f40
+0x2E7F170: lea rcx, [rip - 0x246d737]
+0x2E7F177: call 0x4940f50
+0x2E7F17C: lea rcx, [rip + 0x299cded]
+0x2E7F183: call 0x4940f90
+0x2E7F188: jmp 0x2e7f0d0
+```
+Callees: 0x4D30, 0x4940DF0, 0xA10F40, 0x4940F50, 0x4940F90
+
+### 0x204720 — .?AVPERSON_TRAINING_FOCUS_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@, .?AVPERSON_TRAINING_INTENSITY_REST_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@, .?AVPLAYER_NATIONAL_TEAM_TRAINING_INTENSITY_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@, .?AVTEAM_SET_RECOMMENDED_TRAINING_INTENSITY_ACTION_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 5；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x204720: push r15
+0x204722: push r14
+0x204724: push rsi
+0x204725: push rdi
+0x204726: push rbp
+0x204727: push rbx
+0x204728: sub rsp, 0x28
+0x20472C: mov rdi, r9
+0x20472F: mov rbx, r8
+0x204732: mov ebp, edx
+0x204734: mov rsi, rcx
+0x204737: mov rcx, r8
+0x20473A: call 0xa13100
+0x20473F: mov r15, rax
+0x204742: mov rcx, rax
+0x204745: mov edx, 0x4868756d
+0x20474A: xor r8d, r8d
+0x20474D: call 0x764900
+0x204752: test rax, rax
+0x204755: je 0x204796
+0x204757: mov r14, rax
+0x20475A: mov rax, qword ptr [rsi]
+0x20475D: mov rcx, rsi
+0x204760: mov edx, ebp
+0x204762: mov r8, r15
+0x204765: mov r9, r14
+0x204768: call qword ptr [rax + 0x38]
+0x20476B: test al, al
+0x20476D: je 0x204796
+0x20476F: call 0xa53360
+0x204774: mov rcx, rax
+0x204777: mov rdx, r14
+0x20477A: call 0xa84fa0
+0x20477F: mov rax, qword ptr [rsi]
+0x204782: mov rcx, rsi
+0x204785: call qword ptr [rax + 0x40]
+0x204788: test al, al
+0x20478A: je 0x2047a8
+0x20478C: mov rcx, r14
+0x20478F: call 0x10a9400
+0x204794: jmp 0x2047a8
+0x204796: mov rax, qword ptr [rsi]
+0x204799: mov rcx, rsi
+0x20479C: mov edx, ebp
+0x20479E: mov r8, r15
+0x2047A1: call qword ptr [rax + 0x30]
+0x2047A4: test al, al
+0x2047A6: je 0x2047b7
+0x2047A8: mov al, 1
+0x2047AA: add rsp, 0x28
+0x2047AE: pop rbx
+0x2047AF: pop rbp
+0x2047B0: pop rdi
+0x2047B1: pop rsi
+0x2047B2: pop r14
+0x2047B4: pop r15
+0x2047B6: ret 
+0x2047B7: mov rcx, rsi
+0x2047BA: mov edx, ebp
+0x2047BC: mov r8, rbx
+0x2047BF: mov r9, rdi
+0x2047C2: add rsp, 0x28
+0x2047C6: pop rbx
+0x2047C7: pop rbp
+0x2047C8: pop rdi
+0x2047C9: pop rsi
+0x2047CA: pop r14
+0x2047CC: pop r15
+0x2047CE: jmp 0x7e09e0
+```
+Callees: 0xA13100, 0x764900, 0xA53360, 0xA84FA0, 0x10A9400
+
+### 0x32C5330 — .?AVTRAINING_CAMP_MANAGER@@
+Callers 0；callees 5；RIP refs 7；字面字符串 0；线索：无。
+```asm
+0x32C5330: push r15
+0x32C5332: push r14
+0x32C5334: push r13
+0x32C5336: push r12
+0x32C5338: push rsi
+0x32C5339: push rdi
+0x32C533A: push rbp
+0x32C533B: push rbx
+0x32C533C: sub rsp, 0x38
+0x32C5340: movaps xmmword ptr [rsp + 0x20], xmm6
+0x32C5345: mov edi, edx
+0x32C5347: mov rsi, rcx
+0x32C534A: mov rbx, qword ptr [rcx + 0x18]
+0x32C534E: test rbx, rbx
+0x32C5351: je 0x32c54f8
+0x32C5357: lea r12, [rsi + 0x18]
+0x32C535B: mov r13, qword ptr [rsi + 0x20]
+0x32C535F: cmp rbx, r13
+0x32C5362: je 0x32c545b
+0x32C5368: mov rbp, qword ptr [rip + 0x1fae451]
+0x32C536F: xorps xmm6, xmm6
+0x32C5372: jmp 0x32c53af
+0x32C5374: nop word ptr cs:[rax + rax]
+0x32C537E: nop 
+0x32C5380: mov eax, dword ptr [rax + 0x30]
+0x32C5383: sub rdx, rax
+0x32C5386: mov rcx, rdx
+0x32C5389: call rbp
+0x32C538B: lea rax, [r14 + 8]
+0x32C538F: movups xmmword ptr [rax], xmm6
+0x32C5392: mov qword ptr [rax + 0x10], 0
+0x32C539A: mov rcx, r14
+0x32C539D: call 0xa99490
+0x32C53A2: add rbx, 8
+0x32C53A6: cmp rbx, r13
+0x32C53A9: je 0x32c544e
+0x32C53AF: mov r14, qword ptr [rbx]
+0x32C53B2: test r14, r14
+0x32C53B5: je 0x32c53a2
+0x32C53B7: mov rdx, qword ptr [r14 + 8]
+0x32C53BB: test rdx, rdx
+0x32C53BE: je 0x32c539a
+0x32C53C0: mov rcx, qword ptr [r14 + 0x18]
+0x32C53C4: sub rcx, rdx
+0x32C53C7: mov rax, qword ptr [rip + 0x2549722]
+0x32C53CE: cmp rcx, -1
+0x32C53D2: je 0x32c53dc
+0x32C53D4: cmp byte ptr [rax + 0x34], 1
+0x32C53D8: jne 0x32c5380
+0x32C53DA: jmp 0x32c53ee
+0x32C53DC: mov ecx, dword ptr [rax + 0x30]
+0x32C53DF: mov r8, rdx
+0x32C53E2: sub r8, rcx
+0x32C53E5: mov ecx, dword ptr [r8]
+0x32C53E8: cmp byte ptr [rax + 0x34], 1
+0x32C53EC: jne 0x32c5380
+0x32C53EE: mov r8, qword ptr [rax + 0x18]
+0x32C53F2: mov r9, qword ptr [rax + 0x20]
+0x32C53F6: sub r9, r8
+0x32C53F9: sar r9, 3
+0x32C53FD: cmp rcx, r9
+0x32C5400: jae 0x32c5380
+0x32C5406: mov r15, qword ptr [r8 + rcx*8]
+0x32C540A: test r15, r15
+0x32C540D: je 0x32c5380
+0x32C5413: mov eax, dword ptr [r15 + 0x78]
+0x32C5417: sub rdx, rax
+0x32C541A: lea rcx, [r15 + 0x20]
+0x32C541E: call qword ptr [rip + 0x1fad474]
+0x32C5424: cmp byte ptr [r15 + 0x48], 1
+0x32C5429: jne 0x32c5436
+0x32C542B: lock dec dword ptr [r15 + 0x40]
+0x32C5430: jne 0x32c538b
+0x32C5436: cmp byte ptr [r15 + 0x61], 1
+0x32C543B: jne 0x32c538b
+0x32C5441: mov rcx, r15
+0x32C5444: call 0x4d30
+0x32C5449: jmp 0x32c538b
+0x32C544E: mov rbx, qword ptr [rsi + 0x18]
+0x32C5452: test rbx, rbx
+0x32C5455: je 0x32c54e7
+0x32C545B: mov rax, qword ptr [rsi + 0x28]
+0x32C545F: sub rax, rbx
+0x32C5462: mov rcx, qword ptr [rip + 0x2549687]
+0x32C5469: cmp rax, -1
+0x32C546D: je 0x32c5477
+0x32C546F: cmp byte ptr [rcx + 0x34], 1
+0x32C5473: je 0x32c5488
+0x32C5475: jmp 0x32c54d8
+0x32C5477: mov eax, dword ptr [rcx + 0x30]
+0x32C547A: mov rdx, rbx
+0x32C547D: sub rdx, rax
+0x32C5480: mov eax, dword ptr [rdx]
+0x32C5482: cmp byte ptr [rcx + 0x34], 1
+0x32C5486: jne 0x32c54d8
+0x32C5488: mov rdx, qword ptr [rcx + 0x18]
+0x32C548C: mov r8, qword ptr [rcx + 0x20]
+0x32C5490: sub r8, rdx
+0x32C5493: sar r8, 3
+0x32C5497: cmp rax, r8
+0x32C549A: jae 0x32c54d8
+0x32C549C: mov r14, qword ptr [rdx + rax*8]
+0x32C54A0: test r14, r14
+0x32C54A3: je 0x32c54d8
+0x32C54A5: mov eax, dword ptr [r14 + 0x78]
+0x32C54A9: sub rbx, rax
+0x32C54AC: lea rcx, [r14 + 0x20]
+0x32C54B0: mov rdx, rbx
+0x32C54B3: call qword ptr [rip + 0x1fad3df]
+0x32C54B9: cmp byte ptr [r14 + 0x48], 1
+0x32C54BE: jne 0x32c54c7
+0x32C54C0: lock dec dword ptr [r14 + 0x40]
+0x32C54C5: jne 0x32c54e7
+0x32C54C7: cmp byte ptr [r14 + 0x61], 1
+0x32C54CC: jne 0x32c54e7
+0x32C54CE: mov rcx, r14
+0x32C54D1: call 0x4d30
+0x32C54D6: jmp 0x32c54e7
+0x32C54D8: mov eax, dword ptr [rcx + 0x30]
+0x32C54DB: sub rbx, rax
+0x32C54DE: mov rcx, rbx
+0x32C54E1: call qword ptr [rip + 0x1fae2d9]
+0x32C54E7: xorps xmm0, xmm0
+0x32C54EA: movups xmmword ptr [r12], xmm0
+0x32C54EF: mov qword ptr [r12 + 0x10], 0
+0x32C54F8: lea rcx, [rsi + 8]
+0x32C54FC: call 0x7a9440
+0x32C5501: lea rax, [rip + 0x1ac8828]
+0x32C5508: mov qword ptr [rsi], rax
+0x32C550B: test edi, edi
+0x32C550D: je 0x32c551c
+0x32C550F: mov edx, 0x30
+0x32C5514: mov rcx, rsi
+0x32C5517: call 0x4940d80
+0x32C551C: mov rax, rsi
+0x32C551F: movaps xmm6, xmmword ptr [rsp + 0x20]
+0x32C5524: add rsp, 0x38
+0x32C5528: pop rbx
+0x32C5529: pop rbp
+0x32C552A: pop rdi
+0x32C552B: pop rsi
+0x32C552C: pop r12
+0x32C552E: pop r13
+0x32C5530: pop r14
+0x32C5532: pop r15
+0x32C5534: ret 
+```
+Callees: 0xA99490, 0x4D30, 0x4D30, 0x7A9440, 0x4940D80
+
+### 0x3BBFB70 — .?AVCHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BBFB70: push rsi
+0x3BBFB71: sub rsp, 0x20
+0x3BBFB75: mov eax, dword ptr [rip + 0x1cc0055]
+0x3BBFB7B: mov ecx, dword ptr [rip + 0x1c55c77]
+0x3BBFB81: mov rdx, qword ptr gs:[0x58]
+0x3BBFB8A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BBFB8E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BBFB94: jg 0x3bbfba3
+0x3BBFB96: lea rax, [rip + 0x1cc001b]
+0x3BBFB9D: add rsp, 0x20
+0x3BBFBA1: pop rsi
+0x3BBFBA2: ret 
+0x3BBFBA3: lea rcx, [rip + 0x1cc0026]
+0x3BBFBAA: call 0x4940df0
+0x3BBFBAF: cmp dword ptr [rip + 0x1cc001a], -1
+0x3BBFBB6: jne 0x3bbfb96
+0x3BBFBB8: lea rax, [rip + 0x1350a99]
+0x3BBFBBF: mov qword ptr [rip + 0x1cbfff2], rax
+0x3BBFBC6: lea rsi, [rip + 0x1cbffeb]
+0x3BBFBCD: movabs rax, 0x4e554c4c4e554c4c
+0x3BBFBD7: mov qword ptr [rip + 0x1cbffe2], rax
+0x3BBFBDE: call 0x12be10
+0x3BBFBE3: mov rax, qword ptr [rax + 0x10]
+0x3BBFBE7: mov qword ptr [rip + 0x1cbffda], rax
+0x3BBFBEE: lea r9, [rip + 0x14d633f]
+0x3BBFBF5: mov rcx, rsi
+0x3BBFBF8: mov edx, 0x63707373
+0x3BBFBFD: mov r8d, 0x6261736f
+0x3BBFC03: call 0x24bfcf0
+0x3BBFC08: lea rax, [rip + 0x14d6359]
+0x3BBFC0F: mov qword ptr [rip + 0x1cbffa2], rax
+0x3BBFC16: lea rcx, [rip + 0x1cbffb3]
+0x3BBFC1D: call 0x4940f90
+0x3BBFC22: jmp 0x3bbfb96
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: CHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION
+
+### 0x3BC0B80 — .?AVDRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC0B80: push rsi
+0x3BC0B81: sub rsp, 0x20
+0x3BC0B85: mov eax, dword ptr [rip + 0x1cbf065]
+0x3BC0B8B: mov ecx, dword ptr [rip + 0x1c54c67]
+0x3BC0B91: mov rdx, qword ptr gs:[0x58]
+0x3BC0B9A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC0B9E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC0BA4: jg 0x3bc0bb3
+0x3BC0BA6: lea rax, [rip + 0x1cbf02b]
+0x3BC0BAD: add rsp, 0x20
+0x3BC0BB1: pop rsi
+0x3BC0BB2: ret 
+0x3BC0BB3: lea rcx, [rip + 0x1cbf036]
+0x3BC0BBA: call 0x4940df0
+0x3BC0BBF: cmp dword ptr [rip + 0x1cbf02a], -1
+0x3BC0BC6: jne 0x3bc0ba6
+0x3BC0BC8: lea rax, [rip + 0x134fa89]
+0x3BC0BCF: mov qword ptr [rip + 0x1cbf002], rax
+0x3BC0BD6: lea rsi, [rip + 0x1cbeffb]
+0x3BC0BDD: movabs rax, 0x4e554c4c4e554c4c
+0x3BC0BE7: mov qword ptr [rip + 0x1cbeff2], rax
+0x3BC0BEE: call 0x12be10
+0x3BC0BF3: mov rax, qword ptr [rax + 0x10]
+0x3BC0BF7: mov qword ptr [rip + 0x1cbefea], rax
+0x3BC0BFE: lea r9, [rip + 0x14d5527]
+0x3BC0C05: mov rcx, rsi
+0x3BC0C08: mov edx, 0x6472616c
+0x3BC0C0D: mov r8d, 0x6261736f
+0x3BC0C13: call 0x24bfcf0
+0x3BC0C18: lea rax, [rip + 0x14d5549]
+0x3BC0C1F: mov qword ptr [rip + 0x1cbefb2], rax
+0x3BC0C26: lea rcx, [rip + 0x1cbefc3]
+0x3BC0C2D: call 0x4940f90
+0x3BC0C32: jmp 0x3bc0ba6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: DRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS
+
+### 0x3BC1130 — .?AVHIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC1130: push rsi
+0x3BC1131: sub rsp, 0x20
+0x3BC1135: mov eax, dword ptr [rip + 0x1cbead5]
+0x3BC113B: mov ecx, dword ptr [rip + 0x1c546b7]
+0x3BC1141: mov rdx, qword ptr gs:[0x58]
+0x3BC114A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC114E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC1154: jg 0x3bc1163
+0x3BC1156: lea rax, [rip + 0x1cbea9b]
+0x3BC115D: add rsp, 0x20
+0x3BC1161: pop rsi
+0x3BC1162: ret 
+0x3BC1163: lea rcx, [rip + 0x1cbeaa6]
+0x3BC116A: call 0x4940df0
+0x3BC116F: cmp dword ptr [rip + 0x1cbea9a], -1
+0x3BC1176: jne 0x3bc1156
+0x3BC1178: lea rax, [rip + 0x134f4d9]
+0x3BC117F: mov qword ptr [rip + 0x1cbea72], rax
+0x3BC1186: lea rsi, [rip + 0x1cbea6b]
+0x3BC118D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC1197: mov qword ptr [rip + 0x1cbea62], rax
+0x3BC119E: call 0x12be10
+0x3BC11A3: mov rax, qword ptr [rax + 0x10]
+0x3BC11A7: mov qword ptr [rip + 0x1cbea5a], rax
+0x3BC11AE: lea r9, [rip + 0x14d5197]
+0x3BC11B5: mov rcx, rsi
+0x3BC11B8: mov edx, 0x68707073
+0x3BC11BD: mov r8d, 0x6261736f
+0x3BC11C3: call 0x24bfcf0
+0x3BC11C8: lea rax, [rip + 0x14d51b9]
+0x3BC11CF: mov qword ptr [rip + 0x1cbea22], rax
+0x3BC11D6: lea rcx, [rip + 0x1cbea33]
+0x3BC11DD: call 0x4940f90
+0x3BC11E2: jmp 0x3bc1156
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: HIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION
+
+### 0x3BC15A0 — .?AVMANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC15A0: push rsi
+0x3BC15A1: sub rsp, 0x20
+0x3BC15A5: mov eax, dword ptr [rip + 0x1cbe685]
+0x3BC15AB: mov ecx, dword ptr [rip + 0x1c54247]
+0x3BC15B1: mov rdx, qword ptr gs:[0x58]
+0x3BC15BA: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC15BE: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC15C4: jg 0x3bc15d3
+0x3BC15C6: lea rax, [rip + 0x1cbe64b]
+0x3BC15CD: add rsp, 0x20
+0x3BC15D1: pop rsi
+0x3BC15D2: ret 
+0x3BC15D3: lea rcx, [rip + 0x1cbe656]
+0x3BC15DA: call 0x4940df0
+0x3BC15DF: cmp dword ptr [rip + 0x1cbe64a], -1
+0x3BC15E6: jne 0x3bc15c6
+0x3BC15E8: lea rax, [rip + 0x134f069]
+0x3BC15EF: mov qword ptr [rip + 0x1cbe622], rax
+0x3BC15F6: lea rsi, [rip + 0x1cbe61b]
+0x3BC15FD: movabs rax, 0x4e554c4c4e554c4c
+0x3BC1607: mov qword ptr [rip + 0x1cbe612], rax
+0x3BC160E: call 0x12be10
+0x3BC1613: mov rax, qword ptr [rax + 0x10]
+0x3BC1617: mov qword ptr [rip + 0x1cbe60a], rax
+0x3BC161E: lea r9, [rip + 0x14d4f17]
+0x3BC1625: mov rcx, rsi
+0x3BC1628: mov edx, 0x6d736c61
+0x3BC162D: mov r8d, 0x6261736f
+0x3BC1633: call 0x24bfcf0
+0x3BC1638: lea rax, [rip + 0x14d4f39]
+0x3BC163F: mov qword ptr [rip + 0x1cbe5d2], rax
+0x3BC1646: lea rcx, [rip + 0x1cbe5e3]
+0x3BC164D: call 0x4940f90
+0x3BC1652: jmp 0x3bc15c6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: MANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS
+
+### 0x3BC19E0 — .?AVPLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC19E0: push rsi
+0x3BC19E1: sub rsp, 0x20
+0x3BC19E5: mov eax, dword ptr [rip + 0x1cbe265]
+0x3BC19EB: mov ecx, dword ptr [rip + 0x1c53e07]
+0x3BC19F1: mov rdx, qword ptr gs:[0x58]
+0x3BC19FA: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC19FE: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC1A04: jg 0x3bc1a13
+0x3BC1A06: lea rax, [rip + 0x1cbe22b]
+0x3BC1A0D: add rsp, 0x20
+0x3BC1A11: pop rsi
+0x3BC1A12: ret 
+0x3BC1A13: lea rcx, [rip + 0x1cbe236]
+0x3BC1A1A: call 0x4940df0
+0x3BC1A1F: cmp dword ptr [rip + 0x1cbe22a], -1
+0x3BC1A26: jne 0x3bc1a06
+0x3BC1A28: lea rax, [rip + 0x134ec29]
+0x3BC1A2F: mov qword ptr [rip + 0x1cbe202], rax
+0x3BC1A36: lea rsi, [rip + 0x1cbe1fb]
+0x3BC1A3D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC1A47: mov qword ptr [rip + 0x1cbe1f2], rax
+0x3BC1A4E: call 0x12be10
+0x3BC1A53: mov rax, qword ptr [rax + 0x10]
+0x3BC1A57: mov qword ptr [rip + 0x1cbe1ea], rax
+0x3BC1A5E: lea r9, [rip + 0x14d4cc7]
+0x3BC1A65: mov rcx, rsi
+0x3BC1A68: mov edx, 0x70616273
+0x3BC1A6D: mov r8d, 0x6261736f
+0x3BC1A73: call 0x24bfcf0
+0x3BC1A78: lea rax, [rip + 0x14d4ce9]
+0x3BC1A7F: mov qword ptr [rip + 0x1cbe1b2], rax
+0x3BC1A86: lea rcx, [rip + 0x1cbe1c3]
+0x3BC1A8D: call 0x4940f90
+0x3BC1A92: jmp 0x3bc1a06
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION
+
+### 0x3BC1E90 — .?AVPLAYER_FORM_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC1E90: push rsi
+0x3BC1E91: sub rsp, 0x20
+0x3BC1E95: mov eax, dword ptr [rip + 0x1cbddd5]
+0x3BC1E9B: mov ecx, dword ptr [rip + 0x1c53957]
+0x3BC1EA1: mov rdx, qword ptr gs:[0x58]
+0x3BC1EAA: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC1EAE: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC1EB4: jg 0x3bc1ec3
+0x3BC1EB6: lea rax, [rip + 0x1cbdd9b]
+0x3BC1EBD: add rsp, 0x20
+0x3BC1EC1: pop rsi
+0x3BC1EC2: ret 
+0x3BC1EC3: lea rcx, [rip + 0x1cbdda6]
+0x3BC1ECA: call 0x4940df0
+0x3BC1ECF: cmp dword ptr [rip + 0x1cbdd9a], -1
+0x3BC1ED6: jne 0x3bc1eb6
+0x3BC1ED8: lea rax, [rip + 0x134e779]
+0x3BC1EDF: mov qword ptr [rip + 0x1cbdd72], rax
+0x3BC1EE6: lea rsi, [rip + 0x1cbdd6b]
+0x3BC1EED: movabs rax, 0x4e554c4c4e554c4c
+0x3BC1EF7: mov qword ptr [rip + 0x1cbdd62], rax
+0x3BC1EFE: call 0x12be10
+0x3BC1F03: mov rax, qword ptr [rax + 0x10]
+0x3BC1F07: mov qword ptr [rip + 0x1cbdd5a], rax
+0x3BC1F0E: lea r9, [rip + 0x14d4a08]
+0x3BC1F15: mov rcx, rsi
+0x3BC1F18: mov edx, 0x70666973
+0x3BC1F1D: mov r8d, 0x6261736f
+0x3BC1F23: call 0x24bfcf0
+0x3BC1F28: lea rax, [rip + 0x14d4a29]
+0x3BC1F2F: mov qword ptr [rip + 0x1cbdd22], rax
+0x3BC1F36: lea rcx, [rip + 0x1cbdd33]
+0x3BC1F3D: call 0x4940f90
+0x3BC1F42: jmp 0x3bc1eb6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_FORM_INTERACTION_ADVICE_SUGGESTION
+
+### 0x3BC2E30 — .?AVPLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC2E30: push rsi
+0x3BC2E31: sub rsp, 0x20
+0x3BC2E35: mov eax, dword ptr [rip + 0x1cbceb5]
+0x3BC2E3B: mov ecx, dword ptr [rip + 0x1c529b7]
+0x3BC2E41: mov rdx, qword ptr gs:[0x58]
+0x3BC2E4A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC2E4E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC2E54: jg 0x3bc2e63
+0x3BC2E56: lea rax, [rip + 0x1cbce7b]
+0x3BC2E5D: add rsp, 0x20
+0x3BC2E61: pop rsi
+0x3BC2E62: ret 
+0x3BC2E63: lea rcx, [rip + 0x1cbce86]
+0x3BC2E6A: call 0x4940df0
+0x3BC2E6F: cmp dword ptr [rip + 0x1cbce7a], -1
+0x3BC2E76: jne 0x3bc2e56
+0x3BC2E78: lea rax, [rip + 0x134d7d9]
+0x3BC2E7F: mov qword ptr [rip + 0x1cbce52], rax
+0x3BC2E86: lea rsi, [rip + 0x1cbce4b]
+0x3BC2E8D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC2E97: mov qword ptr [rip + 0x1cbce42], rax
+0x3BC2E9E: call 0x12be10
+0x3BC2EA3: mov rax, qword ptr [rax + 0x10]
+0x3BC2EA7: mov qword ptr [rip + 0x1cbce3a], rax
+0x3BC2EAE: lea r9, [rip + 0x14d4267]
+0x3BC2EB5: mov rcx, rsi
+0x3BC2EB8: mov edx, 0x70707363
+0x3BC2EBD: mov r8d, 0x6261736f
+0x3BC2EC3: call 0x24bfcf0
+0x3BC2EC8: lea rax, [rip + 0x14d4289]
+0x3BC2ECF: mov qword ptr [rip + 0x1cbce02], rax
+0x3BC2ED6: lea rcx, [rip + 0x1cbce13]
+0x3BC2EDD: call 0x4940f90
+0x3BC2EE2: jmp 0x3bc2e56
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: PLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION
+
+### 0x16F65E0 — .?AVPLAYER_TRAINING_FOCUS_NEWS@@
+Callers 0；callees 4；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x16F65E0: push rsi
+0x16F65E1: push rdi
+0x16F65E2: push rbx
+0x16F65E3: sub rsp, 0x20
+0x16F65E7: mov edi, edx
+0x16F65E9: mov rsi, rcx
+0x16F65EC: mov rbx, qword ptr [rcx + 0xd0]
+0x16F65F3: test rbx, rbx
+0x16F65F6: je 0x16f6608
+0x16F65F8: mov rcx, rbx
+0x16F65FB: call 0x1a67280
+0x16F6600: mov rcx, rbx
+0x16F6603: call 0xf7aef0
+0x16F6608: mov rcx, rsi
+0x16F660B: call 0x17e75c0
+0x16F6610: test edi, edi
+0x16F6612: je 0x16f6621
+0x16F6614: mov edx, 0x118
+0x16F6619: mov rcx, rsi
+0x16F661C: call 0x4940d80
+0x16F6621: mov rax, rsi
+0x16F6624: add rsp, 0x20
+0x16F6628: pop rbx
+0x16F6629: pop rdi
+0x16F662A: pop rsi
+0x16F662B: ret 
+```
+Callees: 0x1A67280, 0xF7AEF0, 0x17E75C0, 0x4940D80
+
+### 0x3BC3FE0 — .?AVSEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC3FE0: push rsi
+0x3BC3FE1: sub rsp, 0x20
+0x3BC3FE5: mov eax, dword ptr [rip + 0x1cbbd85]
+0x3BC3FEB: mov ecx, dword ptr [rip + 0x1c51807]
+0x3BC3FF1: mov rdx, qword ptr gs:[0x58]
+0x3BC3FFA: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC3FFE: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC4004: jg 0x3bc4013
+0x3BC4006: lea rax, [rip + 0x1cbbd4b]
+0x3BC400D: add rsp, 0x20
+0x3BC4011: pop rsi
+0x3BC4012: ret 
+0x3BC4013: lea rcx, [rip + 0x1cbbd56]
+0x3BC401A: call 0x4940df0
+0x3BC401F: cmp dword ptr [rip + 0x1cbbd4a], -1
+0x3BC4026: jne 0x3bc4006
+0x3BC4028: lea rax, [rip + 0x134c629]
+0x3BC402F: mov qword ptr [rip + 0x1cbbd22], rax
+0x3BC4036: lea rsi, [rip + 0x1cbbd1b]
+0x3BC403D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC4047: mov qword ptr [rip + 0x1cbbd12], rax
+0x3BC404E: call 0x12be10
+0x3BC4053: mov rax, qword ptr [rax + 0x10]
+0x3BC4057: mov qword ptr [rip + 0x1cbbd0a], rax
+0x3BC405E: lea r9, [rip + 0x14d38a7]
+0x3BC4065: mov rcx, rsi
+0x3BC4068: mov edx, 0x73706c63
+0x3BC406D: mov r8d, 0x6261736f
+0x3BC4073: call 0x24bfcf0
+0x3BC4078: lea rax, [rip + 0x14d38c9]
+0x3BC407F: mov qword ptr [rip + 0x1cbbcd2], rax
+0x3BC4086: lea rcx, [rip + 0x1cbbce3]
+0x3BC408D: call 0x4940f90
+0x3BC4092: jmp 0x3bc4006
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: SEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION
+
+### 0x3BC3A80 — .?AVTEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC3A80: push rsi
+0x3BC3A81: sub rsp, 0x20
+0x3BC3A85: mov eax, dword ptr [rip + 0x1cbc2c5]
+0x3BC3A8B: mov ecx, dword ptr [rip + 0x1c51d67]
+0x3BC3A91: mov rdx, qword ptr gs:[0x58]
+0x3BC3A9A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC3A9E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC3AA4: jg 0x3bc3ab3
+0x3BC3AA6: lea rax, [rip + 0x1cbc28b]
+0x3BC3AAD: add rsp, 0x20
+0x3BC3AB1: pop rsi
+0x3BC3AB2: ret 
+0x3BC3AB3: lea rcx, [rip + 0x1cbc296]
+0x3BC3ABA: call 0x4940df0
+0x3BC3ABF: cmp dword ptr [rip + 0x1cbc28a], -1
+0x3BC3AC6: jne 0x3bc3aa6
+0x3BC3AC8: lea rax, [rip + 0x134cb89]
+0x3BC3ACF: mov qword ptr [rip + 0x1cbc262], rax
+0x3BC3AD6: lea rsi, [rip + 0x1cbc25b]
+0x3BC3ADD: movabs rax, 0x4e554c4c4e554c4c
+0x3BC3AE7: mov qword ptr [rip + 0x1cbc252], rax
+0x3BC3AEE: call 0x12be10
+0x3BC3AF3: mov rax, qword ptr [rax + 0x10]
+0x3BC3AF7: mov qword ptr [rip + 0x1cbc24a], rax
+0x3BC3AFE: lea r9, [rip + 0x14d3c17]
+0x3BC3B05: mov rcx, rsi
+0x3BC3B08: mov edx, 0x74686d61
+0x3BC3B0D: mov r8d, 0x6261736f
+0x3BC3B13: call 0x24bfcf0
+0x3BC3B18: lea rax, [rip + 0x14d3c39]
+0x3BC3B1F: mov qword ptr [rip + 0x1cbc212], rax
+0x3BC3B26: lea rcx, [rip + 0x1cbc223]
+0x3BC3B2D: call 0x4940f90
+0x3BC3B32: jmp 0x3bc3aa6
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: TEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION
+
+### 0x3BC4710 — .?AVTEAM_MEETING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 4；RIP refs 14；字面字符串 1；线索：无。
+```asm
+0x3BC4710: push rsi
+0x3BC4711: sub rsp, 0x20
+0x3BC4715: mov eax, dword ptr [rip + 0x1cbb675]
+0x3BC471B: mov ecx, dword ptr [rip + 0x1c510d7]
+0x3BC4721: mov rdx, qword ptr gs:[0x58]
+0x3BC472A: mov rcx, qword ptr [rdx + rcx*8]
+0x3BC472E: cmp eax, dword ptr [rcx + 0x4b4]
+0x3BC4734: jg 0x3bc4743
+0x3BC4736: lea rax, [rip + 0x1cbb63b]
+0x3BC473D: add rsp, 0x20
+0x3BC4741: pop rsi
+0x3BC4742: ret 
+0x3BC4743: lea rcx, [rip + 0x1cbb646]
+0x3BC474A: call 0x4940df0
+0x3BC474F: cmp dword ptr [rip + 0x1cbb63a], -1
+0x3BC4756: jne 0x3bc4736
+0x3BC4758: lea rax, [rip + 0x134bef9]
+0x3BC475F: mov qword ptr [rip + 0x1cbb612], rax
+0x3BC4766: lea rsi, [rip + 0x1cbb60b]
+0x3BC476D: movabs rax, 0x4e554c4c4e554c4c
+0x3BC4777: mov qword ptr [rip + 0x1cbb602], rax
+0x3BC477E: call 0x12be10
+0x3BC4783: mov rax, qword ptr [rax + 0x10]
+0x3BC4787: mov qword ptr [rip + 0x1cbb5fa], rax
+0x3BC478E: lea r9, [rip + 0x14d3367]
+0x3BC4795: mov rcx, rsi
+0x3BC4798: mov edx, 0x68746d73
+0x3BC479D: mov r8d, 0x6261736f
+0x3BC47A3: call 0x24bfcf0
+0x3BC47A8: lea rax, [rip + 0x14d3379]
+0x3BC47AF: mov qword ptr [rip + 0x1cbb5c2], rax
+0x3BC47B6: lea rcx, [rip + 0x1cbb5d3]
+0x3BC47BD: call 0x4940f90
+0x3BC47C2: jmp 0x3bc4736
+```
+Callees: 0x4940DF0, 0x12BE10, 0x24BFCF0, 0x4940F90
+Strings: TEAM_MEETING_ADVICE_SUGGESTION
+
+### 0x3375730 — .?AVPLAYER_TRAINING_FOCUS_ROUNDUP_ITEM@@
+Callers 0；callees 3；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3375730: push rsi
+0x3375731: push rdi
+0x3375732: push rbx
+0x3375733: sub rsp, 0x20
+0x3375737: mov edi, edx
+0x3375739: mov rsi, rcx
+0x337573C: mov rbx, qword ptr [rcx + 0x40]
+0x3375740: test rbx, rbx
+0x3375743: je 0x3375755
+0x3375745: mov rcx, rbx
+0x3375748: call 0x1a67280
+0x337574D: mov rcx, rbx
+0x3375750: call 0xf7aef0
+0x3375755: test edi, edi
+0x3375757: je 0x3375766
+0x3375759: mov edx, 0x58
+0x337575E: mov rcx, rsi
+0x3375761: call 0x4940d80
+0x3375766: mov rax, rsi
+0x3375769: add rsp, 0x20
+0x337576D: pop rbx
+0x337576E: pop rdi
+0x337576F: pop rsi
+0x3375770: ret 
+```
+Callees: 0x1A67280, 0xF7AEF0, 0x4940D80
+
+### 0x3BBFAC0 — .?AV?$CLASS_INFO_TEMPLATE@VCHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BBFAC0: push rsi
+0x3BBFAC1: push rdi
+0x3BBFAC2: sub rsp, 0x28
+0x3BBFAC6: mov rsi, rdx
+0x3BBFAC9: mov ecx, 0x58
+0x3BBFACE: call 0x4940da0
+0x3BBFAD3: mov rdi, rax
+0x3BBFAD6: xorps xmm0, xmm0
+0x3BBFAD9: movups xmmword ptr [rax + 8], xmm0
+0x3BBFADD: mov qword ptr [rax + 0x18], 0
+0x3BBFAE5: movabs rax, 0xffff0000ffff
+0x3BBFAEF: mov qword ptr [rdi + 0x20], rax
+0x3BBFAF3: mov byte ptr [rdi + 0x28], 0
+0x3BBFAF7: lea rax, [rip + 0x14d64ea]
+0x3BBFAFE: mov qword ptr [rdi], rax
+0x3BBFB01: movups xmmword ptr [rdi + 0x30], xmm0
+0x3BBFB05: movups xmmword ptr [rdi + 0x40], xmm0
+0x3BBFB09: mov byte ptr [rdi + 0x50], 0xff
+0x3BBFB0D: mov rcx, rdi
+0x3BBFB10: mov rdx, rsi
+0x3BBFB13: call 0x24bff60
+0x3BBFB18: mov rax, rdi
+0x3BBFB1B: add rsp, 0x28
+0x3BBFB1F: pop rdi
+0x3BBFB20: pop rsi
+0x3BBFB21: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC0AE0 — .?AV?$CLASS_INFO_TEMPLATE@VDRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC0AE0: push rsi
+0x3BC0AE1: push rdi
+0x3BC0AE2: sub rsp, 0x28
+0x3BC0AE6: mov rsi, rdx
+0x3BC0AE9: mov ecx, 0x40
+0x3BC0AEE: call 0x4940da0
+0x3BC0AF3: mov rdi, rax
+0x3BC0AF6: xorps xmm0, xmm0
+0x3BC0AF9: movups xmmword ptr [rax + 8], xmm0
+0x3BC0AFD: mov qword ptr [rax + 0x18], 0
+0x3BC0B05: movabs rax, 0xffff0000ffff
+0x3BC0B0F: mov qword ptr [rdi + 0x20], rax
+0x3BC0B13: mov byte ptr [rdi + 0x28], 0
+0x3BC0B17: mov word ptr [rdi + 0x30], 0
+0x3BC0B1D: lea rax, [rip + 0x14d56c4]
+0x3BC0B24: mov qword ptr [rdi], rax
+0x3BC0B27: mov byte ptr [rdi + 0x38], 0
+0x3BC0B2B: mov rcx, rdi
+0x3BC0B2E: mov rdx, rsi
+0x3BC0B31: call 0x24bff60
+0x3BC0B36: mov rax, rdi
+0x3BC0B39: add rsp, 0x28
+0x3BC0B3D: pop rdi
+0x3BC0B3E: pop rsi
+0x3BC0B3F: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC1080 — .?AV?$CLASS_INFO_TEMPLATE@VHIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC1080: push rsi
+0x3BC1081: push rdi
+0x3BC1082: sub rsp, 0x28
+0x3BC1086: mov rsi, rdx
+0x3BC1089: mov ecx, 0x40
+0x3BC108E: call 0x4940da0
+0x3BC1093: mov rdi, rax
+0x3BC1096: xorps xmm0, xmm0
+0x3BC1099: movups xmmword ptr [rax + 8], xmm0
+0x3BC109D: mov qword ptr [rax + 0x18], 0
+0x3BC10A5: movabs rax, 0xffff0000ffff
+0x3BC10AF: mov qword ptr [rdi + 0x20], rax
+0x3BC10B3: mov byte ptr [rdi + 0x28], 0
+0x3BC10B7: lea rax, [rip + 0x14d534a]
+0x3BC10BE: mov qword ptr [rdi], rax
+0x3BC10C1: mov qword ptr [rdi + 0x30], 0
+0x3BC10C9: mov dword ptr [rdi + 0x38], 0
+0x3BC10D0: mov rcx, rdi
+0x3BC10D3: mov rdx, rsi
+0x3BC10D6: call 0x24bff60
+0x3BC10DB: mov rax, rdi
+0x3BC10DE: add rsp, 0x28
+0x3BC10E2: pop rdi
+0x3BC10E3: pop rsi
+0x3BC10E4: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC14F0 — .?AV?$CLASS_INFO_TEMPLATE@VMANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC14F0: push rsi
+0x3BC14F1: push rdi
+0x3BC14F2: sub rsp, 0x28
+0x3BC14F6: mov rsi, rdx
+0x3BC14F9: mov ecx, 0x40
+0x3BC14FE: call 0x4940da0
+0x3BC1503: mov rdi, rax
+0x3BC1506: xorps xmm0, xmm0
+0x3BC1509: movups xmmword ptr [rax + 8], xmm0
+0x3BC150D: mov qword ptr [rax + 0x18], 0
+0x3BC1515: movabs rax, 0xffff0000ffff
+0x3BC151F: mov qword ptr [rdi + 0x20], rax
+0x3BC1523: mov byte ptr [rdi + 0x28], 0
+0x3BC1527: lea rax, [rip + 0x14d50ca]
+0x3BC152E: mov qword ptr [rdi], rax
+0x3BC1531: mov byte ptr [rdi + 0x30], 0
+0x3BC1535: mov qword ptr [rdi + 0x38], 0
+0x3BC153D: mov rcx, rdi
+0x3BC1540: mov rdx, rsi
+0x3BC1543: call 0x24bff60
+0x3BC1548: mov rax, rdi
+0x3BC154B: add rsp, 0x28
+0x3BC154F: pop rdi
+0x3BC1550: pop rsi
+0x3BC1551: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC1930 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC1930: push rsi
+0x3BC1931: push rdi
+0x3BC1932: sub rsp, 0x28
+0x3BC1936: mov rsi, rdx
+0x3BC1939: mov ecx, 0x40
+0x3BC193E: call 0x4940da0
+0x3BC1943: mov rdi, rax
+0x3BC1946: xorps xmm0, xmm0
+0x3BC1949: movups xmmword ptr [rax + 8], xmm0
+0x3BC194D: mov qword ptr [rax + 0x18], 0
+0x3BC1955: movabs rax, 0xffff0000ffff
+0x3BC195F: mov qword ptr [rdi + 0x20], rax
+0x3BC1963: mov byte ptr [rdi + 0x28], 0
+0x3BC1967: lea rax, [rip + 0x14d4e7a]
+0x3BC196E: mov qword ptr [rdi], rax
+0x3BC1971: mov qword ptr [rdi + 0x30], 0
+0x3BC1979: mov dword ptr [rdi + 0x38], 0
+0x3BC1980: mov rcx, rdi
+0x3BC1983: mov rdx, rsi
+0x3BC1986: call 0x24bff60
+0x3BC198B: mov rax, rdi
+0x3BC198E: add rsp, 0x28
+0x3BC1992: pop rdi
+0x3BC1993: pop rsi
+0x3BC1994: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC1DF0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_FORM_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC1DF0: push rsi
+0x3BC1DF1: push rdi
+0x3BC1DF2: sub rsp, 0x28
+0x3BC1DF6: mov rsi, rdx
+0x3BC1DF9: mov ecx, 0x38
+0x3BC1DFE: call 0x4940da0
+0x3BC1E03: mov rdi, rax
+0x3BC1E06: xorps xmm0, xmm0
+0x3BC1E09: movups xmmword ptr [rax + 8], xmm0
+0x3BC1E0D: mov qword ptr [rax + 0x18], 0
+0x3BC1E15: movabs rax, 0xffff0000ffff
+0x3BC1E1F: mov qword ptr [rdi + 0x20], rax
+0x3BC1E23: mov byte ptr [rdi + 0x28], 0
+0x3BC1E27: mov word ptr [rdi + 0x30], 0
+0x3BC1E2D: lea rax, [rip + 0x14d4ba4]
+0x3BC1E34: mov qword ptr [rdi], rax
+0x3BC1E37: mov rcx, rdi
+0x3BC1E3A: mov rdx, rsi
+0x3BC1E3D: call 0x24bff60
+0x3BC1E42: mov rax, rdi
+0x3BC1E45: add rsp, 0x28
+0x3BC1E49: pop rdi
+0x3BC1E4A: pop rsi
+0x3BC1E4B: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC23E0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC23E0: push rsi
+0x3BC23E1: push rdi
+0x3BC23E2: sub rsp, 0x28
+0x3BC23E6: mov rsi, rdx
+0x3BC23E9: mov ecx, 0x30
+0x3BC23EE: call 0x4940da0
+0x3BC23F3: mov rdi, rax
+0x3BC23F6: xorps xmm0, xmm0
+0x3BC23F9: movups xmmword ptr [rax + 8], xmm0
+0x3BC23FD: mov qword ptr [rax + 0x18], 0
+0x3BC2405: movabs rax, 0xffff0000ffff
+0x3BC240F: mov qword ptr [rdi + 0x20], rax
+0x3BC2413: mov byte ptr [rdi + 0x28], 0
+0x3BC2417: lea rax, [rip + 0x14d47ca]
+0x3BC241E: mov qword ptr [rdi], rax
+0x3BC2421: mov rcx, rdi
+0x3BC2424: mov rdx, rsi
+0x3BC2427: call 0x24bff60
+0x3BC242C: mov rax, rdi
+0x3BC242F: add rsp, 0x28
+0x3BC2433: pop rdi
+0x3BC2434: pop rsi
+0x3BC2435: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC25C0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC25C0: push rsi
+0x3BC25C1: push rdi
+0x3BC25C2: sub rsp, 0x28
+0x3BC25C6: mov rsi, rdx
+0x3BC25C9: mov ecx, 0x38
+0x3BC25CE: call 0x4940da0
+0x3BC25D3: mov rdi, rax
+0x3BC25D6: xorps xmm0, xmm0
+0x3BC25D9: movups xmmword ptr [rax + 8], xmm0
+0x3BC25DD: mov qword ptr [rax + 0x18], 0
+0x3BC25E5: movabs rax, 0xffff0000ffff
+0x3BC25EF: mov qword ptr [rdi + 0x20], rax
+0x3BC25F3: mov byte ptr [rdi + 0x28], 0
+0x3BC25F7: lea rax, [rip + 0x14d47ea]
+0x3BC25FE: mov qword ptr [rdi], rax
+0x3BC2601: mov dword ptr [rdi + 0x30], 0
+0x3BC2608: mov rcx, rdi
+0x3BC260B: mov rdx, rsi
+0x3BC260E: call 0x24bff60
+0x3BC2613: mov rax, rdi
+0x3BC2616: add rsp, 0x28
+0x3BC261A: pop rdi
+0x3BC261B: pop rsi
+0x3BC261C: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC2980 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC2980: push rsi
+0x3BC2981: push rdi
+0x3BC2982: sub rsp, 0x28
+0x3BC2986: mov rsi, rdx
+0x3BC2989: mov ecx, 0x38
+0x3BC298E: call 0x4940da0
+0x3BC2993: mov rdi, rax
+0x3BC2996: xorps xmm0, xmm0
+0x3BC2999: movups xmmword ptr [rax + 8], xmm0
+0x3BC299D: mov qword ptr [rax + 0x18], 0
+0x3BC29A5: movabs rax, 0xffff0000ffff
+0x3BC29AF: mov qword ptr [rdi + 0x20], rax
+0x3BC29B3: mov byte ptr [rdi + 0x28], 0
+0x3BC29B7: lea rax, [rip + 0x14d462a]
+0x3BC29BE: mov qword ptr [rdi], rax
+0x3BC29C1: mov word ptr [rdi + 0x30], 0xff00
+0x3BC29C7: mov rcx, rdi
+0x3BC29CA: mov rdx, rsi
+0x3BC29CD: call 0x24bff60
+0x3BC29D2: mov rax, rdi
+0x3BC29D5: add rsp, 0x28
+0x3BC29D9: pop rdi
+0x3BC29DA: pop rsi
+0x3BC29DB: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC2D90 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC2D90: push rsi
+0x3BC2D91: push rdi
+0x3BC2D92: sub rsp, 0x28
+0x3BC2D96: mov rsi, rdx
+0x3BC2D99: mov ecx, 0x30
+0x3BC2D9E: call 0x4940da0
+0x3BC2DA3: mov rdi, rax
+0x3BC2DA6: xorps xmm0, xmm0
+0x3BC2DA9: movups xmmword ptr [rax + 8], xmm0
+0x3BC2DAD: mov qword ptr [rax + 0x18], 0
+0x3BC2DB5: movabs rax, 0xffff0000ffff
+0x3BC2DBF: mov qword ptr [rdi + 0x20], rax
+0x3BC2DC3: mov byte ptr [rdi + 0x28], 0
+0x3BC2DC7: lea rax, [rip + 0x14d440a]
+0x3BC2DCE: mov qword ptr [rdi], rax
+0x3BC2DD1: mov rcx, rdi
+0x3BC2DD4: mov rdx, rsi
+0x3BC2DD7: call 0x24bff60
+0x3BC2DDC: mov rax, rdi
+0x3BC2DDF: add rsp, 0x28
+0x3BC2DE3: pop rdi
+0x3BC2DE4: pop rsi
+0x3BC2DE5: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC2F70 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_REST_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC2F70: push rsi
+0x3BC2F71: push rdi
+0x3BC2F72: sub rsp, 0x28
+0x3BC2F76: mov rsi, rdx
+0x3BC2F79: mov ecx, 0x38
+0x3BC2F7E: call 0x4940da0
+0x3BC2F83: mov rdi, rax
+0x3BC2F86: xorps xmm0, xmm0
+0x3BC2F89: movups xmmword ptr [rax + 8], xmm0
+0x3BC2F8D: mov qword ptr [rax + 0x18], 0
+0x3BC2F95: movabs rax, 0xffff0000ffff
+0x3BC2F9F: mov qword ptr [rdi + 0x20], rax
+0x3BC2FA3: mov byte ptr [rdi + 0x28], 0
+0x3BC2FA7: mov word ptr [rdi + 0x30], 0
+0x3BC2FAD: lea rax, [rip + 0x14d4414]
+0x3BC2FB4: mov qword ptr [rdi], rax
+0x3BC2FB7: mov rcx, rdi
+0x3BC2FBA: mov rdx, rsi
+0x3BC2FBD: call 0x24bff60
+0x3BC2FC2: mov rax, rdi
+0x3BC2FC5: add rsp, 0x28
+0x3BC2FC9: pop rdi
+0x3BC2FCA: pop rsi
+0x3BC2FCB: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x2E9A640 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_TRAINING_FOCUS_NEWS_RESPONSE@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x2E9A640: push rsi
+0x2E9A641: push rdi
+0x2E9A642: sub rsp, 0x28
+0x2E9A646: mov rsi, rdx
+0x2E9A649: mov ecx, 0x18
+0x2E9A64E: call 0x4940da0
+0x2E9A653: mov rdi, rax
+0x2E9A656: movabs rax, 0xffffff076c0001
+0x2E9A660: mov qword ptr [rdi + 8], rax
+0x2E9A664: mov byte ptr [rdi + 0x10], 0
+0x2E9A668: lea rax, [rip + 0x2132899]
+0x2E9A66F: mov qword ptr [rdi], rax
+0x2E9A672: mov rcx, rdi
+0x2E9A675: mov rdx, rsi
+0x2E9A678: call 0x24bff60
+0x2E9A67D: mov rax, rdi
+0x2E9A680: add rsp, 0x28
+0x2E9A684: pop rdi
+0x2E9A685: pop rsi
+0x2E9A686: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC3420 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC3420: push rsi
+0x3BC3421: push rdi
+0x3BC3422: sub rsp, 0x28
+0x3BC3426: mov rsi, rdx
+0x3BC3429: mov ecx, 0x38
+0x3BC342E: call 0x4940da0
+0x3BC3433: mov rdi, rax
+0x3BC3436: xorps xmm0, xmm0
+0x3BC3439: movups xmmword ptr [rax + 8], xmm0
+0x3BC343D: mov qword ptr [rax + 0x18], 0
+0x3BC3445: movabs rax, 0xffff0000ffff
+0x3BC344F: mov qword ptr [rdi + 0x20], rax
+0x3BC3453: mov byte ptr [rdi + 0x28], 0
+0x3BC3457: lea rax, [rip + 0x14d418a]
+0x3BC345E: mov qword ptr [rdi], rax
+0x3BC3461: mov word ptr [rdi + 0x30], 0xff09
+0x3BC3467: mov rcx, rdi
+0x3BC346A: mov rdx, rsi
+0x3BC346D: call 0x24bff60
+0x3BC3472: mov rax, rdi
+0x3BC3475: add rsp, 0x28
+0x3BC3479: pop rdi
+0x3BC347A: pop rsi
+0x3BC347B: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BEA070 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BEA070: push rsi
+0x3BEA071: push rdi
+0x3BEA072: sub rsp, 0x28
+0x3BEA076: mov rsi, rdx
+0x3BEA079: mov ecx, 0x38
+0x3BEA07E: call 0x4940da0
+0x3BEA083: mov rdi, rax
+0x3BEA086: xorps xmm0, xmm0
+0x3BEA089: movups xmmword ptr [rax + 8], xmm0
+0x3BEA08D: mov qword ptr [rax + 0x18], 0
+0x3BEA095: movabs rax, 0xffff0000ffff
+0x3BEA09F: mov qword ptr [rdi + 0x20], rax
+0x3BEA0A3: mov byte ptr [rdi + 0x28], 0
+0x3BEA0A7: lea rax, [rip + 0x14b39ca]
+0x3BEA0AE: mov qword ptr [rdi], rax
+0x3BEA0B1: mov word ptr [rdi + 0x30], 0xfdfd
+0x3BEA0B7: mov byte ptr [rdi + 0x32], 0xfd
+0x3BEA0BB: mov rcx, rdi
+0x3BEA0BE: mov rdx, rsi
+0x3BEA0C1: call 0x24bff60
+0x3BEA0C6: mov rax, rdi
+0x3BEA0C9: add rsp, 0x28
+0x3BEA0CD: pop rdi
+0x3BEA0CE: pop rsi
+0x3BEA0CF: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC3F30 — .?AV?$CLASS_INFO_TEMPLATE@VSEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC3F30: push rsi
+0x3BC3F31: push rdi
+0x3BC3F32: sub rsp, 0x28
+0x3BC3F36: mov rsi, rdx
+0x3BC3F39: mov ecx, 0x68
+0x3BC3F3E: call 0x4940da0
+0x3BC3F43: mov rdi, rax
+0x3BC3F46: xorps xmm0, xmm0
+0x3BC3F49: movups xmmword ptr [rax + 8], xmm0
+0x3BC3F4D: mov qword ptr [rax + 0x18], 0
+0x3BC3F55: movabs rax, 0xffff0000ffff
+0x3BC3F5F: mov qword ptr [rdi + 0x20], rax
+0x3BC3F63: mov byte ptr [rdi + 0x28], 0
+0x3BC3F67: lea rax, [rip + 0x14d3a5a]
+0x3BC3F6E: mov qword ptr [rdi], rax
+0x3BC3F71: movups xmmword ptr [rdi + 0x30], xmm0
+0x3BC3F75: movups xmmword ptr [rdi + 0x39], xmm0
+0x3BC3F79: movups xmmword ptr [rdi + 0x50], xmm0
+0x3BC3F7D: mov qword ptr [rdi + 0x5f], 0
+0x3BC3F85: mov rcx, rdi
+0x3BC3F88: mov rdx, rsi
+0x3BC3F8B: call 0x24bff60
+0x3BC3F90: mov rax, rdi
+0x3BC3F93: add rsp, 0x28
+0x3BC3F97: pop rdi
+0x3BC3F98: pop rsi
+0x3BC3F99: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC39E0 — .?AV?$CLASS_INFO_TEMPLATE@VTEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC39E0: push rsi
+0x3BC39E1: push rdi
+0x3BC39E2: sub rsp, 0x28
+0x3BC39E6: mov rsi, rdx
+0x3BC39E9: mov ecx, 0x38
+0x3BC39EE: call 0x4940da0
+0x3BC39F3: mov rdi, rax
+0x3BC39F6: xorps xmm0, xmm0
+0x3BC39F9: movups xmmword ptr [rax + 8], xmm0
+0x3BC39FD: mov qword ptr [rax + 0x18], 0
+0x3BC3A05: movabs rax, 0xffff0000ffff
+0x3BC3A0F: mov qword ptr [rdi + 0x20], rax
+0x3BC3A13: mov byte ptr [rdi + 0x28], 0
+0x3BC3A17: lea rax, [rip + 0x14d3dba]
+0x3BC3A1E: mov qword ptr [rdi], rax
+0x3BC3A21: mov dword ptr [rdi + 0x30], 0x23282328
+0x3BC3A28: mov rcx, rdi
+0x3BC3A2B: mov rdx, rsi
+0x3BC3A2E: call 0x24bff60
+0x3BC3A33: mov rax, rdi
+0x3BC3A36: add rsp, 0x28
+0x3BC3A3A: pop rdi
+0x3BC3A3B: pop rsi
+0x3BC3A3C: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x3BC4670 — .?AV?$CLASS_INFO_TEMPLATE@VTEAM_MEETING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 2；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x3BC4670: push rsi
+0x3BC4671: push rdi
+0x3BC4672: sub rsp, 0x28
+0x3BC4676: mov rsi, rdx
+0x3BC4679: mov ecx, 0x30
+0x3BC467E: call 0x4940da0
+0x3BC4683: mov rdi, rax
+0x3BC4686: xorps xmm0, xmm0
+0x3BC4689: movups xmmword ptr [rax + 8], xmm0
+0x3BC468D: mov qword ptr [rax + 0x18], 0
+0x3BC4695: movabs rax, 0xffff0000ffff
+0x3BC469F: mov qword ptr [rdi + 0x20], rax
+0x3BC46A3: mov byte ptr [rdi + 0x28], 0
+0x3BC46A7: lea rax, [rip + 0x14d34fa]
+0x3BC46AE: mov qword ptr [rdi], rax
+0x3BC46B1: mov rcx, rdi
+0x3BC46B4: mov rdx, rsi
+0x3BC46B7: call 0x24bff60
+0x3BC46BC: mov rax, rdi
+0x3BC46BF: add rsp, 0x28
+0x3BC46C3: pop rdi
+0x3BC46C4: pop rsi
+0x3BC46C5: ret 
+```
+Callees: 0x4940DA0, 0x24BFF60
+
+### 0x202DA0 — .?AVPERSON_TRAINING_FOCUS_UI_HANDLER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x202DA0: push rsi
+0x202DA1: push rdi
+0x202DA2: sub rsp, 0x28
+0x202DA6: mov edi, edx
+0x202DA8: mov rsi, rcx
+0x202DAB: call 0x7a08e0
+0x202DB0: test edi, edi
+0x202DB2: je 0x202dc1
+0x202DB4: mov edx, 0xa0
+0x202DB9: mov rcx, rsi
+0x202DBC: call 0x4940d80
+0x202DC1: mov rax, rsi
+0x202DC4: add rsp, 0x28
+0x202DC8: pop rdi
+0x202DC9: pop rsi
+0x202DCA: ret 
+```
+Callees: 0x7A08E0, 0x4940D80
+
+### 0x208AA0 — .?AVPERSON_TRAINING_FOCUS_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x208AA0: push rsi
+0x208AA1: push rdi
+0x208AA2: push rbx
+0x208AA3: sub rsp, 0x20
+0x208AA7: mov edi, edx
+0x208AA9: mov rsi, rcx
+0x208AAC: lea rax, [rip + 0x49ef4b5]
+0x208AB3: mov qword ptr [rcx], rax
+0x208AB6: mov rdx, qword ptr [rcx + 0x10]
+0x208ABA: test rdx, rdx
+0x208ABD: je 0x208ae4
+0x208ABF: lea rbx, [rsi + 0x10]
+0x208AC3: mov r8, qword ptr [rsi + 0x20]
+0x208AC7: sub r8, rdx
+0x208ACA: mov rcx, qword ptr [rip + 0x560601f]
+0x208AD1: call 0x1080
+0x208AD6: xorps xmm0, xmm0
+0x208AD9: movups xmmword ptr [rbx], xmm0
+0x208ADC: mov qword ptr [rbx + 0x10], 0
+0x208AE4: test edi, edi
+0x208AE6: je 0x208af5
+0x208AE8: mov edx, 0x30
+0x208AED: mov rcx, rsi
+0x208AF0: call 0x4940d80
+0x208AF5: mov rax, rsi
+0x208AF8: add rsp, 0x20
+0x208AFC: pop rbx
+0x208AFD: pop rdi
+0x208AFE: pop rsi
+0x208AFF: ret 
+```
+Callees: 0x1080, 0x4940D80
+
+### 0x202EC0 — .?AVPERSON_TRAINING_INTENSITY_REST_UI_HANDLER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x202EC0: push rsi
+0x202EC1: push rdi
+0x202EC2: sub rsp, 0x28
+0x202EC6: mov edi, edx
+0x202EC8: mov rsi, rcx
+0x202ECB: call 0x7a08e0
+0x202ED0: test edi, edi
+0x202ED2: je 0x202ee1
+0x202ED4: mov edx, 0xa0
+0x202ED9: mov rcx, rsi
+0x202EDC: call 0x4940d80
+0x202EE1: mov rax, rsi
+0x202EE4: add rsp, 0x28
+0x202EE8: pop rdi
+0x202EE9: pop rsi
+0x202EEA: ret 
+```
+Callees: 0x7A08E0, 0x4940D80
+
+### 0x208E20 — .?AVPERSON_TRAINING_INTENSITY_REST_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x208E20: push rsi
+0x208E21: push rdi
+0x208E22: push rbx
+0x208E23: sub rsp, 0x20
+0x208E27: mov edi, edx
+0x208E29: mov rsi, rcx
+0x208E2C: lea rax, [rip + 0x49ef135]
+0x208E33: mov qword ptr [rcx], rax
+0x208E36: mov rdx, qword ptr [rcx + 0x10]
+0x208E3A: test rdx, rdx
+0x208E3D: je 0x208e64
+0x208E3F: lea rbx, [rsi + 0x10]
+0x208E43: mov r8, qword ptr [rsi + 0x20]
+0x208E47: sub r8, rdx
+0x208E4A: mov rcx, qword ptr [rip + 0x5605c9f]
+0x208E51: call 0x1080
+0x208E56: xorps xmm0, xmm0
+0x208E59: movups xmmword ptr [rbx], xmm0
+0x208E5C: mov qword ptr [rbx + 0x10], 0
+0x208E64: test edi, edi
+0x208E66: je 0x208e75
+0x208E68: mov edx, 0x30
+0x208E6D: mov rcx, rsi
+0x208E70: call 0x4940d80
+0x208E75: mov rax, rsi
+0x208E78: add rsp, 0x20
+0x208E7C: pop rbx
+0x208E7D: pop rdi
+0x208E7E: pop rsi
+0x208E7F: ret 
+```
+Callees: 0x1080, 0x4940D80
+
+### 0x427F8B0 — .?AVPLAYER_MATCH_FITNESS_FILTER_RULE@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x427F8B0: push rsi
+0x427F8B1: push rdi
+0x427F8B2: sub rsp, 0x28
+0x427F8B6: mov edi, edx
+0x427F8B8: mov rsi, rcx
+0x427F8BB: add rcx, 0x10
+0x427F8BF: call 0xc2b80
+0x427F8C4: test edi, edi
+0x427F8C6: je 0x427f8d0
+0x427F8C8: mov rcx, rsi
+0x427F8CB: call 0x4940eb0
+0x427F8D0: mov rax, rsi
+0x427F8D3: add rsp, 0x28
+0x427F8D7: pop rdi
+0x427F8D8: pop rsi
+0x427F8D9: ret 
+```
+Callees: 0xC2B80, 0x4940EB0
+
+### 0x202EF0 — .?AVPLAYER_NATIONAL_TEAM_TRAINING_INTENSITY_UI_HANDLER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x202EF0: push rsi
+0x202EF1: push rdi
+0x202EF2: sub rsp, 0x28
+0x202EF6: mov edi, edx
+0x202EF8: mov rsi, rcx
+0x202EFB: call 0x7a08e0
+0x202F00: test edi, edi
+0x202F02: je 0x202f11
+0x202F04: mov edx, 0xa0
+0x202F09: mov rcx, rsi
+0x202F0C: call 0x4940d80
+0x202F11: mov rax, rsi
+0x202F14: add rsp, 0x28
+0x202F18: pop rdi
+0x202F19: pop rsi
+0x202F1A: ret 
+```
+Callees: 0x7A08E0, 0x4940D80
+
+### 0x208E90 — .?AVPLAYER_NATIONAL_TEAM_TRAINING_INTENSITY_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x208E90: push rsi
+0x208E91: push rdi
+0x208E92: push rbx
+0x208E93: sub rsp, 0x20
+0x208E97: mov edi, edx
+0x208E99: mov rsi, rcx
+0x208E9C: lea rax, [rip + 0x49ef0c5]
+0x208EA3: mov qword ptr [rcx], rax
+0x208EA6: mov rdx, qword ptr [rcx + 0x10]
+0x208EAA: test rdx, rdx
+0x208EAD: je 0x208ed4
+0x208EAF: lea rbx, [rsi + 0x10]
+0x208EB3: mov r8, qword ptr [rsi + 0x20]
+0x208EB7: sub r8, rdx
+0x208EBA: mov rcx, qword ptr [rip + 0x5605c2f]
+0x208EC1: call 0x1080
+0x208EC6: xorps xmm0, xmm0
+0x208EC9: movups xmmword ptr [rbx], xmm0
+0x208ECC: mov qword ptr [rbx + 0x10], 0
+0x208ED4: test edi, edi
+0x208ED6: je 0x208ee5
+0x208ED8: mov edx, 0x30
+0x208EDD: mov rcx, rsi
+0x208EE0: call 0x4940d80
+0x208EE5: mov rax, rsi
+0x208EE8: add rsp, 0x20
+0x208EEC: pop rbx
+0x208EED: pop rdi
+0x208EEE: pop rsi
+0x208EEF: ret 
+```
+Callees: 0x1080, 0x4940D80
+
+### 0x425B610 — .?AVPLAYER_OVERALL_FITNESS_FILTER_RULE@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x425B610: push rsi
+0x425B611: push rdi
+0x425B612: sub rsp, 0x28
+0x425B616: mov edi, edx
+0x425B618: mov rsi, rcx
+0x425B61B: add rcx, 0x10
+0x425B61F: call 0xc2b80
+0x425B624: test edi, edi
+0x425B626: je 0x425b630
+0x425B628: mov rcx, rsi
+0x425B62B: call 0x4940eb0
+0x425B630: mov rax, rsi
+0x425B633: add rsp, 0x28
+0x425B637: pop rdi
+0x425B638: pop rsi
+0x425B639: ret 
+```
+Callees: 0xC2B80, 0x4940EB0
+
+### 0x3BE66D0 — .?AVPLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 2；RIP refs 3；字面字符串 0；线索：无。
+```asm
+0x3BE66D0: push r14
+0x3BE66D2: push rsi
+0x3BE66D3: push rdi
+0x3BE66D4: push rbx
+0x3BE66D5: sub rsp, 0x28
+0x3BE66D9: mov edi, edx
+0x3BE66DB: mov rsi, rcx
+0x3BE66DE: mov rdx, qword ptr [rcx + 0x30]
+0x3BE66E2: test rdx, rdx
+0x3BE66E5: je 0x3be677c
+0x3BE66EB: mov rcx, qword ptr [rsi + 0x40]
+0x3BE66EF: sub rcx, rdx
+0x3BE66F2: mov rax, qword ptr [rip + 0x1c283f7]
+0x3BE66F9: cmp rcx, -1
+0x3BE66FD: jne 0x3be670b
+0x3BE66FF: mov ecx, dword ptr [rax + 0x30]
+0x3BE6702: mov r8, rdx
+0x3BE6705: sub r8, rcx
+0x3BE6708: mov ecx, dword ptr [r8]
+0x3BE670B: lea r14, [rsi + 0x30]
+0x3BE670F: cmp byte ptr [rax + 0x34], 1
+0x3BE6713: jne 0x3be675e
+0x3BE6715: mov r8, qword ptr [rax + 0x18]
+0x3BE6719: mov r9, qword ptr [rax + 0x20]
+0x3BE671D: sub r9, r8
+0x3BE6720: sar r9, 3
+0x3BE6724: cmp rcx, r9
+0x3BE6727: jae 0x3be675e
+0x3BE6729: mov rbx, qword ptr [r8 + rcx*8]
+0x3BE672D: test rbx, rbx
+0x3BE6730: je 0x3be675e
+0x3BE6732: mov eax, dword ptr [rbx + 0x78]
+0x3BE6735: sub rdx, rax
+0x3BE6738: lea rcx, [rbx + 0x20]
+0x3BE673C: call qword ptr [rip + 0x168c156]
+0x3BE6742: cmp byte ptr [rbx + 0x48], 1
+0x3BE6746: jne 0x3be674e
+0x3BE6748: lock dec dword ptr [rbx + 0x40]
+0x3BE674C: jne 0x3be676d
+0x3BE674E: cmp byte ptr [rbx + 0x61], 1
+0x3BE6752: jne 0x3be676d
+0x3BE6754: mov rcx, rbx
+0x3BE6757: call 0x4d30
+0x3BE675C: jmp 0x3be676d
+0x3BE675E: mov eax, dword ptr [rax + 0x30]
+0x3BE6761: sub rdx, rax
+0x3BE6764: mov rcx, rdx
+0x3BE6767: call qword ptr [rip + 0x168d053]
+0x3BE676D: xorps xmm0, xmm0
+0x3BE6770: movups xmmword ptr [r14], xmm0
+0x3BE6774: mov qword ptr [r14 + 0x10], 0
+0x3BE677C: test edi, edi
+0x3BE677E: je 0x3be678d
+0x3BE6780: mov edx, 0x58
+0x3BE6785: mov rcx, rsi
+0x3BE6788: call 0x4940d80
+0x3BE678D: mov rax, rsi
+0x3BE6790: add rsp, 0x28
+0x3BE6794: pop rbx
+0x3BE6795: pop rdi
+0x3BE6796: pop rsi
+0x3BE6797: pop r14
+0x3BE6799: ret 
+```
+Callees: 0x4D30, 0x4940D80
+
+### 0x3BE7450 — .?AVPLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 2；RIP refs 3；字面字符串 0；线索：无。
+```asm
+0x3BE7450: push r14
+0x3BE7452: push rsi
+0x3BE7453: push rdi
+0x3BE7454: push rbx
+0x3BE7455: sub rsp, 0x28
+0x3BE7459: mov edi, edx
+0x3BE745B: mov rsi, rcx
+0x3BE745E: mov rdx, qword ptr [rcx + 0x30]
+0x3BE7462: test rdx, rdx
+0x3BE7465: je 0x3be74fc
+0x3BE746B: mov rcx, qword ptr [rsi + 0x40]
+0x3BE746F: sub rcx, rdx
+0x3BE7472: mov rax, qword ptr [rip + 0x1c27677]
+0x3BE7479: cmp rcx, -1
+0x3BE747D: jne 0x3be748b
+0x3BE747F: mov ecx, dword ptr [rax + 0x30]
+0x3BE7482: mov r8, rdx
+0x3BE7485: sub r8, rcx
+0x3BE7488: mov ecx, dword ptr [r8]
+0x3BE748B: lea r14, [rsi + 0x30]
+0x3BE748F: cmp byte ptr [rax + 0x34], 1
+0x3BE7493: jne 0x3be74de
+0x3BE7495: mov r8, qword ptr [rax + 0x18]
+0x3BE7499: mov r9, qword ptr [rax + 0x20]
+0x3BE749D: sub r9, r8
+0x3BE74A0: sar r9, 3
+0x3BE74A4: cmp rcx, r9
+0x3BE74A7: jae 0x3be74de
+0x3BE74A9: mov rbx, qword ptr [r8 + rcx*8]
+0x3BE74AD: test rbx, rbx
+0x3BE74B0: je 0x3be74de
+0x3BE74B2: mov eax, dword ptr [rbx + 0x78]
+0x3BE74B5: sub rdx, rax
+0x3BE74B8: lea rcx, [rbx + 0x20]
+0x3BE74BC: call qword ptr [rip + 0x168b3d6]
+0x3BE74C2: cmp byte ptr [rbx + 0x48], 1
+0x3BE74C6: jne 0x3be74ce
+0x3BE74C8: lock dec dword ptr [rbx + 0x40]
+0x3BE74CC: jne 0x3be74ed
+0x3BE74CE: cmp byte ptr [rbx + 0x61], 1
+0x3BE74D2: jne 0x3be74ed
+0x3BE74D4: mov rcx, rbx
+0x3BE74D7: call 0x4d30
+0x3BE74DC: jmp 0x3be74ed
+0x3BE74DE: mov eax, dword ptr [rax + 0x30]
+0x3BE74E1: sub rdx, rax
+0x3BE74E4: mov rcx, rdx
+0x3BE74E7: call qword ptr [rip + 0x168c2d3]
+0x3BE74ED: xorps xmm0, xmm0
+0x3BE74F0: movups xmmword ptr [r14], xmm0
+0x3BE74F4: mov qword ptr [r14 + 0x10], 0
+0x3BE74FC: test edi, edi
+0x3BE74FE: je 0x3be750d
+0x3BE7500: mov edx, 0x58
+0x3BE7505: mov rcx, rsi
+0x3BE7508: call 0x4940d80
+0x3BE750D: mov rax, rsi
+0x3BE7510: add rsp, 0x28
+0x3BE7514: pop rbx
+0x3BE7515: pop rdi
+0x3BE7516: pop rsi
+0x3BE7517: pop r14
+0x3BE7519: ret 
+```
+Callees: 0x4D30, 0x4940D80
+
+### 0x3BE7F70 — .?AVPLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 2；RIP refs 3；字面字符串 0；线索：无。
+```asm
+0x3BE7F70: push r14
+0x3BE7F72: push rsi
+0x3BE7F73: push rdi
+0x3BE7F74: push rbx
+0x3BE7F75: sub rsp, 0x28
+0x3BE7F79: mov edi, edx
+0x3BE7F7B: mov rsi, rcx
+0x3BE7F7E: mov rdx, qword ptr [rcx + 0x30]
+0x3BE7F82: test rdx, rdx
+0x3BE7F85: je 0x3be801c
+0x3BE7F8B: mov rcx, qword ptr [rsi + 0x40]
+0x3BE7F8F: sub rcx, rdx
+0x3BE7F92: mov rax, qword ptr [rip + 0x1c26b57]
+0x3BE7F99: cmp rcx, -1
+0x3BE7F9D: jne 0x3be7fab
+0x3BE7F9F: mov ecx, dword ptr [rax + 0x30]
+0x3BE7FA2: mov r8, rdx
+0x3BE7FA5: sub r8, rcx
+0x3BE7FA8: mov ecx, dword ptr [r8]
+0x3BE7FAB: lea r14, [rsi + 0x30]
+0x3BE7FAF: cmp byte ptr [rax + 0x34], 1
+0x3BE7FB3: jne 0x3be7ffe
+0x3BE7FB5: mov r8, qword ptr [rax + 0x18]
+0x3BE7FB9: mov r9, qword ptr [rax + 0x20]
+0x3BE7FBD: sub r9, r8
+0x3BE7FC0: sar r9, 3
+0x3BE7FC4: cmp rcx, r9
+0x3BE7FC7: jae 0x3be7ffe
+0x3BE7FC9: mov rbx, qword ptr [r8 + rcx*8]
+0x3BE7FCD: test rbx, rbx
+0x3BE7FD0: je 0x3be7ffe
+0x3BE7FD2: mov eax, dword ptr [rbx + 0x78]
+0x3BE7FD5: sub rdx, rax
+0x3BE7FD8: lea rcx, [rbx + 0x20]
+0x3BE7FDC: call qword ptr [rip + 0x168a8b6]
+0x3BE7FE2: cmp byte ptr [rbx + 0x48], 1
+0x3BE7FE6: jne 0x3be7fee
+0x3BE7FE8: lock dec dword ptr [rbx + 0x40]
+0x3BE7FEC: jne 0x3be800d
+0x3BE7FEE: cmp byte ptr [rbx + 0x61], 1
+0x3BE7FF2: jne 0x3be800d
+0x3BE7FF4: mov rcx, rbx
+0x3BE7FF7: call 0x4d30
+0x3BE7FFC: jmp 0x3be800d
+0x3BE7FFE: mov eax, dword ptr [rax + 0x30]
+0x3BE8001: sub rdx, rax
+0x3BE8004: mov rcx, rdx
+0x3BE8007: call qword ptr [rip + 0x168b7b3]
+0x3BE800D: xorps xmm0, xmm0
+0x3BE8010: movups xmmword ptr [r14], xmm0
+0x3BE8014: mov qword ptr [r14 + 0x10], 0
+0x3BE801C: test edi, edi
+0x3BE801E: je 0x3be802d
+0x3BE8020: mov edx, 0x50
+0x3BE8025: mov rcx, rsi
+0x3BE8028: call 0x4940d80
+0x3BE802D: mov rax, rsi
+0x3BE8030: add rsp, 0x28
+0x3BE8034: pop rbx
+0x3BE8035: pop rdi
+0x3BE8036: pop rsi
+0x3BE8037: pop r14
+0x3BE8039: ret 
+```
+Callees: 0x4D30, 0x4940D80
+
+### 0x17CCBC0 — .?AVPLAYER_TRAINING_SKILLS_NEGATIVELY_PM_NEWS@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x17CCBC0: push rsi
+0x17CCBC1: push rdi
+0x17CCBC2: sub rsp, 0x28
+0x17CCBC6: mov edi, edx
+0x17CCBC8: mov rsi, rcx
+0x17CCBCB: call 0x17e75c0
+0x17CCBD0: test edi, edi
+0x17CCBD2: je 0x17ccbe1
+0x17CCBD4: mov edx, 0xc0
+0x17CCBD9: mov rcx, rsi
+0x17CCBDC: call 0x4940d80
+0x17CCBE1: mov rax, rsi
+0x17CCBE4: add rsp, 0x28
+0x17CCBE8: pop rdi
+0x17CCBE9: pop rsi
+0x17CCBEA: ret 
+```
+Callees: 0x17E75C0, 0x4940D80
+
+### 0x3A60A0 — .?AVPLAYER_TRAINING_UI_HANDLER@game_plugin@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3A60A0: push rsi
+0x3A60A1: push rdi
+0x3A60A2: sub rsp, 0x28
+0x3A60A6: mov edi, edx
+0x3A60A8: mov rsi, rcx
+0x3A60AB: call 0x7a08e0
+0x3A60B0: test edi, edi
+0x3A60B2: je 0x3a60c1
+0x3A60B4: mov edx, 0xd8
+0x3A60B9: mov rcx, rsi
+0x3A60BC: call 0x4940d80
+0x3A60C1: mov rax, rsi
+0x3A60C4: add rsp, 0x28
+0x3A60C8: pop rdi
+0x3A60C9: pop rsi
+0x3A60CA: ret 
+```
+Callees: 0x7A08E0, 0x4940D80
+
+### 0x3AAFD0 — .?AVPLAYER_TRAINING_UI_HANDLER_SERVER@game_plugin@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x3AAFD0: push rsi
+0x3AAFD1: push rdi
+0x3AAFD2: push rbx
+0x3AAFD3: sub rsp, 0x20
+0x3AAFD7: mov edi, edx
+0x3AAFD9: mov rsi, rcx
+0x3AAFDC: lea rax, [rip + 0x484cf85]
+0x3AAFE3: mov qword ptr [rcx], rax
+0x3AAFE6: mov rdx, qword ptr [rcx + 0x10]
+0x3AAFEA: test rdx, rdx
+0x3AAFED: je 0x3ab014
+0x3AAFEF: lea rbx, [rsi + 0x10]
+0x3AAFF3: mov r8, qword ptr [rsi + 0x20]
+0x3AAFF7: sub r8, rdx
+0x3AAFFA: mov rcx, qword ptr [rip + 0x5463aef]
+0x3AB001: call 0x1080
+0x3AB006: xorps xmm0, xmm0
+0x3AB009: movups xmmword ptr [rbx], xmm0
+0x3AB00C: mov qword ptr [rbx + 0x10], 0
+0x3AB014: test edi, edi
+0x3AB016: je 0x3ab020
+0x3AB018: mov rcx, rsi
+0x3AB01B: call 0x3ab030
+0x3AB020: mov rax, rsi
+0x3AB023: add rsp, 0x20
+0x3AB027: pop rbx
+0x3AB028: pop rdi
+0x3AB029: pop rsi
+0x3AB02A: ret 
+```
+Callees: 0x1080, 0x3AB030
+
+### 0x4426F80 — .?AVTEAM_NON_PLAYER_ATTRIBUTE_DATA@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x4426F80: push rsi
+0x4426F81: push rdi
+0x4426F82: push rbx
+0x4426F83: sub rsp, 0x30
+0x4426F87: mov rsi, rdx
+0x4426F8A: mov rdi, rcx
+0x4426F8D: mov rax, qword ptr [rip + 0x13866ac]
+0x4426F94: xor rax, rsp
+0x4426F97: mov qword ptr [rsp + 0x28], rax
+0x4426F9C: mov byte ptr [rsp + 0x27], 0
+0x4426FA1: mov rbx, qword ptr [rdx]
+0x4426FA4: mov rax, qword ptr [rbx]
+0x4426FA7: lea rdx, [rsp + 0x27]
+0x4426FAC: mov r8d, 1
+0x4426FB2: mov rcx, rbx
+0x4426FB5: call qword ptr [rax + 0x28]
+0x4426FB8: cmp dword ptr [rbx + 0x10], 0
+0x4426FBC: jne 0x4426fec
+0x4426FBE: mov rcx, rdi
+0x4426FC1: mov rdx, rsi
+0x4426FC4: call 0x4426670
+0x4426FC9: test al, al
+0x4426FCB: je 0x4426fec
+0x4426FCD: mov rbx, qword ptr [rsi]
+0x4426FD0: add rdi, 0x30
+0x4426FD4: mov rax, qword ptr [rbx]
+0x4426FD7: mov r8d, 1
+0x4426FDD: mov rcx, rbx
+0x4426FE0: mov rdx, rdi
+0x4426FE3: call qword ptr [rax + 0x28]
+0x4426FE6: cmp dword ptr [rbx + 0x10], 0
+0x4426FEA: je 0x442700d
+0x4426FEC: xor eax, eax
+0x4426FEE: mov rcx, qword ptr [rsp + 0x28]
+0x4426FF3: xor rcx, rsp
+0x4426FF6: cmp rcx, qword ptr [rip + 0x1386643]
+0x4426FFD: jne 0x4427007
+0x4426FFF: add rsp, 0x30
+0x4427003: pop rbx
+0x4427004: pop rdi
+0x4427005: pop rsi
+0x4427006: ret 
+0x4427007: call 0x49411c0
+0x442700C: int3 
+0x442700D: mov rax, qword ptr [rsi]
+0x4427010: cmp dword ptr [rax + 0x10], 0
+0x4427014: sete al
+0x4427017: jmp 0x4426fee
+```
+Callees: 0x4426670, 0x49411C0
+
+### 0x4426CC0 — .?AVTEAM_PLAYER_ATTRIBUTE_DATA@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x4426CC0: push rsi
+0x4426CC1: push rdi
+0x4426CC2: push rbx
+0x4426CC3: sub rsp, 0x30
+0x4426CC7: mov rsi, rdx
+0x4426CCA: mov rdi, rcx
+0x4426CCD: mov rax, qword ptr [rip + 0x138696c]
+0x4426CD4: xor rax, rsp
+0x4426CD7: mov qword ptr [rsp + 0x28], rax
+0x4426CDC: mov byte ptr [rsp + 0x27], 0
+0x4426CE1: mov rbx, qword ptr [rdx]
+0x4426CE4: mov rax, qword ptr [rbx]
+0x4426CE7: lea rdx, [rsp + 0x27]
+0x4426CEC: mov r8d, 1
+0x4426CF2: mov rcx, rbx
+0x4426CF5: call qword ptr [rax + 0x28]
+0x4426CF8: cmp dword ptr [rbx + 0x10], 0
+0x4426CFC: jne 0x4426d48
+0x4426CFE: mov rcx, rdi
+0x4426D01: mov rdx, rsi
+0x4426D04: call 0x4426670
+0x4426D09: test al, al
+0x4426D0B: je 0x4426d48
+0x4426D0D: mov rbx, qword ptr [rsi]
+0x4426D10: lea rdx, [rdi + 0x30]
+0x4426D14: mov rax, qword ptr [rbx]
+0x4426D17: mov r8d, 1
+0x4426D1D: mov rcx, rbx
+0x4426D20: call qword ptr [rax + 0x28]
+0x4426D23: cmp dword ptr [rbx + 0x10], 0
+0x4426D27: jne 0x4426d48
+0x4426D29: mov rbx, qword ptr [rsi]
+0x4426D2C: add rdi, 0x34
+0x4426D30: mov rax, qword ptr [rbx]
+0x4426D33: mov r8d, 4
+0x4426D39: mov rcx, rbx
+0x4426D3C: mov rdx, rdi
+0x4426D3F: call qword ptr [rax + 0x28]
+0x4426D42: cmp dword ptr [rbx + 0x10], 0
+0x4426D46: je 0x4426d69
+0x4426D48: xor eax, eax
+0x4426D4A: mov rcx, qword ptr [rsp + 0x28]
+0x4426D4F: xor rcx, rsp
+0x4426D52: cmp rcx, qword ptr [rip + 0x13868e7]
+0x4426D59: jne 0x4426d63
+0x4426D5B: add rsp, 0x30
+0x4426D5F: pop rbx
+0x4426D60: pop rdi
+0x4426D61: pop rsi
+0x4426D62: ret 
+0x4426D63: call 0x49411c0
+0x4426D68: int3 
+0x4426D69: mov rax, qword ptr [rsi]
+0x4426D6C: cmp dword ptr [rax + 0x10], 0
+0x4426D70: sete al
+0x4426D73: jmp 0x4426d4a
+```
+Callees: 0x4426670, 0x49411C0
+
+### 0x203C60 — .?AVTEAM_SET_RECOMMENDED_TRAINING_INTENSITY_ACTION_UI_HANDLER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x203C60: push rsi
+0x203C61: push rdi
+0x203C62: sub rsp, 0x28
+0x203C66: mov edi, edx
+0x203C68: mov rsi, rcx
+0x203C6B: call 0x7a08e0
+0x203C70: test edi, edi
+0x203C72: je 0x203c81
+0x203C74: mov edx, 0xa0
+0x203C79: mov rcx, rsi
+0x203C7C: call 0x4940d80
+0x203C81: mov rax, rsi
+0x203C84: add rsp, 0x28
+0x203C88: pop rdi
+0x203C89: pop rsi
+0x203C8A: ret 
+```
+Callees: 0x7A08E0, 0x4940D80
+
+### 0x20A4E0 — .?AVTEAM_SET_RECOMMENDED_TRAINING_INTENSITY_ACTION_UI_HANDLER_SERVER@action_ui_handler_helper@game_plugin@@
+Callers 0；callees 2；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x20A4E0: push rsi
+0x20A4E1: push rdi
+0x20A4E2: push rbx
+0x20A4E3: sub rsp, 0x20
+0x20A4E7: mov edi, edx
+0x20A4E9: mov rsi, rcx
+0x20A4EC: lea rax, [rip + 0x49eda75]
+0x20A4F3: mov qword ptr [rcx], rax
+0x20A4F6: mov rdx, qword ptr [rcx + 0x10]
+0x20A4FA: test rdx, rdx
+0x20A4FD: je 0x20a524
+0x20A4FF: lea rbx, [rsi + 0x10]
+0x20A503: mov r8, qword ptr [rsi + 0x20]
+0x20A507: sub r8, rdx
+0x20A50A: mov rcx, qword ptr [rip + 0x56045df]
+0x20A511: call 0x1080
+0x20A516: xorps xmm0, xmm0
+0x20A519: movups xmmword ptr [rbx], xmm0
+0x20A51C: mov qword ptr [rbx + 0x10], 0
+0x20A524: test edi, edi
+0x20A526: je 0x20a535
+0x20A528: mov edx, 0x30
+0x20A52D: mov rcx, rsi
+0x20A530: call 0x4940d80
+0x20A535: mov rax, rsi
+0x20A538: add rsp, 0x20
+0x20A53C: pop rbx
+0x20A53D: pop rdi
+0x20A53E: pop rsi
+0x20A53F: ret 
+```
+Callees: 0x1080, 0x4940D80
+
+### 0x16F4B70 — .?AVTRAINING_MANAGER@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x16F4B70: push rsi
+0x16F4B71: push rdi
+0x16F4B72: sub rsp, 0x28
+0x16F4B76: mov edi, edx
+0x16F4B78: mov rsi, rcx
+0x16F4B7B: call 0x167bc50
+0x16F4B80: test edi, edi
+0x16F4B82: je 0x16f4b91
+0x16F4B84: mov edx, 0xf8
+0x16F4B89: mov rcx, rsi
+0x16F4B8C: call 0x4940d80
+0x16F4B91: mov rax, rsi
+0x16F4B94: add rsp, 0x28
+0x16F4B98: pop rdi
+0x16F4B99: pop rsi
+0x16F4B9A: ret 
+```
+Callees: 0x167BC50, 0x4940D80
+
+### 0x16F4BA0 — .?AVTRAINING_MANAGER@@
+Callers 0；callees 2；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x16F4BA0: push rsi
+0x16F4BA1: push rdi
+0x16F4BA2: sub rsp, 0x28
+0x16F4BA6: mov edi, edx
+0x16F4BA8: mov rsi, rcx
+0x16F4BAB: add rsi, -8
+0x16F4BAF: mov rcx, rsi
+0x16F4BB2: call 0x167bc50
+0x16F4BB7: test edi, edi
+0x16F4BB9: je 0x16f4bc8
+0x16F4BBB: mov edx, 0xf8
+0x16F4BC0: mov rcx, rsi
+0x16F4BC3: call 0x4940d80
+0x16F4BC8: mov rax, rsi
+0x16F4BCB: add rsp, 0x28
+0x16F4BCF: pop rdi
+0x16F4BD0: pop rsi
+0x16F4BD1: ret 
+```
+Callees: 0x167BC50, 0x4940D80
+
+### 0x3BBFA90 — .?AV?$CLASS_INFO_TEMPLATE@VCHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BBFA90: push rsi
+0x3BBFA91: sub rsp, 0x20
+0x3BBFA95: mov rsi, rcx
+0x3BBFA98: test edx, edx
+0x3BBFA9A: je 0x3bbfaa9
+0x3BBFA9C: mov edx, 0x18
+0x3BBFAA1: mov rcx, rsi
+0x3BBFAA4: call 0x4940d80
+0x3BBFAA9: mov rax, rsi
+0x3BBFAAC: add rsp, 0x20
+0x3BBFAB0: pop rsi
+0x3BBFAB1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC0AB0 — .?AV?$CLASS_INFO_TEMPLATE@VDRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC0AB0: push rsi
+0x3BC0AB1: sub rsp, 0x20
+0x3BC0AB5: mov rsi, rcx
+0x3BC0AB8: test edx, edx
+0x3BC0ABA: je 0x3bc0ac9
+0x3BC0ABC: mov edx, 0x18
+0x3BC0AC1: mov rcx, rsi
+0x3BC0AC4: call 0x4940d80
+0x3BC0AC9: mov rax, rsi
+0x3BC0ACC: add rsp, 0x20
+0x3BC0AD0: pop rsi
+0x3BC0AD1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC1050 — .?AV?$CLASS_INFO_TEMPLATE@VHIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC1050: push rsi
+0x3BC1051: sub rsp, 0x20
+0x3BC1055: mov rsi, rcx
+0x3BC1058: test edx, edx
+0x3BC105A: je 0x3bc1069
+0x3BC105C: mov edx, 0x18
+0x3BC1061: mov rcx, rsi
+0x3BC1064: call 0x4940d80
+0x3BC1069: mov rax, rsi
+0x3BC106C: add rsp, 0x20
+0x3BC1070: pop rsi
+0x3BC1071: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC14C0 — .?AV?$CLASS_INFO_TEMPLATE@VMANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC14C0: push rsi
+0x3BC14C1: sub rsp, 0x20
+0x3BC14C5: mov rsi, rcx
+0x3BC14C8: test edx, edx
+0x3BC14CA: je 0x3bc14d9
+0x3BC14CC: mov edx, 0x18
+0x3BC14D1: mov rcx, rsi
+0x3BC14D4: call 0x4940d80
+0x3BC14D9: mov rax, rsi
+0x3BC14DC: add rsp, 0x20
+0x3BC14E0: pop rsi
+0x3BC14E1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC1900 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC1900: push rsi
+0x3BC1901: sub rsp, 0x20
+0x3BC1905: mov rsi, rcx
+0x3BC1908: test edx, edx
+0x3BC190A: je 0x3bc1919
+0x3BC190C: mov edx, 0x18
+0x3BC1911: mov rcx, rsi
+0x3BC1914: call 0x4940d80
+0x3BC1919: mov rax, rsi
+0x3BC191C: add rsp, 0x20
+0x3BC1920: pop rsi
+0x3BC1921: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC1DC0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_FORM_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC1DC0: push rsi
+0x3BC1DC1: sub rsp, 0x20
+0x3BC1DC5: mov rsi, rcx
+0x3BC1DC8: test edx, edx
+0x3BC1DCA: je 0x3bc1dd9
+0x3BC1DCC: mov edx, 0x18
+0x3BC1DD1: mov rcx, rsi
+0x3BC1DD4: call 0x4940d80
+0x3BC1DD9: mov rax, rsi
+0x3BC1DDC: add rsp, 0x20
+0x3BC1DE0: pop rsi
+0x3BC1DE1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC23B0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC23B0: push rsi
+0x3BC23B1: sub rsp, 0x20
+0x3BC23B5: mov rsi, rcx
+0x3BC23B8: test edx, edx
+0x3BC23BA: je 0x3bc23c9
+0x3BC23BC: mov edx, 0x18
+0x3BC23C1: mov rcx, rsi
+0x3BC23C4: call 0x4940d80
+0x3BC23C9: mov rax, rsi
+0x3BC23CC: add rsp, 0x20
+0x3BC23D0: pop rsi
+0x3BC23D1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2590 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2590: push rsi
+0x3BC2591: sub rsp, 0x20
+0x3BC2595: mov rsi, rcx
+0x3BC2598: test edx, edx
+0x3BC259A: je 0x3bc25a9
+0x3BC259C: mov edx, 0x18
+0x3BC25A1: mov rcx, rsi
+0x3BC25A4: call 0x4940d80
+0x3BC25A9: mov rax, rsi
+0x3BC25AC: add rsp, 0x20
+0x3BC25B0: pop rsi
+0x3BC25B1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2950 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2950: push rsi
+0x3BC2951: sub rsp, 0x20
+0x3BC2955: mov rsi, rcx
+0x3BC2958: test edx, edx
+0x3BC295A: je 0x3bc2969
+0x3BC295C: mov edx, 0x18
+0x3BC2961: mov rcx, rsi
+0x3BC2964: call 0x4940d80
+0x3BC2969: mov rax, rsi
+0x3BC296C: add rsp, 0x20
+0x3BC2970: pop rsi
+0x3BC2971: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2D60 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2D60: push rsi
+0x3BC2D61: sub rsp, 0x20
+0x3BC2D65: mov rsi, rcx
+0x3BC2D68: test edx, edx
+0x3BC2D6A: je 0x3bc2d79
+0x3BC2D6C: mov edx, 0x18
+0x3BC2D71: mov rcx, rsi
+0x3BC2D74: call 0x4940d80
+0x3BC2D79: mov rax, rsi
+0x3BC2D7C: add rsp, 0x20
+0x3BC2D80: pop rsi
+0x3BC2D81: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BE6560 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_PROGRESSION_OBSERVATION_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BE6560: push rsi
+0x3BE6561: sub rsp, 0x20
+0x3BE6565: mov rsi, rcx
+0x3BE6568: test edx, edx
+0x3BE656A: je 0x3be6579
+0x3BE656C: mov edx, 0x18
+0x3BE6571: mov rcx, rsi
+0x3BE6574: call 0x4940d80
+0x3BE6579: mov rax, rsi
+0x3BE657C: add rsp, 0x20
+0x3BE6580: pop rsi
+0x3BE6581: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2F40 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_REST_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2F40: push rsi
+0x3BC2F41: sub rsp, 0x20
+0x3BC2F45: mov rsi, rcx
+0x3BC2F48: test edx, edx
+0x3BC2F4A: je 0x3bc2f59
+0x3BC2F4C: mov edx, 0x18
+0x3BC2F51: mov rcx, rsi
+0x3BC2F54: call 0x4940d80
+0x3BC2F59: mov rax, rsi
+0x3BC2F5C: add rsp, 0x20
+0x3BC2F60: pop rsi
+0x3BC2F61: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BE72E0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_START_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BE72E0: push rsi
+0x3BE72E1: sub rsp, 0x20
+0x3BE72E5: mov rsi, rcx
+0x3BE72E8: test edx, edx
+0x3BE72EA: je 0x3be72f9
+0x3BE72EC: mov edx, 0x18
+0x3BE72F1: mov rcx, rsi
+0x3BE72F4: call 0x4940d80
+0x3BE72F9: mov rax, rsi
+0x3BE72FC: add rsp, 0x20
+0x3BE7300: pop rsi
+0x3BE7301: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BE7E00 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_STOP_INDIVIDUAL_TRAINING_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BE7E00: push rsi
+0x3BE7E01: sub rsp, 0x20
+0x3BE7E05: mov rsi, rcx
+0x3BE7E08: test edx, edx
+0x3BE7E0A: je 0x3be7e19
+0x3BE7E0C: mov edx, 0x18
+0x3BE7E11: mov rcx, rsi
+0x3BE7E14: call 0x4940d80
+0x3BE7E19: mov rax, rsi
+0x3BE7E1C: add rsp, 0x20
+0x3BE7E20: pop rsi
+0x3BE7E21: ret 
+```
+Callees: 0x4940D80
+
+### 0x2E9A610 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_TRAINING_FOCUS_NEWS_RESPONSE@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x2E9A610: push rsi
+0x2E9A611: sub rsp, 0x20
+0x2E9A615: mov rsi, rcx
+0x2E9A618: test edx, edx
+0x2E9A61A: je 0x2e9a629
+0x2E9A61C: mov edx, 0x18
+0x2E9A621: mov rcx, rsi
+0x2E9A624: call 0x4940d80
+0x2E9A629: mov rax, rsi
+0x2E9A62C: add rsp, 0x20
+0x2E9A630: pop rsi
+0x2E9A631: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC33F0 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC33F0: push rsi
+0x3BC33F1: sub rsp, 0x20
+0x3BC33F5: mov rsi, rcx
+0x3BC33F8: test edx, edx
+0x3BC33FA: je 0x3bc3409
+0x3BC33FC: mov edx, 0x18
+0x3BC3401: mov rcx, rsi
+0x3BC3404: call 0x4940d80
+0x3BC3409: mov rax, rsi
+0x3BC340C: add rsp, 0x20
+0x3BC3410: pop rsi
+0x3BC3411: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BEA040 — .?AV?$CLASS_INFO_TEMPLATE@VPLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION@backroom_advice_training_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BEA040: push rsi
+0x3BEA041: sub rsp, 0x20
+0x3BEA045: mov rsi, rcx
+0x3BEA048: test edx, edx
+0x3BEA04A: je 0x3bea059
+0x3BEA04C: mov edx, 0x18
+0x3BEA051: mov rcx, rsi
+0x3BEA054: call 0x4940d80
+0x3BEA059: mov rax, rsi
+0x3BEA05C: add rsp, 0x20
+0x3BEA060: pop rsi
+0x3BEA061: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC3F00 — .?AV?$CLASS_INFO_TEMPLATE@VSEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC3F00: push rsi
+0x3BC3F01: sub rsp, 0x20
+0x3BC3F05: mov rsi, rcx
+0x3BC3F08: test edx, edx
+0x3BC3F0A: je 0x3bc3f19
+0x3BC3F0C: mov edx, 0x18
+0x3BC3F11: mov rcx, rsi
+0x3BC3F14: call 0x4940d80
+0x3BC3F19: mov rax, rsi
+0x3BC3F1C: add rsp, 0x20
+0x3BC3F20: pop rsi
+0x3BC3F21: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC39B0 — .?AV?$CLASS_INFO_TEMPLATE@VTEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC39B0: push rsi
+0x3BC39B1: sub rsp, 0x20
+0x3BC39B5: mov rsi, rcx
+0x3BC39B8: test edx, edx
+0x3BC39BA: je 0x3bc39c9
+0x3BC39BC: mov edx, 0x18
+0x3BC39C1: mov rcx, rsi
+0x3BC39C4: call 0x4940d80
+0x3BC39C9: mov rax, rsi
+0x3BC39CC: add rsp, 0x20
+0x3BC39D0: pop rsi
+0x3BC39D1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC4640 — .?AV?$CLASS_INFO_TEMPLATE@VTEAM_MEETING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@@sicore@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC4640: push rsi
+0x3BC4641: sub rsp, 0x20
+0x3BC4645: mov rsi, rcx
+0x3BC4648: test edx, edx
+0x3BC464A: je 0x3bc4659
+0x3BC464C: mov edx, 0x18
+0x3BC4651: mov rcx, rsi
+0x3BC4654: call 0x4940d80
+0x3BC4659: mov rax, rsi
+0x3BC465C: add rsp, 0x20
+0x3BC4660: pop rsi
+0x3BC4661: ret 
+```
+Callees: 0x4940D80
+
+### 0x35D5950 — .?AV?$MANUAL_SINGLETON@VPITCH_CONDITION_MANAGER@@@sicore@@
+Callers 0；callees 1；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x35D5950: push rsi
+0x35D5951: sub rsp, 0x20
+0x35D5955: mov rsi, rcx
+0x35D5958: lea rax, [rip + 0x1a54e01]
+0x35D595F: mov qword ptr [rcx], rax
+0x35D5962: test edx, edx
+0x35D5964: je 0x35d5973
+0x35D5966: mov edx, 8
+0x35D596B: mov rcx, rsi
+0x35D596E: call 0x4940d80
+0x35D5973: mov rax, rsi
+0x35D5976: add rsp, 0x20
+0x35D597A: pop rsi
+0x35D597B: ret 
+```
+Callees: 0x4940D80
+
+### 0xA99600 — .?AV?$MANUAL_SINGLETON@VTRAINING_CAMP_MANAGER@@@sicore@@
+Callers 0；callees 1；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0xA99600: push rsi
+0xA99601: sub rsp, 0x20
+0xA99605: mov rsi, rcx
+0xA99608: lea rax, [rip + 0x42f4721]
+0xA9960F: mov qword ptr [rcx], rax
+0xA99612: test edx, edx
+0xA99614: je 0xa99623
+0xA99616: mov edx, 8
+0xA9961B: mov rcx, rsi
+0xA9961E: call 0x4940d80
+0xA99623: mov rax, rsi
+0xA99626: add rsp, 0x20
+0xA9962A: pop rsi
+0xA9962B: ret 
+```
+Callees: 0x4940D80
+
+### 0x1700500 — .?AV?$MANUAL_SINGLETON@VTRAINING_MANAGER@@@sicore@@
+Callers 0；callees 1；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x1700500: push rsi
+0x1700501: sub rsp, 0x20
+0x1700505: mov rsi, rcx
+0x1700508: lea rax, [rip + 0x3731d79]
+0x170050F: mov qword ptr [rcx], rax
+0x1700512: test edx, edx
+0x1700514: je 0x1700523
+0x1700516: mov edx, 8
+0x170051B: mov rcx, rsi
+0x170051E: call 0x4940d80
+0x1700523: mov rax, rsi
+0x1700526: add rsp, 0x20
+0x170052A: pop rsi
+0x170052B: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BBFB40 — .?AVCHANGE_PLAYER_SQUAD_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BBFB40: push rsi
+0x3BBFB41: sub rsp, 0x20
+0x3BBFB45: mov rsi, rcx
+0x3BBFB48: test edx, edx
+0x3BBFB4A: je 0x3bbfb59
+0x3BBFB4C: mov edx, 0x58
+0x3BBFB51: mov rcx, rsi
+0x3BBFB54: call 0x4940d80
+0x3BBFB59: mov rax, rsi
+0x3BBFB5C: add rsp, 0x20
+0x3BBFB60: pop rsi
+0x3BBFB61: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC0B50 — .?AVDRESSING_ROOM_ATMOSPHERE_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC0B50: push rsi
+0x3BC0B51: sub rsp, 0x20
+0x3BC0B55: mov rsi, rcx
+0x3BC0B58: test edx, edx
+0x3BC0B5A: je 0x3bc0b69
+0x3BC0B5C: mov edx, 0x40
+0x3BC0B61: mov rcx, rsi
+0x3BC0B64: call 0x4940d80
+0x3BC0B69: mov rax, rsi
+0x3BC0B6C: add rsp, 0x20
+0x3BC0B70: pop rsi
+0x3BC0B71: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC1100 — .?AVHIGH_POTENTIAL_PLAYER_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC1100: push rsi
+0x3BC1101: sub rsp, 0x20
+0x3BC1105: mov rsi, rcx
+0x3BC1108: test edx, edx
+0x3BC110A: je 0x3bc1119
+0x3BC110C: mov edx, 0x40
+0x3BC1111: mov rcx, rsi
+0x3BC1114: call 0x4940d80
+0x3BC1119: mov rax, rsi
+0x3BC111C: add rsp, 0x20
+0x3BC1120: pop rsi
+0x3BC1121: ret 
+```
+Callees: 0x4940D80
+
+### 0x42F29E0 — .?AVINDIVIDUAL_TRAINING_DESCRIPTION_DEFAULT_FORMATTER@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x42F29E0: push rsi
+0x42F29E1: sub rsp, 0x20
+0x42F29E5: mov rsi, rcx
+0x42F29E8: test edx, edx
+0x42F29EA: je 0x42f29f9
+0x42F29EC: mov edx, 0x10
+0x42F29F1: mov rcx, rsi
+0x42F29F4: call 0x4940d80
+0x42F29F9: mov rax, rsi
+0x42F29FC: add rsp, 0x20
+0x42F2A00: pop rsi
+0x42F2A01: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC1570 — .?AVMANAGER_SUPPORT_LEVEL_ADVICE_SUGGESTIONS@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC1570: push rsi
+0x3BC1571: sub rsp, 0x20
+0x3BC1575: mov rsi, rcx
+0x3BC1578: test edx, edx
+0x3BC157A: je 0x3bc1589
+0x3BC157C: mov edx, 0x40
+0x3BC1581: mov rcx, rsi
+0x3BC1584: call 0x4940d80
+0x3BC1589: mov rax, rsi
+0x3BC158C: add rsp, 0x20
+0x3BC1590: pop rsi
+0x3BC1591: ret 
+```
+Callees: 0x4940D80
+
+### 0x35D5920 — .?AVPITCH_CONDITION_MANAGER@@
+Callers 0；callees 1；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x35D5920: push rsi
+0x35D5921: sub rsp, 0x20
+0x35D5925: mov rsi, rcx
+0x35D5928: lea rax, [rip + 0x1a54e31]
+0x35D592F: mov qword ptr [rcx], rax
+0x35D5932: test edx, edx
+0x35D5934: je 0x35d5943
+0x35D5936: mov edx, 8
+0x35D593B: mov rcx, rsi
+0x35D593E: call 0x4940d80
+0x35D5943: mov rax, rsi
+0x35D5946: add rsp, 0x20
+0x35D594A: pop rsi
+0x35D594B: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC19B0 — .?AVPLAYER_ABILITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC19B0: push rsi
+0x3BC19B1: sub rsp, 0x20
+0x3BC19B5: mov rsi, rcx
+0x3BC19B8: test edx, edx
+0x3BC19BA: je 0x3bc19c9
+0x3BC19BC: mov edx, 0x40
+0x3BC19C1: mov rcx, rsi
+0x3BC19C4: call 0x4940d80
+0x3BC19C9: mov rax, rsi
+0x3BC19CC: add rsp, 0x20
+0x3BC19D0: pop rsi
+0x3BC19D1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC1E60 — .?AVPLAYER_FORM_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC1E60: push rsi
+0x3BC1E61: sub rsp, 0x20
+0x3BC1E65: mov rsi, rcx
+0x3BC1E68: test edx, edx
+0x3BC1E6A: je 0x3bc1e79
+0x3BC1E6C: mov edx, 0x38
+0x3BC1E71: mov rcx, rsi
+0x3BC1E74: call 0x4940d80
+0x3BC1E79: mov rax, rsi
+0x3BC1E7C: add rsp, 0x20
+0x3BC1E80: pop rsi
+0x3BC1E81: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2450 — .?AVPLAYER_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2450: push rsi
+0x3BC2451: sub rsp, 0x20
+0x3BC2455: mov rsi, rcx
+0x3BC2458: test edx, edx
+0x3BC245A: je 0x3bc2469
+0x3BC245C: mov edx, 0x30
+0x3BC2461: mov rcx, rsi
+0x3BC2464: call 0x4940d80
+0x3BC2469: mov rax, rsi
+0x3BC246C: add rsp, 0x20
+0x3BC2470: pop rsi
+0x3BC2471: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2630 — .?AVPLAYER_HAPPINESS_LACK_OF_STRENGTHING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2630: push rsi
+0x3BC2631: sub rsp, 0x20
+0x3BC2635: mov rsi, rcx
+0x3BC2638: test edx, edx
+0x3BC263A: je 0x3bc2649
+0x3BC263C: mov edx, 0x38
+0x3BC2641: mov rcx, rsi
+0x3BC2644: call 0x4940d80
+0x3BC2649: mov rax, rsi
+0x3BC264C: add rsp, 0x20
+0x3BC2650: pop rsi
+0x3BC2651: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC29F0 — .?AVPLAYER_HAPPINESS_UNHAPPY_AGREED_PLAYING_TIM_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC29F0: push rsi
+0x3BC29F1: sub rsp, 0x20
+0x3BC29F5: mov rsi, rcx
+0x3BC29F8: test edx, edx
+0x3BC29FA: je 0x3bc2a09
+0x3BC29FC: mov edx, 0x38
+0x3BC2A01: mov rcx, rsi
+0x3BC2A04: call 0x4940d80
+0x3BC2A09: mov rax, rsi
+0x3BC2A0C: add rsp, 0x20
+0x3BC2A10: pop rsi
+0x3BC2A11: ret 
+```
+Callees: 0x4940D80
+
+### 0x1079A60 — .?AVPLAYER_NATIONAL_TEAM_TRAINING_INTENSITY_ACTION@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x1079A60: push rsi
+0x1079A61: sub rsp, 0x20
+0x1079A65: mov rsi, rcx
+0x1079A68: test edx, edx
+0x1079A6A: je 0x1079a79
+0x1079A6C: mov edx, 8
+0x1079A71: mov rcx, rsi
+0x1079A74: call 0x4940d80
+0x1079A79: mov rax, rsi
+0x1079A7C: add rsp, 0x20
+0x1079A80: pop rsi
+0x1079A81: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2E00 — .?AVPLAYER_PERSONALITY_CHANGE_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2E00: push rsi
+0x3BC2E01: sub rsp, 0x20
+0x3BC2E05: mov rsi, rcx
+0x3BC2E08: test edx, edx
+0x3BC2E0A: je 0x3bc2e19
+0x3BC2E0C: mov edx, 0x30
+0x3BC2E11: mov rcx, rsi
+0x3BC2E14: call 0x4940d80
+0x3BC2E19: mov rax, rsi
+0x3BC2E1C: add rsp, 0x20
+0x3BC2E20: pop rsi
+0x3BC2E21: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC2FE0 — .?AVPLAYER_REST_INTERACTION_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC2FE0: push rsi
+0x3BC2FE1: sub rsp, 0x20
+0x3BC2FE5: mov rsi, rcx
+0x3BC2FE8: test edx, edx
+0x3BC2FEA: je 0x3bc2ff9
+0x3BC2FEC: mov edx, 0x38
+0x3BC2FF1: mov rcx, rsi
+0x3BC2FF4: call 0x4940d80
+0x3BC2FF9: mov rax, rsi
+0x3BC2FFC: add rsp, 0x20
+0x3BC3000: pop rsi
+0x3BC3001: ret 
+```
+Callees: 0x4940D80
+
+### 0x452C4F0 — .?AVPLAYER_SCHEDULE_FILTER_RULE@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x452C4F0: push rsi
+0x452C4F1: sub rsp, 0x20
+0x452C4F5: mov rsi, rcx
+0x452C4F8: test edx, edx
+0x452C4FA: je 0x452c509
+0x452C4FC: mov edx, 0x18
+0x452C501: mov rcx, rsi
+0x452C504: call 0x4940d80
+0x452C509: mov rax, rsi
+0x452C50C: add rsp, 0x20
+0x452C510: pop rsi
+0x452C511: ret 
+```
+Callees: 0x4940D80
+
+### 0x4196B90 — .?AVPLAYER_TRAINING_CONDITION_FILTER_RULE@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x4196B90: push rsi
+0x4196B91: sub rsp, 0x20
+0x4196B95: mov rsi, rcx
+0x4196B98: test edx, edx
+0x4196B9A: je 0x4196ba9
+0x4196B9C: mov edx, 0x18
+0x4196BA1: mov rcx, rsi
+0x4196BA4: call 0x4940d80
+0x4196BA9: mov rax, rsi
+0x4196BAC: add rsp, 0x20
+0x4196BB0: pop rsi
+0x4196BB1: ret 
+```
+Callees: 0x4940D80
+
+### 0x2E9A6A0 — .?AVPLAYER_TRAINING_FOCUS_NEWS_RESPONSE@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x2E9A6A0: push rsi
+0x2E9A6A1: sub rsp, 0x20
+0x2E9A6A5: mov rsi, rcx
+0x2E9A6A8: test edx, edx
+0x2E9A6AA: je 0x2e9a6b9
+0x2E9A6AC: mov edx, 0x18
+0x2E9A6B1: mov rcx, rsi
+0x2E9A6B4: call 0x4940d80
+0x2E9A6B9: mov rax, rsi
+0x2E9A6BC: add rsp, 0x20
+0x2E9A6C0: pop rsi
+0x2E9A6C1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3E24470 — .?AVPLAYER_TRAINING_FOCUS_ROUNDUP_ITEM@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3E24470: push rsi
+0x3E24471: sub rsp, 0x20
+0x3E24475: mov rsi, rdx
+0x3E24478: add rcx, 0x10
+0x3E2447C: call 0x1a67840
+0x3E24481: test al, al
+0x3E24483: je 0x3e24491
+0x3E24485: mov rax, qword ptr [rsi]
+0x3E24488: cmp dword ptr [rax + 0x10], 0
+0x3E2448C: sete al
+0x3E2448F: jmp 0x3e24493
+0x3E24491: xor eax, eax
+0x3E24493: add rsp, 0x20
+0x3E24497: pop rsi
+0x3E24498: ret 
+```
+Callees: 0x1A67840
+
+### 0x3E244A0 — .?AVPLAYER_TRAINING_FOCUS_ROUNDUP_ITEM@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3E244A0: push rsi
+0x3E244A1: sub rsp, 0x20
+0x3E244A5: mov rsi, rdx
+0x3E244A8: add rcx, 0x10
+0x3E244AC: call 0x1a6a100
+0x3E244B1: test al, al
+0x3E244B3: je 0x3e244c1
+0x3E244B5: mov rax, qword ptr [rsi]
+0x3E244B8: cmp dword ptr [rax + 0x10], 0
+0x3E244BC: sete al
+0x3E244BF: jmp 0x3e244c3
+0x3E244C1: xor eax, eax
+0x3E244C3: add rsp, 0x20
+0x3E244C7: pop rsi
+0x3E244C8: ret 
+```
+Callees: 0x1A6A100
+
+### 0x3BC3490 — .?AVPLAYER_TRAINING_HAPPINESS_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC3490: push rsi
+0x3BC3491: sub rsp, 0x20
+0x3BC3495: mov rsi, rcx
+0x3BC3498: test edx, edx
+0x3BC349A: je 0x3bc34a9
+0x3BC349C: mov edx, 0x38
+0x3BC34A1: mov rcx, rsi
+0x3BC34A4: call 0x4940d80
+0x3BC34A9: mov rax, rsi
+0x3BC34AC: add rsp, 0x20
+0x3BC34B0: pop rsi
+0x3BC34B1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BEA0E0 — .?AVPLAYER_TRAINING_INTENSITY_ADVICE_SUGGESTION@backroom_advice_training_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BEA0E0: push rsi
+0x3BEA0E1: sub rsp, 0x20
+0x3BEA0E5: mov rsi, rcx
+0x3BEA0E8: test edx, edx
+0x3BEA0EA: je 0x3bea0f9
+0x3BEA0EC: mov edx, 0x38
+0x3BEA0F1: mov rcx, rsi
+0x3BEA0F4: call 0x4940d80
+0x3BEA0F9: mov rax, rsi
+0x3BEA0FC: add rsp, 0x20
+0x3BEA100: pop rsi
+0x3BEA101: ret 
+```
+Callees: 0x4940D80
+
+### 0x451AFD0 — .?AVPLAYER_TRAINING_LOAD_FILTER_RULE@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x451AFD0: push rsi
+0x451AFD1: sub rsp, 0x20
+0x451AFD5: mov rsi, rcx
+0x451AFD8: test edx, edx
+0x451AFDA: je 0x451afe9
+0x451AFDC: mov edx, 0x18
+0x451AFE1: mov rcx, rsi
+0x451AFE4: call 0x4940d80
+0x451AFE9: mov rax, rsi
+0x451AFEC: add rsp, 0x20
+0x451AFF0: pop rsi
+0x451AFF1: ret 
+```
+Callees: 0x4940D80
+
+### 0x1079BE0 — .?AVPLAYER_TRAINING_OOP_ROLE@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x1079BE0: push rsi
+0x1079BE1: sub rsp, 0x20
+0x1079BE5: mov rsi, rcx
+0x1079BE8: test edx, edx
+0x1079BEA: je 0x1079bf9
+0x1079BEC: mov edx, 8
+0x1079BF1: mov rcx, rsi
+0x1079BF4: call 0x4940d80
+0x1079BF9: mov rax, rsi
+0x1079BFC: add rsp, 0x20
+0x1079C00: pop rsi
+0x1079C01: ret 
+```
+Callees: 0x4940D80
+
+### 0x57D650 — .?AVPLAYER_TRAINING_UI_HANDLER@game_plugin@@
+Callers 0；callees 1；RIP refs 2；字面字符串 0；线索：无。
+```asm
+0x57D650: sub rsp, 0x28
+0x57D654: mov eax, dword ptr [rdx + 0x44]
+0x57D657: cmp eax, 0x6354634f
+0x57D65C: jg 0x57d67c
+0x57D65E: cmp eax, 0x50546965
+0x57D663: jg 0x57d69a
+0x57D665: cmp eax, 0x4658706f
+0x57D66A: je 0x57d6c6
+0x57D66C: cmp eax, 0x47414350
+0x57D671: je 0x57d6c6
+0x57D673: cmp eax, 0x50546952
+0x57D678: je 0x57d6e9
+0x57D67A: jmp 0x57d6e3
+0x57D67C: cmp eax, 0x69747562
+0x57D681: jg 0x57d6b1
+0x57D683: cmp eax, 0x63546350
+0x57D688: je 0x57d6c6
+0x57D68A: cmp eax, 0x6861666b
+0x57D68F: je 0x57d6e9
+0x57D691: cmp eax, 0x696b6555
+0x57D696: je 0x57d6c6
+0x57D698: jmp 0x57d6e3
+0x57D69A: cmp eax, 0x50546966
+0x57D69F: je 0x57d6c6
+0x57D6A1: cmp eax, 0x52666153
+0x57D6A6: je 0x57d6c6
+0x57D6A8: cmp eax, 0x5a75644e
+0x57D6AD: je 0x57d6c6
+0x57D6AF: jmp 0x57d6e3
+0x57D6B1: cmp eax, 0x69747563
+0x57D6B6: je 0x57d6c6
+0x57D6B8: cmp eax, 0x794c5676
+0x57D6BD: je 0x57d6c6
+0x57D6BF: cmp eax, 0x73595232
+0x57D6C4: jne 0x57d6e3
+0x57D6C6: mov byte ptr [rsp + 0x20], 1
+0x57D6CB: lea rax, [rip + 0x5296bbe]
+0x57D6D2: mov rcx, rdx
+0x57D6D5: mov rdx, rax
+0x57D6D8: mov r9d, 0x4a7a4a7a
+0x57D6DE: call 0x764f90
+0x57D6E3: nop 
+0x57D6E4: add rsp, 0x28
+0x57D6E8: ret 
+0x57D6E9: mov byte ptr [rsp + 0x20], 1
+0x57D6EE: lea rax, [rip + 0x5296b7b]
+0x57D6F5: mov rcx, rdx
+0x57D6F8: mov rdx, rax
+0x57D6FB: mov r9d, 0x54746561
+0x57D701: jmp 0x57d6de
+```
+Callees: 0x764F90
+
+### 0x1079E30 — .?AVPRAISE_PLAYER_TRAINING_DEVELOPMENT_ACTION@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x1079E30: push rsi
+0x1079E31: sub rsp, 0x20
+0x1079E35: mov rsi, rcx
+0x1079E38: test edx, edx
+0x1079E3A: je 0x1079e49
+0x1079E3C: mov edx, 8
+0x1079E41: mov rcx, rsi
+0x1079E44: call 0x4940d80
+0x1079E49: mov rax, rsi
+0x1079E4C: add rsp, 0x20
+0x1079E50: pop rsi
+0x1079E51: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC3FB0 — .?AVSEND_PLAYER_ON_LANGUAGE_COURSE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC3FB0: push rsi
+0x3BC3FB1: sub rsp, 0x20
+0x3BC3FB5: mov rsi, rcx
+0x3BC3FB8: test edx, edx
+0x3BC3FBA: je 0x3bc3fc9
+0x3BC3FBC: mov edx, 0x68
+0x3BC3FC1: mov rcx, rsi
+0x3BC3FC4: call 0x4940d80
+0x3BC3FC9: mov rax, rsi
+0x3BC3FCC: add rsp, 0x20
+0x3BC3FD0: pop rsi
+0x3BC3FD1: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC3A50 — .?AVTEAM_HIERARCHY_MOVEMENT_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC3A50: push rsi
+0x3BC3A51: sub rsp, 0x20
+0x3BC3A55: mov rsi, rcx
+0x3BC3A58: test edx, edx
+0x3BC3A5A: je 0x3bc3a69
+0x3BC3A5C: mov edx, 0x38
+0x3BC3A61: mov rcx, rsi
+0x3BC3A64: call 0x4940d80
+0x3BC3A69: mov rax, rsi
+0x3BC3A6C: add rsp, 0x20
+0x3BC3A70: pop rsi
+0x3BC3A71: ret 
+```
+Callees: 0x4940D80
+
+### 0x3BC46E0 — .?AVTEAM_MEETING_ADVICE_SUGGESTION@backroom_advice_player_development_topics@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x3BC46E0: push rsi
+0x3BC46E1: sub rsp, 0x20
+0x3BC46E5: mov rsi, rcx
+0x3BC46E8: test edx, edx
+0x3BC46EA: je 0x3bc46f9
+0x3BC46EC: mov edx, 0x30
+0x3BC46F1: mov rcx, rsi
+0x3BC46F4: call 0x4940d80
+0x3BC46F9: mov rax, rsi
+0x3BC46FC: add rsp, 0x20
+0x3BC4700: pop rsi
+0x3BC4701: ret 
+```
+Callees: 0x4940D80
+
+### 0x4427420 — .?AVTEAM_NON_PLAYER_ATTRIBUTE_DATA@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x4427420: push rsi
+0x4427421: sub rsp, 0x20
+0x4427425: mov rsi, rcx
+0x4427428: test edx, edx
+0x442742A: je 0x4427439
+0x442742C: mov edx, 0x38
+0x4427431: mov rcx, rsi
+0x4427434: call 0x4940d80
+0x4427439: mov rax, rsi
+0x442743C: add rsp, 0x20
+0x4427440: pop rsi
+0x4427441: ret 
+```
+Callees: 0x4940D80
+
+### 0x4426F10 — .?AVTEAM_NON_PLAYER_ATTRIBUTE_DATA@@
+Callers 0；callees 1；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x4426F10: push rsi
+0x4426F11: push rdi
+0x4426F12: push rbx
+0x4426F13: sub rsp, 0x20
+0x4426F17: mov rsi, rdx
+0x4426F1A: mov rdi, rcx
+0x4426F1D: mov rbx, qword ptr [rdx]
+0x4426F20: mov rax, qword ptr [rbx]
+0x4426F23: lea rdx, [rip + 0xe18c46]
+0x4426F2A: mov r8d, 1
+0x4426F30: mov rcx, rbx
+0x4426F33: call qword ptr [rax + 0x28]
+0x4426F36: cmp dword ptr [rbx + 0x10], 0
+0x4426F3A: jne 0x4426f6a
+0x4426F3C: mov rcx, rdi
+0x4426F3F: mov rdx, rsi
+0x4426F42: call 0x4426510
+0x4426F47: test al, al
+0x4426F49: je 0x4426f6a
+0x4426F4B: mov rbx, qword ptr [rsi]
+0x4426F4E: add rdi, 0x30
+0x4426F52: mov rax, qword ptr [rbx]
+0x4426F55: mov r8d, 1
+0x4426F5B: mov rcx, rbx
+0x4426F5E: mov rdx, rdi
+0x4426F61: call qword ptr [rax + 0x28]
+0x4426F64: cmp dword ptr [rbx + 0x10], 0
+0x4426F68: je 0x4426f74
+0x4426F6A: xor eax, eax
+0x4426F6C: add rsp, 0x20
+0x4426F70: pop rbx
+0x4426F71: pop rdi
+0x4426F72: pop rsi
+0x4426F73: ret 
+0x4426F74: mov rax, qword ptr [rsi]
+0x4426F77: cmp dword ptr [rax + 0x10], 0
+0x4426F7B: sete al
+0x4426F7E: jmp 0x4426f6c
+```
+Callees: 0x4426510
+
+### 0x44273D0 — .?AVTEAM_PLAYER_ATTRIBUTE_DATA@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x44273D0: push rsi
+0x44273D1: sub rsp, 0x20
+0x44273D5: mov rsi, rcx
+0x44273D8: test edx, edx
+0x44273DA: je 0x44273e9
+0x44273DC: mov edx, 0x38
+0x44273E1: mov rcx, rsi
+0x44273E4: call 0x4940d80
+0x44273E9: mov rax, rsi
+0x44273EC: add rsp, 0x20
+0x44273F0: pop rsi
+0x44273F1: ret 
+```
+Callees: 0x4940D80
+
+### 0x4426C30 — .?AVTEAM_PLAYER_ATTRIBUTE_DATA@@
+Callers 0；callees 1；RIP refs 1；字面字符串 0；线索：无。
+```asm
+0x4426C30: push rsi
+0x4426C31: push rdi
+0x4426C32: push rbx
+0x4426C33: sub rsp, 0x20
+0x4426C37: mov rsi, rdx
+0x4426C3A: mov rdi, rcx
+0x4426C3D: mov rbx, qword ptr [rdx]
+0x4426C40: mov rax, qword ptr [rbx]
+0x4426C43: lea rdx, [rip + 0xe18ee6]
+0x4426C4A: mov r8d, 1
+0x4426C50: mov rcx, rbx
+0x4426C53: call qword ptr [rax + 0x28]
+0x4426C56: cmp dword ptr [rbx + 0x10], 0
+0x4426C5A: jne 0x4426ca6
+0x4426C5C: mov rcx, rdi
+0x4426C5F: mov rdx, rsi
+0x4426C62: call 0x4426510
+0x4426C67: test al, al
+0x4426C69: je 0x4426ca6
+0x4426C6B: mov rbx, qword ptr [rsi]
+0x4426C6E: lea rdx, [rdi + 0x30]
+0x4426C72: mov rax, qword ptr [rbx]
+0x4426C75: mov r8d, 1
+0x4426C7B: mov rcx, rbx
+0x4426C7E: call qword ptr [rax + 0x28]
+0x4426C81: cmp dword ptr [rbx + 0x10], 0
+0x4426C85: jne 0x4426ca6
+0x4426C87: mov rbx, qword ptr [rsi]
+0x4426C8A: add rdi, 0x34
+0x4426C8E: mov rax, qword ptr [rbx]
+0x4426C91: mov r8d, 4
+0x4426C97: mov rcx, rbx
+0x4426C9A: mov rdx, rdi
+0x4426C9D: call qword ptr [rax + 0x28]
+0x4426CA0: cmp dword ptr [rbx + 0x10], 0
+0x4426CA4: je 0x4426cb0
+0x4426CA6: xor eax, eax
+0x4426CA8: add rsp, 0x20
+0x4426CAC: pop rbx
+0x4426CAD: pop rdi
+0x4426CAE: pop rsi
+0x4426CAF: ret 
+0x4426CB0: mov rax, qword ptr [rsi]
+0x4426CB3: cmp dword ptr [rax + 0x10], 0
+0x4426CB7: sete al
+0x4426CBA: jmp 0x4426ca8
+```
+Callees: 0x4426510
+
+### 0x10780C0 — .?AVTEAM_SET_RECOMMENDED_TRAINING_INTENSITY_ACTION@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x10780C0: push rsi
+0x10780C1: sub rsp, 0x20
+0x10780C5: mov rsi, rcx
+0x10780C8: test edx, edx
+0x10780CA: je 0x10780d9
+0x10780CC: mov edx, 8
+0x10780D1: mov rcx, rsi
+0x10780D4: call 0x4940d80
+0x10780D9: mov rax, rsi
+0x10780DC: add rsp, 0x20
+0x10780E0: pop rsi
+0x10780E1: ret 
+```
+Callees: 0x4940D80
+
+### 0x107A980 — .?AVWARN_PLAYER_TRAINING_DEVELOPMENT_ACTION@@
+Callers 0；callees 1；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x107A980: push rsi
+0x107A981: sub rsp, 0x20
+0x107A985: mov rsi, rcx
+0x107A988: test edx, edx
+0x107A98A: je 0x107a999
+0x107A98C: mov edx, 8
+0x107A991: mov rcx, rsi
+0x107A994: call 0x4940d80
+0x107A999: mov rax, rsi
+0x107A99C: add rsp, 0x20
+0x107A9A0: pop rsi
+0x107A9A1: ret 
+```
+Callees: 0x4940D80
+
+### 0x2AA0030 — .?AVPLAYER_TRAINING_FOCUS_NEWS_RESPONSE@@
+Callers 0；callees 0；RIP refs 0；字面字符串 0；线索：无。
+```asm
+0x2AA0030: push rsi
+0x2AA0031: push rdi
+0x2AA0032: push rbx
+0x2AA0033: sub rsp, 0x20
+0x2AA0037: mov rsi, rdx
+0x2AA003A: mov rdi, rcx
+0x2AA003D: lea rdx, [rcx + 8]
+0x2AA0041: mov rbx, qword ptr [rsi]
+0x2AA0044: mov rax, qword ptr [rbx]
+0x2AA0047: mov r8d, 2
+0x2AA004D: mov rcx, rbx
+0x2AA0050: call qword ptr [rax + 0x28]
+0x2AA0053: cmp dword ptr [rbx + 0x10], 0
+0x2AA0057: jne 0x2aa00e9
+0x2AA005D: mov rbx, qword ptr [rsi]
+0x2AA0060: lea rdx, [rdi + 0xa]
+0x2AA0064: mov rax, qword ptr [rbx]
+0x2AA0067: mov r8d, 2
+0x2AA006D: mov rcx, rbx
+0x2AA0070: call qword ptr [rax + 0x28]
+0x2AA0073: cmp dword ptr [rbx + 0x10], 0
+0x2AA0077: jne 0x2aa00e9
+0x2AA0079: mov rbx, qword ptr [rsi]
+0x2AA007C: lea rdx, [rdi + 0xc]
+0x2AA0080: mov rax, qword ptr [rbx]
+0x2AA0083: mov r8d, 2
+0x2AA0089: mov rcx, rbx
+0x2AA008C: call qword ptr [rax + 0x28]
+0x2AA008F: cmp dword ptr [rbx + 0x10], 0
+0x2AA0093: jne 0x2aa00e9
+0x2AA0095: mov rbx, qword ptr [rsi]
+0x2AA0098: lea rdx, [rdi + 0xe]
+0x2AA009C: mov rax, qword ptr [rbx]
+0x2AA009F: mov r8d, 1
+0x2AA00A5: mov rcx, rbx
+0x2AA00A8: call qword ptr [rax + 0x28]
+0x2AA00AB: cmp dword ptr [rbx + 0x10], 0
+0x2AA00AF: jne 0x2aa00e9
+0x2AA00B1: mov rbx, qword ptr [rsi]
+0x2AA00B4: lea rdx, [rdi + 0xf]
+0x2AA00B8: mov rax, qword ptr [rbx]
+0x2AA00BB: mov r8d, 1
+0x2AA00C1: mov rcx, rbx
+0x2AA00C4: call qword ptr [rax + 0x28]
+0x2AA00C7: cmp dword ptr [rbx + 0x10], 0
+0x2AA00CB: jne 0x2aa00e9
+0x2AA00CD: mov rbx, qword ptr [rsi]
+0x2AA00D0: lea rdx, [rdi + 0x10]
+0x2AA00D4: mov rax, qword ptr [rbx]
+0x2AA00D7: mov r8d, 1
+0x2AA00DD: mov rcx, rbx
+0x2AA00E0: call qword ptr [rax + 0x28]
+0x2AA00E3: cmp dword ptr [rbx + 0x10], 0
+0x2AA00E7: je 0x2aa00f3
+0x2AA00E9: xor eax, eax
+0x2AA00EB: add rsp, 0x20
+0x2AA00EF: pop rbx
+0x2AA00F0: pop rdi
+0x2AA00F1: pop rsi
+0x2AA00F2: ret 
+0x2AA00F3: mov rax, qword ptr [rdi]
+0x2AA00F6: mov rax, qword ptr [rax + 0xa8]
+0x2AA00FD: mov rcx, rdi
+0x2AA0100: mov rdx, rsi
+0x2AA0103: add rsp, 0x20
+0x2AA0107: pop rbx
+0x2AA0108: pop rdi
+0x2AA0109: pop rsi
+0x2AA010A: jmp rax
+```
+
+### 0x2AA0110 — .?AVPLAYER_TRAINING_FOCUS_NEWS_RESPONSE@@
+Callers 0；callees 0；RIP refs 3；字面字符串 0；线索：无。
+```asm
+0x2AA0110: push r14
+0x2AA0112: push rsi
+0x2AA0113: push rdi
+0x2AA0114: push rbp
+0x2AA0115: push rbx
+0x2AA0116: sub rsp, 0x20
+0x2AA011A: mov rsi, rdx
+0x2AA011D: mov rdi, rcx
+0x2AA0120: cmp word ptr [rip + 0x2d3de77], 0xa94
+0x2AA0129: jb 0x2aa0164
+0x2AA012B: mov rbx, qword ptr [rsi]
+0x2AA012E: test rbx, rbx
+0x2AA0131: je 0x2aa014a
+0x2AA0133: lea rdx, [rdi + 8]
+0x2AA0137: lock inc dword ptr [rbx + 8]
+0x2AA013B: mov rax, qword ptr [rbx]
+0x2AA013E: mov r8d, 4
+0x2AA0144: mov rcx, rbx
+0x2AA0147: call qword ptr [rax + 0x28]
+0x2AA014A: mov ebp, dword ptr [rbx + 0x10]
+0x2AA014D: lock dec dword ptr [rbx + 8]
+0x2AA0151: jne 0x2aa0160
+0x2AA0153: mov rax, qword ptr [rbx]
+0x2AA0156: mov rcx, rbx
+0x2AA0159: mov edx, 1
+0x2AA015E: call qword ptr [rax]
+0x2AA0160: test ebp, ebp
+0x2AA0162: jne 0x2aa019c
+0x2AA0164: mov rbx, qword ptr [rsi]
+0x2AA0167: lea rdx, [rdi + 0xc]
+0x2AA016B: mov rax, qword ptr [rbx]
+0x2AA016E: mov r8d, 2
+0x2AA0174: mov rcx, rbx
+0x2AA0177: call qword ptr [rax + 0x28]
+0x2AA017A: cmp dword ptr [rbx + 0x10], 0
+0x2AA017E: jne 0x2aa019c
+0x2AA0180: mov rbx, qword ptr [rsi]
+0x2AA0183: lea rdx, [rdi + 0xe]
+0x2AA0187: mov rax, qword ptr [rbx]
+0x2AA018A: mov r8d, 1
+0x2AA0190: mov rcx, rbx
+0x2AA0193: call qword ptr [rax + 0x28]
+0x2AA0196: cmp dword ptr [rbx + 0x10], 0
+0x2AA019A: je 0x2aa01a9
+0x2AA019C: xor eax, eax
+0x2AA019E: add rsp, 0x20
+0x2AA01A2: pop rbx
+0x2AA01A3: pop rbp
+0x2AA01A4: pop rdi
+0x2AA01A5: pop rsi
+0x2AA01A6: pop r14
+0x2AA01A8: ret 
+0x2AA01A9: cmp word ptr [rip + 0x2d3ddee], 0xa9b
+0x2AA01B2: jb 0x2aa020b
+0x2AA01B4: mov r14, qword ptr [rsi]
+0x2AA01B7: lea rbx, [rdi + 0xf]
+0x2AA01BB: mov rax, qword ptr [r14]
+0x2AA01BE: mov r8d, 1
+0x2AA01C4: mov rcx, r14
+0x2AA01C7: mov rdx, rbx
+0x2AA01CA: call qword ptr [rax + 0x28]
+0x2AA01CD: cmp dword ptr [r14 + 0x10], 0
+0x2AA01D2: jne 0x2aa019c
+0x2AA01D4: movzx eax, word ptr [rip + 0x2d3ddc5]
+0x2AA01DB: cmp eax, 0xad6
+0x2AA01E0: ja 0x2aa01ef
+0x2AA01E2: and byte ptr [rbx], 0xf7
+0x2AA01E5: movzx eax, ax
+0x2AA01E8: cmp eax, 0xaa5
+0x2AA01ED: jb 0x2aa020b
+0x2AA01EF: mov rbx, qword ptr [rsi]
+0x2AA01F2: lea rdx, [rdi + 0x10]
+0x2AA01F6: mov rax, qword ptr [rbx]
+0x2AA01F9: mov r8d, 1
+0x2AA01FF: mov rcx, rbx
+0x2AA0202: call qword ptr [rax + 0x28]
+0x2AA0205: cmp dword ptr [rbx + 0x10], 0
+0x2AA0209: jne 0x2aa019c
+0x2AA020B: mov rax, qword ptr [rdi]
+0x2AA020E: mov rax, qword ptr [rax + 0xb0]
+0x2AA0215: mov rcx, rdi
+0x2AA0218: mov rdx, rsi
+0x2AA021B: add rsp, 0x20
+0x2AA021F: pop rbx
+0x2AA0220: pop rbp
+0x2AA0221: pop rdi
+0x2AA0222: pop rsi
+0x2AA0223: pop r14
+0x2AA0225: jmp rax
+```
+
+## 结论边界
+
+当前结果提供候选函数的指令和静态图谱证据，不能仅据此认定周/日结算入口或具体数值公式；这些语义仍需沿调用图追踪并确认字段读写和时间驱动调用点。

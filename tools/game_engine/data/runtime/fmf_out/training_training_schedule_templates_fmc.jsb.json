@@ -1,0 +1,10762 @@
+{
+ "records": [
+  {
+   "path": [
+    "data_array"
+   ],
+   "array_count": 56
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Physical"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Physical"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Physical"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Individual"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Individual"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Individual"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Pre-Season"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Pre-Season"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Balanced"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Pre-Season"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Senior - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Possession"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Physical"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Physical"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Physical"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Individual"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Individual"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Individual"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Pre-Season"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Pre-Season"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Physical Intense"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Pre-Season"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Balanced"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Chance Conversion"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Chance Creation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Chance Conversion"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Chance Creation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Possession"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Chance Conversion"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Chance Creation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Attack"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Attacking"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Aerial Defence"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Ground Defence"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Aerial Defence"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Ground Defence"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Technical - Aerial Defence"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Technical - Ground Defence"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Defence"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Individual"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Pro Reserves - Defending"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC International - Fixed"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC International - Fixed"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC International - Fixed"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "days"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Unavailable"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Match Day"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "day_type"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "extra"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "session1"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "session2"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "matches"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "FMC Club Semi-Pro Senior - Fixture Congestion"
+  },
+  {
+   "path": [
+    "version"
+   ],
+   "value": 1
+  }
+ ]
+}

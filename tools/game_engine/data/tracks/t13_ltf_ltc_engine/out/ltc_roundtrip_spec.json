@@ -1,0 +1,1835 @@
+{
+ "source": "<BYOG_PATH> Manager 27\\data\\game_simulation\\languages.fmf",
+ "container": {
+  "magic": "0201666d662e080000",
+  "member_count": 26,
+  "compression": "multi-frame zstd (4096B 明文/数据帧) + skippable 帧索引(0x184D2A5E)"
+ },
+ "ltc_format": {
+  "header": "8B magic 030163746c2e1000 + u32 data_size + u32 flags + u32 name_len + UTF-8 name",
+  "data_region": "u32 version=1001 + 连续记录 [u8 nstr][nstr×([u32 len][UTF-8])]; nstr=内联变体串数(英语恒1), 索引文本=首串",
+  "index": "u32 count + count×[u32 id][u32 offset]; id=(tag<<28)|key; offset=(记录起点-8)|(flag<<31)",
+  "ordering": "索引按 key 非降序; 记录与索引同序连续无间隙; offset 升序",
+  "trailing": "2 个变格表块: [u16 ntables] + ntables×([u8 flag][u16 npairs] + 2·npairs×[u32 len][UTF-8])",
+  "t05_correction": "T05 把索引读成 [offset][id] 对; 实为 [count] 头 + [id][offset] 对, 记录起点=offset+8; 记录首字节=内联串数 nstr(非不透明 flag); 尾部'0字节帧'实为 skippable 帧索引"
+ },
+ "roundtrip_languages": {
+  "english": {
+   "path": "languages/english.ltc",
+   "language_name": "English",
+   "packed_size": 7194316,
+   "plaintext_size": 23726034,
+   "sha256_plaintext": "501f004ea5ac4e7d0518b1f5a181e621117e58586dc9100fbe936120704b009e",
+   "zstd_frames": 5793,
+   "zstd_chunk_rule": "4096B 明文/数据帧, 末帧更短; 尾部 skippable 帧(0x184D2A5E)携带帧索引",
+   "frame_index": "N×[u32 压缩长][u32 明文长][u32 XXH64lo32(明文)] + [u32 N][u32 0x92EAB180][u8 0x8F]",
+   "frame_index_verified": true,
+   "last_frame_plain": 2002,
+   "header": {
+    "magic": "030163746c2e1000",
+    "data_size": 22135690,
+    "flags": 0,
+    "version": 1001,
+    "name_len": 7
+   },
+   "index_entries": 198791,
+   "tag_distribution": {
+    "1": 198199,
+    "2": 14,
+    "3": 5,
+    "4": 7,
+    "5": 281,
+    "6": 285
+   },
+   "tag1_unique_keys": 198199,
+   "offset_flag_count": 1009,
+   "record_string_count_distribution": {
+    "1": 198791
+   },
+   "total_strings_incl_inline_variants": 198791,
+   "inline_variant_strings": 0,
+   "decode_encode_byte_exact": true,
+   "repack_semantic_equal": true,
+   "repacked_size": 8102589,
+   "table_blocks": [
+    {
+     "tables": 0,
+     "pairs_per_table": [],
+     "sample_pairs": []
+    },
+    {
+     "tables": 0,
+     "pairs_per_table": [],
+     "sample_pairs": []
+    }
+   ],
+   "tag_variant_examples": [
+    {
+     "key": 227314,
+     "variants": [
+      {
+       "tag": 1,
+       "text": "National"
+      },
+      {
+       "tag": 5,
+       "text": "Country/Region"
+      },
+      {
+       "tag": 6,
+       "text": "National"
+      }
+     ]
+    },
+    {
+     "key": 231478,
+     "variants": [
+      {
+       "tag": 1,
+       "text": "The game could not be saved because there is not enough disk space. Free up some more and try again."
+      },
+      {
+       "tag": 3,
+       "text": "The game could not be saved because there is not enough system memory. Free up some more and try again."
+      },
+      {
+       "tag": 4,
+       "text": "The game could not be saved because there is not enough disk space. Free up some more and try again."
+      },
+      {
+       "tag": 5,
+       "text": "The game could not be saved because there is not enough console storage. Free up some more and try again."
+      },
+      {
+       "tag": 6,
+       "text": "The game could not be saved because there is not enough disk space. Free up some more and try again."
+      }
+     ]
+    },
+    {
+     "key": 229364,
+     "variants": [
+      {
+       "tag": 1,
+       "text": "Nations"
+      },
+      {
+       "tag": 5,
+       "text": "Countries/Regions"
+      },
+      {
+       "tag": 6,
+       "text": "Nations"
+      }
+     ]
+    }
+   ]
+  },
+  "chinese": {
+   "path": "languages/chinese.ltc",
+   "language_name": "简体中文",
+   "packed_size": 9775957,
+   "plaintext_size": 32952768,
+   "sha256_plaintext": "7354037a7bde0b53072ad21018b0e25a82c96b330a5f9b23783898d01103f15f",
+   "zstd_frames": 8046,
+   "zstd_chunk_rule": "4096B 明文/数据帧, 末帧更短; 尾部 skippable 帧(0x184D2A5E)携带帧索引",
+   "frame_index": "N×[u32 压缩长][u32 明文长][u32 XXH64lo32(明文)] + [u32 N][u32 0x92EAB180][u8 0x8F]",
+   "frame_index_verified": true,
+   "last_frame_plain": 448,
+   "header": {
+    "magic": "030163746c2e1000",
+    "data_size": 31365152,
+    "flags": 0,
+    "version": 1001,
+    "name_len": 12
+   },
+   "index_entries": 198450,
+   "tag_distribution": {
+    "1": 198199,
+    "2": 15,
+    "3": 22,
+    "4": 21,
+    "5": 94,
+    "6": 99
+   },
+   "tag1_unique_keys": 198199,
+   "offset_flag_count": 1010,
+   "record_string_count_distribution": {
+    "1": 172284,
+    "2": 19459,
+    "3": 773,
+    "4": 5349,
+    "5": 80,
+    "6": 36,
+    "7": 26,
+    "8": 433,
+    "9": 2,
+    "10": 1,
+    "16": 7
+   },
+   "total_strings_incl_inline_variants": 239319,
+   "inline_variant_strings": 40869,
+   "decode_encode_byte_exact": true,
+   "repack_semantic_equal": true,
+   "repacked_size": 11248206,
+   "table_blocks": [
+    {
+     "tables": 0,
+     "pairs_per_table": [],
+     "sample_pairs": []
+    },
+    {
+     "tables": 0,
+     "pairs_per_table": [],
+     "sample_pairs": []
+    }
+   ],
+   "tag_variant_examples": []
+  },
+  "french": {
+   "path": "languages/french.ltc",
+   "language_name": "Français",
+   "packed_size": 10347949,
+   "plaintext_size": 42243720,
+   "sha256_plaintext": "b07d232fc7c1c03fd46eba2259e75938ef46970d721b91fe1977406a5b557992",
+   "zstd_frames": 10314,
+   "zstd_chunk_rule": "4096B 明文/数据帧, 末帧更短; 尾部 skippable 帧(0x184D2A5E)携带帧索引",
+   "frame_index": "N×[u32 压缩长][u32 明文长][u32 XXH64lo32(明文)] + [u32 N][u32 0x92EAB180][u8 0x8F]",
+   "frame_index_verified": true,
+   "last_frame_plain": 1672,
+   "header": {
+    "magic": "030163746c2e1000",
+    "data_size": 40630259,
+    "flags": 0,
+    "version": 1001,
+    "name_len": 9
+   },
+   "index_entries": 198822,
+   "tag_distribution": {
+    "1": 198199,
+    "2": 59,
+    "3": 18,
+    "4": 24,
+    "5": 257,
+    "6": 265
+   },
+   "tag1_unique_keys": 198199,
+   "offset_flag_count": 1012,
+   "record_string_count_distribution": {
+    "1": 138175,
+    "2": 44844,
+    "3": 3135,
+    "4": 11113,
+    "5": 182,
+    "6": 107,
+    "7": 54,
+    "8": 1200,
+    "9": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "14": 1,
+    "16": 7
+   },
+   "total_strings_incl_inline_variants": 293418,
+   "inline_variant_strings": 94596,
+   "decode_encode_byte_exact": true,
+   "repack_semantic_equal": true,
+   "repacked_size": 11456099,
+   "table_blocks": [
+    {
+     "tables": 7,
+     "pairs_per_table": [
+      19,
+      21,
+      21,
+      21,
+      21,
+      21,
+      18
+     ],
+     "sample_pairs": [
+      [
+       "FIXen",
+       "en "
+      ],
+      [
+       "FIXla",
+       "en "
+      ],
+      [
+       "Un",
+       "Un "
+      ]
+     ]
+    },
+    {
+     "tables": 7,
+     "pairs_per_table": [
+      120,
+      120,
+      120,
+      120,
+      120,
+      120,
+      120
+     ],
+     "sample_pairs": [
+      [
+       "a",
+       " a"
+      ],
+      [
+       "a décidé",
+       " a décidé"
+      ],
+      [
+       "a gagné",
+       " a gagné"
+      ]
+     ]
+    }
+   ],
+   "tag_variant_examples": []
+  },
+  "german": {
+   "path": "languages/german.ltc",
+   "language_name": "Deutsch",
+   "packed_size": 10666135,
+   "plaintext_size": 41935461,
+   "sha256_plaintext": "bfa0b0df5d7cded5880c8c1d938965b3b7b7e022042255f8a3f316bbe4f78023",
+   "zstd_frames": 10239,
+   "zstd_chunk_rule": "4096B 明文/数据帧, 末帧更短; 尾部 skippable 帧(0x184D2A5E)携带帧索引",
+   "frame_index": "N×[u32 压缩长][u32 明文长][u32 XXH64lo32(明文)] + [u32 N][u32 0x92EAB180][u8 0x8F]",
+   "frame_index_verified": true,
+   "last_frame_plain": 613,
+   "header": {
+    "magic": "030163746c2e1000",
+    "data_size": 40131690,
+    "flags": 0,
+    "version": 1001,
+    "name_len": 7
+   },
+   "index_entries": 198758,
+   "tag_distribution": {
+    "1": 198199,
+    "2": 36,
+    "3": 13,
+    "4": 14,
+    "5": 244,
+    "6": 252
+   },
+   "tag1_unique_keys": 198199,
+   "offset_flag_count": 1013,
+   "record_string_count_distribution": {
+    "1": 140992,
+    "2": 41483,
+    "3": 2283,
+    "4": 12428,
+    "5": 136,
+    "6": 85,
+    "7": 46,
+    "8": 1285,
+    "9": 1,
+    "10": 1,
+    "16": 18
+   },
+   "total_strings_incl_inline_variants": 292618,
+   "inline_variant_strings": 93860,
+   "decode_encode_byte_exact": true,
+   "repack_semantic_equal": true,
+   "repacked_size": 11759542,
+   "table_blocks": [
+    {
+     "tables": 5,
+     "pairs_per_table": [
+      248,
+      258,
+      258,
+      258,
+      255
+     ],
+     "sample_pairs": [
+      [
+       "Aus",
+       "Aus "
+      ],
+      [
+       "Bedauernswerter",
+       "Bedauernswertes "
+      ],
+      [
+       "Bei",
+       "Bei "
+      ]
+     ]
+    },
+    {
+     "tables": 5,
+     "pairs_per_table": [
+      895,
+      894,
+      894,
+      895,
+      894
+     ],
+     "sample_pairs": [
+      [
+       ", das",
+       ", das"
+      ],
+      [
+       ", den",
+       ", das"
+      ],
+      [
+       ", der",
+       ", das"
+      ]
+     ]
+    }
+   ],
+   "tag_variant_examples": []
+  },
+  "russian": {
+   "path": "languages/russian.ltc",
+   "language_name": "Русский",
+   "packed_size": 14131544,
+   "plaintext_size": 62889907,
+   "sha256_plaintext": "2a1029c31c4070a6107392a088bc0bced83dfffa41b4ff9d70905e387633a38e",
+   "zstd_frames": 15354,
+   "zstd_chunk_rule": "4096B 明文/数据帧, 末帧更短; 尾部 skippable 帧(0x184D2A5E)携带帧索引",
+   "frame_index": "N×[u32 压缩长][u32 明文长][u32 XXH64lo32(明文)] + [u32 N][u32 0x92EAB180][u8 0x8F]",
+   "frame_index_verified": true,
+   "last_frame_plain": 4019,
+   "header": {
+    "magic": "030163746c2e1000",
+    "data_size": 61044453,
+    "flags": 0,
+    "version": 1001,
+    "name_len": 14
+   },
+   "index_entries": 198737,
+   "tag_distribution": {
+    "1": 198199,
+    "2": 36,
+    "3": 12,
+    "4": 22,
+    "5": 232,
+    "6": 236
+   },
+   "tag1_unique_keys": 198199,
+   "offset_flag_count": 1009,
+   "record_string_count_distribution": {
+    "1": 133089,
+    "2": 48609,
+    "3": 3192,
+    "4": 12481,
+    "5": 194,
+    "6": 67,
+    "7": 63,
+    "8": 1025,
+    "9": 3,
+    "16": 14
+   },
+   "total_strings_incl_inline_variants": 300071,
+   "inline_variant_strings": 101334,
+   "decode_encode_byte_exact": true,
+   "repack_semantic_equal": true,
+   "repacked_size": 15675513,
+   "table_blocks": [
+    {
+     "tables": 8,
+     "pairs_per_table": [
+      320,
+      320,
+      320,
+      319,
+      320,
+      239,
+      239,
+      239
+     ],
+     "sample_pairs": [
+      [
+       ", которому",
+       ", которому "
+      ],
+      [
+       ", представляющий",
+       ", представляющий "
+      ],
+      [
+       "Безнадежный",
+       "Безнадежный "
+      ]
+     ]
+    },
+    {
+     "tables": 8,
+     "pairs_per_table": [
+      321,
+      322,
+      322,
+      321,
+      322,
+      268,
+      268,
+      268
+     ],
+     "sample_pairs": [
+      [
+       ", которому",
+       " , которому"
+      ],
+      [
+       ", представляющий",
+       " , представляющий"
+      ],
+      [
+       "Безнадежный",
+       " Безнадежный"
+      ]
+     ]
+    }
+   ],
+   "tag_variant_examples": []
+  }
+ },
+ "ltf_ltc_alignment": {
+  "method": "LTF 中性文本(去注记+反转义) vs english.ltc tag=1 词条, 按 key_id 对齐",
+  "ltf_keys": 197994,
+  "english_tag1_keys": 198199,
+  "common_keys": 197912,
+  "exact_match": 197829,
+  "match_rate": 0.999581,
+  "content_drift_count": 83,
+  "content_drift": [
+   {
+    "key": 249739,
+    "first_diff_pos": 9,
+    "ltf_context": "Peruvian Nuevo Sol",
+    "ltc_context": "Peruvian Sol",
+    "ltf_text": "Peruvian Nuevo Sol",
+    "ltc_text": "Peruvian Sol"
+   },
+   {
+    "key": 296995,
+    "first_diff_pos": 9,
+    "ltf_context": "[%team#1--nickname_no_the_english_only] nearly pull off sho",
+    "ltc_context": "[%team#1-nickname_no_the_english_only] nearly pull off shoc",
+    "ltf_text": "[%team#1--nickname_no_the_english_only] nearly pull off shock",
+    "ltc_text": "[%team#1-nickname_no_the_english_only] nearly pull off shock"
+   },
+   {
+    "key": 306630,
+    "first_diff_pos": 2,
+    "ltf_context": "Rp.",
+    "ltc_context": "Rp",
+    "ltf_text": "Rp.",
+    "ltc_text": "Rp"
+   },
+   {
+    "key": 313492,
+    "first_diff_pos": 2,
+    "ltf_context": "S/.",
+    "ltc_context": "S/",
+    "ltf_text": "S/.",
+    "ltc_text": "S/"
+   },
+   {
+    "key": 320202,
+    "first_diff_pos": 16,
+    "ltf_context": "Click to view [%person#1-full]{s} profile",
+    "ltc_context": "Click to view [%male#1-full]{s} profile",
+    "ltf_text": "Click to view [%person#1-full]{s} profile",
+    "ltc_text": "Click to view [%male#1-full]{s} profile"
+   },
+   {
+    "key": 339041,
+    "first_diff_pos": 46,
+    "ltf_context": "rnational experience within [%person#2-your] backroom setup, only [%person#1] ha",
+    "ltc_context": "rnational experience within [%male#2-your] backroom setup, only [%male#1] has re",
+    "ltf_text": "In terms of international experience within [%person#2-your] backroom setup, only [%person#1] has represented [%person#1-his] country at the highest level.",
+    "ltc_text": "In terms of international experience within [%male#2-your] backroom setup, only [%male#1] has represented [%male#1-his] country at the highest level."
+   },
+   {
+    "key": 595771,
+    "first_diff_pos": 153,
+    "ltf_context": " the one of the most dramatic [comp#1-short] games of its kind.",
+    "ltc_context": " the one of the most dramatic  games of its kind.",
+    "ltf_text": "[%team#1-short] scored a glorious [%number#1-nth] minute goal to beat rivals [%team#2-short] [%scoreline#1-winner_loser] in the one of the most dramatic [comp#1-short] games of its kind.",
+    "ltc_text": "[%team#1-short] scored a glorious [%number#1-nth] minute goal to beat rivals [%team#2-short] [%scoreline#1-winner_loser] in the one of the most dramatic  games of its kind."
+   },
+   {
+    "key": 595778,
+    "first_diff_pos": 39,
+    "ltf_context": "short] reigned supreme in the [comp#1-short] [%fixture_name#1], securing the tro",
+    "ltc_context": "short] reigned supreme in the  [%fixture_name#1], securing the trophy after an e",
+    "ltf_text": "[%team#1-short] reigned supreme in the [comp#1-short] [%fixture_name#1], securing the trophy after an electrifying [%number#1-nth] minute winner against [%team#2-short], with the game finishing [%scoreline#1-winner_loser].",
+    "ltc_text": "[%team#1-short] reigned supreme in the  [%fixture_name#1], securing the trophy after an electrifying [%number#1-nth] minute winner against [%team#2-short], with the game finishing [%scoreline#1-winner_loser]."
+   },
+   {
+    "key": 684140,
+    "first_diff_pos": 11,
+    "ltf_context": "Specialist[",
+    "ltc_context": "Specialist[]",
+    "ltf_text": "Specialist[",
+    "ltc_text": "Specialist[]"
+   },
+   {
+    "key": 688024,
+    "first_diff_pos": 237,
+    "ltf_context": "tack when the ball turns over. \nBecause they don't do as much defensive work, it",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As a Wide Outlet, the Winger is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nBecause they don't do as much defensive work, it's often important to ensure that the team aren't exposed on their flank e.g. by asking nearby midfielders to play a Wide Cover role to cover for them.[%team#1-hidden]",
+    "ltc_text": "As a Wide Outlet, the Winger is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690089,
+    "first_diff_pos": 182,
+    "ltf_context": " the final minutes of a match.\nIn possession, the team will play with an extreme",
+    "ltc_context": " the final minutes of a match.",
+    "ltf_text": "This mentality is intended for situations where the team needs to go for broke to try and score a goal, usually reserved for desperate situations during the final minutes of a match.\nIn possession, the team will play with an extremely high level of tempo and urgency in an attempt to create goalscoring opportunities, taking as many risks as possible to try and unlock the opposition defence rather than recycling possession.\nOut of possession, the team will play a much higher defensive line in order to support the press.",
+    "ltc_text": "This mentality is intended for situations where the team needs to go for broke to try and score a goal, usually reserved for desperate situations during the final minutes of a match."
+   },
+   {
+    "key": 690090,
+    "first_diff_pos": 158,
+    "ltf_context": " the final minutes of a match.\nIn possession, the team will take as few risks as",
+    "ltc_context": " the final minutes of a match.",
+    "ltf_text": "This mentality is intended for situations where the team needs to shut up shop, usually reserved for desperate situations during the final minutes of a match.\nIn possession, the team will take as few risks as possible with the ball, playing with an extremely low level of tempo and urgency with the sole aim of preventing the opposition team from scoring a goal.\nOut of possession, team will play a much deeper defensive line in order to absorb pressure.",
+    "ltc_text": "This mentality is intended for situations where the team needs to shut up shop, usually reserved for desperate situations during the final minutes of a match."
+   },
+   {
+    "key": 690091,
+    "first_diff_pos": 192,
+    "ltf_context": "rder to help see out the game.\nIn possession, the team will take many fewer risk",
+    "ltc_context": "rder to help see out the game.",
+    "ltf_text": "This mentality is best employed for matches where the opposition are heavy favourites to win, or in situations where the team need to start taking less risks in order to help see out the game.\nIn possession, the team will take many fewer risks with the ball, playing with a much lower level of tempo and urgency in order to frustrate the opposition and deny them of any dangerous counter-attacking opportunities.\nOut of possession, team will play a deeper defensive line in order to absorb pressure.",
+    "ltc_text": "This mentality is best employed for matches where the opposition are heavy favourites to win, or in situations where the team need to start taking less risks in order to help see out the game."
+   },
+   {
+    "key": 690094,
+    "first_diff_pos": 148,
+    "ltf_context": "nt’s counter-attacking threat.\nIn possession, the team will play with a slightly",
+    "ltc_context": "nt’s counter-attacking threat.",
+    "ltf_text": "This mentality is best employed for matches in which you believe you are the stronger team but are wary of your opponent’s counter-attacking threat.\nIn possession, the team will play with a slightly higher level of tempo and urgency in an attempt to unsettle the opposition defence, but in a measured way which still attempts to maintain control of the match.\nOut of possession, the team will play a slightly higher defensive line in order to support the press.",
+    "ltc_text": "This mentality is best employed for matches in which you believe you are the stronger team but are wary of your opponent’s counter-attacking threat."
+   },
+   {
+    "key": 690095,
+    "first_diff_pos": 176,
+    "ltf_context": "risks in order to find a goal.\nIn possession, the team will play with a higher l",
+    "ltc_context": "risks in order to find a goal.",
+    "ltf_text": "This mentality is best employed for matches where the team are heavy favourites to win, or in situations where the team need to start taking more risks in order to find a goal.\nIn possession, the team will play with a higher level of tempo and urgency in an attempt to create goalscoring opportunities, taking many more risks to try and unlock the opposition defence.\nOut of possession, the team will play a higher defensive line in order to support the press.",
+    "ltc_text": "This mentality is best employed for matches where the team are heavy favourites to win, or in situations where the team need to start taking more risks in order to find a goal."
+   },
+   {
+    "key": 690216,
+    "first_diff_pos": 196,
+    "ltf_context": " of space as much as possible. \nThe Advanced Playmaker's job is primarily to cre",
+    "ltc_context": " of space as much as possible.",
+    "ltf_text": "The Advanced Playmaker is a creative role which looks to operate high up the pitch between the opposition's midfield and defence, looking to receive passes in pockets of space as much as possible. \nThe Advanced Playmaker's job is primarily to create opportunities for their teammates to score, playing killer passes in the final third as much as possible.[%team#1-hidden]",
+    "ltc_text": "The Advanced Playmaker is a creative role which looks to operate high up the pitch between the opposition's midfield and defence, looking to receive passes in pockets of space as much as possible."
+   },
+   {
+    "key": 690487,
+    "first_diff_pos": 255,
+    "ltf_context": "tack when the ball turns over. \nAs the opposition progresses play, the Splitting",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As a Splitting Outlet, the Centre Forward is asked to avoid tracking back to help out the midfielders behind them as much, instead looking to hold a higher position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nAs the opposition progresses play, the Splitting Outlet also looks to drift out into the channels. This allows them to start counter-attacks from wide, usually with the aim to exploit the space often not found in more central areas of the pitch.[%team#1-hidden]",
+    "ltc_text": "As a Splitting Outlet, the Centre Forward is asked to avoid tracking back to help out the midfielders behind them as much, instead looking to hold a higher position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690488,
+    "first_diff_pos": 250,
+    "ltf_context": "tack when the ball turns over. \nBecause they don't do as much defensive work, it",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As a Central Outlet, the Centre Forward is asked to avoid tracking back to help out the midfielders behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nBecause they don't do as much defensive work, it's often important to ensure that the team have enough defensive cover in central areas behind them to account for this.[%team#1-hidden]",
+    "ltc_text": "As a Central Outlet, the Centre Forward is asked to avoid tracking back to help out the midfielders behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690490,
+    "first_diff_pos": 226,
+    "ltf_context": "o a deeper defensive position. \nThe player is expected to actively support the t",
+    "ltc_context": "o a deeper defensive position.",
+    "ltf_text": "As a Tracker, the Centre Forward is instructed to track back defensively as the opposition advance into their own defensive third in order to support the midfielders behind them, dropping back into a deeper defensive position. \nThe player is expected to actively support the team defensively against central attacking threats.[%team#1-hidden]",
+    "ltc_text": "As a Tracker, the Centre Forward is instructed to track back defensively as the opposition advance into their own defensive third in order to support the midfielders behind them, dropping back into a deeper defensive position."
+   },
+   {
+    "key": 690491,
+    "first_diff_pos": 243,
+    "ltf_context": "tack when the ball turns over. \nAs the opposition progresses play, the Inverting",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As an Inverting Outlet, the Winger is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nAs the opposition progresses play, the Inverting Outlet also looks to drift into central areas. This allows them to start counter-attacks from the half-spaces, usually with the aim to receive direct passes between the lines.[%team#1-hidden]",
+    "ltc_text": "As an Inverting Outlet, the Winger is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690494,
+    "first_diff_pos": 184,
+    "ltf_context": " as an additional Centre-Back. \nDuring the earlier phases of the opposition atta",
+    "ltc_context": " as an additional Centre-Back.",
+    "ltf_text": "As a Dropper, the Defensive Midfielder will look to move back into the defensive line as their team are pinned back into their own defensive third, acting as an additional Centre-Back. \nDuring the earlier phases of the opposition attack, the player will act as a more traditional Defensive Midfielder.[%team#1-hidden]",
+    "ltc_text": "As a Dropper, the Defensive Midfielder will look to move back into the defensive line as their team are pinned back into their own defensive third, acting as an additional Centre-Back."
+   },
+   {
+    "key": 690495,
+    "first_diff_pos": 121,
+    "ltf_context": "nt of their central defenders. \nThey are less likely to leave their position to ",
+    "ltc_context": "nt of their central defenders.",
+    "ltf_text": "As a Screener, the Defensive Midfielder's main responsibility is to defend the space in front of their central defenders. \nThey are less likely to leave their position to press the opposition, instead looking to protect their zone and block passing lanes.[%team#1-hidden]",
+    "ltc_text": "As a Screener, the Defensive Midfielder's main responsibility is to defend the space in front of their central defenders."
+   },
+   {
+    "key": 690496,
+    "first_diff_pos": 184,
+    "ltf_context": "m defend against wide threats. \nThis means that when the opposition attack the f",
+    "ltc_context": "m defend against wide threats.",
+    "ltf_text": "As a Wide Cover, the Defensive Midfielder is asked to provide defensive support in wide areas, moving across from their typical position to help their team defend against wide threats. \nThis means that when the opposition attack the flanks on their side, instead of protecting central areas more like a traditional Defensive Midfielder, the player will look to shift across and support their Full-Back, often doubling up on the opposition's wide attacking threats.[%team#1-hidden]",
+    "ltc_text": "As a Wide Cover, the Defensive Midfielder is asked to provide defensive support in wide areas, moving across from their typical position to help their team defend against wide threats."
+   },
+   {
+    "key": 690497,
+    "first_diff_pos": 137,
+    "ltf_context": "eam's press high up the pitch. \nThe player will often take up a higher starting ",
+    "ltc_context": "eam's press high up the pitch.",
+    "ltf_text": "As a Presser, the Defensive Midfielder is tasked with stepping forward from their position to support the team's press high up the pitch. \nThe player will often take up a higher starting position during early phases of the opposition attack in order to be in a better position to engage players ahead of them. Because of this higher positioning, it's important to ensure that there's enough defensive cover behind them from their teammates.[%team#1-hidden]",
+    "ltc_text": "As a Presser, the Defensive Midfielder is tasked with stepping forward from their position to support the team's press high up the pitch."
+   },
+   {
+    "key": 690500,
+    "first_diff_pos": 182,
+    "ltf_context": "m defend against wide threats. \nThis means that when the opposition attack the f",
+    "ltc_context": "m defend against wide threats.",
+    "ltf_text": "As a Wide Cover, the Central Midfielder is asked to provide defensive support in wide areas, moving across from their typical position to help their team defend against wide threats. \nThis means that when the opposition attack the flanks on their side, instead of protecting central areas more like a traditional Central Midfielder, the player will look to shift across and support their Full-Back, often doubling up on the opposition's wide attacking threats.[%team#1-hidden]",
+    "ltc_text": "As a Wide Cover, the Central Midfielder is asked to provide defensive support in wide areas, moving across from their typical position to help their team defend against wide threats."
+   },
+   {
+    "key": 690501,
+    "first_diff_pos": 146,
+    "ltf_context": "m's press higher up the pitch. \nThe player will often take up a higher starting ",
+    "ltc_context": "m's press higher up the pitch.",
+    "ltf_text": "As a Presser, the Central Midfielder is encouraged to step forward more often from their position to support the team's press higher up the pitch. \nThe player will often take up a higher starting position during early phases of the opposition attack in order to be in a better position to engage players ahead of them. Because of this higher positioning, it's important to ensure that there's enough defensive cover behind them from their teammates.[%team#1-hidden]",
+    "ltc_text": "As a Presser, the Central Midfielder is encouraged to step forward more often from their position to support the team's press higher up the pitch."
+   },
+   {
+    "key": 690502,
+    "first_diff_pos": 245,
+    "ltf_context": "ine as an additional defender. \nThe player is expected to actively support the t",
+    "ltc_context": "ine as an additional defender.",
+    "ltf_text": "As a Tracker, the Wide Midfielder is instructed to track back defensively as the opposition advance into their own defensive third in order to support the defenders behind them, at times even dropping into the backline as an additional defender. \nThe player is expected to actively support the team defensively against wide attacking threats.[%team#1-hidden]",
+    "ltc_text": "As a Tracker, the Wide Midfielder is instructed to track back defensively as the opposition advance into their own defensive third in order to support the defenders behind them, at times even dropping into the backline as an additional defender."
+   },
+   {
+    "key": 690504,
+    "first_diff_pos": 246,
+    "ltf_context": "tack when the ball turns over. \nBecause they don't do as much defensive work, it",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As a Wide Outlet, the Wide Midfielder is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nBecause they don't do as much defensive work, it's often important to ensure that the team aren't exposed on their flank e.g. by asking nearby midfielders to play a wide covering role to cover for them.[%team#1-hidden]",
+    "ltc_text": "As a Wide Outlet, the Wide Midfielder is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690505,
+    "first_diff_pos": 230,
+    "ltf_context": "o a deeper defensive position. \nThe player is expected to actively support the t",
+    "ltc_context": "o a deeper defensive position.",
+    "ltf_text": "As a Tracker, the Attacking Midfielder is instructed to track back defensively as the opposition advance into their own defensive third in order to support the defenders behind them, dropping back into a deeper defensive position. \nThe player is expected to actively support the team defensively against central attacking threats.[%team#1-hidden]",
+    "ltc_text": "As a Tracker, the Attacking Midfielder is instructed to track back defensively as the opposition advance into their own defensive third in order to support the defenders behind them, dropping back into a deeper defensive position."
+   },
+   {
+    "key": 690507,
+    "first_diff_pos": 254,
+    "ltf_context": "tack when the ball turns over. \nBecause they don't do as much defensive work, it",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As a Central Outlet, the Attacking Midfielder is asked to avoid tracking back to help out the defenders behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nBecause they don't do as much defensive work, it's often important to ensure that the team have enough defensive cover in central areas behind them to account for this.[%team#1-hidden]",
+    "ltc_text": "As a Central Outlet, the Attacking Midfielder is asked to avoid tracking back to help out the defenders behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690508,
+    "first_diff_pos": 259,
+    "ltf_context": "tack when the ball turns over. \nAs the opposition progresses play, the player al",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As a Splitting Outlet, the Attacking Midfielder is asked to avoid tracking back to help out the defenders behind them as much, instead looking to hold a higher position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nAs the opposition progresses play, the player also looks to drift out into the channels. This allows them to start counter-attacks from wide, usually with the aim to exploit the space often not found in more central areas of the pitch.[%team#1-hidden]",
+    "ltc_text": "As a Splitting Outlet, the Attacking Midfielder is asked to avoid tracking back to help out the defenders behind them as much, instead looking to hold a higher position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   },
+   {
+    "key": 690509,
+    "first_diff_pos": 236,
+    "ltf_context": "ine as an additional defender. \nThe player is expected to actively support the t",
+    "ltc_context": "ine as an additional defender.",
+    "ltf_text": "As a Tracker, the Winger is instructed to track back defensively as the opposition advance into their own defensive third in order to support the defenders behind them, at times even dropping into the backline as an additional defender. \nThe player is expected to actively support the team defensively against wide attacking threats.[%team#1-hidden]",
+    "ltc_text": "As a Tracker, the Winger is instructed to track back defensively as the opposition advance into their own defensive third in order to support the defenders behind them, at times even dropping into the backline as an additional defender."
+   },
+   {
+    "key": 690513,
+    "first_diff_pos": 107,
+    "ltf_context": "ing chances and scoring goals. \nOperating on the side of a middle 3, they're exp",
+    "ltc_context": "ing chances and scoring goals.",
+    "ltf_text": "The main job of the Wide Centre-Back is to stop opposing attackers from creating chances and scoring goals. \nOperating on the side of a middle 3, they're expected to cover for their Wing-Back as they push forward, often defending wider channels than a traditional central defender.[%team#1-hidden]",
+    "ltc_text": "The main job of the Wide Centre-Back is to stop opposing attackers from creating chances and scoring goals."
+   },
+   {
+    "key": 690515,
+    "first_diff_pos": 178,
+    "ltf_context": "ection against direct attacks. \nAs the team are pressing the opposition during t",
+    "ltc_context": "ection against direct attacks.",
+    "ltf_text": "As a Holder, the Full-Back is asked to hold a deeper position while their team is defending higher up the pitch, in order to provide additional protection against direct attacks. \nAs the team are pressing the opposition during the early phases of their attack, the player looks to remain in their position more, allowing their teammates to play more aggressively knowing there's protection behind them.[%team#1-hidden]",
+    "ltc_text": "As a Holder, the Full-Back is asked to hold a deeper position while their team is defending higher up the pitch, in order to provide additional protection against direct attacks."
+   },
+   {
+    "key": 690516,
+    "first_diff_pos": 126,
+    "ltf_context": "h to support the team's press. \nThe player will often take up a higher starting ",
+    "ltc_context": "h to support the team's press.",
+    "ltf_text": "As a Presser, the Full-Back is asked to actively engage opposition wide players high up the pitch to support the team's press. \nThe player will often take up a higher starting position during early phases of the opposition attack in order to be in a better position to engage players ahead of them. Because of this higher positioning, it's important to ensure that there's enough defensive cover behind them from their teammates.[%team#1-hidden]",
+    "ltc_text": "As a Presser, the Full-Back is asked to actively engage opposition wide players high up the pitch to support the team's press."
+   },
+   {
+    "key": 690517,
+    "first_diff_pos": 178,
+    "ltf_context": "ection against direct attacks. \nAs the team are pressing the opposition during t",
+    "ltc_context": "ection against direct attacks.",
+    "ltf_text": "As a Holder, the Wing-Back is asked to hold a deeper position while their team is defending higher up the pitch, in order to provide additional protection against direct attacks. \nAs the team are pressing the opposition during the early phases of their attack, the player looks to form part of the backline more, allowing their teammates to play more aggressively knowing there's protection behind them.[%team#1-hidden]",
+    "ltc_text": "As a Holder, the Wing-Back is asked to hold a deeper position while their team is defending higher up the pitch, in order to provide additional protection against direct attacks."
+   },
+   {
+    "key": 690518,
+    "first_diff_pos": 66,
+    "ltf_context": "the wide areas for their team. \nCompared to traditional full-backs, they tend to",
+    "ltc_context": "the wide areas for their team.",
+    "ltf_text": "The Wing-Back is expected to defend the wide areas for their team. \nCompared to traditional full-backs, they tend to have more license to step out of the defensive line to engage opposition wide attackers, knowing that there's a Wide Centre-Back behind them to provide covering support.[%team#1-hidden]",
+    "ltc_text": "The Wing-Back is expected to defend the wide areas for their team."
+   },
+   {
+    "key": 690519,
+    "first_diff_pos": 130,
+    "ltf_context": "h to support the team's press. \nThe player will often take up a higher starting ",
+    "ltc_context": "h to support the team's press.",
+    "ltf_text": "As a Presser, the Wing-Back is asked to aggressively engage opposition wide players high up the pitch to support the team's press. \nThe player will often take up a higher starting position during early phases of the opposition attack in order to be in a better position to engage players ahead of them. Because of this higher positioning, it's important to ensure that there's enough defensive cover behind them from their teammates.[%team#1-hidden]",
+    "ltc_text": "As a Presser, the Wing-Back is asked to aggressively engage opposition wide players high up the pitch to support the team's press."
+   },
+   {
+    "key": 690521,
+    "first_diff_pos": 98,
+    "ltf_context": "n the team's playing strategy. \nThey look to provide a measured balance between ",
+    "ltc_context": "n the team's playing strategy.",
+    "ltf_text": "The Goalkeeper can distribute the ball in different ways depending on the team's playing strategy. \nThey look to provide a measured balance between staying in goal and moving out of their goal in an attempt to receive the ball.[%team#1-hidden]",
+    "ltc_text": "The Goalkeeper can distribute the ball in different ways depending on the team's playing strategy."
+   },
+   {
+    "key": 690523,
+    "first_diff_pos": 159,
+    "ltf_context": " position to receive the ball. \nRequiring a high level of technical ability with",
+    "ltc_context": " position to receive the ball.",
+    "ltf_text": "The Ball-Playing Goalkeeper looks to play an active role in their team's build-up play, often moving out of their goal to be in a position to receive the ball. \nRequiring a high level of technical ability with the ball at their feet, the Ball-Playing Goalkeeper looks to act as an additional outfield player at times in order to help their team play through an opposition press.[%team#1-hidden]",
+    "ltc_text": "The Ball-Playing Goalkeeper looks to play an active role in their team's build-up play, often moving out of their goal to be in a position to receive the ball."
+   },
+   {
+    "key": 690524,
+    "first_diff_pos": 197,
+    "ltf_context": "rogress the ball up the pitch. \nDefensively, they look to be in a position where",
+    "ltc_context": "rogress the ball up the pitch.",
+    "ltf_text": "The two principal tasks of the Ball-Playing Centre-Back are to provide protection to the team whilst also playing line-breaking passes and through balls from deep to progress the ball up the pitch. \nDefensively, they look to be in a position where they can be ready to react quickly to attacking threats if their team loses the ball. Offensively, they also look to carry the ball forward when they have the opportunity to do so.[%team#1-hidden]",
+    "ltc_text": "The two principal tasks of the Ball-Playing Centre-Back are to provide protection to the team whilst also playing line-breaking passes and through balls from deep to progress the ball up the pitch."
+   },
+   {
+    "key": 690525,
+    "first_diff_pos": 173,
+    "ltf_context": " when the ball is turned over. \nHowever, especially for more aggressive tactics,",
+    "ltc_context": " when the ball is turned over.",
+    "ltf_text": "The main job of the Centre-Back is to provide protection to the team, being in a position where they can be ready to react to attacking threats when the ball is turned over. \nHowever, especially for more aggressive tactics, they must also possess the composure to be able to help the team maintain possession and lay off simple passes to more creative players.[%team#1-hidden]",
+    "ltc_text": "The main job of the Centre-Back is to provide protection to the team, being in a position where they can be ready to react to attacking threats when the ball is turned over."
+   },
+   {
+    "key": 690526,
+    "first_diff_pos": 235,
+    "ltf_context": "e with the ball at their feet. \nWhen put under pressure, they will try their bes",
+    "ltc_context": "e with the ball at their feet.",
+    "ltf_text": "The No-Nonsense Centre-Back is focused on being the last outfield protection a team has, being in a position to be ready to defend at any moment, while also looking to minimize the amount of risks they take with the ball at their feet. \nWhen put under pressure, they will try their best to avoid giving the ball away in a dangerous position, being more willing to clear their lines or play a safer pass.[%team#1-hidden]",
+    "ltc_text": "The No-Nonsense Centre-Back is focused on being the last outfield protection a team has, being in a position to be ready to defend at any moment, while also looking to minimize the amount of risks they take with the ball at their feet."
+   },
+   {
+    "key": 690527,
+    "first_diff_pos": 183,
+    "ltf_context": " when the ball is turned over. \nHowever the Advanced Centre-Back is also a speci",
+    "ltc_context": " when the ball is turned over.",
+    "ltf_text": "The first job of the Advanced Centre-Back is to provide protection to the team, being in a position where they can be ready to react to attacking threats when the ball is turned over. \nHowever the Advanced Centre-Back is also a specialist role, acting as a central defender during deep build-up before then moving forward into a defensive midfield position as their team progresses play up the pitch. Because of this, the role requires exceptional technical and mental skills that you'd typically expect of a midfield player. \nElsewhere in defence, it's important to ensure the team has sufficient coverage at centre-back, typically through the use of an Inverted Full-Back.[%team#1-hidden]",
+    "ltc_text": "The first job of the Advanced Centre-Back is to provide protection to the team, being in a position where they can be ready to react to attacking threats when the ball is turned over."
+   },
+   {
+    "key": 690529,
+    "first_diff_pos": 264,
+    "ltf_context": " the final third of the pitch. \nBecause of their attacking role, it's important ",
+    "ltc_context": " the final third of the pitch.",
+    "ltf_text": "The Overlapping Centre-Back combines the responsibilities of a Centre-Back and a Winger, looking to provide protection to the team during early phases of attack, while also getting into crossing positions by making overlapping runs in the final third of the pitch. \nBecause of their attacking role, it's important to ensure there's sufficient defensive coverage elsewhere in the team to cover for them.[%team#1-hidden]",
+    "ltc_text": "The Overlapping Centre-Back combines the responsibilities of a Centre-Back and a Winger, looking to provide protection to the team during early phases of attack, while also getting into crossing positions by making overlapping runs in the final third of the pitch."
+   },
+   {
+    "key": 690530,
+    "first_diff_pos": 208,
+    "ltf_context": "acks overload the final third. \nAlthough primarily a defensive player, they must",
+    "ltc_context": "acks overload the final third.",
+    "ltf_text": "The Full-Back is a key player in modern football, having to supplement their traditional defensive duties with overlapping runs down the wing to support forward play and help attacks overload the final third. \nAlthough primarily a defensive player, they must be prepared to get forward at times when the team needs extra width.[%team#1-hidden]",
+    "ltc_text": "The Full-Back is a key player in modern football, having to supplement their traditional defensive duties with overlapping runs down the wing to support forward play and help attacks overload the final third."
+   },
+   {
+    "key": 690531,
+    "first_diff_pos": 132,
+    "ltf_context": "al defender during the attack. \nOften used by teams to provide additional protec",
+    "ltc_context": "al defender during the attack.",
+    "ltf_text": "The Inside Full-Back is a player whose specialist role involves moving inside to become an extra central defender during the attack. \nOften used by teams to provide additional protection against counter-attacks, the Inside Full-Back will initially position as a traditional Full-Back would during early build-up, before tucking inside to act as an additional Centre-Back as their team progresses play up the pitch.[%team#1-hidden]",
+    "ltc_text": "The Inside Full-Back is a player whose specialist role involves moving inside to become an extra central defender during the attack."
+   },
+   {
+    "key": 690532,
+    "first_diff_pos": 243,
+    "ltf_context": " when the ball is turned over. \nBecause of these central movements, the Inside W",
+    "ltc_context": " when the ball is turned over.",
+    "ltf_text": "Looking to move into central areas of the pitch as their team progresses with the ball, the Inside Wing-Back supports central passing networks, as well as providing vital protection against central counter-attacks when the ball is turned over. \nBecause of these central movements, the Inside Wing-Back will rarely be looking to make overlapping attacking runs or playing crosses in from near the byline. Instead, they look to behave more closely to a defensive midfielder.[%team#1-hidden]",
+    "ltc_text": "Looking to move into central areas of the pitch as their team progresses with the ball, the Inside Wing-Back supports central passing networks, as well as providing vital protection against central counter-attacks when the ball is turned over."
+   },
+   {
+    "key": 690533,
+    "first_diff_pos": 212,
+    "ltf_context": "ainst central counter-attacks. \nHowever, the Playmaking Wing-Back is also expect",
+    "ltc_context": "ainst central counter-attacks.",
+    "ltf_text": "Similarly to the Inverted Wing-Back, the Playmaking Wing-Back will try to move into central areas of the pitch to support central passing networks whilst offering vital protection against central counter-attacks. \nHowever, the Playmaking Wing-Back is also expected to act as a central hub of the team's passing play, playing progressive passes, through balls, and dangerous crosses into the box. The role has much more empthasis on the player getting time on the ball and creating chances, which means they require a very high level of technical ability in order to be effective in it.[%team#1-hidden]",
+    "ltc_text": "Similarly to the Inverted Wing-Back, the Playmaking Wing-Back will try to move into central areas of the pitch to support central passing networks whilst offering vital protection against central counter-attacks."
+   },
+   {
+    "key": 690534,
+    "first_diff_pos": 123,
+    "ltf_context": "he team throughout the attack. \nDuring deep build-up, the Wing-Back looks to pos",
+    "ltc_context": "he team throughout the attack.",
+    "ltf_text": "The Wing-Back combines the responsibilities of a Full-Back and a Winger, providing width to the team throughout the attack. \nDuring deep build-up, the Wing-Back looks to position alongside the defence to offer a passing option. However, as play progresses up the pitch, they are expected to get forward to join the attack, often making supporting runs in the final third.[%team#1-hidden]",
+    "ltc_text": "The Wing-Back combines the responsibilities of a Full-Back and a Winger, providing width to the team throughout the attack."
+   },
+   {
+    "key": 690535,
+    "first_diff_pos": 134,
+    "ltf_context": " and wide as much as possible. \nAs their team are building play from deep, the A",
+    "ltc_context": " and wide as much as possible.",
+    "ltf_text": "With more aggressive positioning than a traditional Wing-Back, the Advanced Wing-Back looks to play high and wide as much as possible. \nAs their team are building play from deep, the Advanced Wing-Back doesn't drop back alongside their defenders; instead, they maintain a higher position up the pitch more akin to how a wide midfielder would. As play progresses up the pitch, they are expected to get forward to join the attack, often making supporting runs in the final third.[%team#1-hidden]",
+    "ltc_text": "With more aggressive positioning than a traditional Wing-Back, the Advanced Wing-Back looks to play high and wide as much as possible."
+   },
+   {
+    "key": 690536,
+    "first_diff_pos": 157,
+    "ltf_context": "rom counter-attacking threats. \nIn possession, the Defensive Midfielder aims to ",
+    "ltc_context": "rom counter-attacking threats.",
+    "ltf_text": "The Defensive Midfielder's main responsibility is to position themselves in front of the team's defence and help protect them from counter-attacking threats. \nIn possession, the Defensive Midfielder aims to be the team's link between defence and attack, playing simple passes to help retain possession and to progress the play.[%team#1-hidden]",
+    "ltc_text": "The Defensive Midfielder's main responsibility is to position themselves in front of the team's defence and help protect them from counter-attacking threats."
+   },
+   {
+    "key": 690537,
+    "first_diff_pos": 167,
+    "ltf_context": "n additional central defender. \nThey are typically used by teams with two centra",
+    "ltc_context": "n additional central defender.",
+    "ltf_text": "A defensive midfielder who looks to drop into their team's defensive line as they progress the ball up the pitch, the Half-Back acts as an additional central defender. \nThey are typically used by teams with two central defenders in their in-possession formation so as to ensure that they have three players at the back in the event that the opposition starts a counter-attack. This can also make the team more press-resistant, particularly against teams that press with a front two. \nWhen used centrally, the Half Back will drop between their team's central defenders. However, when used in side defensive midfield positions, the Half Back will drop to one side of their central defenders as either a RCB or LCB.[%team#1-hidden]",
+    "ltc_text": "A defensive midfielder who looks to drop into their team's defensive line as they progress the ball up the pitch, the Half-Back acts as an additional central defender."
+   },
+   {
+    "key": 690538,
+    "first_diff_pos": 152,
+    "ltf_context": "ild-up and in the final third. \nDuring build-up, they are positioned as a tradit",
+    "ltc_context": "ild-up and in the final third.",
+    "ltf_text": "The non-stop dynamism of the Box-to-Box Midfielder enables them to contribute greatly to both attacking play during the build-up and in the final third. \nDuring build-up, they are positioned as a traditional defensive midfield player, offering passing options to help progress the play forward. During the latter phases of attack, they surge towards the final third in order to operate more like an attacking midfielder, arriving into the box to get on the end of crosses and pullbacks, as well as providing a threat from the edge of the box. \nBecause of the amount ground they are asked to cover on the pitch, the role requires very high work rate and energy levels.[%team#1-hidden]",
+    "ltc_text": "The non-stop dynamism of the Box-to-Box Midfielder enables them to contribute greatly to both attacking play during the build-up and in the final third."
+   },
+   {
+    "key": 690539,
+    "first_diff_pos": 136,
+    "ltf_context": "d advanced areas of the pitch. \nWhen their team are building from the back, the ",
+    "ltc_context": "d advanced areas of the pitch.",
+    "ltf_text": "The Box-to-Box Playmaker is the heartbeat of their team, looking to be a creative outlet from both deep and advanced areas of the pitch. \nWhen their team are building from the back, the Box-to-Box Playmaker will drop deep and look to be the creative link between defence and attack, much like a Deep-Lying Playmaker. However, as play progresses up the pitch, the Box-to-Box Playmaker will move up to an attacking midfield position and look to be the creative spark in the final third, similar to how an Advanced Playmaker would. \nBecause of the all-action nature of the role, the Box-to-Box Playmaker requires higher stamina levels than other playmaker roles in order to be able to cover the full length of the pitch.[%team#1-hidden]",
+    "ltc_text": "The Box-to-Box Playmaker is the heartbeat of their team, looking to be a creative outlet from both deep and advanced areas of the pitch."
+   },
+   {
+    "key": 690540,
+    "first_diff_pos": 181,
+    "ltf_context": "ositioned higher up the pitch. \nAlthough primarily a creative player, the Deep-L",
+    "ltc_context": "ositioned higher up the pitch.",
+    "ltf_text": "Operating in the space between the defence and the midfield, the Deep-Lying Playmaker aims to initiate attacking moves via pinpoint passes to players positioned higher up the pitch. \nAlthough primarily a creative player, the Deep-Lying Playmaker also has to be competent in the art of defence as they will often be one of the team's deepest midfield players when the ball is turned over in attack.[%team#1-hidden]",
+    "ltc_text": "Operating in the space between the defence and the midfield, the Deep-Lying Playmaker aims to initiate attacking moves via pinpoint passes to players positioned higher up the pitch."
+   },
+   {
+    "key": 690542,
+    "first_diff_pos": 189,
+    "ltf_context": "itiate attacks for their team. \nDuring earlier phases of attack, the Midfield Pl",
+    "ltc_context": "itiate attacks for their team.",
+    "ltf_text": "The Midfield Playmaker operates as a creative link between defence and attack, looking to play progressive passes and killer balls to attacking teammates to initiate attacks for their team. \nDuring earlier phases of attack, the Midfield Playmaker is positioned in central midfield, making themselves available to receive progressive passes from their defenders and defensive midfielders. They then try to push up into an attacking midfield position as their team enters the final third.[%team#1-hidden]",
+    "ltc_text": "The Midfield Playmaker operates as a creative link between defence and attack, looking to play progressive passes and killer balls to attacking teammates to initiate attacks for their team."
+   },
+   {
+    "key": 690543,
+    "first_diff_pos": 190,
+    "ltf_context": "en the defence and the attack. \nAs they operate wider than traditional central m",
+    "ltc_context": "en the defence and the attack.",
+    "ltf_text": "Typically utilised at the side of a midfield duo or trio, the Wide Central Midfielder's responsiblities lie in providing an industrious and versatile link between the defence and the attack. \nAs they operate wider than traditional central midfield players, they make themselves a better option for diagonal passes or switches from the opposing flank in order to progress the play around the opposition press.[%team#1-hidden]",
+    "ltc_text": "Typically utilised at the side of a midfield duo or trio, the Wide Central Midfielder's responsiblities lie in providing an industrious and versatile link between the defence and the attack."
+   },
+   {
+    "key": 690544,
+    "first_diff_pos": 182,
+    "ltf_context": " of space as much as possible. \nRequiring excellent passing, dribbling and shoot",
+    "ltc_context": " of space as much as possible.",
+    "ltf_text": "An offensive role which looks to operate between the opposition defensive and midfield line, the Attacking Midfielder looks to receive passes in pockets of space as much as possible. \nRequiring excellent passing, dribbling and shooting abilities, their role is to constantly look to fashion chances for themselves and others in the final third.[%team#1-hidden]",
+    "ltc_text": "An offensive role which looks to operate between the opposition defensive and midfield line, the Attacking Midfielder looks to receive passes in pockets of space as much as possible."
+   },
+   {
+    "key": 690546,
+    "first_diff_pos": 377,
+    "ltf_context": "their own space to operate in. \nNot only does the Inside Winger look to combine ",
+    "ltc_context": "their own space to operate in.",
+    "ltf_text": "Frequently aiming to drift inside into the half-spaces as their team attacks, the Inside Winger looks to receive the ball in more central areas of the pitch, while also creating space out wide for overlapping teammates. The role is usually combined with an attacking full-back or wing-back that looks to hug the sideline so that both players have their own space to operate in. \nNot only does the Inside Winger look to combine with an overlapping teammate, but they also look to provide dangerous passes and crosses themselves from closer to the box than a traditional winger.[%team#1-hidden]",
+    "ltc_text": "Frequently aiming to drift inside into the half-spaces as their team attacks, the Inside Winger looks to receive the ball in more central areas of the pitch, while also creating space out wide for overlapping teammates. The role is usually combined with an attacking full-back or wing-back that looks to hug the sideline so that both players have their own space to operate in."
+   },
+   {
+    "key": 690547,
+    "first_diff_pos": 234,
+    "ltf_context": "ller balls and create chances. \nComing in from the wing allows the Playmaking Wi",
+    "ltc_context": "ller balls and create chances.",
+    "ltf_text": "The Playmaking Winger will act as the team's primary source of creativity, starting from a wide position during their team's build-up phase before later drifting inside to find space from which to play killer balls and create chances. \nComing in from the wing allows the Playmaking Winger to escape congested central midfield areas, and can result in them finding open pockets of space in the half-spaces as they move inside.[%team#1-hidden]",
+    "ltc_text": "The Playmaking Winger will act as the team's primary source of creativity, starting from a wide position during their team's build-up phase before later drifting inside to find space from which to play killer balls and create chances."
+   },
+   {
+    "key": 690548,
+    "first_diff_pos": 278,
+    "ltf_context": "e chances for their teammates. \nDue to their wide positioning, the Winger is oft",
+    "ltc_context": "e chances for their teammates.",
+    "ltf_text": "Providing width throughout the attack, the Winger stretches the opposition defence by attacking from close to the sidelines. The role aims to provide support to their team's forwards, playing dangerous passes and crosses in the final third to create chances for their teammates. \nDue to their wide positioning, the Winger is often found in one-on-one situations against the opposition full-back, which allows them to make effective use of their dribbling skills.[%team#1-hidden]",
+    "ltc_text": "Providing width throughout the attack, the Winger stretches the opposition defence by attacking from close to the sidelines. The role aims to provide support to their team's forwards, playing dangerous passes and crosses in the final third to create chances for their teammates."
+   },
+   {
+    "key": 690549,
+    "first_diff_pos": 120,
+    "ltf_context": "h their team's wide attackers. \nPlayers in the role are encouraged to make attac",
+    "ltc_context": "h their team's wide attackers.",
+    "ltf_text": "The Channel Midfielder looks to make supporting runs into wide areas, often linking up with their team's wide attackers. \nPlayers in the role are encouraged to make attacking runs into the channels behind the opposition defence, looking to get into a dangerous crossing position and providing underlaps for their wide teammates.[%team#1-hidden]",
+    "ltc_text": "The Channel Midfielder looks to make supporting runs into wide areas, often linking up with their team's wide attackers."
+   },
+   {
+    "key": 690550,
+    "first_diff_pos": 255,
+    "ltf_context": "o both create and score goals. \nBecause of the freedom they're allowed, the Free",
+    "ltc_context": "o both create and score goals.",
+    "ltf_text": "A player with a Free Role is given full creative license, allowing them to roam from their position to create attacking opportunities for their team whilst also being encouraged to take more risks with the ball in an effort to both create and score goals. \nBecause of the freedom they're allowed, the Free Role is less likely to follow the team's explicit instructions and may break the team's structure at times. However, their unpredictability and creativity can help to unlock defences for their team.[%team#1-hidden]",
+    "ltc_text": "A player with a Free Role is given full creative license, allowing them to roam from their position to create attacking opportunities for their team whilst also being encouraged to take more risks with the ball in an effort to both create and score goals."
+   },
+   {
+    "key": 690551,
+    "first_diff_pos": 74,
+    "ltf_context": "am's main goalscoring threats. \nIn early phases of attack, the Second Striker po",
+    "ltc_context": "am's main goalscoring threats.",
+    "ltf_text": "The Second Striker operates as one of the team's main goalscoring threats. \nIn early phases of attack, the Second Striker positions themselves between the opposition midfield and defence in pockets of space. However, as play progresses up the pitch, they aggressively push up into the forward line in order to get into goalscoring positions as the ball moves into the final third. \nAs the name implies, the Second Striker is most commonly utilised in formations with a lone forward.[%team#1-hidden]",
+    "ltc_text": "The Second Striker operates as one of the team's main goalscoring threats."
+   },
+   {
+    "key": 690552,
+    "first_diff_pos": 248,
+    "ltf_context": "re central areas of the pitch. \nAs with the Wide Forward, the Inside Forward is ",
+    "ltc_context": "re central areas of the pitch.",
+    "ltf_text": "The Inside Forward is a wide role that aims to frequently drift inside into the half-spaces as their team attacks to help open up space for overlapping full-backs, as well as being in position to receive the ball in more central areas of the pitch. \nAs with the Wide Forward, the Inside Forward is also primarily an offensive role in the final third. focused on attacking the opposition's penalty box and making dangerous runs behind their defence in order to get into goalscoring positions. \nThe role works best when combined with an attacking full-back or wing-back that looks to hug the sideline.[%team#1-hidden]",
+    "ltc_text": "The Inside Forward is a wide role that aims to frequently drift inside into the half-spaces as their team attacks to help open up space for overlapping full-backs, as well as being in position to receive the ball in more central areas of the pitch."
+   },
+   {
+    "key": 690553,
+    "first_diff_pos": 163,
+    "ltf_context": "ttack from near the sidelines. \nWhere they differ is that the Wide Forward is pr",
+    "ltc_context": "ttack from near the sidelines.",
+    "ltf_text": "As with the Winger, the Wide Forward is expected to provide width throughout the attack so as to stretch the opposition defence and attack from near the sidelines. \nWhere they differ is that the Wide Forward is primarily an offensive role in the final third, focused on attacking the opposition's penalty box and making dangerous runs behind their defence in order to get into goalscoring positions.[%team#1-hidden]",
+    "ltc_text": "As with the Winger, the Wide Forward is expected to provide width throughout the attack so as to stretch the opposition defence and attack from near the sidelines."
+   },
+   {
+    "key": 690554,
+    "first_diff_pos": 135,
+    "ltf_context": " to spearhead attacking moves. \nTheir primary duty is to be the focal point of a",
+    "ltc_context": " to spearhead attacking moves.",
+    "ltf_text": "The Centre Forward, also typically known as the classic 'Number 9', is expected to lead the line and look to spearhead attacking moves. \nTheir primary duty is to be the focal point of attacking moves, being required to both score and create goals for their team.[%team#1-hidden]",
+    "ltc_text": "The Centre Forward, also typically known as the classic 'Number 9', is expected to lead the line and look to spearhead attacking moves."
+   },
+   {
+    "key": 690555,
+    "first_diff_pos": 169,
+    "ltf_context": "o the channels for their team. \nWhen their team are attacking, the Channel Forwa",
+    "ltc_context": "o the channels for their team.",
+    "ltf_text": "A high-energy role, the Channel Forward looks to constantly be a thorn in opposition defenders' sides, regularly making supporting runs into the channels for their team. \nWhen their team are attacking, the Channel Forward looks to be a constant runner for their team, offering an outlet for direct balls down the channels or ones played in behind, using their pace and tenacity to test the opposition defence.[%team#1-hidden]",
+    "ltc_text": "A high-energy role, the Channel Forward looks to constantly be a thorn in opposition defenders' sides, regularly making supporting runs into the channels for their team."
+   },
+   {
+    "key": 690557,
+    "first_diff_pos": 190,
+    "ltf_context": "nced Playmaker for their team. \nThe purpose of this is that it creates a tactica",
+    "ltc_context": "nced Playmaker for their team.",
+    "ltf_text": "An unconventional centre forward, the False Nine regularly drops between the lines of the opposition's defence and midfield, looking to act similarly to an Advanced Playmaker for their team. \nThe purpose of this is that it creates a tactical problem for opposing central defenders who can either choose to follow them (leaving space in behind) or leave them to have time and space to dribble or pick out a pass. \nBecause of these movements it's often important to pair a False Nine with teammates who regularly look to make runs into goalscoring positions, such as a Second Striker, Inside Forward or Wide Forward.[%team#1-hidden]",
+    "ltc_text": "An unconventional centre forward, the False Nine regularly drops between the lines of the opposition's defence and midfield, looking to act similarly to an Advanced Playmaker for their team."
+   },
+   {
+    "key": 690558,
+    "first_diff_pos": 132,
+    "ltf_context": "o through balls from midfield. \nRequiring excellent off the ball movement to be ",
+    "ltc_context": "o through balls from midfield.",
+    "ltf_text": "The Poacher sits on the shoulder of the last defender, looking to break the defensive line and run onto through balls from midfield. \nRequiring excellent off the ball movement to be effective in the role, the Poacher is expected to be the team's main source of goals. Their focus on scoring goals is so extreme that they rarely offer much help in constructing moves or linking play, instead remaining in central areas, sniffing out opportunities in and around the box.[%team#1-hidden]",
+    "ltc_text": "The Poacher sits on the shoulder of the last defender, looking to break the defensive line and run onto through balls from midfield."
+   },
+   {
+    "key": 690559,
+    "first_diff_pos": 354,
+    "ltf_context": "o their surrounding teammates. \nIn the final third, they look to get on to the e",
+    "ltc_context": "o their surrounding teammates.",
+    "ltf_text": "Heavily utilising their physicality and height to disrupt the opposition's defence and create goalscoring opportunities for their team, the Target Forward is typically the team's attacking outlet during the build-up phase, and are often the target of longer passes and clearances that they knock down, flick on, or lay off to their surrounding teammates. \nIn the final third, they look to get on to the end of crosses into the box, using their aerial prowess to be a goalscoring threat.[%team#1-hidden]",
+    "ltc_text": "Heavily utilising their physicality and height to disrupt the opposition's defence and create goalscoring opportunities for their team, the Target Forward is typically the team's attacking outlet during the build-up phase, and are often the target of longer passes and clearances that they knock down, flick on, or lay off to their surrounding teammates."
+   },
+   {
+    "key": 691430,
+    "first_diff_pos": 2,
+    "ltf_context": "[%person#1-He] has managed to develop some new trait",
+    "ltc_context": "[%male#1-He] has managed to develop some new traits:",
+    "ltf_text": "[%person#1-He] has managed to develop some new traits:",
+    "ltc_text": "[%male#1-He] has managed to develop some new traits:"
+   },
+   {
+    "key": 691431,
+    "first_diff_pos": 2,
+    "ltf_context": "[%person#1-He] has managed to develop a new trait:",
+    "ltc_context": "[%male#1-He] has managed to develop a new trait:",
+    "ltf_text": "[%person#1-He] has managed to develop a new trait:",
+    "ltc_text": "[%male#1-He] has managed to develop a new trait:"
+   },
+   {
+    "key": 691447,
+    "first_diff_pos": 13,
+    "ltf_context": "Nationality[%person#1-hidden]",
+    "ltc_context": "Nationality[%male#1-hidden]",
+    "ltf_text": "Nationality[%person#1-hidden]",
+    "ltc_text": "Nationality[%male#1-hidden]"
+   },
+   {
+    "key": 692046,
+    "first_diff_pos": 2,
+    "ltf_context": "[%person#1-He] has performed okay in training lately",
+    "ltc_context": "[%male#1-He] has performed okay in training lately a",
+    "ltf_text": "[%person#1-He] has performed okay in training lately and has shown an improvement in [%person#1-his] game.",
+    "ltc_text": "[%male#1-He] has performed okay in training lately and has shown an improvement in [%male#1-his] game."
+   },
+   {
+    "key": 692228,
+    "first_diff_pos": 15,
+    "ltf_context": "National Team[%person#1-hidden]",
+    "ltc_context": "National Team[%male#1-hidden]",
+    "ltf_text": "National Team[%person#1-hidden]",
+    "ltc_text": "National Team[%male#1-hidden]"
+   },
+   {
+    "key": 695888,
+    "first_diff_pos": 26,
+    "ltf_context": "Recognised in own Nation[%person#1-hidden]",
+    "ltc_context": "Recognised in own Nation[%male#1-hidden]",
+    "ltf_text": "Recognised in own Nation[%person#1-hidden]",
+    "ltc_text": "Recognised in own Nation[%male#1-hidden]"
+   },
+   {
+    "key": 704959,
+    "first_diff_pos": 183,
+    "ltf_context": " when the ball is turned over. \nHowever the Advanced Centre-Back is also a speci",
+    "ltc_context": " when the ball is turned over.",
+    "ltf_text": "The first job of the Advanced Centre-Back is to provide protection to the team, being in a position where they can be ready to react to attacking threats when the ball is turned over. \nHowever the Advanced Centre-Back is also a specialist role, acting as a central defender during deep build-up before then moving forward into a defensive midfield position as their team progresses play up the pitch. Because of this, the role requires exceptional technical and mental skills that you'd typically expect of a midfield player. \nElsewhere in defence, it's important to ensure the team has sufficient coverage at centre-back, typically through the use of an Inverted Full-Back.",
+    "ltc_text": "The first job of the Advanced Centre-Back is to provide protection to the team, being in a position where they can be ready to react to attacking threats when the ball is turned over."
+   },
+   {
+    "key": 708716,
+    "first_diff_pos": 7,
+    "ltf_context": "Player is encouraged to be aggressive and proactive in tr",
+    "ltc_context": "Player will take up a higher starting position when the o",
+    "ltf_text": "Player is encouraged to be aggressive and proactive in trying to win the ball back.",
+    "ltc_text": "Player will take up a higher starting position when the opposition have the ball near their own goal, to be better placed to press them further up the pitch."
+   },
+   {
+    "key": 709882,
+    "first_diff_pos": 2,
+    "ltf_context": "[%person#1-surname] will get straight to work with t",
+    "ltc_context": "[%male#1-surname] will get straight to work with the",
+    "ltf_text": "[%person#1-surname] will get straight to work with the [%comp#1-short] fast approaching and the hopes of a nation rest on [%person#1-his] shoulders.",
+    "ltc_text": "[%male#1-surname] will get straight to work with the [%comp#1-short] fast approaching and the hopes of a nation rest on [%male#1-his] shoulders."
+   },
+   {
+    "key": 721323,
+    "first_diff_pos": 11,
+    "ltf_context": "[%person#2] form will start being tracked if added to [%perso",
+    "ltc_context": "[%person#2]{s} form will start being tracked if added to [%pe",
+    "ltf_text": "[%person#2] form will start being tracked if added to [%person#1-your] shortlist",
+    "ltc_text": "[%person#2]{s} form will start being tracked if added to [%person#1-your] shortlist"
+   },
+   {
+    "key": 721787,
+    "first_diff_pos": 240,
+    "ltf_context": "tack when the ball turns over. \nAs the opposition progresses play, the Inside Ou",
+    "ltc_context": "tack when the ball turns over.",
+    "ltf_text": "As an Inside Outlet, the Winger is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over. \nAs the opposition progresses play, the Inside Outlet also looks to drift into central areas. This allows them to start counter-attacks from the half-spaces, usually with the aim to receive direct passes between the lines.[%team#1-hidden]",
+    "ltc_text": "As an Inside Outlet, the Winger is asked to avoid tracking back to help out the Full-Back behind them as much, instead looking to hold their position more in order to be in a dangerous position for a counter-attack when the ball turns over."
+   }
+  ],
+  "ltf_only_keys": [
+   227949,
+   252522,
+   252524,
+   252526,
+   252528,
+   252532,
+   252534,
+   252536,
+   252681,
+   270138,
+   393166,
+   419794,
+   419795,
+   419796,
+   419798,
+   421068,
+   433834,
+   441141,
+   441143,
+   441145,
+   461312,
+   461313,
+   497133,
+   507825,
+   512678,
+   539203,
+   542292,
+   542293,
+   542294,
+   542295,
+   542296,
+   553309,
+   561002,
+   561004,
+   561006,
+   598830,
+   630527,
+   635269,
+   635271,
+   637467,
+   637468,
+   637469,
+   637470,
+   648473,
+   652664,
+   652665,
+   652666,
+   652667,
+   686793,
+   696469,
+   696470,
+   699663,
+   699664,
+   699665,
+   699666,
+   707836,
+   707841,
+   711410,
+   711414,
+   711418,
+   717026,
+   717027,
+   717030,
+   717031,
+   719778,
+   721448,
+   721451,
+   721452,
+   721453,
+   721454,
+   721455,
+   721456,
+   721460,
+   721461,
+   721462,
+   721463,
+   721464,
+   721465,
+   721739,
+   721741,
+   721742,
+   721743
+  ],
+  "ltf_only_samples": [
+   {
+    "key": 227949,
+    "text": "Level Of Discipline"
+   },
+   {
+    "key": 252522,
+    "text": "One On Ones"
+   },
+   {
+    "key": 252524,
+    "text": "Positioning"
+   },
+   {
+    "key": 252526,
+    "text": "Shot Stopping"
+   },
+   {
+    "key": 252528,
+    "text": "Handling"
+   },
+   {
+    "key": 252532,
+    "text": "Organising"
+   },
+   {
+    "key": 252534,
+    "text": "Kicking"
+   },
+   {
+    "key": 252536,
+    "text": "Throwing"
+   },
+   {
+    "key": 252681,
+    "text": "None"
+   },
+   {
+    "key": 270138,
+    "text": "[%team#1-short] have made a non-negotiable offer worth an initial [%cash#1-long-roundtiny] for [%person#1]."
+   }
+  ],
+  "ltc_only_keys": [
+   270128,
+   338079,
+   380682,
+   383546,
+   389808,
+   409476,
+   465160,
+   465161,
+   465162,
+   465163,
+   465164,
+   465165,
+   493769,
+   496063,
+   538996,
+   560150,
+   560189,
+   560190,
+   561592,
+   589904,
+   603132,
+   603133,
+   721830,
+   721831,
+   721832,
+   721833,
+   721834,
+   721835,
+   721836,
+   721837,
+   721838,
+   721839,
+   721840,
+   721841,
+   721842,
+   721843,
+   721844,
+   721845,
+   721846,
+   721847,
+   721848,
+   721849,
+   721850,
+   721851,
+   721852,
+   721853,
+   721854,
+   721855,
+   721856,
+   721857,
+   721858,
+   721859,
+   721860,
+   721861,
+   721862,
+   721863,
+   721864,
+   721865,
+   721866,
+   721867,
+   721868,
+   721869,
+   721870,
+   721871,
+   721872,
+   721873,
+   721874,
+   721875,
+   721876,
+   721877,
+   721878,
+   721879,
+   721880,
+   721881,
+   721882,
+   721883,
+   721884,
+   721885,
+   721886,
+   721887,
+   721888,
+   721889,
+   721890,
+   721891,
+   721892,
+   721893,
+   721894,
+   721895,
+   721896,
+   721897,
+   721898,
+   721899,
+   721900,
+   721901,
+   721902,
+   721903,
+   721904,
+   721905,
+   721906,
+   721907,
+   721908,
+   721909,
+   721910,
+   721911,
+   721912,
+   721913,
+   721914,
+   721915,
+   721916,
+   721917,
+   721918,
+   721919,
+   721920,
+   721921,
+   721922,
+   721923,
+   721924,
+   721925,
+   721926,
+   721927,
+   721928,
+   721929,
+   721930,
+   721931,
+   721932,
+   721933,
+   721934,
+   721935,
+   721936,
+   721937,
+   721938,
+   721939,
+   721940,
+   721941,
+   721942,
+   721943,
+   721944,
+   721945,
+   721946,
+   721947,
+   721948,
+   721949,
+   721950,
+   721951,
+   721952,
+   721953,
+   721954,
+   721955,
+   721956,
+   721957,
+   721958,
+   721959,
+   721960,
+   721961,
+   721962,
+   721963,
+   721964,
+   721965,
+   721966,
+   721967,
+   721968,
+   721969,
+   721970,
+   721971,
+   721972,
+   721973,
+   721974,
+   721975,
+   721976,
+   721977,
+   721978,
+   721979,
+   721980,
+   721981,
+   721982,
+   721983,
+   721984,
+   721985,
+   721986,
+   721987,
+   721988,
+   721989,
+   721990,
+   721991,
+   721992,
+   721993,
+   721994,
+   721995,
+   721996,
+   721997,
+   721998,
+   721999,
+   722011,
+   722012,
+   722013,
+   722014,
+   722015,
+   722016,
+   722017,
+   722018,
+   722019,
+   722020,
+   722021,
+   722022,
+   722023,
+   722024,
+   722025,
+   722026,
+   722027,
+   722028,
+   722029,
+   722030,
+   722031,
+   722032,
+   722033,
+   722034,
+   722035,
+   722036,
+   722037,
+   722038,
+   722039,
+   722040,
+   722041,
+   722042,
+   722043,
+   722044,
+   722045,
+   722046,
+   722047,
+   722048,
+   722049,
+   722050,
+   722051,
+   722052,
+   722053,
+   722054,
+   722055,
+   722057,
+   722058,
+   722059,
+   722060,
+   722061,
+   722062,
+   722063,
+   722064,
+   722065,
+   722066,
+   722067,
+   722068,
+   722069,
+   722070,
+   722071,
+   722072,
+   722073,
+   722074,
+   722075,
+   722076,
+   722077,
+   722078,
+   722079,
+   722080,
+   722097,
+   722098,
+   722099,
+   722100,
+   722101,
+   722102,
+   722103,
+   722104,
+   722105,
+   722106,
+   722107,
+   722108,
+   722109,
+   722110,
+   722111,
+   722112,
+   722113,
+   722114,
+   722115,
+   722116,
+   722117,
+   722118,
+   722121,
+   722122,
+   722123,
+   722125
+  ],
+  "ltc_only_samples": [
+   {
+    "key": 270128,
+    "text": "[%team#1-short] have offered a contract to [%person#1]."
+   },
+   {
+    "key": 338079,
+    "text": "Regions"
+   },
+   {
+    "key": 380682,
+    "text": "Left: "
+   },
+   {
+    "key": 383546,
+    "text": "Make Budget Adjustment"
+   },
+   {
+    "key": 389808,
+    "text": "Any"
+   },
+   {
+    "key": 409476,
+    "text": "Loan"
+   },
+   {
+    "key": 465160,
+    "text": "Maximum contract length restricted by the board due to the club's financial situation"
+   },
+   {
+    "key": 465161,
+    "text": "Maximum contract length restricted by the board due to the club's professional status"
+   },
+   {
+    "key": 465162,
+    "text": "Maximum contract length restricted by the board due to the club's current stature"
+   },
+   {
+    "key": 465163,
+    "text": "Maximum contract length restricted by the board due to [%person#1]{s} forthcoming retirement"
+   }
+  ]
+ },
+ "cross_language_tag1_coverage": {
+  "chinese": {
+   "tag1_keys": 198199,
+   "missing_vs_english": [],
+   "missing_count": 0,
+   "extra_vs_english": [],
+   "extra_count": 0
+  },
+  "french": {
+   "tag1_keys": 198199,
+   "missing_vs_english": [],
+   "missing_count": 0,
+   "extra_vs_english": [],
+   "extra_count": 0
+  },
+  "german": {
+   "tag1_keys": 198199,
+   "missing_vs_english": [],
+   "missing_count": 0,
+   "extra_vs_english": [],
+   "extra_count": 0
+  },
+  "russian": {
+   "tag1_keys": 198199,
+   "missing_vs_english": [],
+   "missing_count": 0,
+   "extra_vs_english": [],
+   "extra_count": 0
+  }
+ },
+ "aux_members": {
+  "config_xml": "<record>\r\n\t<boolean id=\"store_resource_list\" value=\"true\"/>\r\n\t<boolean id=\"cache\" value=\"false\"/>\r\n</record>\r\n",
+  "preload_ltp": {
+   "magic": "030170746c2e0400",
+   "header_u32": [
+    4790,
+    453574,
+    0
+   ],
+   "pairs": 4789,
+   "sequence_is_1_to_n": true,
+   "keys_in_english_tag1": 4786,
+   "sample_pairs": [
+    [
+     229448,
+     1
+    ],
+    [
+     320202,
+     2
+    ],
+    [
+     229438,
+     3
+    ],
+    [
+     229446,
+     4
+    ],
+    [
+     229435,
+     5
+    ]
+   ]
+  },
+  "primary_id_mapping": {
+   "lines": 41206,
+   "unique_primary_ids": 41206,
+   "unique_keys": 19199,
+   "keys_subset_of_english_tag1": false,
+   "keys_not_in_english_tag1": [
+    648473
+   ],
+   "sample": [
+    [
+     1,
+     247309
+    ],
+    [
+     2,
+     251345
+    ],
+    [
+     3,
+     335250
+    ],
+    [
+     4,
+     316560
+    ],
+    [
+     8,
+     233089
+    ]
+   ]
+  },
+  "secondary_id_mapping": {
+   "lines": 4809,
+   "id_min": 5,
+   "id_max": 46692,
+   "sample": [
+    [
+     5,
+     "<Purchased [%number#1]>"
+    ],
+    [
+     6,
+     "<Latest application [%date#1-short]>"
+    ],
+    [
+     7,
+     "<£0>"
+    ],
+    [
+     10,
+     "<21>"
+    ],
+    [
+     14,
+     "<MANAGER>"
+    ],
+    [
+     17,
+     "<RELINQUISH>"
+    ]
+   ],
+   "angle_wrapped": 4809
+  },
+  "thankyou_messages": {
+   "lines": 39,
+   "column_counts": {
+    "4": 38,
+    "3": 1
+   },
+   "all_lines": [
+    "USES_NAME,32,Tak,[%male#1-surname]",
+    "USES_NAME,7,Dankjewel,{upper}[%male#1-surname]",
+    "USES_NAME,8,Thank you,[%male#1-surname]",
+    "USES_NAME,10,Merci,[%male#1-surname]",
+    "USES_NAME,11,Danke,[%male#1-surname]",
+    "USES_NAME,12,Ευχαριστούμε τον,[%male#1-surname2]",
+    "USES_NAME,15,Grazie,[%male#1-surname]",
+    "USES_NAME,16,[%male#1-surname],​あ​り​が​と​う",
+    "USES_NAME,17,고맙다,[%male#1-surname]",
+    "USES_NAME,22,Takk,[%male#1-surname]",
+    "USES_NAME,18,Dziękujemy ci,[%male#1-surname]",
+    "USES_NAME,19,Obrigado,[%male#1-surname]",
+    "USES_NAME,21,Спасибо,[%male#1-surname]",
+    "USES_NAME,24,¡Gracias,[%male#1-surname]!",
+    "USES_NAME,1000000,¡Gracias,[%male#1-surname]!",
+    "USES_NAME,2,شكرًا لك يا,[%male#1-surname]",
+    "USES_NAME,4,感​谢,[%male#1-surname]",
+    "USES_NAME,30,Tack,[%male#1-surname]",
+    "USES_NAME,25,[%male#1-surname],çok sağ ol ya",
+    "DOESNT_USE_NAME,32,Tak,chef!",
+    "DOESNT_USE_NAME,7,Bedankt,coach!",
+    "DOESNT_USE_NAME,8,Thank you,boss!",
+    "DOESNT_USE_NAME,10,Merci,coach !",
+    "DOESNT_USE_NAME,11,Danke,Boss!",
+    "DOESNT_USE_NAME,12,Ευχαριστούμε,κόουτς!",
+    "DOESNT_USE_NAME,78,Terima kasih,Bos!",
+    "DOESNT_USE_NAME,15,Grazie,coach!",
+    "DOESNT_USE_NAME,16,ありがとう,監督！",
+    "DOESNT_USE_NAME,17,고맙습니다,감독님!",
+    "DOESNT_USE_NAME,22,Takk,sjef!",
+    "DOESNT_USE_NAME,18,Dzięki,trenerze!",
+    "DOESNT_USE_NAME,19,Obrigado,chefe!",
+    "DOESNT_USE_NAME,21,Спасибо,тренер!",
+    "DOESNT_USE_NAME,24,¡Gracias,coach!",
+    "DOESNT_USE_NAME,1000000,¡Gracias,profe!",
+    "DOESNT_USE_NAME,2,شكرًا,يا كوتش!",
+    "DOESNT_USE_NAME,4,感谢老大！",
+    "DOESNT_USE_NAME,30,Tack,coach!",
+    "DOESNT_USE_NAME,25,Sağ ol,hocam!"
+   ]
+  }
+ },
+ "offset_flag_observations": {
+  "english_count": 1009,
+  "semantics": "未确认（不臆断）",
+  "measurements": {
+   "count": 1009,
+   "unique_keys": 1000,
+   "with_newline": 0,
+   "all_with_newline": 3219,
+   "with_tokens": 424,
+   "samples": [
+    "U20",
+    "Venue",
+    "[%wage#1]",
+    "Team Selection Advice: [%team#2-short]",
+    "[%person#1] sent it left to [%person#2]",
+    "Women's",
+    "The team shown is the eleven players currently on the pitch."
+   ],
+   "keys_in_preload_ltp": 999
+  },
+  "correlations": [
+   "english 1000 个去重 flag 键中 999 个出现在 preload.ltp",
+   "flag 词条含换行数 0（全部词条含换行数 3219）",
+   "内容多为短 UI 标签/属性名/比赛解说（U20、Full Time、Acceleration 等，见 samples）",
+   "各语言 flag 数略有差异 (en 1009 / zh 1010 / fr 1012 / de 1013)，非键的静态属性"
+  ]
+ }
+}

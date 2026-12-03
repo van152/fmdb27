@@ -1,0 +1,15 @@
+DONE type=w3_12_people_roundtrip
+status=complete
+stage1_people_rows=701095
+stage1_people_diff=0
+stage1_basic_rows=701095
+stage1_basic_diff=0
+stage1_people_sha256=a49dc1f2a17a2c561b360bd968726c59384de3f3db143d625b0b63ae9ddb8fac
+stage1_basic_sha256=67595fb9c254cb75aa50d9ca72929a64129613ddbd87fcaea7e4c8fb4c04c13c
+stage2_changed_rows=3
+stage2_people_changed_bytes=10
+stage2_basic_changed_bytes=4
+unicorn_all_ok=True
+L4=0
+timing_sec=116.08
+peak_rss_mb=1102.7

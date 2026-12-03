@@ -657,7 +657,7 @@ def apply_patches(doc, out_dir):
         "description": doc.get("description", ""),
         "created_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "safety": {"out_dir": str(out_dir), "forbidden_blocked": False,
-                   "z_game_root": str(FORBIDDEN_ROOT)},
+                   "protected_roots": [str(p) for p in (cfg.GAME_DIR, cfg.EDITOR_DIR) if isinstance(p, Path)]},
         "original_files": {k: v["original_sha256"] for k, v in file_results.items()},
         "patched_files": {k: v["patched_sha256"] for k, v in file_results.items()},
         "files": file_results,

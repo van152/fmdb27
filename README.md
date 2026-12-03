@@ -17,6 +17,8 @@ This repository contains original tooling and sanitized interoperability metadat
 - FM27 2700 record-level structural checks for ordinal tables, UID/name joins, and history offset grids.
 - Localization token analysis for entity, brace, and angle forms with conservative structural classification.
 - Offline synthetic-byte tests and a fail-closed release cleanliness audit.
+- A sanitized game-engine research toolkit: JSB/FMF/TAC/PKM/BTA/LTF-LTC/UnityFS codecs, IL2CPP v39 metadata and USYM indexing, plus 21 offline track reports.
+- W7–W11 database research tools, IDA-assisted helpers, and an indexed archive of completion reports.
 
 ## Requirements
 
@@ -67,6 +69,9 @@ python scripts/w6_01_db_evolution.py --help
 python scripts/w6_02_ltc_codec.py --help
 python scripts/w6_03_localization_tokens.py --help
 python scripts/w7_01_db2700_reader.py --help
+python scripts/w11_fm27_experiment_solver.py --help
+python tools/game_engine/lib/jsb_codec.py --help
+python tools/game_engine/lib/unityfs_codec.py --help
 ```
 
 The scripts use flat sibling imports and can be run directly from any working directory. Generated data defaults to `.work/` unless `FM27_WORK_DIR` is set.
@@ -81,12 +86,19 @@ python scripts/rebuild_schemas.py --output .work/rebuilt
 
 Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, FM27/FM24 atlas, and the [database evolution and localization format research](docs/FM27_FORMAT_RESEARCH.md). The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
 
+## Research archive
+
+[`docs/FM27_GAME_ENGINE_RESEARCH.md`](docs/FM27_GAME_ENGINE_RESEARCH.md) indexes the engine-side toolkit under `tools/game_engine/` (codecs, verification scripts, track reports and small sanitized evidence). [`docs/W7_W11_PROGRESS.md`](docs/W7_W11_PROGRESS.md) summarizes the database research that followed the W6 baseline; its reports live in `reports/research/`. IDA-dependent helpers are isolated in `tools/reverse_engineering/` and require user-supplied databases.
+
+No game assets, installation paths, decompiler output, or large generated databases are distributed. All such inputs stay with the user and are configured through environment variables.
+
 ## Validation
 
 ```bash
 python -m unittest discover -s tests -v
 python scripts/audit_oss_cleanliness.py
-python -m compileall -q scripts
+python -m compileall -q scripts tools
+python tools/game_engine/lib/jsb_codec.py --help
 ```
 
 The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 10 MiB, and a payload of 30 MiB or more. Personal mod names are intentionally allowed.

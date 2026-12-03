@@ -1,0 +1,48 @@
+{
+ "pid": 21340,
+ "modules": {
+  "editor.exe": {
+   "base": "0x140000000",
+   "size": 53342208
+  }
+ },
+ "pools": {
+  "attr_names": "0x141d412f5",
+  "attr_names_range": [
+   "0x141d4125c",
+   "0x141d415a2"
+  ],
+  "countries": "0x300238c",
+  "training": null
+ },
+ "player_name_hits": {
+  "Haaland": [
+   "0x283088d0",
+   "0x2b8e2710"
+  ],
+  "Mbapp": [
+   "0x27f02c50",
+   "0x283338f0"
+  ],
+  "Bellingham": [
+   "0x2868fd50",
+   "0x66eb97e0"
+  ],
+  "Saka": [
+   "0x25273641",
+   "0x252763f6"
+  ]
+ },
+ "name_bank": {
+  "start": "0x28308630",
+  "end": "0x28308d30",
+  "count": 56,
+  "stride": 32
+ },
+ "person_candidates": [],
+ "dump_dir": "runtime/dump",
+ "regions_index": "runtime/dump/index.json",
+ "write_test": {
+  "skipped": "write validation was skipped by the coordinator to avoid disturbing the live process"
+ }
+}

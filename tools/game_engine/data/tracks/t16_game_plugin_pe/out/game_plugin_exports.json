@@ -1,0 +1,2269 @@
+{
+  "file": "<BYOG_PATH> Manager 27 v27.0.1\\fm_Data\\Plugins\\x86_64\\game_plugin.dll",
+  "exports": [
+    {
+      "name": "DllMain",
+      "ordinal": 0,
+      "entry_rva": 138006672,
+      "section": ".ecode",
+      "real_body_rva": 60774640,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "ExportProductMetadata",
+      "ordinal": 280,
+      "entry_rva": 395786363,
+      "section": ".ecode",
+      "real_body_rva": null,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "SiPluginPrepareForUnload",
+      "ordinal": 1,
+      "entry_rva": 169274096,
+      "section": ".ecode",
+      "real_body_rva": 2045744,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "UnityPluginLoad",
+      "ordinal": 2,
+      "entry_rva": 186443776,
+      "section": ".ecode",
+      "real_body_rva": 2045488,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "UnityPluginUnload",
+      "ordinal": 3,
+      "entry_rva": 286333472,
+      "section": ".ecode",
+      "real_body_rva": 2045696,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "WaitForActivation",
+      "ordinal": 281,
+      "entry_rva": 321689824,
+      "section": ".ecode",
+      "real_body_rva": null,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "free_csharp_object_managed_function_set_func_ptr",
+      "ordinal": 4,
+      "entry_rva": 123191904,
+      "section": ".ecode",
+      "real_body_rva": 10331616,
+      "category": "callback_setter"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_handle_input_method_change",
+      "ordinal": 5,
+      "entry_rva": 119726208,
+      "section": ".ecode",
+      "real_body_rva": 1947808,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_initialise",
+      "ordinal": 6,
+      "entry_rva": 336333776,
+      "section": ".ecode",
+      "real_body_rva": 109381552,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_open_channels",
+      "ordinal": 7,
+      "entry_rva": 322467632,
+      "section": ".ecode",
+      "real_body_rva": 1946880,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_perform_channel_actions",
+      "ordinal": 8,
+      "entry_rva": 262929328,
+      "section": ".ecode",
+      "real_body_rva": 1947248,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_send_event",
+      "ordinal": 9,
+      "entry_rva": 382610192,
+      "section": ".ecode",
+      "real_body_rva": 1946368,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_send_sicore_event",
+      "ordinal": 10,
+      "entry_rva": 232619696,
+      "section": ".ecode",
+      "real_body_rva": 1946752,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_shutdown",
+      "ordinal": 11,
+      "entry_rva": 223671728,
+      "section": ".ecode",
+      "real_body_rva": 1946144,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_tick",
+      "ordinal": 12,
+      "entry_rva": 235312416,
+      "section": ".ecode",
+      "real_body_rva": 1946256,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_update_channel_data",
+      "ordinal": 13,
+      "entry_rva": 368512400,
+      "section": ".ecode",
+      "real_body_rva": 1947504,
+      "category": "interface_method"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_language_changed_set_func_ptr",
+      "ordinal": 14,
+      "entry_rva": 273676112,
+      "section": ".ecode",
+      "real_body_rva": 1944768,
+      "category": "callback_setter"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_send_data_response_set_func_ptr",
+      "ordinal": 15,
+      "entry_rva": 354693600,
+      "section": ".ecode",
+      "real_body_rva": 1944640,
+      "category": "callback_setter"
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_send_event_set_func_ptr",
+      "ordinal": 16,
+      "entry_rva": 135527184,
+      "section": ".ecode",
+      "real_body_rva": 1944528,
+      "category": "callback_setter"
+    },
+    {
+      "name": "game_plugin_plugin_build_timestamp",
+      "ordinal": 17,
+      "entry_rva": 224711232,
+      "section": ".ecode",
+      "real_body_rva": 1985728,
+      "category": "module_lifecycle"
+    },
+    {
+      "name": "get_blittablebool_pod_signature",
+      "ordinal": 18,
+      "entry_rva": 267366272,
+      "section": ".ecode",
+      "real_body_rva": 1924112,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_blittablebool_signature",
+      "ordinal": 19,
+      "entry_rva": 318813072,
+      "section": ".ecode",
+      "real_body_rva": 1923408,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_blittablechar_pod_signature",
+      "ordinal": 20,
+      "entry_rva": 236130944,
+      "section": ".ecode",
+      "real_body_rva": 1926928,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_blittablechar_signature",
+      "ordinal": 21,
+      "entry_rva": 123385920,
+      "section": ".ecode",
+      "real_body_rva": 1926224,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_blittablestring_pod_signature",
+      "ordinal": 22,
+      "entry_rva": 202087632,
+      "section": ".ecode",
+      "real_body_rva": 1943824,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_blittablestring_signature",
+      "ordinal": 23,
+      "entry_rva": 347607136,
+      "section": ".ecode",
+      "real_body_rva": 1943120,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_byte_pod_signature",
+      "ordinal": 24,
+      "entry_rva": 260220272,
+      "section": ".ecode",
+      "real_body_rva": 1929744,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_byte_signature",
+      "ordinal": 25,
+      "entry_rva": 106776576,
+      "section": ".ecode",
+      "real_body_rva": 1929040,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_char_pod_signature",
+      "ordinal": 26,
+      "entry_rva": 133662560,
+      "section": ".ecode",
+      "real_body_rva": 1925520,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_char_signature",
+      "ordinal": 27,
+      "entry_rva": 280978992,
+      "section": ".ecode",
+      "real_body_rva": 1924816,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_double_pod_signature",
+      "ordinal": 28,
+      "entry_rva": 104919152,
+      "section": ".ecode",
+      "real_body_rva": 1942416,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_double_signature",
+      "ordinal": 29,
+      "entry_rva": 201762272,
+      "section": ".ecode",
+      "real_body_rva": 1941712,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_float_pod_signature",
+      "ordinal": 30,
+      "entry_rva": 245715744,
+      "section": ".ecode",
+      "real_body_rva": 1941008,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_float_signature",
+      "ordinal": 31,
+      "entry_rva": 183856192,
+      "section": ".ecode",
+      "real_body_rva": 1940304,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_game_plugin__fm__gameplugin__channel_action_layout_signature",
+      "ordinal": 32,
+      "entry_rva": 240340800,
+      "section": ".ecode",
+      "real_body_rva": 1854304,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_game_plugin__fm__gameplugin__channel_data_layout_signature",
+      "ordinal": 33,
+      "entry_rva": 297993520,
+      "section": ".ecode",
+      "real_body_rva": 1853040,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_int_pod_signature",
+      "ordinal": 34,
+      "entry_rva": 244083520,
+      "section": ".ecode",
+      "real_body_rva": 1938192,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_int_signature",
+      "ordinal": 35,
+      "entry_rva": 111281728,
+      "section": ".ecode",
+      "real_body_rva": 1937488,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_long_pod_signature",
+      "ordinal": 36,
+      "entry_rva": 152370064,
+      "section": ".ecode",
+      "real_body_rva": 1939600,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_long_signature",
+      "ordinal": 37,
+      "entry_rva": 259237232,
+      "section": ".ecode",
+      "real_body_rva": 1938896,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sbyte_pod_signature",
+      "ordinal": 38,
+      "entry_rva": 341918096,
+      "section": ".ecode",
+      "real_body_rva": 1928336,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sbyte_signature",
+      "ordinal": 39,
+      "entry_rva": 281167872,
+      "section": ".ecode",
+      "real_body_rva": 1927632,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_short_pod_signature",
+      "ordinal": 40,
+      "entry_rva": 357258144,
+      "section": ".ecode",
+      "real_body_rva": 1936784,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_short_signature",
+      "ordinal": 41,
+      "entry_rva": 356864432,
+      "section": ".ecode",
+      "real_body_rva": 1936080,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sianim__si__anim__held_objects_layout_signature",
+      "ordinal": 42,
+      "entry_rva": 383900880,
+      "section": ".ecode",
+      "real_body_rva": 1856768,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sianim__si__anim__sample_layout_signature",
+      "ordinal": 43,
+      "entry_rva": 362724864,
+      "section": ".ecode",
+      "real_body_rva": 1855568,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sicore__si__translation__marshalling__add_variable_data_layout_signature",
+      "ordinal": 44,
+      "entry_rva": 106903280,
+      "section": ".ecode",
+      "real_body_rva": 1858080,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sidebug__si__debug__im_draw_cmd_layout_signature",
+      "ordinal": 45,
+      "entry_rva": 336333760,
+      "section": ".ecode",
+      "real_body_rva": 1863360,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sidebug__si__debug__im_draw_vert_layout_signature",
+      "ordinal": 46,
+      "entry_rva": 133448400,
+      "section": ".ecode",
+      "real_body_rva": 1865024,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sidebug__si__debug__vertex2d_layout_signature",
+      "ordinal": 47,
+      "entry_rva": 281874512,
+      "section": ".ecode",
+      "real_body_rva": 1859696,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sidebug__si__debug__vertex3d_layout_signature",
+      "ordinal": 48,
+      "entry_rva": 351226176,
+      "section": ".ecode",
+      "real_body_rva": 1862160,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_sidebug__si__debug__vertex_text2d_layout_signature",
+      "ordinal": 49,
+      "entry_rva": 316757424,
+      "section": ".ecode",
+      "real_body_rva": 1860896,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__anim__ball_contact_layout_signature",
+      "ordinal": 50,
+      "entry_rva": 346228768,
+      "section": ".ecode",
+      "real_body_rva": 1920944,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__anim__ball_velocity_layout_signature",
+      "ordinal": 51,
+      "entry_rva": 369825168,
+      "section": ".ecode",
+      "real_body_rva": 1922208,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__anim__match_object_state_layout_signature",
+      "ordinal": 52,
+      "entry_rva": 180305520,
+      "section": ".ecode",
+      "real_body_rva": 1919744,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__appearance_data_layout_signature",
+      "ordinal": 53,
+      "entry_rva": 255225856,
+      "section": ".ecode",
+      "real_body_rva": 1872864,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__crowd_info_setup_layout_signature",
+      "ordinal": 54,
+      "entry_rva": 164523040,
+      "section": ".ecode",
+      "real_body_rva": 1901232,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__crowd_kit_setup_layout_signature",
+      "ordinal": 55,
+      "entry_rva": 189553472,
+      "section": ".ecode",
+      "real_body_rva": 1899920,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__entity_info_layout_signature",
+      "ordinal": 56,
+      "entry_rva": 261168592,
+      "section": ".ecode",
+      "real_body_rva": 1896640,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__hawkeye_replay_info_layout_signature",
+      "ordinal": 57,
+      "entry_rva": 353245808,
+      "section": ".ecode",
+      "real_body_rva": 1894000,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_ball_data_layout_signature",
+      "ordinal": 58,
+      "entry_rva": 243808880,
+      "section": ".ecode",
+      "real_body_rva": 1866288,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_entity_setup_layout_signature",
+      "ordinal": 59,
+      "entry_rva": 139152016,
+      "section": ".ecode",
+      "real_body_rva": 1883856,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_environment_setup_layout_signature",
+      "ordinal": 60,
+      "entry_rva": 188925408,
+      "section": ".ecode",
+      "real_body_rva": 1905296,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_event_layout_signature",
+      "ordinal": 61,
+      "entry_rva": 288064080,
+      "section": ".ecode",
+      "real_body_rva": 1887552,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_events_update_layout_signature",
+      "ordinal": 62,
+      "entry_rva": 268404928,
+      "section": ".ecode",
+      "real_body_rva": 1870352,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_handle_layout_signature",
+      "ordinal": 63,
+      "entry_rva": 156585360,
+      "section": ".ecode",
+      "real_body_rva": 1867488,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_info_layout_signature",
+      "ordinal": 64,
+      "entry_rva": 209572032,
+      "section": ".ecode",
+      "real_body_rva": 1892096,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_lighting_and_weather_setup_layout_signature",
+      "ordinal": 65,
+      "entry_rva": 344271920,
+      "section": ".ecode",
+      "real_body_rva": 1915696,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_outside_environment_setup_layout_signature",
+      "ordinal": 66,
+      "entry_rva": 374249216,
+      "section": ".ecode",
+      "real_body_rva": 1906560,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_stadium_location_setup_layout_signature",
+      "ordinal": 67,
+      "entry_rva": 198913888,
+      "section": ".ecode",
+      "real_body_rva": 1914320,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_stadium_setup_layout_signature",
+      "ordinal": 68,
+      "entry_rva": 375831888,
+      "section": ".ecode",
+      "real_body_rva": 1913120,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_state_layout_signature",
+      "ordinal": 69,
+      "entry_rva": 304876384,
+      "section": ".ecode",
+      "real_body_rva": 1868624,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__offside_replay_info_layout_signature",
+      "ordinal": 70,
+      "entry_rva": 242433136,
+      "section": ".ecode",
+      "real_body_rva": 1895264,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__pitch_setup_info_layout_signature",
+      "ordinal": 71,
+      "entry_rva": 146070544,
+      "section": ".ecode",
+      "real_body_rva": 1907824,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__player_kit_setup_layout_signature",
+      "ordinal": 72,
+      "entry_rva": 320814240,
+      "section": ".ecode",
+      "real_body_rva": 1897840,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__plugin_match_setup_config_layout_signature",
+      "ordinal": 73,
+      "entry_rva": 123825696,
+      "section": ".ecode",
+      "real_body_rva": 1871552,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__plugin_match_setup_layout_signature",
+      "ordinal": 74,
+      "entry_rva": 298369360,
+      "section": ".ecode",
+      "real_body_rva": 1886240,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__referee_kit_setup_layout_signature",
+      "ordinal": 75,
+      "entry_rva": 359210400,
+      "section": ".ecode",
+      "real_body_rva": 1902432,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__stadium_colouring_data_layout_signature",
+      "ordinal": 76,
+      "entry_rva": 372030064,
+      "section": ".ecode",
+      "real_body_rva": 1917360,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__stadium_setup_info_layout_signature",
+      "ordinal": 77,
+      "entry_rva": 376034160,
+      "section": ".ecode",
+      "real_body_rva": 1910688,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__stand_setup_info_layout_signature",
+      "ordinal": 78,
+      "entry_rva": 118253904,
+      "section": ".ecode",
+      "real_body_rva": 1909376,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__stop_time_info_layout_signature",
+      "ordinal": 79,
+      "entry_rva": 293761728,
+      "section": ".ecode",
+      "real_body_rva": 1889456,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__team_kit_setup_layout_signature",
+      "ordinal": 80,
+      "entry_rva": 202637872,
+      "section": ".ecode",
+      "real_body_rva": 1903632,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_simatchplayback__si__match__unique_ids_layout_signature",
+      "ordinal": 81,
+      "entry_rva": 284642384,
+      "section": ".ecode",
+      "real_body_rva": 1890720,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_system_intptr_pod_signature",
+      "ordinal": 82,
+      "entry_rva": 203425040,
+      "section": ".ecode",
+      "real_body_rva": 1935376,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_system_intptr_signature",
+      "ordinal": 83,
+      "entry_rva": 266013536,
+      "section": ".ecode",
+      "real_body_rva": 1934672,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_uint_pod_signature",
+      "ordinal": 84,
+      "entry_rva": 114322912,
+      "section": ".ecode",
+      "real_body_rva": 1932560,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_uint_signature",
+      "ordinal": 85,
+      "entry_rva": 216493216,
+      "section": ".ecode",
+      "real_body_rva": 1931856,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_ulong_pod_signature",
+      "ordinal": 86,
+      "entry_rva": 112597856,
+      "section": ".ecode",
+      "real_body_rva": 1933968,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_ulong_signature",
+      "ordinal": 87,
+      "entry_rva": 164068512,
+      "section": ".ecode",
+      "real_body_rva": 1933264,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__float2_layout_signature",
+      "ordinal": 88,
+      "entry_rva": 301146880,
+      "section": ".ecode",
+      "real_body_rva": 1844416,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__float3_layout_signature",
+      "ordinal": 89,
+      "entry_rva": 264285920,
+      "section": ".ecode",
+      "real_body_rva": 1845616,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__float4_layout_signature",
+      "ordinal": 90,
+      "entry_rva": 214664112,
+      "section": ".ecode",
+      "real_body_rva": 1846880,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__float4x4_layout_signature",
+      "ordinal": 91,
+      "entry_rva": 374218512,
+      "section": ".ecode",
+      "real_body_rva": 1849392,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__int2_layout_signature",
+      "ordinal": 92,
+      "entry_rva": 165718080,
+      "section": ".ecode",
+      "real_body_rva": 1848192,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__quaternion_layout_signature",
+      "ordinal": 93,
+      "entry_rva": 202225152,
+      "section": ".ecode",
+      "real_body_rva": 1850704,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unity__mathematics__rigid_transform_layout_signature",
+      "ordinal": 94,
+      "entry_rva": 246620192,
+      "section": ".ecode",
+      "real_body_rva": 1851840,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unityengine__color_layout_signature",
+      "ordinal": 95,
+      "entry_rva": 266055920,
+      "section": ".ecode",
+      "real_body_rva": 1843104,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unityengine__quaternion_layout_signature",
+      "ordinal": 96,
+      "entry_rva": 168108672,
+      "section": ".ecode",
+      "real_body_rva": 1839856,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_unityengine__vector3_layout_signature",
+      "ordinal": 97,
+      "entry_rva": 264528832,
+      "section": ".ecode",
+      "real_body_rva": 1841840,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_ushort_pod_signature",
+      "ordinal": 98,
+      "entry_rva": 231897824,
+      "section": ".ecode",
+      "real_body_rva": 1931152,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "get_ushort_signature",
+      "ordinal": 99,
+      "entry_rva": 338503648,
+      "section": ".ecode",
+      "real_body_rva": 1930448,
+      "category": "abi_layout_signature"
+    },
+    {
+      "name": "i_animation_pack_oracle_get_instance",
+      "ordinal": 100,
+      "entry_rva": 178394640,
+      "section": ".ecode",
+      "real_body_rva": 1956864,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_audit_get_instance",
+      "ordinal": 101,
+      "entry_rva": 283944592,
+      "section": ".ecode",
+      "real_body_rva": 1985632,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_characters_get_instance",
+      "ordinal": 102,
+      "entry_rva": 284357040,
+      "section": ".ecode",
+      "real_body_rva": 109627520,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_debug_draw_plugin_get_instance",
+      "ordinal": 103,
+      "entry_rva": 351027552,
+      "section": ".ecode",
+      "real_body_rva": 1964960,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_game_plugin_get_instance",
+      "ordinal": 104,
+      "entry_rva": 169361872,
+      "section": ".ecode",
+      "real_body_rva": 109502736,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_im_gui_plugin_get_instance",
+      "ordinal": 105,
+      "entry_rva": 209741456,
+      "section": ".ecode",
+      "real_body_rva": 1968928,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_interface_get_instance",
+      "ordinal": 106,
+      "entry_rva": 228761392,
+      "section": ".ecode",
+      "real_body_rva": 1983904,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_match_dev_uiplugin_get_instance",
+      "ordinal": 107,
+      "entry_rva": 190222896,
+      "section": ".ecode",
+      "real_body_rva": 1984208,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_matches_get_instance",
+      "ordinal": 108,
+      "entry_rva": 343476416,
+      "section": ".ecode",
+      "real_body_rva": 110424992,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_plugin_match_interface_get_instance",
+      "ordinal": 109,
+      "entry_rva": 339344080,
+      "section": ".ecode",
+      "real_body_rva": 1978992,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_rec_plugin_get_instance",
+      "ordinal": 110,
+      "entry_rva": 301028768,
+      "section": ".ecode",
+      "real_body_rva": 1979760,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_sidevice_info_interface_get_instance",
+      "ordinal": 111,
+      "entry_rva": 152954720,
+      "section": ".ecode",
+      "real_body_rva": 1961872,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "i_translator_get_instance",
+      "ordinal": 112,
+      "entry_rva": 318810928,
+      "section": ".ecode",
+      "real_body_rva": 109760384,
+      "category": "interface_singleton"
+    },
+    {
+      "name": "marshalling_debug_bootstrap",
+      "ordinal": 113,
+      "entry_rva": 164433696,
+      "section": ".ecode",
+      "real_body_rva": 1985744,
+      "category": "marshalling_glue"
+    },
+    {
+      "name": "marshalling_init_game_plugin",
+      "ordinal": 114,
+      "entry_rva": 130197120,
+      "section": ".ecode",
+      "real_body_rva": 1985792,
+      "category": "marshalling_glue"
+    },
+    {
+      "name": "marshalling_shutdown_game_plugin",
+      "ordinal": 115,
+      "entry_rva": 335983952,
+      "section": ".ecode",
+      "real_body_rva": 1985808,
+      "category": "marshalling_glue"
+    },
+    {
+      "name": "report_native_error_set_func_ptr",
+      "ordinal": 116,
+      "entry_rva": 196870256,
+      "section": ".ecode",
+      "real_body_rva": 10331632,
+      "category": "callback_setter"
+    },
+    {
+      "name": "sianim__si__anim__i_animation_pack_oracle_pack_animations",
+      "ordinal": 117,
+      "entry_rva": 342798944,
+      "section": ".ecode",
+      "real_body_rva": 1956272,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_append_sample",
+      "ordinal": 118,
+      "entry_rva": 335280176,
+      "section": ".ecode",
+      "real_body_rva": 1950160,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_clear",
+      "ordinal": 119,
+      "entry_rva": 200170096,
+      "section": ".ecode",
+      "real_body_rva": 1948608,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_close_loop",
+      "ordinal": 120,
+      "entry_rva": 171058000,
+      "section": ".ecode",
+      "real_body_rva": 1950352,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_create",
+      "ordinal": 121,
+      "entry_rva": 272826352,
+      "section": ".ecode",
+      "real_body_rva": 109547072,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_cut_animation_tracks_end",
+      "ordinal": 122,
+      "entry_rva": 176873504,
+      "section": ".ecode",
+      "real_body_rva": 1950608,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_discard_animation_tracks_past",
+      "ordinal": 123,
+      "entry_rva": 315868096,
+      "section": ".ecode",
+      "real_body_rva": 1950480,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_animation_tracks_duration",
+      "ordinal": 124,
+      "entry_rva": 302725312,
+      "section": ".ecode",
+      "real_body_rva": 1952032,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_bones_count",
+      "ordinal": 125,
+      "entry_rva": 214542592,
+      "section": ".ecode",
+      "real_body_rva": 1952160,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_bones_scales",
+      "ordinal": 126,
+      "entry_rva": 268858256,
+      "section": ".ecode",
+      "real_body_rva": 1952272,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_height_scale",
+      "ordinal": 127,
+      "entry_rva": 286205712,
+      "section": ".ecode",
+      "real_body_rva": 1952544,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_held_objects",
+      "ordinal": 128,
+      "entry_rva": 370659568,
+      "section": ".ecode",
+      "real_body_rva": 1952672,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_time",
+      "ordinal": 129,
+      "entry_rva": 140458592,
+      "section": ".ecode",
+      "real_body_rva": 1951904,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_transforms",
+      "ordinal": 130,
+      "entry_rva": 340821328,
+      "section": ".ecode",
+      "real_body_rva": 1951392,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_load_scene_clip_json",
+      "ordinal": 131,
+      "entry_rva": 149617888,
+      "section": ".ecode",
+      "real_body_rva": 1950768,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_release",
+      "ordinal": 132,
+      "entry_rva": 104146080,
+      "section": ".ecode",
+      "real_body_rva": 1948480,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_body_shape",
+      "ordinal": 133,
+      "entry_rva": 371950576,
+      "section": ".ecode",
+      "real_body_rva": 1949856,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_face_offsets",
+      "ordinal": 134,
+      "entry_rva": 352397904,
+      "section": ".ecode",
+      "real_body_rva": 1949456,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_height_and_weight",
+      "ordinal": 135,
+      "entry_rva": 168491616,
+      "section": ".ecode",
+      "real_body_rva": 1948896,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_foot_model_position",
+      "ordinal": 136,
+      "entry_rva": 371266384,
+      "section": ".ecode",
+      "real_body_rva": 1953696,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_foot_model_rotation",
+      "ordinal": 137,
+      "entry_rva": 376363056,
+      "section": ".ecode",
+      "real_body_rva": 1954736,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_hand_model_position",
+      "ordinal": 138,
+      "entry_rva": 297606064,
+      "section": ".ecode",
+      "real_body_rva": 1954320,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_hand_model_rotation",
+      "ordinal": 139,
+      "entry_rva": 280059568,
+      "section": ".ecode",
+      "real_body_rva": 1955312,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_local_transforms_enabled",
+      "ordinal": 140,
+      "entry_rva": 286128736,
+      "section": ".ecode",
+      "real_body_rva": 1949200,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_lod",
+      "ordinal": 141,
+      "entry_rva": 223585600,
+      "section": ".ecode",
+      "real_body_rva": 1949072,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_looping",
+      "ordinal": 142,
+      "entry_rva": 104037600,
+      "section": ".ecode",
+      "real_body_rva": 1950032,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_neutralise_joint_rotations",
+      "ordinal": 143,
+      "entry_rva": 210907280,
+      "section": ".ecode",
+      "real_body_rva": 1955696,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_left_arm_ik_weight",
+      "ordinal": 144,
+      "entry_rva": 127001376,
+      "section": ".ecode",
+      "real_body_rva": 1953376,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_left_leg_ik_weight",
+      "ordinal": 145,
+      "entry_rva": 244652928,
+      "section": ".ecode",
+      "real_body_rva": 1953056,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_right_arm_ik_weight",
+      "ordinal": 146,
+      "entry_rva": 349212816,
+      "section": ".ecode",
+      "real_body_rva": 1953536,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_right_leg_ik_weight",
+      "ordinal": 147,
+      "entry_rva": 365769296,
+      "section": ".ecode",
+      "real_body_rva": 1953216,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_uplegs_ik_weight",
+      "ordinal": 148,
+      "entry_rva": 363521504,
+      "section": ".ecode",
+      "real_body_rva": 1952896,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_foot_model_position",
+      "ordinal": 149,
+      "entry_rva": 309374512,
+      "section": ".ecode",
+      "real_body_rva": 1953904,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_foot_model_rotation",
+      "ordinal": 150,
+      "entry_rva": 342194608,
+      "section": ".ecode",
+      "real_body_rva": 1954928,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_hand_model_position",
+      "ordinal": 151,
+      "entry_rva": 308579952,
+      "section": ".ecode",
+      "real_body_rva": 1954528,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_hand_model_rotation",
+      "ordinal": 152,
+      "entry_rva": 178857824,
+      "section": ".ecode",
+      "real_body_rva": 1955504,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_skeleton",
+      "ordinal": 153,
+      "entry_rva": 311356448,
+      "section": ".ecode",
+      "real_body_rva": 1948736,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_uniform_scales_enabled",
+      "ordinal": 154,
+      "entry_rva": 329437264,
+      "section": ".ecode",
+      "real_body_rva": 1949328,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_uplegs_model_position",
+      "ordinal": 155,
+      "entry_rva": 353852096,
+      "section": ".ecode",
+      "real_body_rva": 1954112,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_uplegs_model_rotation",
+      "ordinal": 156,
+      "entry_rva": 307899104,
+      "section": ".ecode",
+      "real_body_rva": 1955120,
+      "category": "interface_method"
+    },
+    {
+      "name": "sianim__si__anim__i_characters_update_to_time",
+      "ordinal": 157,
+      "entry_rva": 163558832,
+      "section": ".ecode",
+      "real_body_rva": 1951104,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__core__i_crash_reporter_set_attribute_set_func_ptr",
+      "ordinal": 158,
+      "entry_rva": 306147408,
+      "section": ".ecode",
+      "real_body_rva": 1945152,
+      "category": "callback_setter"
+    },
+    {
+      "name": "sicore__si__core__i_plugin_logger_log_exceptions_set_func_ptr",
+      "ordinal": 159,
+      "entry_rva": 231953744,
+      "section": ".ecode",
+      "real_body_rva": 1945456,
+      "category": "callback_setter"
+    },
+    {
+      "name": "sicore__si__core__i_plugin_logger_log_set_func_ptr",
+      "ordinal": 160,
+      "entry_rva": 146550832,
+      "section": ".ecode",
+      "real_body_rva": 1945280,
+      "category": "callback_setter"
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_get_application_documents_folder",
+      "ordinal": 161,
+      "entry_rva": 194958544,
+      "section": ".ecode",
+      "real_body_rva": 1960528,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_get_ios_type",
+      "ordinal": 162,
+      "entry_rva": 371706256,
+      "section": ".ecode",
+      "real_body_rva": 1960416,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_is_steam_deck",
+      "ordinal": 163,
+      "entry_rva": 233279200,
+      "section": ".ecode",
+      "real_body_rva": 1961328,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_is_windows_gaming_handheld",
+      "ordinal": 164,
+      "entry_rva": 154900672,
+      "section": ".ecode",
+      "real_body_rva": 1961440,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_open_url",
+      "ordinal": 165,
+      "entry_rva": 286128752,
+      "section": ".ecode",
+      "real_body_rva": 1961104,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_show_and_wait_native_error_dialog",
+      "ordinal": 166,
+      "entry_rva": 152861328,
+      "section": ".ecode",
+      "real_body_rva": 1960880,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__i_formatter_format_set_func_ptr",
+      "ordinal": 167,
+      "entry_rva": 114000096,
+      "section": ".ecode",
+      "real_body_rva": 1944880,
+      "category": "callback_setter"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_embedded_data_callback_get_embedded_data_set_func_ptr",
+      "ordinal": 168,
+      "entry_rva": 191910560,
+      "section": ".ecode",
+      "real_body_rva": 1945024,
+      "category": "callback_setter"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_change_language",
+      "ordinal": 169,
+      "entry_rva": 138649408,
+      "section": ".ecode",
+      "real_body_rva": 1957872,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_available_languages",
+      "ordinal": 170,
+      "entry_rva": 348304576,
+      "section": ".ecode",
+      "real_body_rva": 1958096,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_language_display_name",
+      "ordinal": 171,
+      "entry_rva": 272826336,
+      "section": ".ecode",
+      "real_body_rva": 1958496,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_translation_from_id",
+      "ordinal": 172,
+      "entry_rva": 302536336,
+      "section": ".ecode",
+      "real_body_rva": 109631744,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_translation_from_string",
+      "ordinal": 173,
+      "entry_rva": 148558256,
+      "section": ".ecode",
+      "real_body_rva": 109660512,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_register_embedded_data_callback",
+      "ordinal": 174,
+      "entry_rva": 173909120,
+      "section": ".ecode",
+      "real_body_rva": 1959296,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_register_formatter",
+      "ordinal": 175,
+      "entry_rva": 302363440,
+      "section": ".ecode",
+      "real_body_rva": 1958896,
+      "category": "interface_method"
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_remove_embedded_data",
+      "ordinal": 176,
+      "entry_rva": 212836256,
+      "section": ".ecode",
+      "real_body_rva": 109705520,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_flush",
+      "ordinal": 177,
+      "entry_rva": 369407584,
+      "section": ".ecode",
+      "real_body_rva": 1964768,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_font_texture_alpha8",
+      "ordinal": 178,
+      "entry_rva": 359028608,
+      "section": ".ecode",
+      "real_body_rva": 1961968,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_font_texture_size",
+      "ordinal": 179,
+      "entry_rva": 203220656,
+      "section": ".ecode",
+      "real_body_rva": 1962368,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_lines2d",
+      "ordinal": 180,
+      "entry_rva": 200809888,
+      "section": ".ecode",
+      "real_body_rva": 1962544,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_lines3d",
+      "ordinal": 181,
+      "entry_rva": 326598704,
+      "section": ".ecode",
+      "real_body_rva": 1963344,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_text2d",
+      "ordinal": 182,
+      "entry_rva": 379481424,
+      "section": ".ecode",
+      "real_body_rva": 1964144,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_tris2d",
+      "ordinal": 183,
+      "entry_rva": 225144352,
+      "section": ".ecode",
+      "real_body_rva": 1962944,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_tris3d",
+      "ordinal": 184,
+      "entry_rva": 156200256,
+      "section": ".ecode",
+      "real_body_rva": 1963744,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_set_screen_params",
+      "ordinal": 185,
+      "entry_rva": 255225872,
+      "section": ".ecode",
+      "real_body_rva": 1964544,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_cmd_buffer",
+      "ordinal": 186,
+      "entry_rva": 363293968,
+      "section": ".ecode",
+      "real_body_rva": 1965056,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_flags",
+      "ordinal": 187,
+      "entry_rva": 332306624,
+      "section": ".ecode",
+      "real_body_rva": 1966256,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_index_buffer",
+      "ordinal": 188,
+      "entry_rva": 274303248,
+      "section": ".ecode",
+      "real_body_rva": 1965456,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_vertex_buffer",
+      "ordinal": 189,
+      "entry_rva": 335263040,
+      "section": ".ecode",
+      "real_body_rva": 1965856,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_begin_rendering",
+      "ordinal": 190,
+      "entry_rva": 376656928,
+      "section": ".ecode",
+      "real_body_rva": 1967168,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_end_rendering",
+      "ordinal": 191,
+      "entry_rva": 129518624,
+      "section": ".ecode",
+      "real_body_rva": 1967632,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_get_draw_cmd_list_size",
+      "ordinal": 192,
+      "entry_rva": 181973936,
+      "section": ".ecode",
+      "real_body_rva": 1967280,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_get_font_texture_alpha8",
+      "ordinal": 193,
+      "entry_rva": 328409920,
+      "section": ".ecode",
+      "real_body_rva": 1966480,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_get_font_texture_size",
+      "ordinal": 194,
+      "entry_rva": 217240896,
+      "section": ".ecode",
+      "real_body_rva": 1966880,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_is_enabled",
+      "ordinal": 195,
+      "entry_rva": 216145408,
+      "section": ".ecode",
+      "real_body_rva": 1968736,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_is_font_texture_dirty",
+      "ordinal": 196,
+      "entry_rva": 319891168,
+      "section": ".ecode",
+      "real_body_rva": 1966368,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_new_frame",
+      "ordinal": 197,
+      "entry_rva": 364732800,
+      "section": ".ecode",
+      "real_body_rva": 1967056,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_next_command",
+      "ordinal": 198,
+      "entry_rva": 281230832,
+      "section": ".ecode",
+      "real_body_rva": 1967392,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_dev_ui",
+      "ordinal": 199,
+      "entry_rva": 147485504,
+      "section": ".ecode",
+      "real_body_rva": 1968608,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_keyboard_input",
+      "ordinal": 200,
+      "entry_rva": 300878320,
+      "section": ".ecode",
+      "real_body_rva": 1968128,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_button_state",
+      "ordinal": 201,
+      "entry_rva": 381866848,
+      "section": ".ecode",
+      "real_body_rva": 1967872,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_pos",
+      "ordinal": 202,
+      "entry_rva": 164939904,
+      "section": ".ecode",
+      "real_body_rva": 1967744,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_wheel_pos",
+      "ordinal": 203,
+      "entry_rva": 191786048,
+      "section": ".ecode",
+      "real_body_rva": 1968000,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_string_input",
+      "ordinal": 204,
+      "entry_rva": 120841584,
+      "section": ".ecode",
+      "real_body_rva": 1968256,
+      "category": "interface_method"
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_view_port",
+      "ordinal": 205,
+      "entry_rva": 200531712,
+      "section": ".ecode",
+      "real_body_rva": 1968480,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatch__dev_ui__si__matchdevui__i_interface_set_debug_capture",
+      "ordinal": 206,
+      "entry_rva": 151136912,
+      "section": ".ecode",
+      "real_body_rva": 1983696,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatch__dev_ui__si__matchdevui__i_match_dev_uiplugin_set_debug_capture",
+      "ordinal": 207,
+      "entry_rva": 355180464,
+      "section": ".ecode",
+      "real_body_rva": 1984000,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_clear_data",
+      "ordinal": 208,
+      "entry_rva": 342326592,
+      "section": ".ecode",
+      "real_body_rva": 1980224,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_create",
+      "ordinal": 209,
+      "entry_rva": 302834336,
+      "section": ".ecode",
+      "real_body_rva": 110345008,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_ball_contacts",
+      "ordinal": 210,
+      "entry_rva": 286418240,
+      "section": ".ecode",
+      "real_body_rva": 1982752,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_ball_velocity",
+      "ordinal": 211,
+      "entry_rva": 320327808,
+      "section": ".ecode",
+      "real_body_rva": 1983024,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_linesman_flag_particle_positions",
+      "ordinal": 212,
+      "entry_rva": 350631504,
+      "section": ".ecode",
+      "real_body_rva": 1982464,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_net_particle_positions",
+      "ordinal": 213,
+      "entry_rva": 215345680,
+      "section": ".ecode",
+      "real_body_rva": 1982176,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_objects_states",
+      "ordinal": 214,
+      "entry_rva": 370542000,
+      "section": ".ecode",
+      "real_body_rva": 1980992,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_initialise_linesman_flag",
+      "ordinal": 215,
+      "entry_rva": 249600336,
+      "section": ".ecode",
+      "real_body_rva": 1981632,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_initialise_nets",
+      "ordinal": 216,
+      "entry_rva": 220239120,
+      "section": ".ecode",
+      "real_body_rva": 1981248,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_release",
+      "ordinal": 217,
+      "entry_rva": 181532128,
+      "section": ".ecode",
+      "real_body_rva": 1980096,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_reset_linesman_flag",
+      "ordinal": 218,
+      "entry_rva": 222089888,
+      "section": ".ecode",
+      "real_body_rva": 1982048,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_reset_nets",
+      "ordinal": 219,
+      "entry_rva": 204062400,
+      "section": ".ecode",
+      "real_body_rva": 1981920,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_update_linesman_flag_to_time",
+      "ordinal": 220,
+      "entry_rva": 308735536,
+      "section": ".ecode",
+      "real_body_rva": 1980496,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_update_nets_to_time",
+      "ordinal": 221,
+      "entry_rva": 331344800,
+      "section": ".ecode",
+      "real_body_rva": 1980768,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_update_to_time",
+      "ordinal": 222,
+      "entry_rva": 266013552,
+      "section": ".ecode",
+      "real_body_rva": 1980352,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_away_crowd_kits",
+      "ordinal": 223,
+      "entry_rva": 360943792,
+      "section": ".ecode",
+      "real_body_rva": 110107776,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_ball_data",
+      "ordinal": 224,
+      "entry_rva": 219447520,
+      "section": ".ecode",
+      "real_body_rva": 1975888,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_celebration_end_time_slice",
+      "ordinal": 225,
+      "entry_rva": 115883456,
+      "section": ".ecode",
+      "real_body_rva": 1977872,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_crowd_info_setups",
+      "ordinal": 226,
+      "entry_rva": 217450864,
+      "section": ".ecode",
+      "real_body_rva": 1974576,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_entities_info",
+      "ordinal": 227,
+      "entry_rva": 142133088,
+      "section": ".ecode",
+      "real_body_rva": 1977552,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_entity_setup",
+      "ordinal": 228,
+      "entry_rva": 258490608,
+      "section": ".ecode",
+      "real_body_rva": 1973488,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_environment_setup",
+      "ordinal": 229,
+      "entry_rva": 370895040,
+      "section": ".ecode",
+      "real_body_rva": 110187552,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_hawkeye_replay_info",
+      "ordinal": 230,
+      "entry_rva": 135516016,
+      "section": ".ecode",
+      "real_body_rva": 1977136,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_home_crowd_kits",
+      "ordinal": 231,
+      "entry_rva": 302090864,
+      "section": ".ecode",
+      "real_body_rva": 110048592,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_match_info",
+      "ordinal": 232,
+      "entry_rva": 328877728,
+      "section": ".ecode",
+      "real_body_rva": 1976928,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_match_unique_ids",
+      "ordinal": 233,
+      "entry_rva": 230987040,
+      "section": ".ecode",
+      "real_body_rva": 1976720,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_offside_replay_info",
+      "ordinal": 234,
+      "entry_rva": 235553488,
+      "section": ".ecode",
+      "real_body_rva": 1977344,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_outside_environment_setup",
+      "ordinal": 235,
+      "entry_rva": 217850384,
+      "section": ".ecode",
+      "real_body_rva": 110193936,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_playback_interface",
+      "ordinal": 236,
+      "entry_rva": 102288800,
+      "section": ".ecode",
+      "real_body_rva": 110205632,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_simulation_period",
+      "ordinal": 237,
+      "entry_rva": 196657040,
+      "section": ".ecode",
+      "real_body_rva": 1978528,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_colouring_data",
+      "ordinal": 238,
+      "entry_rva": 208026368,
+      "section": ".ecode",
+      "real_body_rva": 1976064,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_lighting_and_weather_setup",
+      "ordinal": 239,
+      "entry_rva": 314497424,
+      "section": ".ecode",
+      "real_body_rva": 1975680,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_location_setup",
+      "ordinal": 240,
+      "entry_rva": 124280160,
+      "section": ".ecode",
+      "real_body_rva": 1975488,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_setup",
+      "ordinal": 241,
+      "entry_rva": 175507984,
+      "section": ".ecode",
+      "real_body_rva": 110167248,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_is_handle_valid",
+      "ordinal": 242,
+      "entry_rva": 211895424,
+      "section": ".ecode",
+      "real_body_rva": 110196336,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_is_team_kicking_upfield",
+      "ordinal": 243,
+      "entry_rva": 191625664,
+      "section": ".ecode",
+      "real_body_rva": 1978000,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_on_clicked_person",
+      "ordinal": 244,
+      "entry_rva": 354608432,
+      "section": ".ecode",
+      "real_body_rva": 1978384,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_setup",
+      "ordinal": 245,
+      "entry_rva": 264080080,
+      "section": ".ecode",
+      "real_body_rva": 1973264,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_shutdown",
+      "ordinal": 246,
+      "entry_rva": 207419008,
+      "section": ".ecode",
+      "real_body_rva": 1976480,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_ball_position",
+      "ordinal": 247,
+      "entry_rva": 353898592,
+      "section": ".ecode",
+      "real_body_rva": 1971472,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_ball_world_transform",
+      "ordinal": 248,
+      "entry_rva": 227335744,
+      "section": ".ecode",
+      "real_body_rva": 1971264,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_clear_sync_request",
+      "ordinal": 249,
+      "entry_rva": 310368912,
+      "section": ".ecode",
+      "real_body_rva": 1969680,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_commentary_string",
+      "ordinal": 250,
+      "entry_rva": 215532096,
+      "section": ".ecode",
+      "real_body_rva": 109968016,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_commentary_string_count",
+      "ordinal": 251,
+      "entry_rva": 254535824,
+      "section": ".ecode",
+      "real_body_rva": 109938240,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_current_match_time_slice",
+      "ordinal": 252,
+      "entry_rva": 211370912,
+      "section": ".ecode",
+      "real_body_rva": 1969568,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_entity_world_transform",
+      "ordinal": 253,
+      "entry_rva": 382105024,
+      "section": ".ecode",
+      "real_body_rva": 1971056,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_highlight_period_end_time",
+      "ordinal": 254,
+      "entry_rva": 139579456,
+      "section": ".ecode",
+      "real_body_rva": 109789920,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_max_match_time",
+      "ordinal": 255,
+      "entry_rva": 297008912,
+      "section": ".ecode",
+      "real_body_rva": 109775552,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_next_auto_highlight_time_slice",
+      "ordinal": 256,
+      "entry_rva": 196090832,
+      "section": ".ecode",
+      "real_body_rva": 1971792,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_previous_auto_highlight_time_slice",
+      "ordinal": 257,
+      "entry_rva": 175192048,
+      "section": ".ecode",
+      "real_body_rva": 1971680,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_resend_sync_request",
+      "ordinal": 258,
+      "entry_rva": 273817328,
+      "section": ".ecode",
+      "real_body_rva": 1969920,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_on_playback_initialization",
+      "ordinal": 259,
+      "entry_rva": 309374528,
+      "section": ".ecode",
+      "real_body_rva": 1969024,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_play_match_event_at_time",
+      "ordinal": 260,
+      "entry_rva": 153769632,
+      "section": ".ecode",
+      "real_body_rva": 1971904,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_plugin_data_update",
+      "ordinal": 261,
+      "entry_rva": 280568416,
+      "section": ".ecode",
+      "real_body_rva": 1969136,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_remove_control_from_user",
+      "ordinal": 262,
+      "entry_rva": 381475264,
+      "section": ".ecode",
+      "real_body_rva": 1970416,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_request_match_events_update",
+      "ordinal": 263,
+      "entry_rva": 111124704,
+      "section": ".ecode",
+      "real_body_rva": 1972272,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_request_match_stop_time_infos_update",
+      "ordinal": 264,
+      "entry_rva": 272885072,
+      "section": ".ecode",
+      "real_body_rva": 1973024,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_seek",
+      "ordinal": 265,
+      "entry_rva": 282442960,
+      "section": ".ecode",
+      "real_body_rva": 1972032,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_highlight_mode",
+      "ordinal": 266,
+      "entry_rva": 122039760,
+      "section": ".ecode",
+      "real_body_rva": 1970528,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_match_speed_between_highlights",
+      "ordinal": 267,
+      "entry_rva": 213144048,
+      "section": ".ecode",
+      "real_body_rva": 1970784,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_match_speed_during_highlight",
+      "ordinal": 268,
+      "entry_rva": 220146976,
+      "section": ".ecode",
+      "real_body_rva": 1970656,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_server_sync_request",
+      "ordinal": 269,
+      "entry_rva": 188925424,
+      "section": ".ecode",
+      "real_body_rva": 1970272,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_show_replays",
+      "ordinal": 270,
+      "entry_rva": 290609136,
+      "section": ".ecode",
+      "real_body_rva": 1970912,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_set_clear_sync_request",
+      "ordinal": 271,
+      "entry_rva": 307302336,
+      "section": ".ecode",
+      "real_body_rva": 1969792,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_set_resend_sync_request",
+      "ordinal": 272,
+      "entry_rva": 191899216,
+      "section": ".ecode",
+      "real_body_rva": 1970032,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_skip_dead_sim_time",
+      "ordinal": 273,
+      "entry_rva": 221227088,
+      "section": ".ecode",
+      "real_body_rva": 1972144,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_tick",
+      "ordinal": 274,
+      "entry_rva": 367118960,
+      "section": ".ecode",
+      "real_body_rva": 1969248,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__rec__i_rec_plugin_is_playing",
+      "ordinal": 275,
+      "entry_rva": 144355040,
+      "section": ".ecode",
+      "real_body_rva": 1979312,
+      "category": "interface_method"
+    },
+    {
+      "name": "simatchplayback__si__match__rec__i_rec_plugin_set_rec_play_path",
+      "ordinal": 276,
+      "entry_rva": 170669152,
+      "section": ".ecode",
+      "real_body_rva": 1979088,
+      "category": "interface_method"
+    },
+    {
+      "name": "siservices__si__services__i_audit_audit_feature",
+      "ordinal": 277,
+      "entry_rva": 301182368,
+      "section": ".ecode",
+      "real_body_rva": 1984640,
+      "category": "interface_method"
+    },
+    {
+      "name": "siservices__si__services__i_audit_register_feature",
+      "ordinal": 278,
+      "entry_rva": 291253920,
+      "section": ".ecode",
+      "real_body_rva": 1984304,
+      "category": "interface_method"
+    },
+    {
+      "name": "siservices__si__services__i_audit_set_stored_property",
+      "ordinal": 279,
+      "entry_rva": 367118976,
+      "section": ".ecode",
+      "real_body_rva": 1984976,
+      "category": "interface_method"
+    }
+  ],
+  "category_counts": {
+    "module_lifecycle": 7,
+    "callback_setter": 10,
+    "interface_method": 167,
+    "abi_layout_signature": 82,
+    "interface_singleton": 13,
+    "marshalling_glue": 3
+  }
+}

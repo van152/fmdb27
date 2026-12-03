@@ -1,0 +1,5573 @@
+{
+  "source_member_count": 102,
+  "tac_count": 90,
+  "stra_count": 11,
+  "styles_xml": {
+    "path": "simatch/tactics/styles.xml",
+    "archive_member_offset": 1322266,
+    "size_bytes": 41264,
+    "sha256": "30b8204d479754606c96120320415f0638d97c3626f9fd2c61ef348b3aedd8b7",
+    "style_count": 11,
+    "styles": [
+      {
+        "id": "0",
+        "folder": "control_possession",
+        "tactical_style_id": "CONTROL_POSSESSION",
+        "display_name": "Control Possession[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "11",
+            "max": "15"
+          },
+          {
+            "id": "19",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "3",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "20",
+            "min": "10",
+            "max": "16"
+          },
+          {
+            "id": "10",
+            "min": "15",
+            "max": "19"
+          },
+          {
+            "id": "24",
+            "min": "6",
+            "max": "10"
+          },
+          {
+            "id": "25",
+            "min": "10",
+            "max": "14"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "85",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "84",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "90",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "91",
+            "min": "10",
+            "max": "20"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "1",
+        "folder": "gegenpress",
+        "tactical_style_id": "GEGENPRESS",
+        "display_name": "Gegenpress[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "11",
+            "max": "15"
+          },
+          {
+            "id": "19",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "3",
+            "min": "8",
+            "max": "12"
+          },
+          {
+            "id": "20",
+            "min": "10",
+            "max": "16"
+          },
+          {
+            "id": "40",
+            "min": "-1",
+            "max": "-1"
+          },
+          {
+            "id": "10",
+            "min": "18",
+            "max": "20"
+          },
+          {
+            "id": "24",
+            "min": "18",
+            "max": "20"
+          },
+          {
+            "id": "25",
+            "min": "5",
+            "max": "9"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "21",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "76",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "77",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "90",
+            "min": "15",
+            "max": "20"
+          },
+          {
+            "id": "91",
+            "min": "15",
+            "max": "20"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "2",
+        "folder": "tiki-taka",
+        "tactical_style_id": "TIKI_TAKA",
+        "display_name": "Tiki-Taka[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "11",
+            "max": "15"
+          },
+          {
+            "id": "19",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "3",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "20",
+            "min": "14",
+            "max": "20"
+          },
+          {
+            "id": "40",
+            "min": "-1",
+            "max": "-1"
+          },
+          {
+            "id": "10",
+            "min": "18",
+            "max": "20"
+          },
+          {
+            "id": "24",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "25",
+            "min": "5",
+            "max": "9"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "38",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "21",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "85",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "77",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "80",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "84",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "90",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "91",
+            "min": "13",
+            "max": "20"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "3",
+        "folder": "vertical_tiki-taka",
+        "tactical_style_id": "VERTICAL_TIKI_TAKA",
+        "display_name": "Vertical Tiki-Taka[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "8",
+            "max": "12"
+          },
+          {
+            "id": "19",
+            "min": "5",
+            "max": "9"
+          },
+          {
+            "id": "3",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "20",
+            "min": "12",
+            "max": "18"
+          },
+          {
+            "id": "40",
+            "min": "-1",
+            "max": "-1"
+          },
+          {
+            "id": "10",
+            "min": "14",
+            "max": "18"
+          },
+          {
+            "id": "24",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "25",
+            "min": "1",
+            "max": "5"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "38",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "21",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "85",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "77",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "80",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "81",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "82",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "84",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "89",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "90",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "91",
+            "min": "13",
+            "max": "20"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "4",
+        "folder": "wing_play",
+        "tactical_style_id": "WING_PLAY",
+        "display_name": "Wing Play[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "8",
+            "max": "12"
+          },
+          {
+            "id": "19",
+            "min": "10",
+            "max": "14"
+          },
+          {
+            "id": "3",
+            "min": "12",
+            "max": "16"
+          },
+          {
+            "id": "20",
+            "min": "7",
+            "max": "13"
+          },
+          {
+            "id": "40",
+            "min": "-1",
+            "max": "-1"
+          },
+          {
+            "id": "10",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "24",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "25",
+            "min": "18",
+            "max": "20"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "80",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "81",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "82",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "89",
+            "min": "13",
+            "max": "20"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "5",
+        "folder": "route_one",
+        "tactical_style_id": "ROUTE_ONE",
+        "display_name": "Route One[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "5",
+            "max": "9"
+          },
+          {
+            "id": "19",
+            "min": "15",
+            "max": "19"
+          },
+          {
+            "id": "3",
+            "min": "18",
+            "max": "20"
+          },
+          {
+            "id": "20",
+            "min": "7",
+            "max": "13"
+          },
+          {
+            "id": "40",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "10",
+            "min": "6",
+            "max": "10"
+          },
+          {
+            "id": "24",
+            "min": "10",
+            "max": "14"
+          },
+          {
+            "id": "25",
+            "min": "4",
+            "max": "8"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "38",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "85",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "75",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "80",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "84",
+            "min": "1",
+            "max": "7"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "6",
+        "folder": "fluid_counter-attack",
+        "tactical_style_id": "FLUID_COUNTER_ATTACK",
+        "display_name": "Fluid Counter-Attack[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "5",
+            "max": "9"
+          },
+          {
+            "id": "19",
+            "min": "15",
+            "max": "19"
+          },
+          {
+            "id": "3",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "20",
+            "min": "12",
+            "max": "18"
+          },
+          {
+            "id": "40",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "10",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "24",
+            "min": "10",
+            "max": "14"
+          },
+          {
+            "id": "25",
+            "min": "4",
+            "max": "8"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "21",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "90",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "91",
+            "min": "1",
+            "max": "10"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "7",
+        "folder": "direct_counter-attack",
+        "tactical_style_id": "DIRECT_COUNTER_ATTACK",
+        "display_name": "Direct Counter-Attack[COMMENT: tactical style name]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "5",
+            "max": "9"
+          },
+          {
+            "id": "19",
+            "min": "15",
+            "max": "19"
+          },
+          {
+            "id": "3",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "20",
+            "min": "4",
+            "max": "10"
+          },
+          {
+            "id": "40",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "10",
+            "min": "4",
+            "max": "8"
+          },
+          {
+            "id": "24",
+            "min": "10",
+            "max": "14"
+          },
+          {
+            "id": "25",
+            "min": "8",
+            "max": "12"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "38",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "21",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "85",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "80",
+            "min": "13",
+            "max": "20"
+          },
+          {
+            "id": "84",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "90",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "91",
+            "min": "1",
+            "max": "10"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "8",
+        "folder": "catenaccio",
+        "tactical_style_id": "CATENACCIO",
+        "display_name": "Catenaccio[COMMENT: tactical style name, refers to the classic Italian style first made famous in the 1960s]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "19",
+            "min": "15",
+            "max": "19"
+          },
+          {
+            "id": "3",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "20",
+            "min": "3",
+            "max": "9"
+          },
+          {
+            "id": "40",
+            "min": "-1",
+            "max": "-1"
+          },
+          {
+            "id": "10",
+            "min": "3",
+            "max": "7"
+          },
+          {
+            "id": "24",
+            "min": "1",
+            "max": "4"
+          },
+          {
+            "id": "25",
+            "min": "4",
+            "max": "8"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "38",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "76",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "77",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "90",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "91",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "87",
+            "min": "1",
+            "max": "10"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "9",
+        "folder": "park_the_bus",
+        "tactical_style_id": "PARK_THE_BUS",
+        "display_name": "Park the Bus[COMMENT: tactical style name, refers to the 'Low Block' tactical approach where teams look to defend above all else]",
+        "attribute_template": [
+          {
+            "id": "0",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "19",
+            "min": "18",
+            "max": "20"
+          },
+          {
+            "id": "3",
+            "min": "8",
+            "max": "12"
+          },
+          {
+            "id": "20",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "40",
+            "min": "13",
+            "max": "17"
+          },
+          {
+            "id": "10",
+            "min": "1",
+            "max": "5"
+          },
+          {
+            "id": "24",
+            "min": "1",
+            "max": "4"
+          },
+          {
+            "id": "25",
+            "min": "6",
+            "max": "10"
+          }
+        ],
+        "tendency_template": [
+          {
+            "id": "38",
+            "min": "10",
+            "max": "20"
+          },
+          {
+            "id": "76",
+            "min": "1",
+            "max": "10"
+          },
+          {
+            "id": "77",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "90",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "91",
+            "min": "1",
+            "max": "7"
+          },
+          {
+            "id": "87",
+            "min": "1",
+            "max": "10"
+          }
+        ],
+        "preferred_role_ids": []
+      },
+      {
+        "id": "10",
+        "folder": "clean_slate",
+        "tactical_style_id": null,
+        "display_name": "Clean Slate[COMMENT: tactical style name]",
+        "attribute_template": [],
+        "tendency_template": [],
+        "preferred_role_ids": []
+      }
+    ]
+  },
+  "tac_format": {
+    "observed_signature_hex": "03016361742e",
+    "signature_ascii": "\\x03\\x01cat.",
+    "length_range_bytes": [
+      1849,
+      3691
+    ],
+    "interpretation": "Observed binary container with embedded readable fragments and opaque numeric/record payload. No closed field/role/duty schema was established, so raw bytes are retained exactly.",
+    "formation_labels": "In- and out-of-possession labels below are parsed from official filenames, not decoded from the binary payload.",
+    "role_duty_and_set_piece_fields": "unresolved; do not infer semantic IDs from bytes without a verified dictionary"
+  },
+  "stra_format": {
+    "observed_signature_hex": "03017274732e",
+    "signature_ascii": "\\x03\\x01rts.",
+    "length_range_bytes": [
+      57,
+      69
+    ],
+    "interpretation": "short binary style resources with embedded LATEST_<style> strings; field semantics are not closed"
+  },
+  "style_folder_tac_counts": {
+    "catenaccio": 9,
+    "control_possession": 9,
+    "direct_counter-attack": 9,
+    "fluid_counter-attack": 9,
+    "gegenpress": 9,
+    "park_the_bus": 9,
+    "route_one": 9,
+    "tiki-taka": 9,
+    "vertical_tiki-taka": 9,
+    "wing_play": 9
+  },
+  "observed_D00_token_count_distribution": {
+    "23": 45,
+    "24": 36,
+    "27": 9
+  },
+  "official_tactics": [
+    {
+      "path": "simatch/tactics/catenaccio/1--5-2-3 DM Wide _ 5-2-3 DM Wide - catenaccio.tac",
+      "archive_member_offset": 1284862,
+      "style_folder": "catenaccio",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 2362,
+      "sha256": "5bc869aaff04be7ab76fc6f9921a77b6b0a4e382237e9ae5fcfd15280965aa8c",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f455441434400020100000000010101000000010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        79,
+        129,
+        180,
+        254,
+        305,
+        379,
+        430,
+        504,
+        555,
+        629,
+        704,
+        874,
+        925,
+        1167,
+        1218,
+        1412,
+        1487,
+        1585,
+        1660,
+        1782,
+        1833,
+        1979,
+        2092
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/2--5-2-3 DM Wide _ 5-2-2-1 DM AM - catenaccio.tac",
+      "archive_member_offset": 1285388,
+      "style_folder": "catenaccio",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 2481,
+      "sha256": "a09be4e48a8e7c87b9a1582c3b611c01d086d77e15c897c1f1b07d2774acfb0b",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f45544143440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        304,
+        378,
+        429,
+        503,
+        554,
+        628,
+        703,
+        873,
+        924,
+        1166,
+        1265,
+        1483,
+        1558,
+        1656,
+        1731,
+        1853,
+        1928,
+        2074,
+        2211
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/3--5-2-3 DM Wide _ 4-3-3 DM Wide - catenaccio.tac",
+      "archive_member_offset": 1285928,
+      "style_folder": "catenaccio",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2674,
+      "sha256": "e4bbeb8e3d792fd31fb79f549aad3b029442ff3bd384608822c24d1631a3d179",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f455441434400020100000000010101000000010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        79,
+        129,
+        180,
+        254,
+        329,
+        403,
+        454,
+        528,
+        579,
+        653,
+        776,
+        946,
+        997,
+        1239,
+        1338,
+        1532,
+        1655,
+        1777,
+        1900,
+        2022,
+        2097,
+        2243,
+        2404
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/4--5-2-1-2 DM AM _ 5-2-1-2 DM AM - catenaccio.tac",
+      "archive_member_offset": 1286483,
+      "style_folder": "catenaccio",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "5-2-1-2 DM AM",
+      "out_of_possession_formation_from_filename": "5-2-1-2 DM AM",
+      "size_bytes": 2330,
+      "sha256": "f6cf87794bd31f38c82d0aa2619a648cf9933bfec71c43137ae0bbe35b9f2085",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f455441434400020100000000010101000000010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        79,
+        129,
+        180,
+        254,
+        305,
+        379,
+        430,
+        504,
+        555,
+        629,
+        680,
+        826,
+        901,
+        1119,
+        1194,
+        1412,
+        1463,
+        1561,
+        1636,
+        1782,
+        1833,
+        1955,
+        2084
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/5--5-2-1-2 DM AM _ 5-3-2 DM WB - catenaccio.tac",
+      "archive_member_offset": 1287007,
+      "style_folder": "catenaccio",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "5-2-1-2 DM AM",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 2449,
+      "sha256": "2baf3a400c2d29e9e8ed6fec3c8480cc00a5013ae8511e9d845a47fa3127a396",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f45544143440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        304,
+        378,
+        429,
+        503,
+        554,
+        628,
+        679,
+        825,
+        924,
+        1142,
+        1217,
+        1435,
+        1510,
+        1608,
+        1683,
+        1829,
+        1904,
+        2026,
+        2203
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/6--5-2-1-2 DM AM _ 4-4-2 Diamond Narrow - catenaccio.tac",
+      "archive_member_offset": 1287539,
+      "style_folder": "catenaccio",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "5-2-1-2 DM AM",
+      "out_of_possession_formation_from_filename": "4-4-2 Diamond Narrow",
+      "size_bytes": 2665,
+      "sha256": "ea988b144e7477d5f0016b9cead5e9eeba2bfd53a9c329a40854e3746c793ab2",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f45544143440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        328,
+        402,
+        453,
+        527,
+        578,
+        652,
+        727,
+        873,
+        972,
+        1190,
+        1265,
+        1483,
+        1606,
+        1728,
+        1851,
+        1997,
+        2120,
+        2242,
+        2419
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/7--5-2-2-1 DM AM _ 5-2-2-1 DM AM - catenaccio.tac",
+      "archive_member_offset": 1288079,
+      "style_folder": "catenaccio",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 2529,
+      "sha256": "620e3590ad8725adbb159296ce20c7dca98754028bce7a5664f0aa66151d44e7",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f45544143440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        304,
+        378,
+        429,
+        503,
+        554,
+        628,
+        703,
+        873,
+        924,
+        1166,
+        1217,
+        1435,
+        1486,
+        1608,
+        1683,
+        1829,
+        1904,
+        2122,
+        2259
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/8--5-2-2-1 DM AM _ 5-2-3 DM Wide - catenaccio.tac",
+      "archive_member_offset": 1288621,
+      "style_folder": "catenaccio",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 2601,
+      "sha256": "df11009fd3c3c552a72fd93052ae61b9d710a2040b309cc23c24dd0810b0b7af",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f45544143440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        328,
+        402,
+        453,
+        527,
+        578,
+        652,
+        727,
+        897,
+        948,
+        1190,
+        1265,
+        1483,
+        1534,
+        1656,
+        1731,
+        1877,
+        1952,
+        2170,
+        2331
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/catenaccio/9--5-2-2-1 DM AM _ 4-3-2-1 DM AM Narrow - catenaccio.tac",
+      "archive_member_offset": 1289161,
+      "style_folder": "catenaccio",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "out_of_possession_formation_from_filename": "4-3-2-1 DM AM Narrow",
+      "size_bytes": 2841,
+      "sha256": "39c46d399e11d77ca421fbf6dcc4f942cd33f5be65cf8be559b0d7ee77416be6",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040102070203040114000008618488660000ff11000000437573746f6d20436174656e616363696f45544143440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom CatenaccioETACD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        376,
+        450,
+        501,
+        575,
+        626,
+        700,
+        799,
+        969,
+        1044,
+        1286,
+        1361,
+        1579,
+        1678,
+        1800,
+        1923,
+        2069,
+        2192,
+        2410,
+        2571
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/1--4-3-3 DM Wide _ 4-3-3 DM Wide - control_possession.tac",
+      "archive_member_offset": 1289874,
+      "style_folder": "control_possession",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2504,
+      "sha256": "7964fbaa0e1ab1a0134a9f3d3b66216e89d37f78684e917bdcfd8cecafd4b028",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000220000000436f6e74726f6c20506f7373657373696f6e20342d332d33202d20342d332d33000000000000000000000000040205070203880002000a10012264800000ff12000000436f6e74726f6c2050",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 4-3-3 - 4-3-3"
+        },
+        {
+          "offset": 87,
+          "text": "Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        109,
+        183,
+        258,
+        356,
+        431,
+        505,
+        556,
+        630,
+        681,
+        779,
+        830,
+        952,
+        1003,
+        1149,
+        1200,
+        1370,
+        1445,
+        1567,
+        1618,
+        1740,
+        1815,
+        1961
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/2--4-3-3 DM Wide _ 4-4-2 2DM - control_possession.tac",
+      "archive_member_offset": 1290474,
+      "style_folder": "control_possession",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2631,
+      "sha256": "f0bc2796a89295097b4a70c8be40f62c235112cfabded9be0eea0acc433739d3",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000220000000436f6e74726f6c20506f7373657373696f6e20342d332d33202d20342d342d32000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20436f",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 4-3-3 - 4-4-2"
+        },
+        {
+          "offset": 87,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        116,
+        190,
+        265,
+        363,
+        438,
+        512,
+        563,
+        637,
+        688,
+        786,
+        837,
+        959,
+        1010,
+        1156,
+        1255,
+        1425,
+        1524,
+        1646,
+        1721,
+        1843,
+        1942,
+        2088
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/3--4-3-3 DM Wide _ 4-1-4-1 DM - control_possession.tac",
+      "archive_member_offset": 1291089,
+      "style_folder": "control_possession",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2633,
+      "sha256": "4b361ae3bd8b9135369544dba2e603993547015f9df0012fcb49e69c32c8d642",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000222000000436f6e74726f6c20506f7373657373696f6e20342d332d33202d20342d312d342d31000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 4-3-3 - 4-1-4-1"
+        },
+        {
+          "offset": 89,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        118,
+        192,
+        267,
+        365,
+        440,
+        514,
+        565,
+        639,
+        690,
+        788,
+        839,
+        961,
+        1012,
+        1158,
+        1257,
+        1427,
+        1526,
+        1648,
+        1723,
+        1845,
+        1944,
+        2090
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/4--4-2-3-1 DM AM Wide _ 4-4-2 2DM - control_possession.tac",
+      "archive_member_offset": 1291699,
+      "style_folder": "control_possession",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2473,
+      "sha256": "5f88e240c50902af88d82b43023461d25d6572051d0fc5c2f76c40e372fbd7ec",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000222000000436f6e74726f6c20506f7373657373696f6e20342d322d332d31202d20342d342d32000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 4-2-3-1 - 4-4-2"
+        },
+        {
+          "offset": 89,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        118,
+        192,
+        267,
+        389,
+        440,
+        514,
+        565,
+        639,
+        690,
+        788,
+        839,
+        1009,
+        1084,
+        1182,
+        1257,
+        1379,
+        1430,
+        1528,
+        1603,
+        1701,
+        1776,
+        1922
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/5--4-2-3-1 DM AM Wide _ 4-4-1-1 2DM - control_possession.tac",
+      "archive_member_offset": 1292300,
+      "style_folder": "control_possession",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2475,
+      "sha256": "82141ff9b2fb4e97a5b6761b775f724eeea61e37617138792048fb8185be8495",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000224000000436f6e74726f6c20506f7373657373696f6e20342d322d332d31202d20342d342d312d31000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 4-2-3-1 - 4-4-1-1"
+        },
+        {
+          "offset": 91,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        120,
+        194,
+        269,
+        391,
+        442,
+        516,
+        567,
+        641,
+        692,
+        790,
+        841,
+        1011,
+        1086,
+        1184,
+        1259,
+        1381,
+        1432,
+        1530,
+        1605,
+        1703,
+        1778,
+        1924
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/6--4-2-3-1 DM AM Wide _ 4-3-3 DM Wide - control_possession.tac",
+      "archive_member_offset": 1292900,
+      "style_folder": "control_possession",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2593,
+      "sha256": "04713e9530fa72ab8182964128f01f3f91ad762eaa92a547329d34c7a75a578c",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000222000000436f6e74726f6c20506f7373657373696f6e20342d322d332d31202d20342d332d33000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 4-2-3-1 - 4-3-3"
+        },
+        {
+          "offset": 89,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        118,
+        192,
+        267,
+        389,
+        464,
+        538,
+        613,
+        687,
+        738,
+        836,
+        887,
+        1057,
+        1156,
+        1254,
+        1377,
+        1499,
+        1550,
+        1648,
+        1723,
+        1821,
+        1896,
+        2042
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/7--5-2-3 DM Wide _ 5-2-3 DM Wide - control_possession.tac",
+      "archive_member_offset": 1293518,
+      "style_folder": "control_possession",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 2793,
+      "sha256": "2720f5d756223bf82c6e3dd0446b9869e1a7a3f58559fcfb57ea496370a51d5f",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000212000000476567656e707265737320352d322d332031000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20436f6e74726f6c20506f737365737369",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 5-2-3 1"
+        },
+        {
+          "offset": 73,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        102,
+        176,
+        251,
+        349,
+        424,
+        522,
+        597,
+        695,
+        770,
+        892,
+        943,
+        1089,
+        1140,
+        1334,
+        1385,
+        1555,
+        1630,
+        1800,
+        1851,
+        1949,
+        2000,
+        2170
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/8--5-2-3 DM Wide _ 5-2-2-1 DM AM - control_possession.tac",
+      "archive_member_offset": 1294187,
+      "style_folder": "control_possession",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 2881,
+      "sha256": "cbbf583bfe243582f3fea4390d29836300e9fddd1ffb8117c8bbc68c32f74f73",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000222000000436f6e74726f6c20506f7373657373696f6e20352d322d33202d20352d322d322d31000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 5-2-3 - 5-2-2-1"
+        },
+        {
+          "offset": 89,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        118,
+        192,
+        267,
+        365,
+        440,
+        538,
+        613,
+        711,
+        786,
+        908,
+        959,
+        1105,
+        1156,
+        1350,
+        1401,
+        1571,
+        1646,
+        1816,
+        1891,
+        1989,
+        2040,
+        2210
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/control_possession/9-- 5-2-3 DM Wide _ 4-3-3 DM Wide - control_possession.tac",
+      "archive_member_offset": 1294856,
+      "style_folder": "control_possession",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 3095,
+      "sha256": "ad2243d5b36335f1bd39a17729a953adb3a6ad7e8a79379f4eda058bbba2e152",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000220000000436f6e74726f6c20506f7373657373696f6e20352d322d33202d20342d332d33000000000000000000000000040205070203880002000a10012264800000ff19000000437573746f6d20436f",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Control Possession 5-2-3 - 4-3-3"
+        },
+        {
+          "offset": 87,
+          "text": "Custom Control PossessionTNOCD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        116,
+        190,
+        265,
+        363,
+        486,
+        584,
+        683,
+        781,
+        856,
+        978,
+        1053,
+        1199,
+        1274,
+        1468,
+        1543,
+        1713,
+        1836,
+        2006,
+        2081,
+        2179,
+        2230,
+        2400
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/1--4-4-2 2DM _ 4-4-2 2DM - direct_counter-attack.tac",
+      "archive_member_offset": 1295623,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-4-2 2DM",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2183,
+      "sha256": "f69f498c8cee6f1b448cf8e3bd61c4b167c54d1ade8b9d14ce635c4807a5ba0d",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040203070203240100000084408404210000ff1500000044697265637420436f756e7465722d41747461636b455249444400020100000000010103000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        82,
+        180,
+        231,
+        281,
+        332,
+        430,
+        481,
+        555,
+        606,
+        680,
+        731,
+        781,
+        832,
+        930,
+        1029,
+        1151,
+        1226,
+        1324,
+        1399,
+        1473,
+        1524,
+        1622,
+        1807,
+        1814,
+        1951,
+        1983
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/2--4-4-2 2DM _ 4-4-1-1 2DM - direct_counter-attack.tac",
+      "archive_member_offset": 1296177,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-4-2 2DM",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2214,
+      "sha256": "f7375fac5487ddf95821fc044da5ac3b9b1e7d569dbaabc54abf8a5a1d05801b",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b4552494444000201000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        89,
+        187,
+        238,
+        288,
+        339,
+        437,
+        488,
+        562,
+        613,
+        687,
+        738,
+        788,
+        839,
+        937,
+        1036,
+        1158,
+        1233,
+        1331,
+        1406,
+        1480,
+        1531,
+        1629,
+        1838,
+        1845,
+        1982,
+        2014
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/3--4-4-2 2DM _ 5-3-2 DM WB - direct_counter-attack.tac",
+      "archive_member_offset": 1296746,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-4-2 2DM",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 2471,
+      "sha256": "894e3fb3354c489bcd79c54b0dc09943c90f9ddc1999c64ee8107cd225b46549",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040203070203240100000084408404210000ff1500000044697265637420436f756e7465722d41747461636b455249444400020100000000010103000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        82,
+        180,
+        231,
+        281,
+        356,
+        454,
+        529,
+        603,
+        678,
+        752,
+        851,
+        901,
+        976,
+        1074,
+        1173,
+        1295,
+        1394,
+        1492,
+        1615,
+        1689,
+        1740,
+        1838,
+        2095,
+        2102,
+        2239,
+        2271
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/4--4-3-3 DM Wide _ 4-3-3 DM Wide - direct_counter-attack.tac",
+      "archive_member_offset": 1297331,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2366,
+      "sha256": "5d8cc27db08ba11336d8dd3e03cb921ce70918335f76f39318821d6de70ac6d7",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b4552494444000201000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        89,
+        187,
+        238,
+        312,
+        363,
+        461,
+        512,
+        586,
+        637,
+        711,
+        762,
+        812,
+        887,
+        985,
+        1036,
+        1182,
+        1233,
+        1355,
+        1430,
+        1552,
+        1627,
+        1749,
+        1958,
+        1965,
+        2134,
+        2166
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/5--4-3-3 DM Wide _ 4-4-2 2DM - direct_counter-attack.tac",
+      "archive_member_offset": 1297922,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2463,
+      "sha256": "b5cc9ac2784b8938f1cbfd470af2e38d2a1ee6ac7beb7e0d3d3416d5ec8acfa8",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b45524944440002010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        90,
+        188,
+        239,
+        313,
+        364,
+        462,
+        513,
+        587,
+        638,
+        712,
+        763,
+        813,
+        912,
+        1010,
+        1085,
+        1231,
+        1306,
+        1428,
+        1527,
+        1649,
+        1724,
+        1846,
+        2055,
+        2062,
+        2231,
+        2263
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/6--4-3-3 DM Wide _ 4-1-4-1 DM - direct_counter-attack.tac",
+      "archive_member_offset": 1298514,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2390,
+      "sha256": "b8cb02205f9efe094835b3098d90b0f72f0bc10296acf74f123c9c4c0cc1bee0",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b4552494444000201000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        89,
+        187,
+        238,
+        312,
+        387,
+        485,
+        536,
+        610,
+        661,
+        735,
+        786,
+        836,
+        911,
+        1009,
+        1060,
+        1206,
+        1257,
+        1379,
+        1454,
+        1576,
+        1651,
+        1773,
+        1982,
+        1989,
+        2158,
+        2190
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/7--5-2-3 DM Wide _ 5-2-3 DM Wide - direct_counter-attack.tac",
+      "archive_member_offset": 1299108,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 2414,
+      "sha256": "98d40f6de48da64c63df42f804b1f946328c4dec9ab04cb7397c904dbad6020f",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b4552494444000201000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        89,
+        187,
+        238,
+        336,
+        387,
+        485,
+        560,
+        658,
+        709,
+        783,
+        858,
+        956,
+        1007,
+        1129,
+        1180,
+        1302,
+        1353,
+        1475,
+        1526,
+        1648,
+        1699,
+        1821,
+        2022,
+        2029,
+        2182,
+        2214
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/8--5-2-3 DM Wide _ 5-2-2-1 DM AM - direct_counter-attack.tac",
+      "archive_member_offset": 1299684,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 2486,
+      "sha256": "551a860113225d8a3b589801c419a8546364507d06a621df897540b4408e10a3",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b4552494444000201000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        89,
+        187,
+        238,
+        336,
+        387,
+        485,
+        560,
+        658,
+        709,
+        783,
+        858,
+        956,
+        1007,
+        1129,
+        1180,
+        1302,
+        1353,
+        1475,
+        1550,
+        1672,
+        1771,
+        1893,
+        2094,
+        2101,
+        2254,
+        2286
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack/9--5-2-3 DM Wide _ 4-3-3 DM Wide - direct_counter-attack.tac",
+      "archive_member_offset": 1300272,
+      "style_folder": "direct_counter-attack",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2703,
+      "sha256": "5681c4661c9fe027d49cbc390543996a83e0bda4f132d8a09f4e1b90aecf1707",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040203070203240100000084408404210000ff1c000000437573746f6d2044697265637420436f756e7465722d41747461636b45524944440002010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Direct Counter-AttackERIDD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        90,
+        188,
+        239,
+        337,
+        388,
+        486,
+        609,
+        707,
+        758,
+        832,
+        955,
+        1053,
+        1128,
+        1250,
+        1349,
+        1471,
+        1546,
+        1668,
+        1767,
+        1889,
+        1988,
+        2110,
+        2311,
+        2318,
+        2471,
+        2503
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/1--4-3-3 DM Wide _ 4-3-3 DM Wide - fluid_counter-attack.tac",
+      "archive_member_offset": 1300969,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2140,
+      "sha256": "b89a9854c152c636804ebbd3169f3071cdacadc9e14f7d949bb497cf197b7c17",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040203070203282000000084404444210000ff14000000466c75696420436f756e7465722d41747461636b49554c46440002010000000001010200000001",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        81,
+        155,
+        206,
+        280,
+        331,
+        405,
+        456,
+        530,
+        581,
+        655,
+        706,
+        828,
+        879,
+        1001,
+        1076,
+        1198,
+        1273,
+        1395,
+        1470,
+        1616,
+        1667,
+        1741
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/2--4-3-3 DM Wide _ 4-4-2 2DM - fluid_counter-attack.tac",
+      "archive_member_offset": 1301487,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2243,
+      "sha256": "8f8d756c5a1997697ad04420d9e15a77f60875effa95a1825ac09cc30695f6d0",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040303070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        287,
+        338,
+        412,
+        463,
+        537,
+        588,
+        662,
+        713,
+        835,
+        886,
+        1008,
+        1107,
+        1229,
+        1328,
+        1450,
+        1549,
+        1695,
+        1770,
+        1844
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/3--4-3-3 DM Wide _ 4-1-4-1 DM - fluid_counter-attack.tac",
+      "archive_member_offset": 1302019,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2260,
+      "sha256": "4edbe74e2a14bcaa519236bfbe4a645185145f7e31f3a94571c5af6adeb1816a",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040203070203282000000084404444210000ff14000000466c75696420436f756e7465722d41747461636b49554c46440002010000000001010200000001",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        81,
+        155,
+        206,
+        280,
+        331,
+        405,
+        456,
+        530,
+        581,
+        655,
+        706,
+        828,
+        879,
+        1001,
+        1100,
+        1222,
+        1321,
+        1443,
+        1542,
+        1688,
+        1763,
+        1837
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/4--4-2-3-1 DM AM Wide _ 4-4-2 2DM - fluid_counter-attack.tac",
+      "archive_member_offset": 1302549,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2299,
+      "sha256": "32909d152e276f249c28da39ccde54fe1befc9a74dcad06868d68d1bf17ab485",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040203070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        287,
+        338,
+        412,
+        463,
+        537,
+        588,
+        662,
+        713,
+        883,
+        958,
+        1128,
+        1203,
+        1349,
+        1400,
+        1546,
+        1621,
+        1767,
+        1842,
+        1892
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/5--4-2-3-1 DM AM Wide _ 4-4-1-1 2DM - fluid_counter-attack.tac",
+      "archive_member_offset": 1303084,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2299,
+      "sha256": "ad8d22980065647ebef889cfd213053cc41fff91eb04f674437b3005a2d6305f",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040203070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        287,
+        338,
+        412,
+        463,
+        537,
+        588,
+        662,
+        713,
+        883,
+        958,
+        1128,
+        1203,
+        1349,
+        1400,
+        1546,
+        1621,
+        1767,
+        1842,
+        1892
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/6--4-2-3-1 DM AM Wide _ 4-3-3 DM Wide - fluid_counter-attack.tac",
+      "archive_member_offset": 1303616,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2419,
+      "sha256": "224d31aafce6aacbdb0bccd66937a513ee7dd4b56e530e794f1b13a0bad7397a",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040203070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        287,
+        338,
+        412,
+        463,
+        537,
+        588,
+        662,
+        713,
+        883,
+        1006,
+        1176,
+        1299,
+        1445,
+        1496,
+        1642,
+        1741,
+        1887,
+        1962,
+        2012
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/7--5-2-2-1 DM AM _ 5-2-2-1 DM AM - fluid_counter-attack.tac",
+      "archive_member_offset": 1304162,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 3187,
+      "sha256": "f17a52d39568e400c7a1d8f18abff1c992d5fcb8142a9f3b3a194ad67d9f77f7",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040203070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        359,
+        434,
+        508,
+        583,
+        681,
+        756,
+        878,
+        953,
+        1171,
+        1246,
+        1488,
+        1563,
+        1781,
+        1856,
+        2146,
+        2293,
+        2511,
+        2610,
+        2732
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/8--5-2-2-1 DM AM _ 5-2-3 DM Wide - fluid_counter-attack.tac",
+      "archive_member_offset": 1304791,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 3235,
+      "sha256": "ab36f539d6d78529b8f158710125e2ca2302af5baf7ac0e91e9156e48f1a1c4e",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040203070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        359,
+        434,
+        508,
+        583,
+        681,
+        756,
+        878,
+        953,
+        1171,
+        1246,
+        1488,
+        1563,
+        1781,
+        1856,
+        2146,
+        2293,
+        2511,
+        2658,
+        2780
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack/9--5-2-2-1 DM AM _ 4-3-2-1 DM AM Narrow - fluid_counter-attack.tac",
+      "archive_member_offset": 1305421,
+      "style_folder": "fluid_counter-attack",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "out_of_possession_formation_from_filename": "4-3-2-1 DM AM Narrow",
+      "size_bytes": 3451,
+      "sha256": "3c4f64d7ee9db9ae32e9833f22c18e6c6130165ad38b8efb7fadc32a14dd814a",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040203070203282000000084404444210000ff1b000000437573746f6d20466c75696420436f756e7465722d41747461636b49554c464400020100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Fluid Counter-AttackIULFD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        88,
+        162,
+        213,
+        359,
+        434,
+        508,
+        607,
+        705,
+        780,
+        902,
+        1001,
+        1219,
+        1342,
+        1584,
+        1707,
+        1925,
+        2024,
+        2314,
+        2461,
+        2679,
+        2874,
+        2996
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/1--4-3-3 DM Wide _ 4-3-3 DM Wide - gegenpress.tac",
+      "archive_member_offset": 1306144,
+      "style_folder": "gegenpress",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2087,
+      "sha256": "d6412f94a12001d99c0e77cb64bb47be32bb3e74e689a14335071a6df432a3f6",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000218000000476567656e707265737320342d332d33202d20342d332d33000000000000000000000000040204070203800000000a40502262900000ff11000000437573746f6d20476567656e7072657373",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-3-3 - 4-3-3"
+        },
+        {
+          "offset": 79,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        347,
+        422,
+        496,
+        547,
+        621,
+        672,
+        770,
+        821,
+        895,
+        946,
+        1044,
+        1095,
+        1193,
+        1268,
+        1342,
+        1393,
+        1491,
+        1542,
+        1616
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/2--4-3-3 DM Wide _ 4-4-2 2DM - gegenpress.tac",
+      "archive_member_offset": 1306672,
+      "style_folder": "gegenpress",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2207,
+      "sha256": "ee28bdee7867505b87b623274e7c404430cb7475fed5c7320d0378d2bff7369e",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000218000000476567656e707265737320342d332d33202d20342d342d32000000000000000000000000040204070203800000000a40502262900000ff11000000437573746f6d20476567656e7072657373",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-3-3 - 4-4-2"
+        },
+        {
+          "offset": 79,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        347,
+        422,
+        496,
+        547,
+        621,
+        672,
+        770,
+        821,
+        895,
+        946,
+        1044,
+        1143,
+        1241,
+        1340,
+        1414,
+        1489,
+        1587,
+        1662,
+        1736
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/3--4-3-3 DM Wide _ 4-1-4-1 DM - gegenpress.tac",
+      "archive_member_offset": 1307218,
+      "style_folder": "gegenpress",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2209,
+      "sha256": "620107f482cf3bb5c0d59d1d0fbf8f6774e65438d53a088d7d3626f47caadd23",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021a000000476567656e707265737320342d332d33202d20342d312d342d31000000000000000000000000040204070203800000000a40502262900000ff11000000437573746f6d20476567656e707265",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-3-3 - 4-1-4-1"
+        },
+        {
+          "offset": 81,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        102,
+        176,
+        251,
+        349,
+        424,
+        498,
+        549,
+        623,
+        674,
+        772,
+        823,
+        897,
+        948,
+        1046,
+        1145,
+        1243,
+        1342,
+        1416,
+        1491,
+        1589,
+        1664,
+        1738
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/4--4-2-3-1 DM AM Wide _ 4-4-2 2DM - gegenpress.tac",
+      "archive_member_offset": 1307765,
+      "style_folder": "gegenpress",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2441,
+      "sha256": "37f10121f1b30de31e5c89b34b88d07e82ca3f594d79cbb66b5959133cc15be7",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021a000000476567656e707265737320342d322d332d31202d20342d342d32000000000000000000000000040104070203800000000a40502262900000ff11000000437573746f6d20476567656e707265",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-2-3-1 - 4-4-2"
+        },
+        {
+          "offset": 81,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        102,
+        176,
+        251,
+        349,
+        400,
+        474,
+        525,
+        599,
+        650,
+        772,
+        823,
+        969,
+        1068,
+        1238,
+        1313,
+        1459,
+        1534,
+        1632,
+        1707,
+        1805,
+        1880,
+        1954
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/5--4-2-3-1 DM AM Wide _ 4-4-1-1 2DM - gegenpress.tac",
+      "archive_member_offset": 1308349,
+      "style_folder": "gegenpress",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2443,
+      "sha256": "8989ebf08f8a893129cdccd857a61d8ad57c32333f419f99046ac395f54f2cb6",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021c000000476567656e707265737320342d322d332d31202d20342d322d332d31000000000000000000000000040104070203800000000a40502262900000ff11000000437573746f6d20476567656e70",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-2-3-1 - 4-2-3-1"
+        },
+        {
+          "offset": 83,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        104,
+        178,
+        253,
+        351,
+        402,
+        476,
+        527,
+        601,
+        652,
+        774,
+        825,
+        971,
+        1070,
+        1240,
+        1315,
+        1461,
+        1536,
+        1634,
+        1709,
+        1807,
+        1882,
+        1956
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/6--4-2-3-1 DM AM Wide _ 4-3-3 DM Wide - gegenpress.tac",
+      "archive_member_offset": 1308927,
+      "style_folder": "gegenpress",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2537,
+      "sha256": "b563505e4708fd0216b47302ecf14335767f927451afefed2e0d9a932d68ba65",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021a000000476567656e707265737320342d322d332d31202d20342d332d33000000000000000000000000040104070203800000000a40502262900000ff11000000437573746f6d20476567656e707265",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-2-3-1 - 4-3-3"
+        },
+        {
+          "offset": 81,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        102,
+        176,
+        251,
+        349,
+        400,
+        474,
+        525,
+        599,
+        650,
+        772,
+        823,
+        969,
+        1116,
+        1286,
+        1361,
+        1507,
+        1630,
+        1728,
+        1803,
+        1901,
+        1976,
+        2050
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/7--4-2-4 DM Wide _ 4-4-2 2DM - gegenpress.tac",
+      "archive_member_offset": 1309517,
+      "style_folder": "gegenpress",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2551,
+      "sha256": "a32a25c317bbeebc7037f4068a35cd4d484dd6ca3819adcce721148fff83d202",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000218000000476567656e707265737320342d342d32202d20342d342d32000000000000000000000000040104070203800000000a40502262900000ff11000000437573746f6d20476567656e7072657373",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-4-2 - 4-4-2"
+        },
+        {
+          "offset": 79,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        347,
+        398,
+        472,
+        523,
+        597,
+        648,
+        746,
+        797,
+        967,
+        1018,
+        1212,
+        1287,
+        1457,
+        1532,
+        1654,
+        1729,
+        1851,
+        1902,
+        2000
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/8--4-2-4 DM Wide _ 4-4-1-1 2DM - gegenpress.tac",
+      "archive_member_offset": 1310121,
+      "style_folder": "gegenpress",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2577,
+      "sha256": "2d00134cabee889a784cc2b0a3fb805717b612bedcfdf0889236d2c195253090",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021a000000476567656e707265737320342d342d32202d20342d342d312d31000000000000000000000000040104070203800000000a40502262900000ff11000000437573746f6d20476567656e707265",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-4-2 - 4-4-1-1"
+        },
+        {
+          "offset": 81,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        102,
+        176,
+        251,
+        349,
+        400,
+        474,
+        525,
+        599,
+        650,
+        748,
+        799,
+        969,
+        1020,
+        1214,
+        1289,
+        1459,
+        1534,
+        1656,
+        1731,
+        1853,
+        1928,
+        2026
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/gegenpress/9--4-2-4 DM Wide _ 5-3-2 DM WB - gegenpress.tac",
+      "archive_member_offset": 1310733,
+      "style_folder": "gegenpress",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 2863,
+      "sha256": "88848955b926f16039ef7965919f28cedfb4cb958bc2204fe6b056b5453e8d0b",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000218000000476567656e707265737320342d342d32202d20352d332d32000000000000000000000000040104070203800000000a40502262900000ff11000000437573746f6d20476567656e7072657373",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Gegenpress 4-4-2 - 5-3-2"
+        },
+        {
+          "offset": 79,
+          "text": "Custom GegenpressEGEGD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        347,
+        446,
+        520,
+        595,
+        669,
+        720,
+        818,
+        941,
+        1111,
+        1162,
+        1356,
+        1455,
+        1625,
+        1748,
+        1870,
+        1993,
+        2115,
+        2214,
+        2312
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/1--4-4-2 2DM _ 4-4-2 2DM - park_the_bus.tac",
+      "archive_member_offset": 1311460,
+      "style_folder": "park_the_bus",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-4-2 2DM",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2884,
+      "sha256": "269c4766e2f327a903513ae7d4ce01f28d340509d7783eb2c8cd694722f3c1dc",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040102070203240314000428118488650200ff0c0000005061726b20746865204275734b5241504400020100000000010102000000010000000000000002",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        73,
+        147,
+        222,
+        320,
+        371,
+        469,
+        520,
+        618,
+        669,
+        743,
+        794,
+        1012,
+        1087,
+        1233,
+        1308,
+        1430,
+        1505,
+        1723,
+        1774,
+        2064,
+        2139,
+        2381,
+        2526
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/2--4-4-2 2DM _ 4-4-1-1 2DM - park_the_bus.tac",
+      "archive_member_offset": 1312031,
+      "style_folder": "park_the_bus",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-4-2 2DM",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2915,
+      "sha256": "b9c8722b33e1730765184b4b5bb3d154efc143c83a0a89840407e7858fe70550",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040002070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        327,
+        378,
+        476,
+        527,
+        625,
+        676,
+        750,
+        801,
+        1019,
+        1094,
+        1240,
+        1339,
+        1461,
+        1536,
+        1754,
+        1805,
+        2095,
+        2170,
+        2412,
+        2557
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/3--4-4-2 2DM _ 5-3-2 DM WB - park_the_bus.tac",
+      "archive_member_offset": 1312618,
+      "style_folder": "park_the_bus",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-4-2 2DM",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 3203,
+      "sha256": "e7c662a9c6ce819387349c06aadfb2ee33ae9b075a31267c8d9a14631b7e8f94",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040002070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        327,
+        426,
+        524,
+        599,
+        697,
+        748,
+        822,
+        945,
+        1163,
+        1262,
+        1408,
+        1507,
+        1629,
+        1704,
+        1922,
+        1997,
+        2287,
+        2386,
+        2628,
+        2845
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/4--5-2-3 DM Wide _ 5-2-3 DM Wide - park_the_bus.tac",
+      "archive_member_offset": 1313236,
+      "style_folder": "park_the_bus",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 3403,
+      "sha256": "fe8cbcc579870a34bb3a8ca1d48828231910be0a736ed717c770a364a92b63f5",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040202070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        351,
+        426,
+        524,
+        599,
+        697,
+        748,
+        846,
+        945,
+        1163,
+        1214,
+        1408,
+        1507,
+        1653,
+        1776,
+        1994,
+        2093,
+        2455,
+        2506,
+        2844,
+        3021
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/5--5-2-3 DM Wide _ 5-2-2-1 DM AM - park_the_bus.tac",
+      "archive_member_offset": 1313888,
+      "style_folder": "park_the_bus",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 3500,
+      "sha256": "161e7769f129a62fac4bf1ad4c1a4526f3ad4cf834aa6b37055b9d3bdc479944",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040202070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b524150440002010000000001010200000001",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        81,
+        155,
+        230,
+        352,
+        427,
+        525,
+        600,
+        698,
+        749,
+        847,
+        946,
+        1164,
+        1215,
+        1409,
+        1532,
+        1678,
+        1801,
+        2019,
+        2142,
+        2504,
+        2603,
+        2941,
+        3118
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/6--5-2-3 DM Wide _ 4-3-3 DM Wide - park_the_bus.tac",
+      "archive_member_offset": 1314560,
+      "style_folder": "park_the_bus",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 3691,
+      "sha256": "0c45bdcbd989e9861968e610c7ab6557f35dd7dc29c02f6c4cf59871fe130366",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040202070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        351,
+        426,
+        524,
+        647,
+        745,
+        796,
+        894,
+        993,
+        1211,
+        1286,
+        1480,
+        1627,
+        1773,
+        1920,
+        2138,
+        2285,
+        2647,
+        2770,
+        3108,
+        3309
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/7--4-3-3 DM Wide _ 4-3-3 DM Wide - park_the_bus.tac",
+      "archive_member_offset": 1315238,
+      "style_folder": "park_the_bus",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 3347,
+      "sha256": "9338d0ee13560dd5f29d891a216595409a03193430cb05fe9f5ab5d6290ccc8a",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040102070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        327,
+        402,
+        500,
+        551,
+        649,
+        700,
+        774,
+        825,
+        1091,
+        1166,
+        1312,
+        1363,
+        1533,
+        1584,
+        1898,
+        1973,
+        2335,
+        2386,
+        2700,
+        2941
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/8--4-3-3 DM Wide _ 4-4-2 2DM - park_the_bus.tac",
+      "archive_member_offset": 1315900,
+      "style_folder": "park_the_bus",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 3515,
+      "sha256": "c7e3d9ef304d521e1186564df60128733617a02537b5b37f08a07e61bbca7ded",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040102070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        327,
+        402,
+        500,
+        551,
+        649,
+        700,
+        774,
+        849,
+        1115,
+        1190,
+        1336,
+        1411,
+        1581,
+        1680,
+        1994,
+        2093,
+        2455,
+        2554,
+        2868,
+        3109
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/park_the_bus/9--4-3-3 DM Wide _ 4-1-4-1 DM - park_the_bus.tac",
+      "archive_member_offset": 1316575,
+      "style_folder": "park_the_bus",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 3539,
+      "sha256": "ff4c82ceeaffabba4c49df7eeefc8df65c180328724a7ffeb1ca71beba524289",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040102070203240314000428118488650200ff13000000437573746f6d205061726b20746865204275734b52415044000201000000000101020000000100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Park the BusKRAPD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        80,
+        154,
+        229,
+        327,
+        402,
+        500,
+        551,
+        649,
+        700,
+        774,
+        849,
+        1115,
+        1190,
+        1336,
+        1411,
+        1581,
+        1704,
+        2018,
+        2117,
+        2479,
+        2578,
+        2892,
+        3133
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/1--4-2-4 DM Wide _ 4-4-2 2DM - route_one.tac",
+      "archive_member_offset": 1317327,
+      "style_folder": "route_one",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2114,
+      "sha256": "3e76ce1ca23342a1fb2c284406842e83a77d375ce098f321fdaca9fcd9cf1d78",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002030000004320310000000000000000000000000402040702030203140000a0404480010200ff09000000526f757465204f6e6554554f5244000201000000000101020000000100000000000000020202",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        71,
+        145,
+        220,
+        270,
+        321,
+        395,
+        446,
+        544,
+        595,
+        645,
+        696,
+        818,
+        869,
+        991,
+        1066,
+        1188,
+        1263,
+        1337,
+        1388,
+        1534,
+        1585,
+        1707,
+        1836
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/2--4-2-4 DM Wide _ 4-4-1-1 2DM - route_one.tac",
+      "archive_member_offset": 1317820,
+      "style_folder": "route_one",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2144,
+      "sha256": "20d0995fc66fb1ba6c32a6a4e3005267f8223cf4e6b58b35849095b9c88ed9c1",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020200000063340000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f5244000201000000000101020000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        151,
+        226,
+        276,
+        327,
+        401,
+        452,
+        550,
+        601,
+        651,
+        702,
+        824,
+        875,
+        997,
+        1072,
+        1194,
+        1269,
+        1343,
+        1394,
+        1540,
+        1591,
+        1713,
+        1866
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/3--4-2-4 DM Wide _ 5-3-2 DM WB - route_one .tac",
+      "archive_member_offset": 1318324,
+      "style_folder": "route_one",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 2385,
+      "sha256": "3d0c528b1da3810d77e6a222e447a10536d5316c91a872f7f173d40b7e2102b9",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002030000004320310000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f52440002010000000001010200000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        152,
+        227,
+        277,
+        352,
+        426,
+        501,
+        599,
+        674,
+        724,
+        847,
+        969,
+        1044,
+        1166,
+        1241,
+        1363,
+        1438,
+        1512,
+        1587,
+        1733,
+        1784,
+        1906,
+        2107
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/4--4-3-3 DM Wide _ 4-3-3 DM Wide - route_one.tac",
+      "archive_member_offset": 1318868,
+      "style_folder": "route_one",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2241,
+      "sha256": "c1982508002a672fab5e27077e1bf5231a4f4051b3e89a2fd98823e7f1f243da",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002030000004320310000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f52440002010000000001010200000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        152,
+        227,
+        277,
+        352,
+        426,
+        477,
+        551,
+        602,
+        676,
+        727,
+        873,
+        924,
+        1046,
+        1097,
+        1219,
+        1270,
+        1368,
+        1443,
+        1661,
+        1712,
+        1858,
+        1995
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/5--4-3-3 DM Wide _ 4-4-2 2DM - route_one.tac",
+      "archive_member_offset": 1319396,
+      "style_folder": "route_one",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2337,
+      "sha256": "312e4dc6c531978c72ec9c20173dfca960f9353d6a89fb4baeddabeef12e431c",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002030000004320310000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f52440002010000000001010200000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        152,
+        227,
+        277,
+        352,
+        426,
+        477,
+        551,
+        602,
+        676,
+        727,
+        873,
+        948,
+        1070,
+        1145,
+        1267,
+        1342,
+        1440,
+        1515,
+        1733,
+        1808,
+        1954,
+        2091
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/6--4-3-3 DM Wide _ 4-1-4-1 DM - route_one.tac",
+      "archive_member_offset": 1319925,
+      "style_folder": "route_one",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2360,
+      "sha256": "97da8d8337dd0e54a956323cbbf9122a24d26901c4a901290869c77d3c048836",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020200000063330000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f5244000201000000000101020000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        151,
+        226,
+        276,
+        351,
+        425,
+        476,
+        550,
+        601,
+        675,
+        726,
+        872,
+        947,
+        1069,
+        1144,
+        1266,
+        1341,
+        1439,
+        1514,
+        1732,
+        1807,
+        1953,
+        2114
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/7--5-3-2 DM WB _ 5-3-2 DM WB - route_one.tac",
+      "archive_member_offset": 1320457,
+      "style_folder": "route_one",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "5-3-2 DM WB",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 2608,
+      "sha256": "a4f9d94d732eca9210d38a2d81341656a6a044f93d80acc86beb3c74328d51ad",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020200000063330000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f5244000201000000000101020000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        151,
+        226,
+        324,
+        399,
+        473,
+        548,
+        646,
+        721,
+        843,
+        894,
+        1064,
+        1139,
+        1285,
+        1336,
+        1434,
+        1485,
+        1655,
+        1706,
+        1948,
+        2023,
+        2193,
+        2354
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/8--5-3-2 DM WB _ 5-2-1-2 DM AM - route_one.tac",
+      "archive_member_offset": 1321026,
+      "style_folder": "route_one",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "5-3-2 DM WB",
+      "out_of_possession_formation_from_filename": "5-2-1-2 DM AM",
+      "size_bytes": 2680,
+      "sha256": "19e5802c626e33d1d78c842e4d65783ac82e546570f0506b2ab720246744be92",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020200000063340000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f5244000201000000000101020000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        151,
+        226,
+        324,
+        399,
+        473,
+        548,
+        646,
+        721,
+        843,
+        894,
+        1064,
+        1139,
+        1285,
+        1336,
+        1434,
+        1509,
+        1679,
+        1778,
+        2020,
+        2095,
+        2265,
+        2426
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/route_one/9--5-3-2 DM WB _ 4-4-2 2DM - route_one.tac",
+      "archive_member_offset": 1321604,
+      "style_folder": "route_one",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "5-3-2 DM WB",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2921,
+      "sha256": "56ecafb85391023a4c634657017b4a03885ab237888dffefb00dd1b4bd8dcb42",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002030000004320310000000000000000000000000402040702030203140000a0404480010200ff10000000437573746f6d20526f757465204f6e6554554f52440002010000000001010200000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Route OneTUORD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        152,
+        227,
+        325,
+        448,
+        522,
+        597,
+        695,
+        818,
+        940,
+        1015,
+        1185,
+        1284,
+        1430,
+        1529,
+        1627,
+        1726,
+        1896,
+        2019,
+        2261,
+        2336,
+        2506,
+        2667
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/1--4-3-3 DM Wide _ 4-3-3 DM Wide - tiki-taka.tac",
+      "archive_member_offset": 1326270,
+      "style_folder": "tiki-taka",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2727,
+      "sha256": "7828099bec853c149122d95018fc636715191ec5f7742896a0f9ff5a6ad13dfb",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021700000054696b692054616b6120342d332d33202d20342d332d33000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61494b",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 4-3-3 - 4-3-3"
+        },
+        {
+          "offset": 78,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        98,
+        172,
+        247,
+        369,
+        444,
+        518,
+        569,
+        643,
+        694,
+        816,
+        891,
+        1061,
+        1112,
+        1258,
+        1333,
+        1551,
+        1602,
+        1748,
+        1799,
+        1993,
+        2044,
+        2118,
+        2206
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/2--4-3-3 DM Wide _ 4-4-2 2DM - tiki-taka.tac",
+      "archive_member_offset": 1326871,
+      "style_folder": "tiki-taka",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2847,
+      "sha256": "9a8f8af738bb92d434f52b8cc87bafa183f1e4de6c4d6fa1dc67a20f6a15e5fb",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021700000054696b692054616b6120342d332d33202d20342d342d32000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61494b",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 4-3-3 - 4-4-2"
+        },
+        {
+          "offset": 78,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        98,
+        172,
+        247,
+        369,
+        444,
+        518,
+        569,
+        643,
+        694,
+        816,
+        891,
+        1061,
+        1112,
+        1258,
+        1357,
+        1575,
+        1674,
+        1820,
+        1895,
+        2089,
+        2164,
+        2238,
+        2326
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/3--4-3-3 DM Wide _ 4-1-4-1 DM - tiki-taka.tac",
+      "archive_member_offset": 1327483,
+      "style_folder": "tiki-taka",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2849,
+      "sha256": "b357afa13d3924eb904a36b6e39983fa9edc57672adb249da81c3d0f36e8fc1d",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021900000054696b692054616b6120342d332d33202d20342d312d342d31000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 4-3-3 - 4-1-4-1"
+        },
+        {
+          "offset": 80,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        371,
+        446,
+        520,
+        571,
+        645,
+        696,
+        818,
+        893,
+        1063,
+        1114,
+        1260,
+        1359,
+        1577,
+        1676,
+        1822,
+        1897,
+        2091,
+        2166,
+        2240,
+        2328
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/4--4-2-3-1 DM AM Wide _ 4-4-2 2DM - tiki-taka.tac",
+      "archive_member_offset": 1328097,
+      "style_folder": "tiki-taka",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2969,
+      "sha256": "206ad58a9fccc9528ba74d58810a544d5fc1a30565dbe7c1a770fa6174b8bf16",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021900000054696b692054616b6120342d322d332d31202d20342d342d32000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 4-2-3-1 - 4-4-2"
+        },
+        {
+          "offset": 80,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        371,
+        446,
+        520,
+        571,
+        645,
+        696,
+        842,
+        893,
+        1111,
+        1162,
+        1356,
+        1431,
+        1649,
+        1748,
+        1942,
+        2017,
+        2235,
+        2310,
+        2408,
+        2472
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/5--4-2-3-1 DM AM Wide _ 4-4-1-1 2DM - tiki-taka.tac",
+      "archive_member_offset": 1328705,
+      "style_folder": "tiki-taka",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2993,
+      "sha256": "12a3f4d5aad8dba4608503cf85f0219d7d408a9341478efd82aaeca6969ff560",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021900000054696b692054616b6120342d322d332d31202d20342d332d33000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 4-2-3-1 - 4-3-3"
+        },
+        {
+          "offset": 80,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        100,
+        174,
+        249,
+        371,
+        446,
+        520,
+        571,
+        645,
+        696,
+        842,
+        893,
+        1111,
+        1162,
+        1356,
+        1431,
+        1649,
+        1748,
+        1942,
+        2041,
+        2259,
+        2334,
+        2432,
+        2496
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/6--4-2-3-1 DM AM Wide _ 4-3-3 DM Wide - tiki-taka.tac",
+      "archive_member_offset": 1329308,
+      "style_folder": "tiki-taka",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2960,
+      "sha256": "0f8e1b7b2bc2e71a0569cce2a2f703601640da04787e7079bfc8465c1c1bd544",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300021000000054696b692054616b6120343233312033000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61494b49544400020100",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 4231 3"
+        },
+        {
+          "offset": 71,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        91,
+        165,
+        240,
+        362,
+        437,
+        511,
+        562,
+        636,
+        687,
+        833,
+        908,
+        1126,
+        1177,
+        1371,
+        1446,
+        1664,
+        1739,
+        1933,
+        2032,
+        2250,
+        2301,
+        2399,
+        2463
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/7--5-2-3 DM Wide _ 5-2-3 DM Wide - tiki-taka.tac",
+      "archive_member_offset": 1329911,
+      "style_folder": "tiki-taka",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-3 DM Wide",
+      "size_bytes": 3007,
+      "sha256": "b84ca68fafeb64cda8811878b7e18720688f263eb81c2ce0854a686a665a994e",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020f00000054696b692054616b61203532332031000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61494b4954440002010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 523 1"
+        },
+        {
+          "offset": 70,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        90,
+        164,
+        239,
+        337,
+        388,
+        486,
+        561,
+        659,
+        734,
+        856,
+        931,
+        1125,
+        1176,
+        1370,
+        1445,
+        1663,
+        1714,
+        1908,
+        1959,
+        2201,
+        2276,
+        2374,
+        2438
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/8--5-2-3 DM Wide _ 5-2-2-1 DM AM - tiki-taka.tac",
+      "archive_member_offset": 1330542,
+      "style_folder": "tiki-taka",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "5-2-2-1 DM AM",
+      "size_bytes": 3151,
+      "sha256": "240a5a159af83f70a70367c72b6255e68fa6cb7840e32879f32a569394015cb6",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020f00000054696b692054616b61203532332032000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61494b4954440002010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 523 2"
+        },
+        {
+          "offset": 70,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        90,
+        164,
+        239,
+        337,
+        412,
+        510,
+        585,
+        683,
+        758,
+        880,
+        955,
+        1149,
+        1200,
+        1394,
+        1469,
+        1687,
+        1786,
+        1980,
+        2055,
+        2297,
+        2420,
+        2518,
+        2582
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/tiki-taka/9-- 5-2-3 DM Wide _ 4-3-3 DM Wide - tiki-taka.tac",
+      "archive_member_offset": 1331174,
+      "style_folder": "tiki-taka",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "5-2-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 3319,
+      "sha256": "245c4acc98b4e6c25457b3eebe7f5b145c3d1d5ed1ca425cf6b29280428c8c70",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020f00000054696b692054616b61203532332033000000000000000000000000040205070203d05003000814822264880000ff10000000437573746f6d2054696b692d54616b61494b4954440002010000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 20,
+          "text": "Tiki Taka 523 3"
+        },
+        {
+          "offset": 70,
+          "text": "Custom Tiki-TakaIKITD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        90,
+        164,
+        239,
+        337,
+        436,
+        534,
+        609,
+        707,
+        782,
+        904,
+        1003,
+        1197,
+        1296,
+        1490,
+        1589,
+        1807,
+        1954,
+        2148,
+        2223,
+        2465,
+        2588,
+        2686,
+        2750
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/1--4-3-3 DM Wide _ 4-3-3 DM Wide - vertical_tiki-taka.tac",
+      "archive_member_offset": 1331884,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2450,
+      "sha256": "e8d3ba014cab8fc0565ae5c20e004293e5f244e521b913497fbae6339df3e085",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020300000043203100000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b6154524556440002010000000001",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        87,
+        161,
+        236,
+        382,
+        457,
+        531,
+        582,
+        656,
+        707,
+        853,
+        928,
+        1074,
+        1125,
+        1271,
+        1346,
+        1516,
+        1567,
+        1761,
+        1812,
+        1934,
+        1985,
+        2083
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/2--4-3-3 DM Wide _ 4-4-2 2DM - vertical_tiki-taka.tac",
+      "archive_member_offset": 1332432,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2569,
+      "sha256": "e1b0941c30e721a9c23d3d30cf7a0879ae7bc656787ca821e0441b581e34ca50",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633200000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        235,
+        381,
+        456,
+        530,
+        581,
+        655,
+        706,
+        852,
+        927,
+        1073,
+        1148,
+        1294,
+        1393,
+        1563,
+        1638,
+        1832,
+        1907,
+        2029,
+        2104,
+        2202
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/3--4-3-3 DM Wide _ 4-1-4-1 DM - vertical_tiki-taka.tac",
+      "archive_member_offset": 1332991,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2569,
+      "sha256": "181b116ee9cdf7c361a15526510c046f87f09cebf8c96e0a0a44e5e6083d6096",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633300000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        235,
+        381,
+        456,
+        530,
+        581,
+        655,
+        706,
+        852,
+        927,
+        1073,
+        1148,
+        1294,
+        1393,
+        1563,
+        1638,
+        1832,
+        1907,
+        2029,
+        2104,
+        2202
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/4--4-4-2 Diamond Narrow _ 4-4-2 Diamond Narrow - vertical_tiki-taka.tac",
+      "archive_member_offset": 1333545,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-4-2 Diamond Narrow",
+      "out_of_possession_formation_from_filename": "4-4-2 Diamond Narrow",
+      "size_bytes": 2481,
+      "sha256": "d4cd84adb48497755aa7caf2dac417ab993e86893accaa349e7d344507ebafdb",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633400000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        211,
+        309,
+        360,
+        434,
+        485,
+        559,
+        610,
+        708,
+        783,
+        953,
+        1004,
+        1174,
+        1225,
+        1395,
+        1470,
+        1712,
+        1787,
+        1957,
+        2032,
+        2130
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/5--4-4-2 Diamond Narrow _ 4-3-3 DM Wide - vertical_tiki-taka.tac",
+      "archive_member_offset": 1334114,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-4-2 Diamond Narrow",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2577,
+      "sha256": "ed8db0b13f9536126f7e82e7a651ac83bc69731cd2f1bdb070093b4a859823a0",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633400000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        211,
+        309,
+        360,
+        434,
+        485,
+        559,
+        610,
+        708,
+        783,
+        953,
+        1004,
+        1174,
+        1225,
+        1395,
+        1470,
+        1712,
+        1835,
+        2005,
+        2104,
+        2202
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/6--4-4-2 Diamond Narrow _ 4-4-2 2DM - vertical_tiki-taka.tac",
+      "archive_member_offset": 1334692,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-4-2 Diamond Narrow",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2529,
+      "sha256": "2a543296cc11d5cee7e396bd15721e1c1994f31fef9dcb61e924e51443e5aa3f",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633200000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        211,
+        309,
+        360,
+        434,
+        485,
+        559,
+        610,
+        708,
+        783,
+        953,
+        1004,
+        1174,
+        1249,
+        1419,
+        1494,
+        1736,
+        1811,
+        1981,
+        2080,
+        2178
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/7--4-2-3-1 DM AM Wide _ 4-4-2 2DM - vertical_tiki-taka.tac",
+      "archive_member_offset": 1335263,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2762,
+      "sha256": "fc74cc0f9aa83dfebc7ad3b85dd5f61edd2b6544f8f3fecb760cc4e3e289d095",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a080300020300000043203100000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b6154524556440002010000000001",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        87,
+        161,
+        236,
+        334,
+        385,
+        459,
+        510,
+        584,
+        635,
+        781,
+        832,
+        1050,
+        1101,
+        1319,
+        1394,
+        1588,
+        1663,
+        1857,
+        1932,
+        2150,
+        2225,
+        2323
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/8--4-2-3-1 DM AM Wide _ 4-4-1-1 2DM - vertical_tiki-taka.tac",
+      "archive_member_offset": 1335844,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2713,
+      "sha256": "f77ca79b6debdd0de24be0687ab6d756aa58ce77f3a84240100503560834a1fe",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633400000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        211,
+        309,
+        360,
+        434,
+        485,
+        559,
+        610,
+        756,
+        807,
+        1001,
+        1052,
+        1270,
+        1345,
+        1539,
+        1614,
+        1808,
+        1883,
+        2101,
+        2176,
+        2274
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka/9--4-2-3-1 DM AM Wide _ 4-3-3 DM Wide - vertical_tiki-taka.tac",
+      "archive_member_offset": 1336427,
+      "style_folder": "vertical_tiki-taka",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2833,
+      "sha256": "ed4be070fe58d8a1b1c154927452886aafe7461d90941a385c66aa35d46112f7",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000202000000633400000000000000000000000004030407020388108a100a10612264800000ff19000000437573746f6d20566572746963616c2054696b692d54616b615452455644000201000000000101",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Vertical Tiki-TakaTREVD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        86,
+        160,
+        211,
+        309,
+        384,
+        458,
+        509,
+        583,
+        634,
+        780,
+        831,
+        1025,
+        1100,
+        1318,
+        1393,
+        1587,
+        1662,
+        1856,
+        1979,
+        2197,
+        2296,
+        2394
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/1--4-2-4 DM Wide _ 4-4-2 2DM - wing_play.tac",
+      "archive_member_offset": 1337108,
+      "style_folder": "wing_play",
+      "filename_index": 1,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 1849,
+      "sha256": "7d60cc60602c8e7490de71cf4ffee3baa0add76bfbfd8d5b5098467db0e5aadd",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e4957440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        304,
+        354,
+        405,
+        455,
+        506,
+        580,
+        631,
+        705,
+        756,
+        854,
+        929,
+        1075,
+        1150,
+        1224,
+        1275,
+        1373,
+        1424,
+        1474
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/2--4-2-4 DM Wide _ 4-4-1-1 2DM - wing_play.tac",
+      "archive_member_offset": 1337578,
+      "style_folder": "wing_play",
+      "filename_index": 2,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 1872,
+      "sha256": "37e63c746881c312161d836ba4748fbd5056821290a5c81a23eb70fc9b53c634",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e495744000201000000000101010000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        127,
+        178,
+        252,
+        303,
+        353,
+        404,
+        454,
+        505,
+        579,
+        630,
+        704,
+        755,
+        853,
+        928,
+        1074,
+        1149,
+        1223,
+        1274,
+        1372,
+        1423,
+        1473
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/3--4-2-4 DM Wide _ 5-3-2 DM WB - wing_play.tac",
+      "archive_member_offset": 1338052,
+      "style_folder": "wing_play",
+      "filename_index": 3,
+      "in_possession_formation_from_filename": "4-2-4 DM Wide",
+      "out_of_possession_formation_from_filename": "5-3-2 DM WB",
+      "size_bytes": 2136,
+      "sha256": "33e66f78a0542b9f3e8fc241bfab406b656315faa73d7920177892f776d1f9d7",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e495744000201000000000101010000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        127,
+        178,
+        252,
+        351,
+        401,
+        476,
+        526,
+        601,
+        675,
+        774,
+        848,
+        947,
+        1045,
+        1120,
+        1266,
+        1341,
+        1415,
+        1514,
+        1612,
+        1663,
+        1713
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/4--4-3-3 DM Wide _ 4-3-3 DM Wide - wing_play.tac",
+      "archive_member_offset": 1338565,
+      "style_folder": "wing_play",
+      "filename_index": 4,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 1920,
+      "sha256": "ec63132427f52b9b3533e4cf771dfdac8a717bd85d8f943121793c592fe7fc95",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006332000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e495744000201000000000101010000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        127,
+        178,
+        252,
+        303,
+        353,
+        404,
+        454,
+        505,
+        579,
+        630,
+        728,
+        779,
+        901,
+        952,
+        1074,
+        1125,
+        1199,
+        1274,
+        1420,
+        1471,
+        1545
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/5--4-3-3 DM Wide _ 4-4-2 2DM - wing_play.tac",
+      "archive_member_offset": 1339065,
+      "style_folder": "wing_play",
+      "filename_index": 5,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2113,
+      "sha256": "ef6fe356b8c830b7dad3e0321a6a9b8fe35c8728e026b239fc5bf02262da52f0",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e4957440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        253,
+        304,
+        354,
+        405,
+        455,
+        506,
+        580,
+        631,
+        729,
+        828,
+        950,
+        1025,
+        1147,
+        1246,
+        1320,
+        1419,
+        1565,
+        1640,
+        1714
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/6--4-3-3 DM Wide _ 4-1-4-1 DM - wing_play.tac",
+      "archive_member_offset": 1339583,
+      "style_folder": "wing_play",
+      "filename_index": 6,
+      "in_possession_formation_from_filename": "4-3-3 DM Wide",
+      "out_of_possession_formation_from_filename": "4-1-4-1 DM",
+      "size_bytes": 2136,
+      "sha256": "80559f2325fbbb91eedda29b3d6b5c5cb0f41f4f263403fd25841f89a64040ba",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e495744000201000000000101010000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        127,
+        178,
+        252,
+        303,
+        353,
+        404,
+        454,
+        505,
+        579,
+        630,
+        728,
+        827,
+        949,
+        1024,
+        1146,
+        1245,
+        1319,
+        1418,
+        1564,
+        1639,
+        1713
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/7--4-2-3-1 DM AM Wide _ 4-4-2 2DM - wing_play.tac",
+      "archive_member_offset": 1340100,
+      "style_folder": "wing_play",
+      "filename_index": 7,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-2 2DM",
+      "size_bytes": 2401,
+      "sha256": "3d62441c6a8a48eb4f1450afdea9872e4746310bfa2632c6787480c87707487d",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a0803000203000000432031000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e4957440002010000000001010100000001000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 58,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        78,
+        128,
+        179,
+        301,
+        376,
+        426,
+        477,
+        551,
+        602,
+        676,
+        751,
+        873,
+        972,
+        1118,
+        1169,
+        1339,
+        1438,
+        1560,
+        1683,
+        1805,
+        1880,
+        1978
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/8--4-2-3-1 DM AM Wide _ 4-4-1-1 2DM - wing_play.tac",
+      "archive_member_offset": 1340666,
+      "style_folder": "wing_play",
+      "filename_index": 8,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-4-1-1 2DM",
+      "size_bytes": 2448,
+      "sha256": "2cc939efaf47a4ad62c26a30c6d6d75be47532fcb997f277a085f887f54f2b1f",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006334000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e495744000201000000000101010000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        127,
+        178,
+        300,
+        375,
+        425,
+        476,
+        550,
+        601,
+        675,
+        750,
+        872,
+        971,
+        1117,
+        1168,
+        1338,
+        1437,
+        1559,
+        1706,
+        1828,
+        1903,
+        2001
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    },
+    {
+      "path": "simatch/tactics/wing_play/9--4-2-3-1 DM AM Wide _ 4-3-3 DM Wide - wing_play.tac",
+      "archive_member_offset": 1341234,
+      "style_folder": "wing_play",
+      "filename_index": 9,
+      "in_possession_formation_from_filename": "4-2-3-1 DM AM Wide",
+      "out_of_possession_formation_from_filename": "4-3-3 DM Wide",
+      "size_bytes": 2520,
+      "sha256": "0e096b350511818d64ff78242411bd98f7aed65f0af888a80bc0525f8f2b9a18",
+      "magic_hex": "03016361742e",
+      "opaque_binary_prefix_hex": "03016361742e22002244001a08030002020000006333000000000000000000000000040204070203040000031080444004000200ff10000000437573746f6d2057696e6720506c6179474e495744000201000000000101010000000100000000",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "cat.\""
+        },
+        {
+          "offset": 57,
+          "text": "Custom Wing PlayGNIWD"
+        }
+      ],
+      "observed_D00_token_offsets": [
+        9,
+        77,
+        127,
+        178,
+        300,
+        375,
+        425,
+        476,
+        550,
+        601,
+        675,
+        750,
+        872,
+        971,
+        1117,
+        1192,
+        1362,
+        1461,
+        1583,
+        1730,
+        1852,
+        1951,
+        2049
+      ],
+      "role_duty_decode_status": "not decoded: role/duty identifiers are binary and no verified enum mapping is established by these files"
+    }
+  ],
+  "style_resources": [
+    {
+      "path": "simatch/tactics/catenaccio.stra",
+      "archive_member_offset": 1289739,
+      "style": "catenaccio",
+      "size_bytes": 58,
+      "sha256": "0b8f39db9ef36759e44c9c506417146357ce1feeb3e550b1446084757ff657fc",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040102070203040114000008618488660000ff110000004c41544553545f636174656e616363696f45544143",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_catenaccioETAC"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/clean_slate.stra",
+      "archive_member_offset": 1289810,
+      "style": "clean_slate",
+      "size_bytes": 58,
+      "sha256": "b55ead05afa9cf4b4de019ce8fc5cf4260f27ebe74c173190cc3d5f0303c14c6",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e0000250000000000030200000004000000020203000000000000000000000000ff0b000000636c65616e5f736c6174654c4c554e",
+      "printable_runs_ge_5": [
+        {
+          "offset": 43,
+          "text": "clean_slateLLUN"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/control_possession.stra",
+      "archive_member_offset": 1295544,
+      "style": "control_possession",
+      "size_bytes": 66,
+      "sha256": "545fd6564bb856eea4723247413a8a2fad5b6b1edbd28265831f92ea0b0350e2",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040205070203880002000a10012264800000ff190000004c41544553545f636f6e74726f6c5f706f7373657373696f6e544e4f43",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_control_possessionTNOC"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/direct_counter-attack.stra",
+      "archive_member_offset": 1300887,
+      "style": "direct_counter-attack",
+      "size_bytes": 69,
+      "sha256": "f91220eaf50ce9170acddae8655b69fe04674bb6dd19f6dd85dacb470305eaba",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040203070203240100000084408404210000ff1c0000004c41544553545f6469726563745f636f756e7465722d61747461636b45524944",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_direct_counter-attackERID"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/fluid_counter-attack.stra",
+      "archive_member_offset": 1306063,
+      "style": "fluid_counter-attack",
+      "size_bytes": 68,
+      "sha256": "8fdd0e49a6f83d835cae0bece36b1826cca1815298f96dace71b61af30b1b4d1",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040203070203282000000084404444210000ff1b0000004c41544553545f666c7569645f636f756e7465722d61747461636b49554c46",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_fluid_counter-attackIULF"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/gegenpress.stra",
+      "archive_member_offset": 1311389,
+      "style": "gegenpress",
+      "size_bytes": 58,
+      "sha256": "97fa0d5d02e883c4e66d7d3e00c00abdffd381db49c6b8480809583fd73847ea",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040104070203800000000a40502262900000ff110000004c41544553545f676567656e707265737345474547",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_gegenpressEGEG"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/park_the_bus.stra",
+      "archive_member_offset": 1317254,
+      "style": "park_the_bus",
+      "size_bytes": 60,
+      "sha256": "7b5a9dd25874f299aeef8b43c201deed45065497fb75a15478495b308aa6ae85",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040102070203240314000428118488650200ff130000004c41544553545f7061726b5f7468655f6275734b524150",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_park_the_busKRAP"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/route_one.stra",
+      "archive_member_offset": 1322196,
+      "style": "route_one",
+      "size_bytes": 57,
+      "sha256": "cd0d2e1dea22d16fd7d92dcf22619c9110ad0acf0751465b854b1f5646af05f9",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e44004400000000000402040702030203140000a0404480010200ff100000004c41544553545f726f7574655f6f6e6554554f52",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_route_oneTUOR"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/tiki-taka.stra",
+      "archive_member_offset": 1331814,
+      "style": "tiki-taka",
+      "size_bytes": 57,
+      "sha256": "a30d5018ceb8214eb8ebc8dee0658294eefb184fd18785bfb6d20ce3f039c3de",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040205070203d05003000814822264880000ff100000004c41544553545f74696b692d74616b61494b4954",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_tiki-takaIKIT"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/vertical_tiki-taka.stra",
+      "archive_member_offset": 1337029,
+      "style": "vertical_tiki-taka",
+      "size_bytes": 66,
+      "sha256": "8ed17eeba394e928e72885fad0cc3f2d4e9a2f9a83176e02b3bab78c97a9c02d",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e440044000000000004030407020388108a100a10612264800000ff190000004c41544553545f766572746963616c5f74696b692d74616b6154524556",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_vertical_tiki-takaTREV"
+        }
+      ]
+    },
+    {
+      "path": "simatch/tactics/wing_play.stra",
+      "archive_member_offset": 1341810,
+      "style": "wing_play",
+      "size_bytes": 57,
+      "sha256": "6183d8e814824ea6fad75b6df061ab9bfbe1935784ac62ce3912b9736e3853d9",
+      "magic_hex": "03017274732e",
+      "opaque_binary_prefix_hex": "03017274732e4400440000000000040204070203040000031080444004000200ff100000004c41544553545f77696e675f706c6179474e4957",
+      "printable_runs_ge_5": [
+        {
+          "offset": 2,
+          "text": "rts.D"
+        },
+        {
+          "offset": 37,
+          "text": "LATEST_wing_playGNIW"
+        }
+      ]
+    }
+  ],
+  "format_verification": {
+    "source_archive_rebuild_diff_bytes": 0,
+    "individual_tac_and_stra": "source members remain exact/opaque; archive member size/hash provide byte-preserving checks, not a semantic parser round-trip"
+  }
+}

@@ -1,0 +1,1319 @@
+{
+  "source": "<BYOG_PATH> Manager 27\\data\\game_simulation\\languages.fmf",
+  "source_bytes": 209319196,
+  "sha256": "3a9e3ea52c68d4b9f9f290b7102337a7cf64d27cc458578f5b3157203f414091",
+  "container": {
+    "magic": "0201666d662e080000",
+    "toc_offset": 209318463,
+    "body_base": 26,
+    "toc_frame_bytes": 724,
+    "directory_bytes": 1600,
+    "directory_roundtrip_exact": true,
+    "member_count": 26,
+    "compression": "multi-frame zstd (per member, 4096-byte chunks)"
+  },
+  "members": [
+    {
+      "path": "languages/arabic.ltc",
+      "offset": 0,
+      "packed_size": 12918731,
+      "size": 60542034,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/chinese.ltc",
+      "offset": 12918731,
+      "packed_size": 9775957,
+      "size": 32952768,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/config.xml",
+      "offset": 22694688,
+      "packed_size": 120,
+      "size": 113,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/danish.ltc",
+      "offset": 22694808,
+      "packed_size": 8797155,
+      "size": 34403969,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/dutch.ltc",
+      "offset": 31491963,
+      "packed_size": 8688654,
+      "size": 33859490,
+      "t1": 1795115504,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/english (us).ltc",
+      "offset": 40180617,
+      "packed_size": 7344297,
+      "size": 24714619,
+      "t1": 1795115504,
+      "t2": 1795115504
+    },
+    {
+      "path": "languages/english.ltc",
+      "offset": 47524914,
+      "packed_size": 7194316,
+      "size": 23726034,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/french.ltc",
+      "offset": 54719230,
+      "packed_size": 10347949,
+      "size": 42243720,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/german.ltc",
+      "offset": 65067179,
+      "packed_size": 10666135,
+      "size": 41935461,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/greek.ltc",
+      "offset": 75733314,
+      "packed_size": 15479675,
+      "size": 71262215,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/indonesian.ltc",
+      "offset": 91212989,
+      "packed_size": 7338616,
+      "size": 24798569,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/italian.ltc",
+      "offset": 98551605,
+      "packed_size": 9056427,
+      "size": 34696907,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/japanese.ltc",
+      "offset": 107608032,
+      "packed_size": 10408615,
+      "size": 38469590,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/korean.ltc",
+      "offset": 118016647,
+      "packed_size": 8889759,
+      "size": 29105001,
+      "t1": 1795115504,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/norwegian.ltc",
+      "offset": 126906406,
+      "packed_size": 8701426,
+      "size": 34193963,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/polish.ltc",
+      "offset": 135607832,
+      "packed_size": 11949383,
+      "size": 49498649,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/portuguese.ltc",
+      "offset": 147557215,
+      "packed_size": 10497752,
+      "size": 43170793,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/preload.ltp",
+      "offset": 158054967,
+      "packed_size": 16381,
+      "size": 38332,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/primary_id_mapping.txt",
+      "offset": 158071348,
+      "packed_size": 144026,
+      "size": 566953,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/russian.ltc",
+      "offset": 158215374,
+      "packed_size": 14131544,
+      "size": 62889907,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/secondary_id_mapping.txt",
+      "offset": 172346918,
+      "packed_size": 53720,
+      "size": 142060,
+      "t1": 1795116241,
+      "t2": 1795116241
+    },
+    {
+      "path": "languages/spanish (latam).ltc",
+      "offset": 172400638,
+      "packed_size": 9872435,
+      "size": 38844091,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/spanish.ltc",
+      "offset": 182273073,
+      "packed_size": 9845667,
+      "size": 38668339,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/swedish.ltc",
+      "offset": 192118740,
+      "packed_size": 8928148,
+      "size": 34242115,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/thankyou_messages.txt",
+      "offset": 201046888,
+      "packed_size": 618,
+      "size": 1621,
+      "t1": 1795115505,
+      "t2": 1795115505
+    },
+    {
+      "path": "languages/turkish.ltc",
+      "offset": 201047506,
+      "packed_size": 8270931,
+      "size": 25503773,
+      "t1": 1795115505,
+      "t2": 1795115505
+    }
+  ],
+  "language_headers": [
+    {
+      "path": "languages/arabic.ltc",
+      "language": "اَلْعَرَبِيَّةُ",
+      "magic": "030163746c2e1000",
+      "data_size": 58952434,
+      "flags": 0,
+      "name_len": 30,
+      "plaintext_size": 60542034,
+      "index_start": 58952442,
+      "offset": 0,
+      "packed_size": 12918731,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198698,
+      "index_end": 60542026,
+      "trailing_bytes": 8,
+      "zstd_frames": 14781
+    },
+    {
+      "path": "languages/chinese.ltc",
+      "language": "简体中文",
+      "magic": "030163746c2e1000",
+      "data_size": 31365152,
+      "flags": 0,
+      "name_len": 12,
+      "plaintext_size": 32952768,
+      "index_start": 31365160,
+      "offset": 12918731,
+      "packed_size": 9775957,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198450,
+      "index_end": 32952760,
+      "trailing_bytes": 8,
+      "zstd_frames": 8046
+    },
+    {
+      "path": "languages/danish.ltc",
+      "language": "Dansk",
+      "magic": "030163746c2e1000",
+      "data_size": 32813705,
+      "flags": 0,
+      "name_len": 5,
+      "plaintext_size": 34403969,
+      "index_start": 32813713,
+      "offset": 22694808,
+      "packed_size": 8797155,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198781,
+      "index_end": 34403961,
+      "trailing_bytes": 8,
+      "zstd_frames": 8400
+    },
+    {
+      "path": "languages/dutch.ltc",
+      "language": "Nederlands",
+      "magic": "030163746c2e1000",
+      "data_size": 32268751,
+      "flags": 0,
+      "name_len": 10,
+      "plaintext_size": 33859490,
+      "index_start": 32268759,
+      "offset": 31491963,
+      "packed_size": 8688654,
+      "t1": 1795115504,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198790,
+      "index_end": 33859079,
+      "trailing_bytes": 411,
+      "zstd_frames": 8267
+    },
+    {
+      "path": "languages/english (us).ltc",
+      "language": "English (US)",
+      "magic": "030163746c2e1000",
+      "data_size": 23124339,
+      "flags": 0,
+      "name_len": 12,
+      "plaintext_size": 24714619,
+      "index_start": 23124347,
+      "offset": 40180617,
+      "packed_size": 7344297,
+      "t1": 1795115504,
+      "t2": 1795115504,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198783,
+      "index_end": 24714611,
+      "trailing_bytes": 8,
+      "zstd_frames": 6034
+    },
+    {
+      "path": "languages/english.ltc",
+      "language": "English",
+      "magic": "030163746c2e1000",
+      "data_size": 22135690,
+      "flags": 0,
+      "name_len": 7,
+      "plaintext_size": 23726034,
+      "index_start": 22135698,
+      "offset": 47524914,
+      "packed_size": 7194316,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198791,
+      "index_end": 23726026,
+      "trailing_bytes": 8,
+      "zstd_frames": 5793
+    },
+    {
+      "path": "languages/french.ltc",
+      "language": "Français",
+      "magic": "030163746c2e1000",
+      "data_size": 40630259,
+      "flags": 0,
+      "name_len": 9,
+      "plaintext_size": 42243720,
+      "index_start": 40630267,
+      "offset": 54719230,
+      "packed_size": 10347949,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198828,
+      "index_end": 42220891,
+      "trailing_bytes": 22829,
+      "zstd_frames": 10314
+    },
+    {
+      "path": "languages/german.ltc",
+      "language": "Deutsch",
+      "magic": "030163746c2e1000",
+      "data_size": 40131690,
+      "flags": 0,
+      "name_len": 7,
+      "plaintext_size": 41935461,
+      "index_start": 40131698,
+      "offset": 65067179,
+      "packed_size": 10666135,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198762,
+      "index_end": 41721794,
+      "trailing_bytes": 213667,
+      "zstd_frames": 10239
+    },
+    {
+      "path": "languages/greek.ltc",
+      "language": "Ελληνικά",
+      "magic": "030163746c2e1000",
+      "data_size": 69271382,
+      "flags": 0,
+      "name_len": 16,
+      "plaintext_size": 71262215,
+      "index_start": 69271390,
+      "offset": 75733314,
+      "packed_size": 15479675,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198771,
+      "index_end": 70861558,
+      "trailing_bytes": 400657,
+      "zstd_frames": 17399
+    },
+    {
+      "path": "languages/indonesian.ltc",
+      "language": "Bahasa Indonesia",
+      "magic": "030163746c2e1000",
+      "data_size": 23208849,
+      "flags": 0,
+      "name_len": 16,
+      "plaintext_size": 24798569,
+      "index_start": 23208857,
+      "offset": 91212989,
+      "packed_size": 7338616,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198713,
+      "index_end": 24798561,
+      "trailing_bytes": 8,
+      "zstd_frames": 6055
+    },
+    {
+      "path": "languages/italian.ltc",
+      "language": "Italiano",
+      "magic": "030163746c2e1000",
+      "data_size": 33032396,
+      "flags": 0,
+      "name_len": 8,
+      "plaintext_size": 34696907,
+      "index_start": 33032404,
+      "offset": 98551605,
+      "packed_size": 9056427,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198796,
+      "index_end": 34622772,
+      "trailing_bytes": 74135,
+      "zstd_frames": 8471
+    },
+    {
+      "path": "languages/japanese.ltc",
+      "language": "日本語",
+      "magic": "030163746c2e1000",
+      "data_size": 36880446,
+      "flags": 0,
+      "name_len": 9,
+      "plaintext_size": 38469590,
+      "index_start": 36880454,
+      "offset": 107608032,
+      "packed_size": 10408615,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198641,
+      "index_end": 38469582,
+      "trailing_bytes": 8,
+      "zstd_frames": 9392
+    },
+    {
+      "path": "languages/korean.ltc",
+      "language": "한국어",
+      "magic": "030163746c2e1000",
+      "data_size": 27515129,
+      "flags": 0,
+      "name_len": 9,
+      "plaintext_size": 29105001,
+      "index_start": 27515137,
+      "offset": 118016647,
+      "packed_size": 8889759,
+      "t1": 1795115504,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198732,
+      "index_end": 29104993,
+      "trailing_bytes": 8,
+      "zstd_frames": 7106
+    },
+    {
+      "path": "languages/norwegian.ltc",
+      "language": "Norsk",
+      "magic": "030163746c2e1000",
+      "data_size": 32603803,
+      "flags": 0,
+      "name_len": 5,
+      "plaintext_size": 34193963,
+      "index_start": 32603811,
+      "offset": 126906406,
+      "packed_size": 8701426,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198768,
+      "index_end": 34193955,
+      "trailing_bytes": 8,
+      "zstd_frames": 8349
+    },
+    {
+      "path": "languages/polish.ltc",
+      "language": "Polski",
+      "magic": "030163746c2e1000",
+      "data_size": 47488105,
+      "flags": 0,
+      "name_len": 6,
+      "plaintext_size": 49498649,
+      "index_start": 47488113,
+      "offset": 135607832,
+      "packed_size": 11949383,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198686,
+      "index_end": 49077601,
+      "trailing_bytes": 421048,
+      "zstd_frames": 12085
+    },
+    {
+      "path": "languages/portuguese.ltc",
+      "language": "Português",
+      "magic": "030163746c2e1000",
+      "data_size": 41575875,
+      "flags": 0,
+      "name_len": 10,
+      "plaintext_size": 43170793,
+      "index_start": 41575883,
+      "offset": 147557215,
+      "packed_size": 10497752,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198786,
+      "index_end": 43166171,
+      "trailing_bytes": 4622,
+      "zstd_frames": 10540
+    },
+    {
+      "path": "languages/russian.ltc",
+      "language": "Русский",
+      "magic": "030163746c2e1000",
+      "data_size": 61044453,
+      "flags": 0,
+      "name_len": 14,
+      "plaintext_size": 62889907,
+      "index_start": 61044461,
+      "offset": 158215374,
+      "packed_size": 14131544,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198739,
+      "index_end": 62634373,
+      "trailing_bytes": 255534,
+      "zstd_frames": 15354
+    },
+    {
+      "path": "languages/spanish (latam).ltc",
+      "language": "Español latinoamericano",
+      "magic": "030163746c2e1000",
+      "data_size": 37230952,
+      "flags": 0,
+      "name_len": 24,
+      "plaintext_size": 38844091,
+      "index_start": 37230960,
+      "offset": 172400638,
+      "packed_size": 9872435,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198649,
+      "index_end": 38820152,
+      "trailing_bytes": 23939,
+      "zstd_frames": 9484
+    },
+    {
+      "path": "languages/spanish.ltc",
+      "language": "Español",
+      "magic": "030163746c2e1000",
+      "data_size": 37057970,
+      "flags": 0,
+      "name_len": 8,
+      "plaintext_size": 38668339,
+      "index_start": 37057978,
+      "offset": 182273073,
+      "packed_size": 9845667,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198818,
+      "index_end": 38648522,
+      "trailing_bytes": 19817,
+      "zstd_frames": 9441
+    },
+    {
+      "path": "languages/swedish.ltc",
+      "language": "Svenska",
+      "magic": "030163746c2e1000",
+      "data_size": 32652347,
+      "flags": 0,
+      "name_len": 7,
+      "plaintext_size": 34242115,
+      "index_start": 32652355,
+      "offset": 192118740,
+      "packed_size": 8928148,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198719,
+      "index_end": 34242107,
+      "trailing_bytes": 8,
+      "zstd_frames": 8360
+    },
+    {
+      "path": "languages/turkish.ltc",
+      "language": "Türkçe",
+      "magic": "030163746c2e1000",
+      "data_size": 23912757,
+      "flags": 0,
+      "name_len": 8,
+      "plaintext_size": 25503773,
+      "index_start": 23912765,
+      "offset": 201047506,
+      "packed_size": 8270931,
+      "t1": 1795115505,
+      "t2": 1795115505,
+      "index_scan_mode": "tail-frames",
+      "string_count": 198875,
+      "index_end": 25503765,
+      "trailing_bytes": 8,
+      "zstd_frames": 6227
+    }
+  ],
+  "total_language_strings": 4173576,
+  "non_ltc_members": [
+    {
+      "path": "languages/config.xml",
+      "ext": ".xml",
+      "offset": 22694688,
+      "packed_size": 120,
+      "size": 113,
+      "first_frame_kind": "xml",
+      "first_frame_head": "efbbbf3c7265636f72643e0d0a093c626f6f6c65616e2069643d2273746f72655f7265736f757263655f6c697374222076616c75653d2274727565222f3e0d0a093c626f6f6c65616e2069643d226361",
+      "first_frame_frames": 1
+    },
+    {
+      "path": "languages/preload.ltp",
+      "ext": ".ltp",
+      "offset": 158054967,
+      "packed_size": 16381,
+      "size": 38332,
+      "first_frame_kind": "held",
+      "first_frame_head": "030170746c2e0400b6120000c6eb0600000000004880030001000000cae20400020000003e8003000300000046800300040000003b800300050000004080030006000000b9d9040007000000bcfe0500",
+      "first_frame_frames": 1
+    },
+    {
+      "path": "languages/primary_id_mapping.txt",
+      "ext": ".txt",
+      "offset": 158071348,
+      "packed_size": 144026,
+      "size": 566953,
+      "first_frame_kind": "held",
+      "first_frame_head": "312c3234373330390d0a322c3235313334350d0a332c3333353235300d0a342c3331363536300d0a382c3233333038390d0a392c3633373035340d0a31312c3633373035350d0a31322c323432353232",
+      "first_frame_frames": 1
+    },
+    {
+      "path": "languages/secondary_id_mapping.txt",
+      "ext": ".txt",
+      "offset": 172346918,
+      "packed_size": 53720,
+      "size": 142060,
+      "first_frame_kind": "held",
+      "first_frame_head": "352c3c507572636861736564205b256e756d62657223315d3e0a362c3c4c6174657374206170706c69636174696f6e205b256461746523312d73686f72745d3e0a372c3cc2a3303e0a31302c3c32313e",
+      "first_frame_frames": 1
+    },
+    {
+      "path": "languages/thankyou_messages.txt",
+      "ext": ".txt",
+      "offset": 201046888,
+      "packed_size": 618,
+      "size": 1621,
+      "first_frame_kind": "held",
+      "first_frame_head": "efbbbf555345535f4e414d452c33322c54616b2c5b256d616c6523312d7375726e616d655d0d0a555345535f4e414d452c372c44616e6b6a6577656c2c7b75707065727d5b256d616c6523312d737572",
+      "first_frame_frames": 1
+    }
+  ],
+  "config_xml": "<record>\r\n\t<boolean id=\"store_resource_list\" value=\"true\"/>\r\n\t<boolean id=\"cache\" value=\"false\"/>\r\n</record>\r\n",
+  "decoded_languages": {
+    "languages/english.ltc": {
+      "language": "English",
+      "total_index_entries": 198791,
+      "decoded_strings": 198790,
+      "decode_rate": 1.0,
+      "zstd_frames": 5794,
+      "sample_strings": [
+        "Worldwide",
+        "Continental",
+        "National",
+        "Country/Region",
+        "National",
+        "Regional",
+        "Local",
+        "Obscure",
+        "Professional",
+        "Semi-Professional",
+        "Amateur",
+        "Over Budget"
+      ]
+    },
+    "languages/chinese.ltc": {
+      "language": "简体中文",
+      "total_index_entries": 198450,
+      "decoded_strings": 198449,
+      "decode_rate": 1.0,
+      "zstd_frames": 8047,
+      "sample_strings": [
+        "世​界闻​名",
+        "誉​满大​洲",
+        "享誉一方",
+        "小​有名​气",
+        "当​地知​名",
+        "不​为人​知",
+        "职​业",
+        "半​职业",
+        "业​余",
+        "超​出预​算",
+        "富​裕",
+        "安​全"
+      ]
+    }
+  },
+  "keyword_search": {
+    "languages/english.ltc": {
+      "takeover": {
+        "count": 425,
+        "samples": [
+          {
+            "id": 268686684,
+            "text": "The [%team#1-short] board are not willing to sign players while the club is in the process of a takeover.\n\nThis embargo will be lifted when this uncertainty is "
+          },
+          {
+            "id": 268688665,
+            "text": "{upper}[%team_description#1] [%team#1] could soon be the subject of a takeover bid, amid rumours that the current board are looking to move on.\n\n{upper}[%media_"
+          },
+          {
+            "id": 268688672,
+            "text": "{upper}[%team_description#1] [%team#1] could soon be the subject of a takeover bid, amid rumours that the current board are looking to move on.\n\n{upper}[%media_"
+          },
+          {
+            "id": 268688674,
+            "text": "[%team#1-short] receive takeover approach"
+          },
+          {
+            "id": 268688675,
+            "text": "[%team#1-short] face possible takeover"
+          },
+          {
+            "id": 268688679,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] considering a formal proposal to purchase a controlling "
+          },
+          {
+            "id": 268688681,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] considering a formal proposal to purchase a controlling "
+          },
+          {
+            "id": 268688682,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] the subject of {an}[%cash#1-roundlarge] takeover bid, ac"
+          },
+          {
+            "id": 268688683,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] the subject of {an}[%cash#1-roundlarge] takeover bid, ac"
+          },
+          {
+            "id": 268688684,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] the subject of {an}[%cash#1-roundlarge] takeover bid, ac"
+          },
+          {
+            "id": 268688686,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] reportedly holding takeover talks with a newly-founded s"
+          },
+          {
+            "id": 268688702,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] reportedly holding takeover talks with a newly-founded s"
+          }
+        ]
+      },
+      "tycoon": {
+        "count": 22,
+        "samples": [
+          {
+            "id": 268688672,
+            "text": "{upper}[%team_description#1] [%team#1] could soon be the subject of a takeover bid, amid rumours that the current board are looking to move on.\n\n{upper}[%media_"
+          },
+          {
+            "id": 268688676,
+            "text": "Tycoon eyes [%team#1-short]"
+          },
+          {
+            "id": 268688683,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] the subject of {an}[%cash#1-roundlarge] takeover bid, ac"
+          },
+          {
+            "id": 268688684,
+            "text": "Takeover rumours at [%stadium#1] gathered fresh momentum this week with [%team_description#1] [%team#1] the subject of {an}[%cash#1-roundlarge] takeover bid, ac"
+          },
+          {
+            "id": 268688762,
+            "text": "[%nation#1-nationality] tycoon [%person#2] has withdrawn from discussions regarding a takeover of [%team#1].\n\nThe reasons for the breakdown in talks are not kno"
+          },
+          {
+            "id": 268688769,
+            "text": "Takeover talks between [%team#1] and [%person#2] are in danger of collapsing amid rumours that the [%nation#1-nationality] tycoon is unhappy with the way talks "
+          },
+          {
+            "id": 268688776,
+            "text": "Talks between [%team#1-short] and [%nation#1-nationality] business tycoon [%person#2] are said to be progressing well.\n\nAlthough the two sides are still discuss"
+          },
+          {
+            "id": 268688799,
+            "text": "Tycoon leaves [%team#1-short] high and dry"
+          },
+          {
+            "id": 268688802,
+            "text": "[%team#1-short] tycoon interest cools"
+          },
+          {
+            "id": 268690856,
+            "text": "Takeover talks between [%team#1] and [%person#2] are in danger of collapsing amid rumours that the [%nation#1-nationality] tycoon is losing interest in the deal"
+          },
+          {
+            "id": 268690979,
+            "text": "(Tycoon)"
+          },
+          {
+            "id": 268712347,
+            "text": "{upper}[%nation#1-nationality] tycoon [%person#2] says [%person#2-he] would wipe out the clubs debts and make money available for new players if [%person#2-his]"
+          }
+        ]
+      },
+      "son": {
+        "count": 141,
+        "samples": [
+          {
+            "id": 268675769,
+            "text": "Unless [%team#1-nickname] can halt an alarming slump in form, they run the risk of having a season of total mediocrity.\n\nCurrently lying in mid-table, the club "
+          },
+          {
+            "id": 268675772,
+            "text": "{upper}[%team#1-nickname] have turned around a recent slump in form by recording a victory in this last game.\n\nHowever, it has come too late for the club to res"
+          },
+          {
+            "id": 268675924,
+            "text": "Although still early in the season, the [%team#1-short] faithful must be hugely disappointed with their start to the campaign.\n\nHaving expected to be competing "
+          },
+          {
+            "id": 268675933,
+            "text": "After a dreadful start to the season many [%team#1-short] fans are wondering whether there will be a season of struggle ahead.\n\nThankfully this long-awaited vic"
+          },
+          {
+            "id": 268675969,
+            "text": "Having enjoyed such a lengthy unbeaten run, [%team#1-nickname] will hope that, as the season begins to hot up, they are still able to grab enough points to move"
+          },
+          {
+            "id": 268676184,
+            "text": "It has been a strong start to the campaign by [%team#1-nickname].\n\nGood form in recent weeks has seen the side move into promotion contention and, although the "
+          },
+          {
+            "id": 268676185,
+            "text": "This string of fine results has seen [%team#1-nickname] move into promotion contention in recent weeks.\n\nWhilst many had only predicted a season of mid-table ob"
+          },
+          {
+            "id": 268676199,
+            "text": "It's only early in the season and already [%team#1-nickname]{s} fans are starting to get that sinking feeling.\n\nAfter a decent start, the club are suffering thi"
+          },
+          {
+            "id": 268676216,
+            "text": "Despite the win, these are desperate times at [%team#1-nickname] and the club still remain firmly embedded at the foot of the table.\n\nMany fans feel that the cl"
+          },
+          {
+            "id": 268676222,
+            "text": "After a dismal season, [%team#1-nickname]{s} recent improvement in form could not have come at a better time.\n\nHowever, fans are demanding to know why it has ta"
+          },
+          {
+            "id": 268676318,
+            "text": "A poor run of recent form was halted by [%team#1-nickname] when they registered this much-needed win in their last game.\n\nHowever, despite the relief, fans will"
+          },
+          {
+            "id": 268703999,
+            "text": "{upper}[%person#1-surname] only made [%number#15-text] appearances for [%team#1-short] last season of which [%number#14-text] were as a substitute."
+          }
+        ]
+      },
+      "brexit": {
+        "count": 5,
+        "samples": [
+          {
+            "id": 268871376,
+            "text": "Brexit Rules"
+          },
+          {
+            "id": 268905018,
+            "text": "The rules will apply to players who don't have [%nation#1-nationality] or [%nation#2-nationality] nationality and who join a new [%nation#1-nationality] club af"
+          },
+          {
+            "id": 268905929,
+            "text": "A foreign player signed after Brexit without a wage of at least [%wage#1] cannot be registered."
+          },
+          {
+            "id": 268905930,
+            "text": "A foreign player signed after Brexit without a wage of at least [%wage#1] or on loan from an {an}[%comp#1] club with a Youth Work Permit cannot be registered."
+          },
+          {
+            "id": 268905931,
+            "text": "A foreign player signed after Brexit without a wage of at least [%wage#1] or on loan from a higher division with a Youth Work Permit cannot be registered."
+          }
+        ]
+      },
+      "covid_pandemic": {
+        "count": 0,
+        "samples": []
+      },
+      "super_league": {
+        "count": 2,
+        "samples": [
+          {
+            "id": 268887897,
+            "text": "Top team from Indian Super League"
+          },
+          {
+            "id": 268951327,
+            "text": "League positions in Indian Super League"
+          }
+        ]
+      },
+      "women": {
+        "count": 134,
+        "samples": [
+          {
+            "id": 268713577,
+            "text": "Female"
+          },
+          {
+            "id": 268719580,
+            "text": "Female"
+          },
+          {
+            "id": 268728797,
+            "text": "Female"
+          },
+          {
+            "id": 268782114,
+            "text": "Female Name"
+          },
+          {
+            "id": 269030719,
+            "text": "Women"
+          },
+          {
+            "id": 269033837,
+            "text": "Women's Club"
+          },
+          {
+            "id": 269065093,
+            "text": "[%person#1-he] was drafted to the [%comp#1-short] in [%number#22] by [%team#7-short], as {an}[%number#23-nth] round pick ([%number#24] overall) in the National "
+          },
+          {
+            "id": 269073574,
+            "text": "Women"
+          },
+          {
+            "id": 269073597,
+            "text": "Men / Women"
+          },
+          {
+            "id": 269073605,
+            "text": "Women's"
+          },
+          {
+            "id": 269073610,
+            "text": "Women's"
+          },
+          {
+            "id": 269073641,
+            "text": "Women"
+          }
+        ]
+      },
+      "world_cup": {
+        "count": 40,
+        "samples": [
+          {
+            "id": 268663821,
+            "text": "World Cup holders"
+          },
+          {
+            "id": 268712667,
+            "text": "Following [%person#1-his] appointment as the new [%nation#1] boss, the [%nation#1-nationality] FA want [%person#1] to recapture the spirit of [%number#1 COMMENT"
+          },
+          {
+            "id": 268861434,
+            "text": "[%person#author-I] see we're celebrating draws as if we've won the World Cup now, embarrassing"
+          },
+          {
+            "id": 268988953,
+            "text": "You won the Club World Cup"
+          },
+          {
+            "id": 269073166,
+            "text": "[%person#1] has been left to rue [%person#1-his] penalty miss after [%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece].\n\nA "
+          },
+          {
+            "id": 269073167,
+            "text": "[%person#1] has spoken of [%person#1-his] disappointment at missing from the penalty spot during [%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Grou"
+          },
+          {
+            "id": 269073168,
+            "text": "[%person#1] has vowed to carry on taking penalties after [%person#1-his] crucial miss in [%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss"
+          },
+          {
+            "id": 269073169,
+            "text": "[%person#1] says [%person#1-he] is happy to carry on taking penalties, despite [%person#1-his] crucial miss in [%scoreline#1-long e.g. England's 2-1 World Cup Q"
+          },
+          {
+            "id": 269073170,
+            "text": "[%person#1] has spoken of [%person#1-his] disappointment at handing the opposition {an}[%number#1-nth] minute penalty during [%scoreline#1-long e.g. England's 2"
+          },
+          {
+            "id": 269073171,
+            "text": "[%person#1] has revealed [%person#1-his] disappointment after [%person#1-his] error led to [%person#1-his] team conceding during [%scoreline#1-long e.g. England"
+          },
+          {
+            "id": 269073172,
+            "text": "[%person#1] has spoken of [%person#1-his] disappointment at gifting the opposition {an}[%number#1-nth] minute goal during [%scoreline#1-long e.g. England's 2-1 "
+          },
+          {
+            "id": 269073173,
+            "text": "[%person#1] has been left to think of what might have been after gifting the opposition {an}[%number#1-nth] minute goal during [%scoreline#1-long e.g. England's"
+          }
+        ]
+      },
+      "console": {
+        "count": 10,
+        "samples": [
+          {
+            "id": 1610844214,
+            "text": "The game could not be saved because there is not enough console storage. Free up some more and try again."
+          },
+          {
+            "id": 1611004469,
+            "text": "FM Console Career"
+          },
+          {
+            "id": 1611004470,
+            "text": "FM Console Network"
+          },
+          {
+            "id": 268849454,
+            "text": "[%person#1-I]'m not sure if somebody is winding us up but [%position#1-lowercase] [%person#2] arrived at the club today having suffered [%injury#1] after droppi"
+          },
+          {
+            "id": 268849455,
+            "text": "Injured dropping a games console at home"
+          },
+          {
+            "id": 268849470,
+            "text": "Injured while playing console games at home"
+          },
+          {
+            "id": 269058036,
+            "text": "[%person#2] arrived at the club today having suffered [%injury#1] while playing console games at home."
+          },
+          {
+            "id": 269071276,
+            "text": "CONSOLE"
+          },
+          {
+            "id": 537592506,
+            "text": "Flow from the tactics board to the touchline in FM27 Console, where a smoother, more immersive experience invites discovery from the moment your career begins."
+          },
+          {
+            "id": 1611334330,
+            "text": "Flow from the tactics board to the touchline in FM27 Console, where a smoother, more immersive experience invites discovery from the moment your career begins."
+          }
+        ]
+      },
+      "editor": {
+        "count": 23,
+        "samples": [
+          {
+            "id": 268730507,
+            "text": "Load Editor Data..."
+          },
+          {
+            "id": 268747553,
+            "text": "That should be enough for [%person#1-my] editor. Speak to [%person#2-you] soon."
+          },
+          {
+            "id": 268748372,
+            "text": "To revert changes to this database record, remove the relevant changes from this list, save the editor data and then reload the database and the saved editor da"
+          },
+          {
+            "id": 268749904,
+            "text": "This data file is incompatible - please load it into the editor and re-save"
+          },
+          {
+            "id": 268770652,
+            "text": "No editor changes"
+          },
+          {
+            "id": 268790704,
+            "text": "An editor file cannot be merged with itself"
+          },
+          {
+            "id": 268790947,
+            "text": "In-Game Editor Online Manual"
+          },
+          {
+            "id": 268792690,
+            "text": "In-Game Editor Allowed"
+          },
+          {
+            "id": 268792691,
+            "text": "In-Game Editor Not Allowed"
+          },
+          {
+            "id": 268792692,
+            "text": "In-Game Editor Used"
+          },
+          {
+            "id": 268792742,
+            "text": "Show In-Game Editor in the Menu Bar"
+          },
+          {
+            "id": 268792769,
+            "text": "Tick to make the In-Game Editor visible in the Menu Bar."
+          }
+        ]
+      },
+      "fantasy": {
+        "count": 9,
+        "samples": [
+          {
+            "id": 268686877,
+            "text": "Fantasy Draft"
+          },
+          {
+            "id": 1342571619,
+            "text": "Based on the number of leagues and nations selected, you have approximately <b>[%number#1]</b> players to select your fantasy dream team from."
+          },
+          {
+            "id": 1611007075,
+            "text": "Based on the number of leagues and countries/regions selected, you have approximately <b>[%number#1]</b> players to select your fantasy dream team from."
+          },
+          {
+            "id": 268829796,
+            "text": "Based on the number of leagues and nations selected, you have approximately <b>[%number#1]</b> players to select your fantasy dream team from."
+          },
+          {
+            "id": 268848284,
+            "text": "Fantasy Draft players"
+          },
+          {
+            "id": 268849951,
+            "text": "Fantasy Waiver Draft"
+          },
+          {
+            "id": 269033984,
+            "text": "Fantasy draft or versus mode games from older versions that have not been fully set up yet cannot be loaded in this game."
+          },
+          {
+            "id": 269144272,
+            "text": "Fantasy Draft"
+          },
+          {
+            "id": 269144273,
+            "text": "Fantasy Redraft"
+          }
+        ]
+      }
+    },
+    "languages/chinese.ltc": {
+      "takeover": {
+        "count": 0,
+        "samples": []
+      },
+      "tycoon": {
+        "count": 0,
+        "samples": []
+      },
+      "son": {
+        "count": 0,
+        "samples": []
+      },
+      "brexit": {
+        "count": 0,
+        "samples": []
+      },
+      "covid_pandemic": {
+        "count": 0,
+        "samples": []
+      },
+      "super_league": {
+        "count": 0,
+        "samples": []
+      },
+      "women": {
+        "count": 4843,
+        "samples": [
+          {
+            "id": 268693241,
+            "text": "[%team#2-short]的[%male#2]屈​居第​二，而[%team#3-short]的[%female#3]排​名第​三。"
+          },
+          {
+            "id": 268695178,
+            "text": "众​所周​知，这​位[%player_description#1]和​主帅[%female#1-surname]并​没有​多少​感情，尽​管她​曾在[%team#1-nickname]短​暂呆​过一​段时​间。"
+          },
+          {
+            "id": 268698897,
+            "text": "[%female#1-surname]交​出了​一份​完美​的答​卷。 她​贡献​一个​进球​和[%number#2-text]次​助攻。"
+          },
+          {
+            "id": 268698912,
+            "text": "[%female#1-surname] 在[%team#1-short]的​防守​中堪​称中​流砥​柱，她​在整​场比​赛里​几乎​没有​犯过​任何​错误。"
+          },
+          {
+            "id": 268699467,
+            "text": "[%number#2]岁​的[%female#1]已​经成​为在[%comp#1]中​最年​长的​球员，她​比之​前的​记录​保持​者大​了[%number#1]天"
+          },
+          {
+            "id": 268699690,
+            "text": "[%number#1 Comment - Player's age]岁​的[%male#1-surname]在[%team#1-short]表​现出​良好​的状​态，她​在过​去几​周[%number#2-text]次​出场​的表​现都​极为​出色。[%female#1-hidden]"
+          },
+          {
+            "id": 268699717,
+            "text": "今​天，[%female#1]以[%string#1]分​的绝​对高​分夺​得了[%award#1]，她​终于​名正​言顺​的成​为了[%nation#1]最​有威​胁的​门前​终结​者。"
+          },
+          {
+            "id": 268699719,
+            "text": "就​在今​天，[%female#1]凭​借自​己的[%number#1]粒​进球，以[%string#1]分​的绝​对优​势夺​得了[%award#1]，她​终于​名正​言顺​成为​了[%continent#1]最​有威​胁的​门前​终结​者。"
+          },
+          {
+            "id": 268699721,
+            "text": "[%female#1]今​天以[%string#1]的​高分​获得​了[%award#1]，她​一共​打进​了[%number#1]粒​入球。"
+          },
+          {
+            "id": 268699748,
+            "text": "[%female#1-surname]在[%team#1]和[%club#2]都​能不​断地​进球，这​使她​锁定​了这​个奖​项。"
+          },
+          {
+            "id": 268700093,
+            "text": "[%team#1-short]需​要注​意[%team#2-short]的[%female#2] ，目​前她​在本​赛季[%comp#1-short]的​助攻​榜上​名列​前茅。"
+          },
+          {
+            "id": 268700378,
+            "text": "[%female#1]今​天已​经[%number#1-text]岁，可​以给​有一​份[%team#1-short]成​年队​的合​同了。"
+          }
+        ]
+      },
+      "world_cup": {
+        "count": 12,
+        "samples": [
+          {
+            "id": 269073166,
+            "text": "[%male#1]​对​于自​己错失点​球的​表现非​常后​悔，​[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​。 ​\n\n[%male#1-surname]​告​诉球​迷在​如此​重要​的比"
+          },
+          {
+            "id": 269073167,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]后​，​​在​比赛​中罚​丢点​球的[%male#1]​表​达了​自己​的失​望之​情，​​不​过他坚信自己​哪里​跌倒就要从哪里爬​起来。 ​\n"
+          },
+          {
+            "id": 269073168,
+            "text": "[%male#1]​发​誓要​一雪​前耻，​​他​在[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]的比​赛中​射失​了一​记至​关重​要的​点球。 ​\n\n[%male#1-surname]​说"
+          },
+          {
+            "id": 269073169,
+            "text": "\"我​还会​继续​主罚​点球​的! \"[%male#1]​看​起来​心态​还不​错，​​虽然在[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]的比赛中他出现了致命的点球不进​。 ​\n\n[%mal"
+          },
+          {
+            "id": 269073170,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​对[%number#1-nth]​分​钟的​点球不进​表示​失望。 ​\n\n[%male#1-surname]​对​媒体​"
+          },
+          {
+            "id": 269073171,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​对于自己的致命失误感​到失​望，​​这是今天​​球​队失利的直接导火索。 ​\n\n[%male#1-surname]​对​"
+          },
+          {
+            "id": 269073172,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​在​第[%number#1-nth]​分​钟进​了个​乌龙​球，​​赛​后他​意志​消沉。 ​\n\n[%male#1-su"
+          },
+          {
+            "id": 269073173,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​要​好好​想想​自己​在[%number#1-nth]​分​钟时​为对​手送​上的大礼意味​着什​么了。 ​\n\n[%ma"
+          },
+          {
+            "id": 269073174,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​真​该好​好想​想他​在[%number#1-nth]​分​钟为​对手​送上​的点​球意​味着​什么​了。 ​\n\n[%m"
+          },
+          {
+            "id": 269073175,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​要​好好​想想​自己​在[%number#1-nth]​分​钟时​为对​手送​上的​那个​进球​意味​着什​么了。 ​\n"
+          },
+          {
+            "id": 269073176,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​​在​比赛​中打​入乌​龙球​的[%male#1]​有​点郁​闷，​​但​他坚称自​己会​很快​找回感觉。 ​\n\n[%male#1-surn"
+          },
+          {
+            "id": 269073177,
+            "text": "[%scoreline#1-long e.g. England's 2-1 World Cup Qualifying Group B loss against Greece]​，​[%male#1]​要​好好​想想​自己​在[%number#1-nth]​分​钟时​为对​手送​上的大礼意味​着什​么了。 ​\n\n[%ma"
+          }
+        ]
+      },
+      "console": {
+        "count": 0,
+        "samples": []
+      },
+      "editor": {
+        "count": 0,
+        "samples": []
+      },
+      "fantasy": {
+        "count": 0,
+        "samples": []
+      }
+    }
+  },
+  "note": "Archive(data) 拒绝本档案：成员是多帧 zstd；此处用 decompress_region 顺序解帧，只读采样。"
+}

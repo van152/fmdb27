@@ -1,0 +1,6339 @@
+{
+ "records": [
+  {
+   "path": [
+    "data_array"
+   ],
+   "array_count": 59
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Passing Style"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Build Up"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Chance Creation"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "In Possession Shape"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Line of Engagement"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Pressing Intensity"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Pressing Trap"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Tactical Understanding"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 8
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Out Of Possession Shape"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Press Avoidance"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Ball Progression"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Final Third"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defensive Block"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defensive Positioning"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defensive Engagement"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Corners"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Free Kicks"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match Preparation"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Penalties"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Individual Development"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 12
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Attacking Ball Work"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 10
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defensive Ball Work"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 10
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Possession Ball Work"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 12
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 10
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Attacking - Balanced"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 10
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 9
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Attacking - Patient"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 11
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 9
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Attacking - Direct"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Attacking - Wings"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 9
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defending - Balanced"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 3
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defending - Engaged"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 3
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defending - Disengaged"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 3
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Defending - Wide"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Theory - Attacking Shadow Play"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Theory - Defensive Shadow Play"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 7
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Flair"
+  },
+  {
+   "path": [],
+   "value": "Off The Ball"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Technical - Chance Creation"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Finishing"
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Long Shots"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Technical - Chance Conversion"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Technical - Ball Retention"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Technical - Ground Defence"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Heading"
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [],
+   "value": "Bravery"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Technical - Aerial Defence"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Marking"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Transition - Restrict"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Tackling"
+  },
+  {
+   "path": [],
+   "value": "Aggression"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Transition - Press"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Dribbling"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Teamwork"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Transition - Progress"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 11
+  },
+  {
+   "path": [],
+   "value": "Aerial Reach"
+  },
+  {
+   "path": [],
+   "value": "Handling"
+  },
+  {
+   "path": [],
+   "value": "One On Ones"
+  },
+  {
+   "path": [],
+   "value": "Reflexes"
+  },
+  {
+   "path": [],
+   "value": "Rushing Out (Tendency)"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "GK - Balanced"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "Reflexes"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "GK - Shot Stopping"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 4
+  },
+  {
+   "path": [],
+   "value": "Aerial Reach"
+  },
+  {
+   "path": [],
+   "value": "Handling"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "GK - Handling"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "One On Ones"
+  },
+  {
+   "path": [],
+   "value": "Rushing Out (Tendency)"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "GK - One On Ones"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "First Touch"
+  },
+  {
+   "path": [],
+   "value": "Kicking"
+  },
+  {
+   "path": [],
+   "value": "Passing"
+  },
+  {
+   "path": [],
+   "value": "Throwing"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [],
+   "value": "Vision"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 1
+  },
+  {
+   "path": [],
+   "value": "Position/Role"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "GK - Distribution"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Free Kick Taking"
+  },
+  {
+   "path": [],
+   "value": "Corners"
+  },
+  {
+   "path": [],
+   "value": "Long Throws"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Free Kick Taking"
+  },
+  {
+   "path": [],
+   "value": "Corners"
+  },
+  {
+   "path": [],
+   "value": "Long Throws"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 6
+  },
+  {
+   "path": [],
+   "value": "Command Of Area"
+  },
+  {
+   "path": [],
+   "value": "Handling"
+  },
+  {
+   "path": [],
+   "value": "Anticipation"
+  },
+  {
+   "path": [],
+   "value": "Concentration"
+  },
+  {
+   "path": [],
+   "value": "Decisions"
+  },
+  {
+   "path": [],
+   "value": "Positioning"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 5
+  },
+  {
+   "path": [],
+   "value": "Crossing"
+  },
+  {
+   "path": [],
+   "value": "Free Kick Taking"
+  },
+  {
+   "path": [],
+   "value": "Corners"
+  },
+  {
+   "path": [],
+   "value": "Long Throws"
+  },
+  {
+   "path": [],
+   "value": "Technique"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Set Pieces - Delivery"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 2
+  },
+  {
+   "path": [],
+   "value": "Penalty Taking"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 2
+  },
+  {
+   "path": [],
+   "value": "Penalty Taking"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 3
+  },
+  {
+   "path": [],
+   "value": "Penalty Taking"
+  },
+  {
+   "path": [],
+   "value": "Reflexes"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 2
+  },
+  {
+   "path": [],
+   "value": "Penalty Taking"
+  },
+  {
+   "path": [],
+   "value": "Composure"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Footballing Development"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Set Pieces - Penalties"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "ignores_category_limits",
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 21
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Rest"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Recovery"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -2
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -2
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Light Conditioning"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 9
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [],
+   "value": "Aerial Reach"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -2
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": -2
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -2
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Conditioning"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "defensive"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "goalkeeping"
+   ],
+   "array_count": 9
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [],
+   "value": "Aerial Reach"
+  },
+  {
+   "path": [
+    "midfield"
+   ],
+   "array_count": 8
+  },
+  {
+   "path": [],
+   "value": "Acceleration"
+  },
+  {
+   "path": [],
+   "value": "Agility"
+  },
+  {
+   "path": [],
+   "value": "Balance"
+  },
+  {
+   "path": [],
+   "value": "Jumping Reach"
+  },
+  {
+   "path": [],
+   "value": "Pace"
+  },
+  {
+   "path": [],
+   "value": "Stamina"
+  },
+  {
+   "path": [],
+   "value": "Strength"
+  },
+  {
+   "path": [],
+   "value": "Work Rate"
+  },
+  {
+   "path": [
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": -2
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Heavy Conditioning"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -1
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits",
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 21
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Rest (IM)"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Recovery (IM)"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Light Conditioning (IM)"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Extra-Curricular"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Team Bonding"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Extra-Curricular"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 3
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 2
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Community Outreach"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Extra-Curricular"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 1
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits",
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 21
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Travel"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": -3
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits"
+   ],
+   "value": true
+  },
+  {
+   "path": [
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 7
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Match"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "attributes",
+    "attacking",
+    "defensive",
+    "goalkeeping",
+    "midfield",
+    "category"
+   ],
+   "value": "Physical & Recovery"
+  },
+  {
+   "path": [
+    "condition"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "fatigue"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "happiness"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "ignores_category_limits",
+    "injuries"
+   ],
+   "value": 0
+  },
+  {
+   "path": [
+    "max_sessions_per_week"
+   ],
+   "value": 21
+  },
+  {
+   "path": [
+    "name"
+   ],
+   "value": "Not Available"
+  },
+  {
+   "path": [
+    "sharpness"
+   ],
+   "value": 0
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+  "status": "FULLY DECODED: 295/295 semantic parse, diff=0; 18 core tables exported as readable JSON",
+  "core_table_count": 18,
+  "core_tables": [
+    {
+      "file": "generated_match_crowd_constants.jsb",
+      "description": "观众生成常量",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_match_crowd_constants.jsb",
+      "byte_length": 514,
+      "sha256": "f3f309375c8bf1f7c90804e98b3425892000f229bea1bc51bfd590cd8b94e607",
+      "semantic_node_count": 32,
+      "record_count": 14,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/data__game_simulation__constants.fmf/constants/generated_match_crowd_constants.jsb.json"
+    },
+    {
+      "file": "generated_shuffle_draft_constants.jsb",
+      "description": "选秀生成常量",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_shuffle_draft_constants.jsb",
+      "byte_length": 667,
+      "sha256": "3e421264b71434d797225953f2465e6dc22a7abcf6f17667817371de88fe4591",
+      "semantic_node_count": 33,
+      "record_count": 15,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/data__game_simulation__constants.fmf/constants/generated_shuffle_draft_constants.jsb.json"
+    },
+    {
+      "file": "generated_training_constants.jsb",
+      "description": "训练生成常量",
+      "source_archive": "data/game_simulation/constants.fmf",
+      "member_path": "constants/generated_training_constants.jsb",
+      "byte_length": 586,
+      "sha256": "dda841248d6180ae5b8c1d126efa099c940fa2e1aa0b547b05a284bdf5d6df8f",
+      "semantic_node_count": 30,
+      "record_count": 13,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/data__game_simulation__constants.fmf/constants/generated_training_constants.jsb.json"
+    },
+    {
+      "file": "training_schedule_templates.jsb",
+      "description": "训练日程模板",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_schedule_templates.jsb",
+      "byte_length": 55493,
+      "sha256": "f8cecb97768b1071949ab73dbe6fedd76de46cfcc4252c8d72517df2fc194b18",
+      "semantic_node_count": 4952,
+      "record_count": 2476,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/data__game_simulation__training.fmf/training/training_schedule_templates.jsb.json"
+    },
+    {
+      "file": "training_session_categories.jsb",
+      "description": "训练课程分类",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_session_categories.jsb",
+      "byte_length": 523,
+      "sha256": "0f16414822aef1d3521f653ca24efb77812e376f15b82e35577951574daeb054",
+      "semantic_node_count": 37,
+      "record_count": 18,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/data__game_simulation__training.fmf/training/training_session_categories.jsb.json"
+    },
+    {
+      "file": "training_sessions.jsb",
+      "description": "训练课程",
+      "source_archive": "data/game_simulation/training.fmf",
+      "member_path": "training/training_sessions.jsb",
+      "byte_length": 18878,
+      "sha256": "9f99d3db032fb12b0dfc6f50cbb389e3ce6e449f4344e317a576c611ac3f7c6c",
+      "semantic_node_count": 2042,
+      "record_count": 1215,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/data__game_simulation__training.fmf/training/training_sessions.jsb.json"
+    },
+    {
+      "file": "aerial_reach.jsb",
+      "description": "身高-制空权映射",
+      "source_archive": "shared/data/shared/tables.fmf",
+      "member_path": "tables/aerial_reach.jsb",
+      "byte_length": 3721,
+      "sha256": "e7d125c7558cb613b72d1ef8e7accec88b02d97af001253c6e80643fbe2d72bd",
+      "semantic_node_count": 556,
+      "record_count": 278,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__shared__tables.fmf/tables/aerial_reach.jsb.json"
+    },
+    {
+      "file": "jumping_reach.jsb",
+      "description": "身高-弹跳映射",
+      "source_archive": "shared/data/shared/tables.fmf",
+      "member_path": "tables/jumping_reach.jsb",
+      "byte_length": 3253,
+      "sha256": "2ab14acdace31bc437c866d69d71fcb17e1be3b2a7ff94a2e03bd759de3869d7",
+      "semantic_node_count": 484,
+      "record_count": 242,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__shared__tables.fmf/tables/jumping_reach.jsb.json"
+    },
+    {
+      "file": "generated_tactical_complexity_constants.jsb",
+      "description": "战术复杂度常量",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/constants/generated_tactical_complexity_constants.jsb",
+      "byte_length": 3880,
+      "sha256": "b9c9c9612cdee378bb26172d808af1ab5e5aee070caca39b3656352cbde9fce9",
+      "semantic_node_count": 465,
+      "record_count": 211,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/constants/generated_tactical_complexity_constants.jsb.json"
+    },
+    {
+      "file": "generated_tactical_effectiveness_constants.jsb",
+      "description": "战术有效性常量",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/constants/generated_tactical_effectiveness_constants.jsb",
+      "byte_length": 2600,
+      "sha256": "bb3129b51bab242ec2441cba6639647ab06ea2bbe54b999cdd91df369f47cb2d",
+      "semantic_node_count": 225,
+      "record_count": 94,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/constants/generated_tactical_effectiveness_constants.jsb.json"
+    },
+    {
+      "file": "generated_training_contribution_constants.jsb",
+      "description": "训练贡献度常量",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/constants/generated_training_contribution_constants.jsb",
+      "byte_length": 1716,
+      "sha256": "ea8daafe5ec5f0d833a32b0bcd03e85832304bf6620f1e1c190460c71fc8265e",
+      "semantic_node_count": 185,
+      "record_count": 88,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/constants/generated_training_contribution_constants.jsb.json"
+    },
+    {
+      "file": "momentum_weightings_data.jsb",
+      "description": "动量/势头权重",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/momentum_weightings_data.jsb",
+      "byte_length": 5236,
+      "sha256": "7a9339626e18a40642252d48b22837081d8c2abcca4bbad84a84e84285d7752a",
+      "semantic_node_count": 386,
+      "record_count": 193,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/momentum_weightings_data.jsb.json"
+    },
+    {
+      "file": "oop_attributes_scoring.jsb",
+      "description": "无球阵型(OOP)属性评分",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/oop_attributes_scoring.jsb",
+      "byte_length": 2115,
+      "sha256": "101dce02aef5908e697cf32976f9044a6b447b295322631ba54782a8a885fee9",
+      "semantic_node_count": 323,
+      "record_count": 238,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/oop_attributes_scoring.jsb.json"
+    },
+    {
+      "file": "oop_pitch_proximity_scores.jsb",
+      "description": "无球阵型站位邻近度",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/oop_pitch_proximity_scores.jsb",
+      "byte_length": 93500,
+      "sha256": "721a3ac8f45d03c999bfe40b0434be1cfb95974d003d7c58d40d4d5a445f5697",
+      "semantic_node_count": 23377,
+      "record_count": 11688,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/oop_pitch_proximity_scores.jsb.json"
+    },
+    {
+      "file": "player_ratings_data.jsb",
+      "description": "赛后评分公式与事件加减分",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/player_ratings_data.jsb",
+      "byte_length": 245146,
+      "sha256": "762bcbc8b4dc2fe6464f076d15321cb7317ba36d4a7fc1b270d25ed8c3f677bf",
+      "semantic_node_count": 28064,
+      "record_count": 14030,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/player_ratings_data.jsb.json"
+    },
+    {
+      "file": "qme_distribution_data.jsb",
+      "description": "QME统计分布",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/qme_distribution_data.jsb",
+      "byte_length": 625403,
+      "sha256": "f9296e513a525f7b0c31e41531ae231f50ceed91449c660fad52385dbb94fbf6",
+      "semantic_node_count": 67633,
+      "record_count": 43763,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/qme_distribution_data.jsb.json"
+    },
+    {
+      "file": "qme_stat_relevant_attribute_data.jsb",
+      "description": "QME属性相关性",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/qme_stat_relevant_attribute_data.jsb",
+      "byte_length": 1608,
+      "sha256": "38c6bc5d449097ffaa98901dc759eb460d7416b04696ad37111a8bd34584cfb1",
+      "semantic_node_count": 144,
+      "record_count": 99,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/qme_stat_relevant_attribute_data.jsb.json"
+    },
+    {
+      "file": "weights.jsb",
+      "description": "权重表",
+      "source_archive": "shared/data/simatch.fmf",
+      "member_path": "simatch/weights.jsb",
+      "byte_length": 6464,
+      "sha256": "f1bf80a66db3c577844d57c5252004e3dc1ef9d15cfedd1f9a3653316ae7f4b8",
+      "semantic_node_count": 332,
+      "record_count": 166,
+      "decoded_json": "tracks/t01_jsb_core/out/decoded_core/shared__data__simatch.fmf/simatch/weights.jsb.json"
+    }
+  ],
+  "decoded_highlights": {
+    "jumping_reach_female_rows": 23,
+    "jumping_reach_female_height_cm": [
+      141,
+      195
+    ],
+    "jumping_reach_male_rows": 17,
+    "jumping_reach_male_height_cm": [
+      161,
+      200
+    ],
+    "aerial_reach_female_height_cm": [
+      147,
+      199
+    ],
+    "aerial_reach_male_height_cm": [
+      158,
+      210
+    ],
+    "momentum_row_count": 48,
+    "momentum_event_types": {
+      "CBE_TOUCH": 9,
+      "CBE_END_PASS_COMPLETED": 9,
+      "CBE_END_SHOT_GONE_IN": 6,
+      "CBE_END_SHOT_MISSED_TARGET": 6,
+      "CBE_END_SHOT_HIT_WOODWORK": 6,
+      "CBE_END_SHOT_SAVED": 6,
+      "CBE_END_SHOT_BLOCKED": 6
+    },
+    "momentum_sample": [
+      {
+        "CBE_EVENT_TYPE": "CBE_TOUCH",
+        "HORIZONTAL_THIRDS": "LEFT_THIRD",
+        "MOMENTUM": 2,
+        "VERTICAL_ZONES": "FOURTH_SIXTH"
+      },
+      {
+        "CBE_EVENT_TYPE": "CBE_TOUCH",
+        "HORIZONTAL_THIRDS": "CENTRAL_THIRD",
+        "MOMENTUM": 2,
+        "VERTICAL_ZONES": "FOURTH_SIXTH"
+      },
+      {
+        "CBE_EVENT_TYPE": "CBE_TOUCH",
+        "HORIZONTAL_THIRDS": "RIGHT_THIRD",
+        "MOMENTUM": 2,
+        "VERTICAL_ZONES": "FOURTH_SIXTH"
+      }
+    ],
+    "player_rating_event_count": 11,
+    "player_rating_samples": [
+      {
+        "name": "Exceed Significant with Win",
+        "negative_multiplier": 1000,
+        "positive_multiplier": 1200
+      },
+      {
+        "name": "Exceed Significant with Draw",
+        "negative_multiplier": 1000,
+        "positive_multiplier": 1200
+      },
+      {
+        "name": "Exceed with Win",
+        "negative_multiplier": 1000,
+        "positive_multiplier": 1100
+      },
+      {
+        "name": "Exceed with Draw",
+        "negative_multiplier": 1000,
+        "positive_multiplier": 1100
+      },
+      {
+        "name": "Exceed Same Result",
+        "negative_multiplier": 1000,
+        "positive_multiplier": 1000
+      }
+    ],
+    "weights_top_level_rows": 1
+  },
+  "modification_policy": "Use Node.set_value() then jsb_codec.encode_jsb(); re-run --selftest."
+}

@@ -1,0 +1,2575 @@
+{
+  "summary": {
+    "none": 38,
+    "type+method": 123,
+    "type": 103,
+    "type+method(不同类)": 15,
+    "method": 3
+  },
+  "by_category": {
+    "module_lifecycle": {
+      "none": 7
+    },
+    "callback_setter": {
+      "none": 2,
+      "type": 8
+    },
+    "interface_method": {
+      "type+method": 123,
+      "type": 25,
+      "type+method(不同类)": 15,
+      "none": 1,
+      "method": 3
+    },
+    "abi_layout_signature": {
+      "type": 70,
+      "none": 12
+    },
+    "interface_singleton": {
+      "none": 13
+    },
+    "marshalling_glue": {
+      "none": 3
+    }
+  },
+  "rows": [
+    {
+      "name": "DllMain",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "ExportProductMetadata",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "SiPluginPrepareForUnload",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "UnityPluginLoad",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "UnityPluginUnload",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "WaitForActivation",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "free_csharp_object_managed_function_set_func_ptr",
+      "category": "callback_setter",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_handle_input_method_change",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "HandleInputMethodChange",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_initialise",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "Initialise",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_open_channels",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "OpenChannels",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_perform_channel_actions",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "PerformChannelActions",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_send_event",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "SendEvent",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_send_sicore_event",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "SendSicoreEvent",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_shutdown",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "Shutdown",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_tick",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "Tick",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_game_plugin_update_channel_data",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IGamePlugin",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": "UpdateChannelData",
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_language_changed_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IPluginDataReceiver",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_send_data_response_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IPluginDataReceiver",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "game_plugin__fm__gameplugin__i_plugin_data_receiver_send_event_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IPluginDataReceiver",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "game_plugin_plugin_build_timestamp",
+      "category": "module_lifecycle",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_blittablebool_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Blittablebool",
+      "managed_ns": "SI.Marshalling",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_blittablebool_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Blittablebool",
+      "managed_ns": "SI.Marshalling",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_blittablechar_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Blittablechar",
+      "managed_ns": "SI.Marshalling",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_blittablechar_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Blittablechar",
+      "managed_ns": "SI.Marshalling",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_blittablestring_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Blittablestring",
+      "managed_ns": "SI.Marshalling",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_blittablestring_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Blittablestring",
+      "managed_ns": "SI.Marshalling",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_byte_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Byte",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_byte_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Byte",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_char_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Char",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_char_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Char",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_double_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Double",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_double_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Double",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_float_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_float_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_game_plugin__fm__gameplugin__channel_action_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "ChannelAction",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_game_plugin__fm__gameplugin__channel_data_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "ChannelData",
+      "managed_ns": "FM.GamePlugin",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_int_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Int",
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_int_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Int",
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_long_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Long",
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_long_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Long",
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_sbyte_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Sbyte",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_sbyte_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Sbyte",
+      "managed_ns": "System",
+      "managed_method": null,
+      "fields": 1
+    },
+    {
+      "name": "get_short_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_short_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_sianim__si__anim__held_objects_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "HeldObjects",
+      "managed_ns": "SI.Anim",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_sianim__si__anim__sample_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Sample",
+      "managed_ns": "SI.Anim",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_sicore__si__translation__marshalling__add_variable_data_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "AddVariableData",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": null,
+      "fields": 9
+    },
+    {
+      "name": "get_sidebug__si__debug__im_draw_cmd_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "ImDrawCmd",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 10
+    },
+    {
+      "name": "get_sidebug__si__debug__im_draw_vert_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "ImDrawVert",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_sidebug__si__debug__vertex2d_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Vertex2d",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_sidebug__si__debug__vertex3d_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Vertex3d",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_sidebug__si__debug__vertex_text2d_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "VertexText2d",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_simatchplayback__si__match__anim__ball_contact_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "BallContact",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_simatchplayback__si__match__anim__ball_velocity_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "BallVelocity",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__anim__match_object_state_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchObjectState",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__appearance_data_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "AppearanceData",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 168
+    },
+    {
+      "name": "get_simatchplayback__si__match__crowd_info_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "CrowdInfoSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__crowd_kit_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "CrowdKitSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_simatchplayback__si__match__entity_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "EntityInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__hawkeye_replay_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "HawkeyeReplayInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_ball_data_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchBallData",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_entity_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchEntitySetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 22
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_environment_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchEnvironmentSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_event_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchEvent",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 14
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_events_update_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchEventsUpdate",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_handle_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchHandle",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchInfo",
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_lighting_and_weather_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchLightingAndWeatherSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 10
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_outside_environment_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchOutsideEnvironmentSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_stadium_location_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchStadiumLocationSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 5
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_stadium_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchStadiumSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__match_state_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "MatchState",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 11
+    },
+    {
+      "name": "get_simatchplayback__si__match__offside_replay_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "OffsideReplayInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 5
+    },
+    {
+      "name": "get_simatchplayback__si__match__pitch_setup_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "PitchSetupInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 8
+    },
+    {
+      "name": "get_simatchplayback__si__match__player_kit_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "PlayerKitSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 17
+    },
+    {
+      "name": "get_simatchplayback__si__match__plugin_match_setup_config_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "PluginMatchSetupConfig",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_simatchplayback__si__match__plugin_match_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "PluginMatchSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_simatchplayback__si__match__referee_kit_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "RefereeKitSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 2
+    },
+    {
+      "name": "get_simatchplayback__si__match__stadium_colouring_data_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "StadiumColouringData",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 22
+    },
+    {
+      "name": "get_simatchplayback__si__match__stadium_setup_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "StadiumSetupInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 23
+    },
+    {
+      "name": "get_simatchplayback__si__match__stand_setup_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "StandSetupInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_simatchplayback__si__match__stop_time_info_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "StopTimeInfo",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_simatchplayback__si__match__team_kit_setup_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "TeamKitSetup",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 10
+    },
+    {
+      "name": "get_simatchplayback__si__match__unique_ids_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "UniqueIds",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 5
+    },
+    {
+      "name": "get_system_intptr_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_system_intptr_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_uint_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_uint_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_ulong_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_ulong_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_unity__mathematics__float2_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Float2",
+      "managed_ns": "Unity.Mathematics",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_unity__mathematics__float3_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Float3",
+      "managed_ns": "Unity.Mathematics",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_unity__mathematics__float4_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Float4",
+      "managed_ns": "Unity.Mathematics",
+      "managed_method": null,
+      "fields": 5
+    },
+    {
+      "name": "get_unity__mathematics__float4x4_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Float4x4",
+      "managed_ns": "Unity.Mathematics",
+      "managed_method": null,
+      "fields": 6
+    },
+    {
+      "name": "get_unity__mathematics__int2_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Int2",
+      "managed_ns": "Unity.Mathematics",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_unity__mathematics__quaternion_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Quaternion",
+      "managed_ns": "UnityEngine",
+      "managed_method": null,
+      "fields": 6
+    },
+    {
+      "name": "get_unity__mathematics__rigid_transform_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "RigidTransform",
+      "managed_ns": "Unity.Mathematics",
+      "managed_method": null,
+      "fields": 3
+    },
+    {
+      "name": "get_unityengine__color_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Color",
+      "managed_ns": "UnityEngine",
+      "managed_method": null,
+      "fields": 4
+    },
+    {
+      "name": "get_unityengine__quaternion_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Quaternion",
+      "managed_ns": "UnityEngine",
+      "managed_method": null,
+      "fields": 6
+    },
+    {
+      "name": "get_unityengine__vector3_layout_signature",
+      "category": "abi_layout_signature",
+      "level": "type",
+      "managed_type": "Vector3",
+      "managed_ns": "UnityEngine",
+      "managed_method": null,
+      "fields": 15
+    },
+    {
+      "name": "get_ushort_pod_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "get_ushort_signature",
+      "category": "abi_layout_signature",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_animation_pack_oracle_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_audit_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_characters_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_debug_draw_plugin_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_game_plugin_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_im_gui_plugin_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_interface_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_match_dev_uiplugin_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_matches_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_plugin_match_interface_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_rec_plugin_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_sidevice_info_interface_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "i_translator_get_instance",
+      "category": "interface_singleton",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "marshalling_debug_bootstrap",
+      "category": "marshalling_glue",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "marshalling_init_game_plugin",
+      "category": "marshalling_glue",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "marshalling_shutdown_game_plugin",
+      "category": "marshalling_glue",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "report_native_error_set_func_ptr",
+      "category": "callback_setter",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_animation_pack_oracle_pack_animations",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IAnimationPackOracle",
+      "managed_ns": "SI.Anim",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_append_sample",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "AppendSample",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_clear",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "Clear",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_close_loop",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "CloseLoop",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_create",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "Create",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_cut_animation_tracks_end",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "CutAnimationTracksEnd",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_discard_animation_tracks_past",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "DiscardAnimationTracksPast",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_animation_tracks_duration",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetAnimationTracksDuration",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_bones_count",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetBonesCount",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_bones_scales",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetBonesScales",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_height_scale",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetHeightScale",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_held_objects",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetHeldObjects",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetTime",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_get_transforms",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "GetTransforms",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_load_scene_clip_json",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "LoadSceneClipJson",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_release",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "Release",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_body_shape",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetBodyShape",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_face_offsets",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetFaceOffsets",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_height_and_weight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetHeightAndWeight",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_foot_model_position",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLeftFootModelPosition",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_foot_model_rotation",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLeftFootModelRotation",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_hand_model_position",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLeftHandModelPosition",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_left_hand_model_rotation",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLeftHandModelRotation",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_local_transforms_enabled",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLocalTransformsEnabled",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_lod",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLod",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_looping",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetLooping",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_neutralise_joint_rotations",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetNeutraliseJointRotations",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_left_arm_ik_weight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetOverrideLeftArmIkWeight",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_left_leg_ik_weight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetOverrideLeftLegIkWeight",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_right_arm_ik_weight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetOverrideRightArmIkWeight",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_right_leg_ik_weight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetOverrideRightLegIkWeight",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_override_uplegs_ik_weight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetOverrideUplegsIkWeight",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_foot_model_position",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetRightFootModelPosition",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_foot_model_rotation",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetRightFootModelRotation",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_hand_model_position",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetRightHandModelPosition",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_right_hand_model_rotation",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetRightHandModelRotation",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_skeleton",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetSkeleton",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_uniform_scales_enabled",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetUniformScalesEnabled",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_uplegs_model_position",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetUplegsModelPosition",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_set_uplegs_model_rotation",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "SetUplegsModelRotation",
+      "fields": 0
+    },
+    {
+      "name": "sianim__si__anim__i_characters_update_to_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ICharacters",
+      "managed_ns": "SI.Anim",
+      "managed_method": "UpdateToTime",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_crash_reporter_set_attribute_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "ICrashReporter",
+      "managed_ns": "SI.Core",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_plugin_logger_log_exceptions_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IPluginLogger",
+      "managed_ns": "SI.Core",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_plugin_logger_log_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IPluginLogger",
+      "managed_ns": "SI.Core",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_get_application_documents_folder",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ISideviceInfoInterface",
+      "managed_ns": "SI.Core",
+      "managed_method": "GetApplicationDocumentsFolder",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_get_ios_type",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "ISideviceInfoInterface",
+      "managed_ns": "SI.Core",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_is_steam_deck",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "ISideviceInfoInterface",
+      "managed_ns": "SI.Core",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_is_windows_gaming_handheld",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "ISideviceInfoInterface",
+      "managed_ns": "SI.Core",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_open_url",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "ISideviceInfoInterface",
+      "managed_ns": "SI.Core",
+      "managed_method": "OpenUrl",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__core__i_sidevice_info_interface_show_and_wait_native_error_dialog",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ISideviceInfoInterface",
+      "managed_ns": "SI.Core",
+      "managed_method": "ShowAndWaitNativeErrorDialog",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__i_formatter_format_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IFormatter",
+      "managed_ns": "SI.Translation",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_embedded_data_callback_get_embedded_data_set_func_ptr",
+      "category": "callback_setter",
+      "level": "type",
+      "managed_type": "IEmbeddedDataCallback",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_change_language",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_available_languages",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_language_display_name",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": "Name",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_translation_from_id",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": "GetTranslationFromId",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_get_translation_from_string",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": "GetTranslationFromString",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_register_embedded_data_callback",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": "RegisterEmbeddedDataCallback",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_register_formatter",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": "RegisterFormatter",
+      "fields": 0
+    },
+    {
+      "name": "sicore__si__translation__marshalling__i_translator_remove_embedded_data",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "ITranslator",
+      "managed_ns": "SI.Translation.Marshalling",
+      "managed_method": "RemoveEmbeddedData",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_flush",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "Flush",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_font_texture_alpha8",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_font_texture_size",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "Size",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_lines2d",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_lines3d",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_text2d",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_tris2d",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_get_tris3d",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_debug_draw_plugin_set_screen_params",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IDebugDrawPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_cmd_buffer",
+      "category": "interface_method",
+      "level": "none",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_flags",
+      "category": "interface_method",
+      "level": "method",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": "GetFlags",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_index_buffer",
+      "category": "interface_method",
+      "level": "method",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": "GetIndexBuffer",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_draw_cmd_list_plugin_get_vertex_buffer",
+      "category": "interface_method",
+      "level": "method",
+      "managed_type": null,
+      "managed_ns": "",
+      "managed_method": "GetVertexBuffer",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_begin_rendering",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_end_rendering",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_get_draw_cmd_list_size",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "Size",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_get_font_texture_alpha8",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_get_font_texture_size",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "Size",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_is_enabled",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "IsEnabled",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_is_font_texture_dirty",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "Dirty",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_new_frame",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "NewFrame",
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_next_command",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_dev_ui",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_keyboard_input",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_button_state",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_pos",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_mouse_wheel_pos",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_string_input",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "sidebug__si__debug__i_im_gui_plugin_set_view_port",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IImGuiPlugin",
+      "managed_ns": "SI.Debug",
+      "managed_method": "SetViewPort",
+      "fields": 0
+    },
+    {
+      "name": "simatch__dev_ui__si__matchdevui__i_interface_set_debug_capture",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IInterface",
+      "managed_ns": "SI.MatchDevUI",
+      "managed_method": "Capture",
+      "fields": 0
+    },
+    {
+      "name": "simatch__dev_ui__si__matchdevui__i_match_dev_uiplugin_set_debug_capture",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IMatchDevUiplugin",
+      "managed_ns": "SI.MatchDevUI",
+      "managed_method": "Capture",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_clear_data",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "ClearData",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_create",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "Create",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_ball_contacts",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "GetBallContacts",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_ball_velocity",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "GetBallVelocity",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_linesman_flag_particle_positions",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "GetLinesmanFlagParticlePositions",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_net_particle_positions",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "GetNetParticlePositions",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_get_objects_states",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "GetObjectsStates",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_initialise_linesman_flag",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "InitialiseLinesmanFlag",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_initialise_nets",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "InitialiseNets",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_release",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "Release",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_reset_linesman_flag",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "ResetLinesmanFlag",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_reset_nets",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_update_linesman_flag_to_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "UpdateLinesmanFlagToTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_update_nets_to_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "UpdateNetsToTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__anim__i_matches_update_to_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IMatches",
+      "managed_ns": "SI.Match.Anim",
+      "managed_method": "UpdateToTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_away_crowd_kits",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetAwayCrowdKits",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_ball_data",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetBallData",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_celebration_end_time_slice",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetCelebrationEndTimeSlice",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_crowd_info_setups",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetCrowdInfoSetups",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_entities_info",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetEntitiesInfo",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_entity_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetEntitySetup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_environment_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetEnvironmentSetup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_hawkeye_replay_info",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetHawkeyeReplayInfo",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_home_crowd_kits",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetHomeCrowdKits",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_match_info",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetMatchInfo",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_match_unique_ids",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetMatchUniqueIds",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_offside_replay_info",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetOffsideReplayInfo",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_outside_environment_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetOutsideEnvironmentSetup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_playback_interface",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetPlaybackInterface",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_simulation_period",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetSimulationPeriod",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_colouring_data",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetStadiumColouringData",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_lighting_and_weather_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetStadiumLightingAndWeatherSetup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_location_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetStadiumLocationSetup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_get_stadium_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetStadiumSetup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_is_handle_valid",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "IsHandleValid",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_is_team_kicking_upfield",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "IsTeamKickingUpfield",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_on_clicked_person",
+      "category": "interface_method",
+      "level": "type",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": null,
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_setup",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "Setup",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_interface_shutdown",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "Shutdown",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_ball_position",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetBallPosition",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_ball_world_transform",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetBallWorldTransform",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_clear_sync_request",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetClearSyncRequest",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_commentary_string",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetCommentaryString",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_commentary_string_count",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetCommentaryStringCount",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_current_match_time_slice",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "Slice",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_entity_world_transform",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetEntityWorldTransform",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_highlight_period_end_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetHighlightPeriodEndTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_max_match_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetMaxMatchTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_next_auto_highlight_time_slice",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetNextAutoHighlightTimeSlice",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_previous_auto_highlight_time_slice",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetPreviousAutoHighlightTimeSlice",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_get_resend_sync_request",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "GetResendSyncRequest",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_on_playback_initialization",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "OnPlaybackInitialization",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_play_match_event_at_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "PlayMatchEventAtTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_plugin_data_update",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "PluginDataUpdate",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_remove_control_from_user",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "RemoveControlFromUser",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_request_match_events_update",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "RequestMatchEventsUpdate",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_request_match_stop_time_infos_update",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "RequestMatchStopTimeInfosUpdate",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_seek",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "Seek",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_highlight_mode",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SendHighlightMode",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_match_speed_between_highlights",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SendMatchSpeedBetweenHighlights",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_match_speed_during_highlight",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SendMatchSpeedDuringHighlight",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_server_sync_request",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SendServerSyncRequest",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_send_show_replays",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SendShowReplays",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_set_clear_sync_request",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SetClearSyncRequest",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_set_resend_sync_request",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SetResendSyncRequest",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_skip_dead_sim_time",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "SkipDeadSimTime",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__i_plugin_match_playback_interface_tick",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IPluginMatchPlaybackInterface",
+      "managed_ns": "SI.Match",
+      "managed_method": "Tick",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__rec__i_rec_plugin_is_playing",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IRecPlugin",
+      "managed_ns": "SI.Match.Rec",
+      "managed_method": "IsPlaying",
+      "fields": 0
+    },
+    {
+      "name": "simatchplayback__si__match__rec__i_rec_plugin_set_rec_play_path",
+      "category": "interface_method",
+      "level": "type+method(不同类)",
+      "managed_type": "IRecPlugin",
+      "managed_ns": "SI.Match.Rec",
+      "managed_method": "Path",
+      "fields": 0
+    },
+    {
+      "name": "siservices__si__services__i_audit_audit_feature",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IAudit",
+      "managed_ns": "SI.Services",
+      "managed_method": "AuditFeature",
+      "fields": 0
+    },
+    {
+      "name": "siservices__si__services__i_audit_register_feature",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IAudit",
+      "managed_ns": "SI.Services",
+      "managed_method": "RegisterFeature",
+      "fields": 0
+    },
+    {
+      "name": "siservices__si__services__i_audit_set_stored_property",
+      "category": "interface_method",
+      "level": "type+method",
+      "managed_type": "IAudit",
+      "managed_ns": "SI.Services",
+      "managed_method": "SetStoredProperty",
+      "fields": 0
+    }
+  ]
+}

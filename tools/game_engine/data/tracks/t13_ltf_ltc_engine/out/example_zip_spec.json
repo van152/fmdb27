@@ -1,0 +1,244 @@
+{
+ "source_zip": "<BYOG_PATH> Manager 27\\data\\game_simulation\\templates\\user_folder\\languages\\example.zip",
+ "zip_bytes": 11060253,
+ "zip_sha256": "66184f7963009f4d14269f18b3c89cf4ff5b96dad82159792a4f5e97d84f581f",
+ "members": [
+  {
+   "filename": "example#2.ltf",
+   "file_size": 156702018,
+   "compress_size": 11060093,
+   "crc32": "961db737",
+   "compress_type": 8
+  }
+ ],
+ "extracted_ltf": "<BYOG_PATH>",
+ "extracted_bytes": 156702018,
+ "extracted_crc32": "961db737",
+ "extracted_sha256": "38e9571cb865307bc017daaa6678f28f4389896d405200b85fa6942e9c6139d8",
+ "crc_match": true,
+ "directives": {
+  "LANGNAME": "Example Language",
+  "GENDERS": "0",
+  "BASESTRINGS": "0"
+ },
+ "ltf_format": {
+  "encoding": "UTF-8 with BOM",
+  "header_comment": "# Language Text File Generated for Football Manager",
+  "block_separator": "blank line",
+  "key_line": "KEY-<id>[-<MASK>]: <source text>",
+  "str_line": "STR-<n>: <translation slot> (template 中全部为空, n 恒为 1)",
+  "mask_alphabet": {
+   "M": "人物男性",
+   "F": "人物女性",
+   "A": "球队语法性别 A(male_team)",
+   "B": "球队语法性别 B(female_team)"
+  },
+  "mask_order": "按性别化实体在串中的出现顺序, 每槽一字符, 共 2^N 个变体",
+  "escapes": {
+   "\\n": "LF",
+   "\\\"": "\"",
+   "\\'": "'"
+  },
+  "continuation": "物理续行以 LF 连接",
+  "stripped_annotations": [
+   "[COMMENT ...]",
+   "[COMMENT: ...]",
+   "[COMMENT_ON_FINAL_DAY: ...]",
+   "其它非 [%token] 尾部方括号注记"
+  ]
+ },
+ "stats": {
+  "keys": 197994,
+  "key_min": 227312,
+  "key_max": 721829,
+  "keys_sorted_in_file": true,
+  "key_lines": 561574,
+  "str_lines": 432837,
+  "continuation_lines": 210,
+  "blocks": 197995,
+  "gendered_keys": 128737,
+  "neutral_only_keys": 69257,
+  "total_variant_texts": 363580,
+  "variant_count_distribution": {
+   "0": 69257,
+   "2": 86604,
+   "4": 37037,
+   "8": 4978,
+   "16": 102,
+   "32": 8,
+   "64": 8
+  },
+  "mask_char_counts": {
+   "M": 277687,
+   "F": 277687,
+   "B": 22241,
+   "A": 22241
+  },
+  "mask_length_distribution": {
+   "1": 173208,
+   "2": 148148,
+   "3": 39824,
+   "5": 256,
+   "4": 1632,
+   "6": 512
+  },
+  "comment_form_counts": {
+   "COMMENT": 541580,
+   "COMMENT_ON_FINAL_DAY": 110
+  },
+  "escape_counts": {
+   "\"": 377,
+   "n": 16644,
+   "'": 4
+  },
+  "multiline_neutral_keys": 3284,
+  "top_mask_combos": [
+   [
+    "M",
+    79021
+   ],
+   [
+    "F",
+    79021
+   ],
+   [
+    "MM",
+    32120
+   ],
+   [
+    "MF",
+    32120
+   ],
+   [
+    "FM",
+    32120
+   ],
+   [
+    "FF",
+    32120
+   ],
+   [
+    "B",
+    7583
+   ],
+   [
+    "A",
+    7583
+   ],
+   [
+    "MB",
+    3928
+   ],
+   [
+    "MA",
+    3928
+   ],
+   [
+    "FB",
+    3928
+   ],
+   [
+    "FA",
+    3928
+   ],
+   [
+    "MMM",
+    3816
+   ],
+   [
+    "MMF",
+    3816
+   ],
+   [
+    "MFM",
+    3816
+   ],
+   [
+    "MFF",
+    3816
+   ],
+   [
+    "FMM",
+    3816
+   ],
+   [
+    "FMF",
+    3816
+   ],
+   [
+    "FFM",
+    3816
+   ],
+   [
+    "FFF",
+    3816
+   ]
+  ]
+ },
+ "samples": {
+  "plain": {
+   "key": 227312,
+   "neutral": "Worldwide",
+   "variants": {},
+   "comment": "[COMMENT club reputation]"
+  },
+  "gender_1slot": {
+   "key": 233216,
+   "neutral": "[%person#1] has won the [%award#1-long] award.",
+   "variants": {
+    "M": "[%male#1] has won the [%award#1-long] award.",
+    "F": "[%female#1] has won the [%award#1-long] award."
+   },
+   "comment": null
+  },
+  "team_gender_AB": {
+   "key": 624319,
+   "neutral": "[%person#3-He] was convinced by the team achieving their goals for the season.[%team#1-hidden]",
+   "variants": {
+    "MB": "[%male#3-He] was convinced by the team achieving their goals for the season.[%female_team#1-hidden]",
+    "MA": "[%male#3-He] was convinced by the team achieving their goals for the season.[%male_team#1-hidden]",
+    "FB": "[%female#3-She] was convinced by the team achieving their goals for the season.[%female_team#1-hidden]",
+    "FA": "[%female#3-She] was convinced by the team achieving their goals for the season.[%male_team#1-hidden]"
+   },
+   "comment": "[COMMENT: AREA: News items; SUB-AREA: Player unhappiness resolved; FR 25920; TONE: Formal; CHARLIMIT: None; REF-ID: n/a; NOTE: n/a]"
+  },
+  "gender_5slot_masks": [
+   "FFFFF",
+   "FFFFM",
+   "FFFMF",
+   "FFFMM",
+   "FFMFF",
+   "FFMFM",
+   "FFMMF",
+   "FFMMM",
+   "FMFFF",
+   "FMFFM",
+   "FMFMF",
+   "FMFMM",
+   "FMMFF",
+   "FMMFM",
+   "FMMMF",
+   "FMMMM",
+   "MFFFF",
+   "MFFFM",
+   "MFFMF",
+   "MFFMM",
+   "MFMFF",
+   "MFMFM",
+   "MFMMF",
+   "MFMMM",
+   "MMFFF",
+   "MMFFM",
+   "MMFMF",
+   "MMFMM",
+   "MMMFF",
+   "MMMFM",
+   "MMMMF",
+   "MMMMM"
+  ],
+  "multiline": {
+   "key": 690089,
+   "neutral_head": "This mentality is intended for situations where the team needs to go for broke to try and score a goal, usually reserved for desperate situations during the final minutes of a match.\nIn possession, the team will play with an extremely high level of tempo and urgency in an attempt to create goalscori"
+  }
+ }
+}

@@ -1,0 +1,358 @@
+{
+  "method": "marker-scan basic_people rows (0x11 + ptype) -> link-id index (+72); name search in people_db \u00b10x400 B; cross-check people_db [id][rep...][PA] u16s vs basic_people [+44/+48/+50]",
+  "files": {
+    "basic_people": "<BYOG_PATH>",
+    "people_db": "<BYOG_PATH>"
+  },
+  "schema_source": "fm27db/reports/ext1_people_l3_schema.json basic_person.layouts.full (+48 current_ability, +50 potential_ability; identity block at +72/+76/+80)",
+  "note_on_offsets": "empirically the person link key is at +72 (small id stored beside names in people_db); +76/+80 hold the larger dbid (equal to each other). The published schema's '+80 uid' duplicates +76 in this build.",
+  "basic_row_count_header": 701095,
+  "marker_rows": 707451,
+  "link_rows": 704962,
+  "unique_links": 698784,
+  "clean_rows": 504496,
+  "ca_le_pa_ratio": 0.974277,
+  "ca_le_200_ratio": 0.998264,
+  "pa_histogram": {
+    "1..200": 447445,
+    "65535(-1)": 843,
+    "zero": 56208,
+    "other": 0
+  },
+  "reputation_ranges": {
+    "+42": [
+      0,
+      192
+    ],
+    "+44": [
+      0,
+      192
+    ],
+    "+46": [
+      0,
+      200
+    ]
+  },
+  "mapping": [
+    {
+      "label": "Erling Braut Haaland",
+      "key": "Haaland",
+      "name": "Erling Braut Haaland",
+      "link": 371228,
+      "ca": 185,
+      "pa": 189,
+      "dob": 1995,
+      "name_offset": 167591670,
+      "id_offset": 167592217,
+      "dist": 547,
+      "basic_offset": 31019757,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x9fd3ef6",
+        "0xa09a3e6"
+      ]
+    },
+    {
+      "label": "Kylian Mbapp",
+      "key": "Mbapp\u00e9",
+      "name": "Kylian Mbapp",
+      "link": 260050,
+      "ca": 192,
+      "pa": 197,
+      "dob": 1998,
+      "name_offset": 255270711,
+      "id_offset": 255270492,
+      "dist": 219,
+      "basic_offset": 21723255,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0xf371f37",
+        "0xf372202",
+        "0xf3cd012",
+        "0xf3cd16a",
+        "0xf56f147",
+        "0xfcdb261",
+        "0x1a3d10ee",
+        "0x1a3feed6"
+      ]
+    },
+    {
+      "label": "Jude Bellingham",
+      "key": "Bellingham",
+      "name": "Jude Bellingham",
+      "link": 124940,
+      "ca": 181,
+      "pa": 188,
+      "dob": 2003,
+      "name_offset": 272981066,
+      "id_offset": 272980847,
+      "dist": 219,
+      "basic_offset": 10460915,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x4e54c24",
+        "0x4e555f7",
+        "0x10455c4a",
+        "0x10455f0f",
+        "0x104b7ac1"
+      ]
+    },
+    {
+      "label": "Rodri",
+      "key": "Rodri",
+      "name": "Rodri",
+      "link": 225843,
+      "ca": 180,
+      "pa": 180,
+      "dob": 1996,
+      "name_offset": 105448599,
+      "id_offset": 105448380,
+      "dist": 219,
+      "basic_offset": 18886367,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x133557",
+        "0x36e0f5",
+        "0x36f5ab",
+        "0x375140",
+        "0x3aadfd",
+        "0x3b2a0a",
+        "0x3b6aa8",
+        "0x3cd5e5"
+      ]
+    },
+    {
+      "label": "Vinicius Junior",
+      "key": "Vinicius",
+      "name": "Vinicius Junior",
+      "link": 398336,
+      "ca": 162,
+      "pa": 165,
+      "dob": 1999,
+      "name_offset": 31143632,
+      "id_offset": 31144085,
+      "dist": 453,
+      "basic_offset": 33270929,
+      "pattern_ok": false,
+      "plausible": true,
+      "people_occurrences": [
+        "0x18d2bdf",
+        "0x1b1b83f",
+        "0x1c70502",
+        "0x1db3680",
+        "0x1db36d0",
+        "0x1ebeca9",
+        "0x1ed3c31",
+        "0x1ed955a"
+      ]
+    },
+    {
+      "label": "Harry Kane",
+      "key": "Kane",
+      "name": "Harry Kane",
+      "link": 371443,
+      "ca": 167,
+      "pa": 175,
+      "dob": 1997,
+      "name_offset": 98314863,
+      "id_offset": 98314644,
+      "dist": 219,
+      "basic_offset": 31037817,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x38770ce",
+        "0x48acf9f",
+        "0x496baf0",
+        "0x4a64eeb",
+        "0x4bf2c61",
+        "0x4c8f362",
+        "0x4c960f8",
+        "0x4ee7fdc"
+      ]
+    },
+    {
+      "label": "Phil Foden",
+      "key": "Foden",
+      "name": "Phil Foden",
+      "link": 118039,
+      "ca": 166,
+      "pa": 180,
+      "dob": 2000,
+      "name_offset": 272996421,
+      "id_offset": 272995743,
+      "dist": 678,
+      "basic_offset": 9883331,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x10459845",
+        "0x111d730a"
+      ]
+    },
+    {
+      "label": "Bukayo Saka",
+      "key": "Saka",
+      "name": "Bukayo Saka",
+      "link": 121882,
+      "ca": 154,
+      "pa": 155,
+      "dob": 1997,
+      "name_offset": 272984867,
+      "id_offset": 272984927,
+      "dist": 60,
+      "basic_offset": 10205043,
+      "pattern_ok": false,
+      "plausible": true,
+      "people_occurrences": [
+        "0xd2bab2",
+        "0x55ac8bc",
+        "0x589fa0e",
+        "0x5e89cc4",
+        "0x5e91801",
+        "0x5ee5233",
+        "0x617914e",
+        "0x63219bc"
+      ]
+    },
+    {
+      "label": "Lamine Yamal",
+      "key": "Yamal",
+      "name": "Lamine Yamal",
+      "link": 343612,
+      "ca": 148,
+      "pa": 169,
+      "dob": 2003,
+      "name_offset": 105451027,
+      "id_offset": 105451040,
+      "dist": 13,
+      "basic_offset": 28704263,
+      "pattern_ok": false,
+      "plausible": true,
+      "people_occurrences": [
+        "0x11feef7",
+        "0x36d055c",
+        "0x6490e13",
+        "0x64910d7",
+        "0x149d64d3",
+        "0x15302bde"
+      ]
+    },
+    {
+      "label": "Declan Rice",
+      "key": "Rice",
+      "name": "Declan Rice",
+      "link": 398336,
+      "ca": 162,
+      "pa": 165,
+      "dob": 1999,
+      "name_offset": 281209134,
+      "id_offset": 281208373,
+      "dist": 761,
+      "basic_offset": 33270929,
+      "pattern_ok": false,
+      "plausible": true,
+      "people_occurrences": [
+        "0xa952a00",
+        "0x104ce072",
+        "0x10c2e92e",
+        "0x1177dd3f",
+        "0x1718a0d8"
+      ]
+    },
+    {
+      "label": "Mohamed Salah",
+      "key": "Salah",
+      "name": "Mohamed Salah",
+      "link": 281625,
+      "ca": 160,
+      "pa": 187,
+      "dob": 1992,
+      "name_offset": 437387187,
+      "id_offset": 437386966,
+      "dist": 221,
+      "basic_offset": 23527455,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0xc977",
+        "0xe79b",
+        "0x356909",
+        "0x35dfea",
+        "0x536043",
+        "0x54030a",
+        "0x55ff72",
+        "0x41603ea"
+      ]
+    },
+    {
+      "label": "Alisson Becker",
+      "key": "Alisson",
+      "name": "Alisson Becker",
+      "link": 85473,
+      "ca": 172,
+      "pa": 182,
+      "dob": 1992,
+      "name_offset": 25732310,
+      "id_offset": 25731620,
+      "dist": 690,
+      "basic_offset": 7160437,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x1124e6c",
+        "0x112f323",
+        "0x142c332",
+        "0x142c357",
+        "0x14ee55f",
+        "0x188a4d6",
+        "0x1898f11",
+        "0x1aded91"
+      ]
+    },
+    {
+      "label": "Thibaut Courtois",
+      "key": "Courtois",
+      "name": "Thibaut Courtois",
+      "link": 83799,
+      "ca": 170,
+      "pa": 180,
+      "dob": 2002,
+      "name_offset": 315997106,
+      "id_offset": 315998108,
+      "dist": 1002,
+      "basic_offset": 7020871,
+      "pattern_ok": true,
+      "plausible": true,
+      "people_occurrences": [
+        "0x12d5b8e5",
+        "0x12d5bbb2"
+      ]
+    },
+    {
+      "label": "Gianluigi Donnarumma",
+      "key": "Donnarumma",
+      "name": "Gianluigi Donnarumma",
+      "link": 159479,
+      "ca": 168,
+      "pa": 170,
+      "dob": 1999,
+      "name_offset": 196600173,
+      "id_offset": 196600431,
+      "dist": 258,
+      "basic_offset": 13346341,
+      "pattern_ok": false,
+      "plausible": true,
+      "people_occurrences": [
+        "0xbb7e16d"
+      ]
+    }
+  ],
+  "hit_rate": 0.7368,
+  "byte_verified_rate": 0.4737,
+  "verdict": "confirmed"
+}

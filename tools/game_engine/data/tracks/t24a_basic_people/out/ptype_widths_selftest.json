@@ -1,0 +1,26 @@
+{
+  "widths": {
+    "1": 84,
+    "2": 84,
+    "3": 84,
+    "4": 34,
+    "5": 22
+  },
+  "layouts": {
+    "1": "full",
+    "2": "full",
+    "3": "full",
+    "4": "official",
+    "5": "retired_name_strings"
+  },
+  "method": "sequential walk from off=5; width selected per person_type via score of (0x11 marker alignment) x (duplicate u32 pair at record tail) for w in 16..118; header row_count 701095 alone disambiguates the rest",
+  "evidence": {
+    "payload_header": "u32 row_count @0 = 701095, reserved u8 @4 = 0",
+    "first_row_hex": "a7 b2 0a 00 00 11 01 83 00 00 00 f5 02 00 00 a4 6e 00 00 c6",
+    "tail_trailer": "11 01 96 00 00 00 08 03 00 00 dc 03 00 00 73 04",
+    "ptype4_sample_off": 65525,
+    "ptype4_uid_at_+30": 5330,
+    "ptype5_sample_off": 58436001,
+    "ordinal_proof": "ordinal field equals record index for 1000/1000 rows"
+  }
+}

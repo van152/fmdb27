@@ -1,0 +1,144 @@
+{
+  "title": "UnityFS v8 + Unity 6000.3.18f1 SerializedFile / TypeTree reverse-engineering",
+  "implementation": "lib/unityfs_codec.py",
+  "runtime_dependencies": "Python standard library only",
+  "source_read_only": "<BYOG_PATH> Manager 27",
+  "unityfs": {
+    "supported_format_versions": [
+      6,
+      7,
+      8
+    ],
+    "signature": {
+      "offset": 0,
+      "bytes": "UnityFS\\0"
+    },
+    "header": [
+      {
+        "field": "format_version",
+        "offset": 8,
+        "format": ">I"
+      },
+      {
+        "field": "player_version",
+        "offset": 12,
+        "format": "NUL-terminated UTF-8"
+      },
+      {
+        "field": "engine_version",
+        "format": "NUL-terminated UTF-8"
+      },
+      {
+        "field": "file_size, blocks_info_compressed_size, blocks_info_uncompressed_size, flags",
+        "format": ">QIII"
+      }
+    ],
+    "flag_interpretation": {
+      "compression_mask": "flags & 0x3f (0=None, 1=LZMA, 2=LZ4, 3=LZ4HC raw LZ4 block)",
+      "blocks_info_at_end": "0x80",
+      "block_info_need_padding_at_start": "0x200; align data-block start to 16 bytes after BlocksInfo; format >=7 aligns header end to 16 independently",
+      "sample_flags": "0x0243"
+    },
+    "blocks_info": {
+      "block_hash": "16 bytes",
+      "block_count": ">I",
+      "block_record": ">IIH (uncompressed size, compressed size, flags)",
+      "directory_count": ">I",
+      "directory_record": ">QQI + NUL-terminated UTF-8 (offset, size, flags, name)",
+      "directory_offsets": "relative to concatenated uncompressed block stream"
+    },
+    "sample_bundle": {
+      "path": "ui-styles_assets_.bundle",
+      "format_version": 8,
+      "flags": "0x0243",
+      "blocks_info_offset": 64,
+      "blocks_info_compressed_size": 65,
+      "blocks_info_uncompressed_size": 91,
+      "data_offset_after_0x200_alignment": 144,
+      "cab_name": "CAB-e5fc96f80d62dcd1dc7df6a5cd21a4a4",
+      "cab_size": 4588
+    }
+  },
+  "serialized_file": {
+    "tested_version": 22,
+    "endian_byte": "offset 16; 0=little, 1=big",
+    "v22_extended_header": [
+      {
+        "offset": 20,
+        "field": "metadata_size",
+        "format": ">I"
+      },
+      {
+        "offset": 24,
+        "field": "file_size",
+        "format": ">Q"
+      },
+      {
+        "offset": 32,
+        "field": "data_offset",
+        "format": ">Q"
+      },
+      {
+        "offset": 40,
+        "field": "unknown_header_value",
+        "format": ">Q"
+      }
+    ],
+    "v22_header_size": 48,
+    "metadata": "starts at 0x30; fields follow the file endian; the 16-byte v22 type-tree node stores ref_type_hash",
+    "type_tree_node": "hBBIIiiiQ (32 bytes for version >=19); local string offsets use node string buffer, high-bit offsets use Unity common strings",
+    "version_21_plus_type_fields": "regular types carry int32 dependency arrays; reference types carry class/namespace/assembly NUL strings",
+    "object_info_v22": "align metadata cursor to 4; int64 pathID; uint64 byteStart; uint32 byteSize; int32 typeIndex",
+    "object_data_offset": "CAB data_offset + object byteStart",
+    "script_types": "count; int32 local file index; for v14+ align4 + int64 local identifier",
+    "externals": "for v6+ temp string; for v5+ 16-byte GUID + int32 type; NUL path string",
+    "type_tree_decode": "primitive scalars, aligned strings, nested arrays/maps, typeless image data summaries and generic structs; exact original payload bytes retained",
+    "sample_cab": {
+      "bundle": "ui-styles_assets_.bundle",
+      "version": 22,
+      "unity_version": "6000.3.18f1-custom",
+      "target_platform": 19,
+      "endian": "little",
+      "file_size": 4588,
+      "metadata_size": 3977,
+      "data_offset": 4032,
+      "types": 2,
+      "objects": 2,
+      "object_records": [
+        {
+          "path_id": 1,
+          "class_id": 142,
+          "byte_start": 0,
+          "byte_size": 260,
+          "file_offset": 4032
+        },
+        {
+          "path_id": 8390209347735627751,
+          "class_id": 114,
+          "byte_start": 272,
+          "byte_size": 284,
+          "file_offset": 4304
+        }
+      ]
+    }
+  },
+  "verified_samples": {
+    "ui_style_bundles": 8,
+    "ui_style_objects": 153,
+    "ui_style_sheet_or_config_objects": 81,
+    "background_bundles": 6,
+    "background_texture2d_objects": 147,
+    "background_sprite_objects": 0,
+    "audio_clip_objects": 205,
+    "common_font": "NotInter-Regular",
+    "lz4_vectors": [
+      0,
+      1,
+      10000,
+      102400,
+      12000,
+      8100
+    ],
+    "repack_output": "tracks\\t10_unityfs_repack\\out\\t10_repacked_style_probe.bundle"
+  }
+}

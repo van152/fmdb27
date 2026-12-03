@@ -1,0 +1,4851 @@
+{
+ "method": "capstone x86-64 over GameAssembly.dll; bridge methods located by metadata method_index of FM_GamePlugin_IGamePlugin_NativeWrapper / GameInteropSubsystem, entry RVAs from il2cpp.usym top-level records; rip-relative qwords resolved to file bytes to expose the native function-pointer slot.",
+ "methods": [
+  {
+   "method_index": 117644,
+   "label": "FM_GamePlugin_IGamePlugin_GetInstance",
+   "entries": [
+    "0x34CE10",
+    "0x34D3A7",
+    "0x34D3B6",
+    "0x34D411",
+    "0x34D425",
+    "0x34D439",
+    "0x34D49F",
+    "0x34D4A7",
+    "0x34D4A9",
+    "0x34D4B1"
+   ],
+   "analyses": [
+    {
+     "rva": 3460624,
+     "rva_hex": "0x34CE10",
+     "symbol": "GetInstance",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 55,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      },
+      {
+       "rva": "0x1DE9A0",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27752
+       },
+       "text": "call 0x1de9a0"
+      },
+      {
+       "rva": "0x1DE970",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27704
+       },
+       "text": "call 0x1de970"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34CED4",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CE3D",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFB0",
+       "text": "mov qword ptr [r11 - 0x50], 0xb"
+      },
+      {
+       "insn": "0x34CE45",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFA8",
+       "text": "mov qword ptr [r11 - 0x58], rax"
+      },
+      {
+       "insn": "0x34CE49",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFA8",
+       "text": "lea rcx, [r11 - 0x58]"
+      },
+      {
+       "insn": "0x34CE54",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC0",
+       "text": "mov qword ptr [r11 - 0x40], 0x35"
+      },
+      {
+       "insn": "0x34CE5C",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFB8",
+       "text": "mov qword ptr [r11 - 0x48], rax"
+      },
+      {
+       "insn": "0x34CE60",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov dword ptr [r11 - 0x38], 0"
+      },
+      {
+       "insn": "0x34CE68",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFCC",
+       "text": "mov dword ptr [r11 - 0x34], 2"
+      },
+      {
+       "insn": "0x34CE70",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov dword ptr [r11 - 0x30], 0x48"
+      },
+      {
+       "insn": "0x34CE78",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD4",
+       "text": "mov byte ptr [r11 - 0x2c], 1"
+      },
+      {
+       "insn": "0x34CE89",
+       "base": "rsp",
+       "disp": "0xF0",
+       "text": "mov rcx, qword ptr [rsp + 0xf0]"
+      },
+      {
+       "insn": "0x34CE96",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CE99",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r9, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CEA1",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CEA4",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea r8, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CEA9",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "mov qword ptr [rsp + 0x20], rax"
+      },
+      {
+       "insn": "0x34CEAE",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm0"
+      },
+      {
+       "insn": "0x34CEB3",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rdx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34CEB8",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34CEBC",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "lea rcx, [rsp + 0x60]"
+      },
+      {
+       "insn": "0x34CEC1",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34CEC6",
+       "base": "r14",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [r14]"
+      },
+      {
+       "insn": "0x34CECA",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movaps xmmword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34CECF",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "movaps xmmword ptr [rsp + 0x60], xmm1"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CE20",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "cmp qword ptr [rip + 0x32198b8], 0"
+      },
+      {
+       "insn": "0x34CE36",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209312b]"
+      },
+      {
+       "insn": "0x34CE4D",
+       "target_rva": "0x23E1170",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209431c]"
+      },
+      {
+       "insn": "0x34CE82",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x3219857], rax"
+      },
+      {
+       "insn": "0x34CED4",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "disasm": [
+      "0034CE10  mov\tr11, rsp",
+      "0034CE13  push\trbx",
+      "0034CE14  push\trbp",
+      "0034CE15  push\trsi",
+      "0034CE16  push\trdi",
+      "0034CE17  push\tr14",
+      "0034CE19  sub\trsp, 0xa0",
+      "0034CE20  cmp\tqword ptr [rip + 0x32198b8], 0",
+      "0034CE28  mov\trbx, r9",
+      "0034CE2B  mov\trsi, r8",
+      "0034CE2E  mov\trbp, rdx",
+      "0034CE31  mov\tr14, rcx",
+      "0034CE34  jne\t0x34ce89",
+      "0034CE36  lea\trax, [rip + 0x209312b]",
+      "0034CE3D  mov\tqword ptr [r11 - 0x50], 0xb",
+      "0034CE45  mov\tqword ptr [r11 - 0x58], rax",
+      "0034CE49  lea\trcx, [r11 - 0x58]",
+      "0034CE4D  lea\trax, [rip + 0x209431c]",
+      "0034CE54  mov\tqword ptr [r11 - 0x40], 0x35",
+      "0034CE5C  mov\tqword ptr [r11 - 0x48], rax",
+      "0034CE60  mov\tdword ptr [r11 - 0x38], 0",
+      "0034CE68  mov\tdword ptr [r11 - 0x34], 2",
+      "0034CE70  mov\tdword ptr [r11 - 0x30], 0x48",
+      "0034CE78  mov\tbyte ptr [r11 - 0x2c], 1",
+      "0034CE7D  call\t0x1deb50",
+      "0034CE82  mov\tqword ptr [rip + 0x3219857], rax",
+      "0034CE89  mov\trcx, qword ptr [rsp + 0xf0]",
+      "0034CE91  call\t0x1de9a0",
+      "0034CE96  movups\txmm0, xmmword ptr [rbx]",
+      "0034CE99  lea\tr9, [rsp + 0x30]",
+      "0034CE9E  mov\trdi, rax",
+      "0034CEA1  movups\txmm1, xmmword ptr [rsi]",
+      "0034CEA4  lea\tr8, [rsp + 0x40]",
+      "0034CEA9  mov\tqword ptr [rsp + 0x20], rax",
+      "0034CEAE  movaps\txmmword ptr [rsp + 0x30], xmm0",
+      "0034CEB3  lea\trdx, [rsp + 0x50]",
+      "0034CEB8  movups\txmm0, xmmword ptr [rbp]",
+      "0034CEBC  lea\trcx, [rsp + 0x60]",
+      "0034CEC1  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034CEC6  movups\txmm1, xmmword ptr [r14]",
+      "0034CECA  movaps\txmmword ptr [rsp + 0x50], xmm0",
+      "0034CECF  movaps\txmmword ptr [rsp + 0x60], xmm1",
+      "0034CED4  call\tqword ptr [rip + 0x3219806]",
+      "0034CEDA  mov\trcx, rdi",
+      "0034CEDD  movzx\tebx, al",
+      "0034CEE0  call\t0x1de970",
+      "0034CEE5  test\tbl, bl",
+      "0034CEE7  setne\tal",
+      "0034CEEA  add\trsp, 0xa0",
+      "0034CEF1  pop\tr14",
+      "0034CEF3  pop\trdi",
+      "0034CEF4  pop\trsi",
+      "0034CEF5  pop\trbp",
+      "0034CEF6  pop\trbx",
+      "0034CEF7  ret\t"
+     ]
+    },
+    {
+     "rva": 3462055,
+     "rva_hex": "0x34D3A7",
+     "symbol": "GetInstance",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 54,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      },
+      {
+       "rva": "0x1923B50",
+       "symbol": ".ctor",
+       "type": "ObjectRef",
+       "nearest": null,
+       "text": "call 0x1923b50"
+      },
+      {
+       "rva": "0x3D4770",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 50
+       },
+       "text": "call 0x3d4770"
+      },
+      {
+       "rva": "0x1DEAB0",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28024
+       },
+       "text": "call 0x1deab0"
+      },
+      {
+       "rva": "0x1923B10",
+       "symbol": "IDFromObject",
+       "type": "SI.Marshalling.MarshallingHelpers",
+       "nearest": null,
+       "text": "call 0x1923b10"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D40F",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D3B1",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movups xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D3C2",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov qword ptr [rsp + 0x58], 0xb"
+      },
+      {
+       "insn": "0x34D3CB",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov qword ptr [rsp + 0x50], rax"
+      },
+      {
+       "insn": "0x34D3D0",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rcx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34D3DC",
+       "base": "rsp",
+       "disp": "0x68",
+       "text": "mov qword ptr [rsp + 0x68], 0x1a"
+      },
+      {
+       "insn": "0x34D3E5",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "mov qword ptr [rsp + 0x60], rax"
+      },
+      {
+       "insn": "0x34D3EC",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov dword ptr [rsp + 0x70], eax"
+      },
+      {
+       "insn": "0x34D3F0",
+       "base": "rsp",
+       "disp": "0x74",
+       "text": "mov qword ptr [rsp + 0x74], 2"
+      },
+      {
+       "insn": "0x34D3F9",
+       "base": "rsp",
+       "disp": "0x7C",
+       "text": "mov byte ptr [rsp + 0x7c], 1"
+      },
+      {
+       "insn": "0x34D40A",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D413",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rcx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D418",
+       "base": "rax",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rax]"
+      },
+      {
+       "insn": "0x34D41B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D429",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "mov qword ptr [rsp + 0x90], rbx"
+      },
+      {
+       "insn": "0x34D431",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov qword ptr [rsp + 0x80], rdi"
+      },
+      {
+       "insn": "0x34D439",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmm0, xmmword ptr [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D43E",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D445",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movdqa xmmword ptr [rsp + 0x30], xmm0"
+      },
+      {
+       "insn": "0x34D45B",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov rbx, qword ptr [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D468",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D479",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movups xmmword ptr [rsp + 0x40], xmm0"
+      },
+      {
+       "insn": "0x34D483",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movups xmm0, xmmword ptr [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D488",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "mov rbx, qword ptr [rsp + 0x90]"
+      },
+      {
+       "insn": "0x34D493",
+       "base": "rdi",
+       "disp": "0x10",
+       "text": "movups xmmword ptr [rdi + 0x10], xmm0"
+      },
+      {
+       "insn": "0x34D497",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov rdi, qword ptr [rsp + 0x80]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D3A7",
+       "target_rva": "0x35666D8",
+       "qword": "0x00002A8003045178",
+       "symbol": "",
+       "text": "mov rax, qword ptr [rip + 0x321932a]"
+      },
+      {
+       "insn": "0x34D3BB",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092ba6]"
+      },
+      {
+       "insn": "0x34D3D5",
+       "target_rva": "0x23E1150",
+       "qword": "0x705F656D61675F69",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2093d74]"
+      },
+      {
+       "insn": "0x34D403",
+       "target_rva": "0x35666D8",
+       "qword": "0x00002A8003045178",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x32192ce], rax"
+      },
+      {
+       "insn": "0x34D454",
+       "target_rva": "0x332E670",
+       "qword": "0x00000000200184EF",
+       "symbol": "",
+       "text": "mov rcx, qword ptr [rip + 0x2fe1215]"
+      }
+     ],
+     "disasm": [
+      "0034D3A7  mov\trax, qword ptr [rip + 0x321932a]",
+      "0034D3AE  xorps\txmm0, xmm0",
+      "0034D3B1  movups\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D3B6  test\trax, rax",
+      "0034D3B9  jne\t0x34d40a",
+      "0034D3BB  lea\trax, [rip + 0x2092ba6]",
+      "0034D3C2  mov\tqword ptr [rsp + 0x58], 0xb",
+      "0034D3CB  mov\tqword ptr [rsp + 0x50], rax",
+      "0034D3D0  lea\trcx, [rsp + 0x50]",
+      "0034D3D5  lea\trax, [rip + 0x2093d74]",
+      "0034D3DC  mov\tqword ptr [rsp + 0x68], 0x1a",
+      "0034D3E5  mov\tqword ptr [rsp + 0x60], rax",
+      "0034D3EA  xor\teax, eax",
+      "0034D3EC  mov\tdword ptr [rsp + 0x70], eax",
+      "0034D3F0  mov\tqword ptr [rsp + 0x74], 2",
+      "0034D3F9  mov\tbyte ptr [rsp + 0x7c], 1",
+      "0034D3FE  call\t0x1deb50",
+      "0034D403  mov\tqword ptr [rip + 0x32192ce], rax",
+      "0034D40A  lea\trcx, [rsp + 0x40]",
+      "0034D40F  call\trax",
+      "0034D411  xor\tedx, edx",
+      "0034D413  lea\trcx, [rsp + 0x20]",
+      "0034D418  movups\txmm0, xmmword ptr [rax]",
+      "0034D41B  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D420  call\t0x1923b50",
+      "0034D425  test\tal, al",
+      "0034D427  je\t0x34d4a7",
+      "0034D429  mov\tqword ptr [rsp + 0x90], rbx",
+      "0034D431  mov\tqword ptr [rsp + 0x80], rdi",
+      "0034D439  movaps\txmm0, xmmword ptr [rsp + 0x20]",
+      "0034D43E  lea\trcx, [rsp + 0x30]",
+      "0034D443  xor\tedx, edx",
+      "0034D445  movdqa\txmmword ptr [rsp + 0x30], xmm0",
+      "0034D44B  call\t0x3d4770",
+      "0034D450  test\tal, al",
+      "0034D452  je\t0x34d4b1",
+      "0034D454  mov\trcx, qword ptr [rip + 0x2fe1215]",
+      "0034D45B  mov\trbx, qword ptr [rsp + 0x30]",
+      "0034D460  call\t0x1deab0",
+      "0034D465  xorps\txmm0, xmm0",
+      "0034D468  lea\trcx, [rsp + 0x40]",
+      "0034D46D  xor\tr9d, r9d",
+      "0034D470  xor\tr8d, r8d",
+      "0034D473  mov\trdx, rbx",
+      "0034D476  mov\trdi, rax",
+      "0034D479  movups\txmmword ptr [rsp + 0x40], xmm0",
+      "0034D47E  call\t0x1923b10",
+      "0034D483  movups\txmm0, xmmword ptr [rsp + 0x40]",
+      "0034D488  mov\trbx, qword ptr [rsp + 0x90]",
+      "0034D490  mov\trax, rdi",
+      "0034D493  movups\txmmword ptr [rdi + 0x10], xmm0",
+      "0034D497  mov\trdi, qword ptr [rsp + 0x80]",
+      "0034D49F  add\trsp, 0x88",
+      "0034D4A6  ret\t"
+     ]
+    },
+    {
+     "rva": 3462070,
+     "rva_hex": "0x34D3B6",
+     "symbol": "GetInstance",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 51,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      },
+      {
+       "rva": "0x1923B50",
+       "symbol": ".ctor",
+       "type": "ObjectRef",
+       "nearest": null,
+       "text": "call 0x1923b50"
+      },
+      {
+       "rva": "0x3D4770",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 50
+       },
+       "text": "call 0x3d4770"
+      },
+      {
+       "rva": "0x1DEAB0",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28024
+       },
+       "text": "call 0x1deab0"
+      },
+      {
+       "rva": "0x1923B10",
+       "symbol": "IDFromObject",
+       "type": "SI.Marshalling.MarshallingHelpers",
+       "nearest": null,
+       "text": "call 0x1923b10"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D40F",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D3C2",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov qword ptr [rsp + 0x58], 0xb"
+      },
+      {
+       "insn": "0x34D3CB",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov qword ptr [rsp + 0x50], rax"
+      },
+      {
+       "insn": "0x34D3D0",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rcx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34D3DC",
+       "base": "rsp",
+       "disp": "0x68",
+       "text": "mov qword ptr [rsp + 0x68], 0x1a"
+      },
+      {
+       "insn": "0x34D3E5",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "mov qword ptr [rsp + 0x60], rax"
+      },
+      {
+       "insn": "0x34D3EC",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov dword ptr [rsp + 0x70], eax"
+      },
+      {
+       "insn": "0x34D3F0",
+       "base": "rsp",
+       "disp": "0x74",
+       "text": "mov qword ptr [rsp + 0x74], 2"
+      },
+      {
+       "insn": "0x34D3F9",
+       "base": "rsp",
+       "disp": "0x7C",
+       "text": "mov byte ptr [rsp + 0x7c], 1"
+      },
+      {
+       "insn": "0x34D40A",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D413",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rcx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D418",
+       "base": "rax",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rax]"
+      },
+      {
+       "insn": "0x34D41B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D429",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "mov qword ptr [rsp + 0x90], rbx"
+      },
+      {
+       "insn": "0x34D431",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov qword ptr [rsp + 0x80], rdi"
+      },
+      {
+       "insn": "0x34D439",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmm0, xmmword ptr [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D43E",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D445",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movdqa xmmword ptr [rsp + 0x30], xmm0"
+      },
+      {
+       "insn": "0x34D45B",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov rbx, qword ptr [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D468",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D479",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movups xmmword ptr [rsp + 0x40], xmm0"
+      },
+      {
+       "insn": "0x34D483",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movups xmm0, xmmword ptr [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D488",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "mov rbx, qword ptr [rsp + 0x90]"
+      },
+      {
+       "insn": "0x34D493",
+       "base": "rdi",
+       "disp": "0x10",
+       "text": "movups xmmword ptr [rdi + 0x10], xmm0"
+      },
+      {
+       "insn": "0x34D497",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov rdi, qword ptr [rsp + 0x80]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D3BB",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092ba6]"
+      },
+      {
+       "insn": "0x34D3D5",
+       "target_rva": "0x23E1150",
+       "qword": "0x705F656D61675F69",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2093d74]"
+      },
+      {
+       "insn": "0x34D403",
+       "target_rva": "0x35666D8",
+       "qword": "0x00002A8003045178",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x32192ce], rax"
+      },
+      {
+       "insn": "0x34D454",
+       "target_rva": "0x332E670",
+       "qword": "0x00000000200184EF",
+       "symbol": "",
+       "text": "mov rcx, qword ptr [rip + 0x2fe1215]"
+      }
+     ],
+     "disasm": [
+      "0034D3B6  test\trax, rax",
+      "0034D3B9  jne\t0x34d40a",
+      "0034D3BB  lea\trax, [rip + 0x2092ba6]",
+      "0034D3C2  mov\tqword ptr [rsp + 0x58], 0xb",
+      "0034D3CB  mov\tqword ptr [rsp + 0x50], rax",
+      "0034D3D0  lea\trcx, [rsp + 0x50]",
+      "0034D3D5  lea\trax, [rip + 0x2093d74]",
+      "0034D3DC  mov\tqword ptr [rsp + 0x68], 0x1a",
+      "0034D3E5  mov\tqword ptr [rsp + 0x60], rax",
+      "0034D3EA  xor\teax, eax",
+      "0034D3EC  mov\tdword ptr [rsp + 0x70], eax",
+      "0034D3F0  mov\tqword ptr [rsp + 0x74], 2",
+      "0034D3F9  mov\tbyte ptr [rsp + 0x7c], 1",
+      "0034D3FE  call\t0x1deb50",
+      "0034D403  mov\tqword ptr [rip + 0x32192ce], rax",
+      "0034D40A  lea\trcx, [rsp + 0x40]",
+      "0034D40F  call\trax",
+      "0034D411  xor\tedx, edx",
+      "0034D413  lea\trcx, [rsp + 0x20]",
+      "0034D418  movups\txmm0, xmmword ptr [rax]",
+      "0034D41B  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D420  call\t0x1923b50",
+      "0034D425  test\tal, al",
+      "0034D427  je\t0x34d4a7",
+      "0034D429  mov\tqword ptr [rsp + 0x90], rbx",
+      "0034D431  mov\tqword ptr [rsp + 0x80], rdi",
+      "0034D439  movaps\txmm0, xmmword ptr [rsp + 0x20]",
+      "0034D43E  lea\trcx, [rsp + 0x30]",
+      "0034D443  xor\tedx, edx",
+      "0034D445  movdqa\txmmword ptr [rsp + 0x30], xmm0",
+      "0034D44B  call\t0x3d4770",
+      "0034D450  test\tal, al",
+      "0034D452  je\t0x34d4b1",
+      "0034D454  mov\trcx, qword ptr [rip + 0x2fe1215]",
+      "0034D45B  mov\trbx, qword ptr [rsp + 0x30]",
+      "0034D460  call\t0x1deab0",
+      "0034D465  xorps\txmm0, xmm0",
+      "0034D468  lea\trcx, [rsp + 0x40]",
+      "0034D46D  xor\tr9d, r9d",
+      "0034D470  xor\tr8d, r8d",
+      "0034D473  mov\trdx, rbx",
+      "0034D476  mov\trdi, rax",
+      "0034D479  movups\txmmword ptr [rsp + 0x40], xmm0",
+      "0034D47E  call\t0x1923b10",
+      "0034D483  movups\txmm0, xmmword ptr [rsp + 0x40]",
+      "0034D488  mov\trbx, qword ptr [rsp + 0x90]",
+      "0034D490  mov\trax, rdi",
+      "0034D493  movups\txmmword ptr [rdi + 0x10], xmm0",
+      "0034D497  mov\trdi, qword ptr [rsp + 0x80]",
+      "0034D49F  add\trsp, 0x88",
+      "0034D4A6  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117645,
+   "label": "FM_GamePlugin_IGamePlugin_Initialise",
+   "entries": [
+    "0x34CE20",
+    "0x34CE36",
+    "0x34CE89",
+    "0x34CE96",
+    "0x34CEDA",
+    "0x34CEE5",
+    "0x34CEEA",
+    "0x34D590"
+   ],
+   "analyses": [
+    {
+     "rva": 3460640,
+     "rva_hex": "0x34CE20",
+     "symbol": "FM_GamePlugin_IGamePlugin_Initialise",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 48,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      },
+      {
+       "rva": "0x1DE9A0",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27752
+       },
+       "text": "call 0x1de9a0"
+      },
+      {
+       "rva": "0x1DE970",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27704
+       },
+       "text": "call 0x1de970"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34CED4",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CE3D",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFB0",
+       "text": "mov qword ptr [r11 - 0x50], 0xb"
+      },
+      {
+       "insn": "0x34CE45",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFA8",
+       "text": "mov qword ptr [r11 - 0x58], rax"
+      },
+      {
+       "insn": "0x34CE49",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFA8",
+       "text": "lea rcx, [r11 - 0x58]"
+      },
+      {
+       "insn": "0x34CE54",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC0",
+       "text": "mov qword ptr [r11 - 0x40], 0x35"
+      },
+      {
+       "insn": "0x34CE5C",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFB8",
+       "text": "mov qword ptr [r11 - 0x48], rax"
+      },
+      {
+       "insn": "0x34CE60",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov dword ptr [r11 - 0x38], 0"
+      },
+      {
+       "insn": "0x34CE68",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFCC",
+       "text": "mov dword ptr [r11 - 0x34], 2"
+      },
+      {
+       "insn": "0x34CE70",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov dword ptr [r11 - 0x30], 0x48"
+      },
+      {
+       "insn": "0x34CE78",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD4",
+       "text": "mov byte ptr [r11 - 0x2c], 1"
+      },
+      {
+       "insn": "0x34CE89",
+       "base": "rsp",
+       "disp": "0xF0",
+       "text": "mov rcx, qword ptr [rsp + 0xf0]"
+      },
+      {
+       "insn": "0x34CE96",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CE99",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r9, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CEA1",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CEA4",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea r8, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CEA9",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "mov qword ptr [rsp + 0x20], rax"
+      },
+      {
+       "insn": "0x34CEAE",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm0"
+      },
+      {
+       "insn": "0x34CEB3",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rdx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34CEB8",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34CEBC",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "lea rcx, [rsp + 0x60]"
+      },
+      {
+       "insn": "0x34CEC1",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34CEC6",
+       "base": "r14",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [r14]"
+      },
+      {
+       "insn": "0x34CECA",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movaps xmmword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34CECF",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "movaps xmmword ptr [rsp + 0x60], xmm1"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CE20",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "cmp qword ptr [rip + 0x32198b8], 0"
+      },
+      {
+       "insn": "0x34CE36",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209312b]"
+      },
+      {
+       "insn": "0x34CE4D",
+       "target_rva": "0x23E1170",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209431c]"
+      },
+      {
+       "insn": "0x34CE82",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x3219857], rax"
+      },
+      {
+       "insn": "0x34CED4",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "disasm": [
+      "0034CE20  cmp\tqword ptr [rip + 0x32198b8], 0",
+      "0034CE28  mov\trbx, r9",
+      "0034CE2B  mov\trsi, r8",
+      "0034CE2E  mov\trbp, rdx",
+      "0034CE31  mov\tr14, rcx",
+      "0034CE34  jne\t0x34ce89",
+      "0034CE36  lea\trax, [rip + 0x209312b]",
+      "0034CE3D  mov\tqword ptr [r11 - 0x50], 0xb",
+      "0034CE45  mov\tqword ptr [r11 - 0x58], rax",
+      "0034CE49  lea\trcx, [r11 - 0x58]",
+      "0034CE4D  lea\trax, [rip + 0x209431c]",
+      "0034CE54  mov\tqword ptr [r11 - 0x40], 0x35",
+      "0034CE5C  mov\tqword ptr [r11 - 0x48], rax",
+      "0034CE60  mov\tdword ptr [r11 - 0x38], 0",
+      "0034CE68  mov\tdword ptr [r11 - 0x34], 2",
+      "0034CE70  mov\tdword ptr [r11 - 0x30], 0x48",
+      "0034CE78  mov\tbyte ptr [r11 - 0x2c], 1",
+      "0034CE7D  call\t0x1deb50",
+      "0034CE82  mov\tqword ptr [rip + 0x3219857], rax",
+      "0034CE89  mov\trcx, qword ptr [rsp + 0xf0]",
+      "0034CE91  call\t0x1de9a0",
+      "0034CE96  movups\txmm0, xmmword ptr [rbx]",
+      "0034CE99  lea\tr9, [rsp + 0x30]",
+      "0034CE9E  mov\trdi, rax",
+      "0034CEA1  movups\txmm1, xmmword ptr [rsi]",
+      "0034CEA4  lea\tr8, [rsp + 0x40]",
+      "0034CEA9  mov\tqword ptr [rsp + 0x20], rax",
+      "0034CEAE  movaps\txmmword ptr [rsp + 0x30], xmm0",
+      "0034CEB3  lea\trdx, [rsp + 0x50]",
+      "0034CEB8  movups\txmm0, xmmword ptr [rbp]",
+      "0034CEBC  lea\trcx, [rsp + 0x60]",
+      "0034CEC1  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034CEC6  movups\txmm1, xmmword ptr [r14]",
+      "0034CECA  movaps\txmmword ptr [rsp + 0x50], xmm0",
+      "0034CECF  movaps\txmmword ptr [rsp + 0x60], xmm1",
+      "0034CED4  call\tqword ptr [rip + 0x3219806]",
+      "0034CEDA  mov\trcx, rdi",
+      "0034CEDD  movzx\tebx, al",
+      "0034CEE0  call\t0x1de970",
+      "0034CEE5  test\tbl, bl",
+      "0034CEE7  setne\tal",
+      "0034CEEA  add\trsp, 0xa0",
+      "0034CEF1  pop\tr14",
+      "0034CEF3  pop\trdi",
+      "0034CEF4  pop\trsi",
+      "0034CEF5  pop\trbp",
+      "0034CEF6  pop\trbx",
+      "0034CEF7  ret\t"
+     ]
+    },
+    {
+     "rva": 3460662,
+     "rva_hex": "0x34CE36",
+     "symbol": "FM_GamePlugin_IGamePlugin_Initialise",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 42,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      },
+      {
+       "rva": "0x1DE9A0",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27752
+       },
+       "text": "call 0x1de9a0"
+      },
+      {
+       "rva": "0x1DE970",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27704
+       },
+       "text": "call 0x1de970"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34CED4",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CE3D",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFB0",
+       "text": "mov qword ptr [r11 - 0x50], 0xb"
+      },
+      {
+       "insn": "0x34CE45",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFA8",
+       "text": "mov qword ptr [r11 - 0x58], rax"
+      },
+      {
+       "insn": "0x34CE49",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFA8",
+       "text": "lea rcx, [r11 - 0x58]"
+      },
+      {
+       "insn": "0x34CE54",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC0",
+       "text": "mov qword ptr [r11 - 0x40], 0x35"
+      },
+      {
+       "insn": "0x34CE5C",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFB8",
+       "text": "mov qword ptr [r11 - 0x48], rax"
+      },
+      {
+       "insn": "0x34CE60",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov dword ptr [r11 - 0x38], 0"
+      },
+      {
+       "insn": "0x34CE68",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFCC",
+       "text": "mov dword ptr [r11 - 0x34], 2"
+      },
+      {
+       "insn": "0x34CE70",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov dword ptr [r11 - 0x30], 0x48"
+      },
+      {
+       "insn": "0x34CE78",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD4",
+       "text": "mov byte ptr [r11 - 0x2c], 1"
+      },
+      {
+       "insn": "0x34CE89",
+       "base": "rsp",
+       "disp": "0xF0",
+       "text": "mov rcx, qword ptr [rsp + 0xf0]"
+      },
+      {
+       "insn": "0x34CE96",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CE99",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r9, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CEA1",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CEA4",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea r8, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CEA9",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "mov qword ptr [rsp + 0x20], rax"
+      },
+      {
+       "insn": "0x34CEAE",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm0"
+      },
+      {
+       "insn": "0x34CEB3",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rdx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34CEB8",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34CEBC",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "lea rcx, [rsp + 0x60]"
+      },
+      {
+       "insn": "0x34CEC1",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34CEC6",
+       "base": "r14",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [r14]"
+      },
+      {
+       "insn": "0x34CECA",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movaps xmmword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34CECF",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "movaps xmmword ptr [rsp + 0x60], xmm1"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CE36",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209312b]"
+      },
+      {
+       "insn": "0x34CE4D",
+       "target_rva": "0x23E1170",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209431c]"
+      },
+      {
+       "insn": "0x34CE82",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x3219857], rax"
+      },
+      {
+       "insn": "0x34CED4",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "disasm": [
+      "0034CE36  lea\trax, [rip + 0x209312b]",
+      "0034CE3D  mov\tqword ptr [r11 - 0x50], 0xb",
+      "0034CE45  mov\tqword ptr [r11 - 0x58], rax",
+      "0034CE49  lea\trcx, [r11 - 0x58]",
+      "0034CE4D  lea\trax, [rip + 0x209431c]",
+      "0034CE54  mov\tqword ptr [r11 - 0x40], 0x35",
+      "0034CE5C  mov\tqword ptr [r11 - 0x48], rax",
+      "0034CE60  mov\tdword ptr [r11 - 0x38], 0",
+      "0034CE68  mov\tdword ptr [r11 - 0x34], 2",
+      "0034CE70  mov\tdword ptr [r11 - 0x30], 0x48",
+      "0034CE78  mov\tbyte ptr [r11 - 0x2c], 1",
+      "0034CE7D  call\t0x1deb50",
+      "0034CE82  mov\tqword ptr [rip + 0x3219857], rax",
+      "0034CE89  mov\trcx, qword ptr [rsp + 0xf0]",
+      "0034CE91  call\t0x1de9a0",
+      "0034CE96  movups\txmm0, xmmword ptr [rbx]",
+      "0034CE99  lea\tr9, [rsp + 0x30]",
+      "0034CE9E  mov\trdi, rax",
+      "0034CEA1  movups\txmm1, xmmword ptr [rsi]",
+      "0034CEA4  lea\tr8, [rsp + 0x40]",
+      "0034CEA9  mov\tqword ptr [rsp + 0x20], rax",
+      "0034CEAE  movaps\txmmword ptr [rsp + 0x30], xmm0",
+      "0034CEB3  lea\trdx, [rsp + 0x50]",
+      "0034CEB8  movups\txmm0, xmmword ptr [rbp]",
+      "0034CEBC  lea\trcx, [rsp + 0x60]",
+      "0034CEC1  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034CEC6  movups\txmm1, xmmword ptr [r14]",
+      "0034CECA  movaps\txmmword ptr [rsp + 0x50], xmm0",
+      "0034CECF  movaps\txmmword ptr [rsp + 0x60], xmm1",
+      "0034CED4  call\tqword ptr [rip + 0x3219806]",
+      "0034CEDA  mov\trcx, rdi",
+      "0034CEDD  movzx\tebx, al",
+      "0034CEE0  call\t0x1de970",
+      "0034CEE5  test\tbl, bl",
+      "0034CEE7  setne\tal",
+      "0034CEEA  add\trsp, 0xa0",
+      "0034CEF1  pop\tr14",
+      "0034CEF3  pop\trdi",
+      "0034CEF4  pop\trsi",
+      "0034CEF5  pop\trbp",
+      "0034CEF6  pop\trbx",
+      "0034CEF7  ret\t"
+     ]
+    },
+    {
+     "rva": 3460745,
+     "rva_hex": "0x34CE89",
+     "symbol": "FM_GamePlugin_IGamePlugin_Initialise",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 29,
+     "calls": [
+      {
+       "rva": "0x1DE9A0",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27752
+       },
+       "text": "call 0x1de9a0"
+      },
+      {
+       "rva": "0x1DE970",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 27704
+       },
+       "text": "call 0x1de970"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34CED4",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CE89",
+       "base": "rsp",
+       "disp": "0xF0",
+       "text": "mov rcx, qword ptr [rsp + 0xf0]"
+      },
+      {
+       "insn": "0x34CE96",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CE99",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r9, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CEA1",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CEA4",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea r8, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CEA9",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "mov qword ptr [rsp + 0x20], rax"
+      },
+      {
+       "insn": "0x34CEAE",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm0"
+      },
+      {
+       "insn": "0x34CEB3",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rdx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34CEB8",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34CEBC",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "lea rcx, [rsp + 0x60]"
+      },
+      {
+       "insn": "0x34CEC1",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34CEC6",
+       "base": "r14",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [r14]"
+      },
+      {
+       "insn": "0x34CECA",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movaps xmmword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34CECF",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "movaps xmmword ptr [rsp + 0x60], xmm1"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CED4",
+       "target_rva": "0x35666E0",
+       "qword": "0x030468A000002B1B",
+       "symbol": "",
+       "text": "call qword ptr [rip + 0x3219806]"
+      }
+     ],
+     "disasm": [
+      "0034CE89  mov\trcx, qword ptr [rsp + 0xf0]",
+      "0034CE91  call\t0x1de9a0",
+      "0034CE96  movups\txmm0, xmmword ptr [rbx]",
+      "0034CE99  lea\tr9, [rsp + 0x30]",
+      "0034CE9E  mov\trdi, rax",
+      "0034CEA1  movups\txmm1, xmmword ptr [rsi]",
+      "0034CEA4  lea\tr8, [rsp + 0x40]",
+      "0034CEA9  mov\tqword ptr [rsp + 0x20], rax",
+      "0034CEAE  movaps\txmmword ptr [rsp + 0x30], xmm0",
+      "0034CEB3  lea\trdx, [rsp + 0x50]",
+      "0034CEB8  movups\txmm0, xmmword ptr [rbp]",
+      "0034CEBC  lea\trcx, [rsp + 0x60]",
+      "0034CEC1  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034CEC6  movups\txmm1, xmmword ptr [r14]",
+      "0034CECA  movaps\txmmword ptr [rsp + 0x50], xmm0",
+      "0034CECF  movaps\txmmword ptr [rsp + 0x60], xmm1",
+      "0034CED4  call\tqword ptr [rip + 0x3219806]",
+      "0034CEDA  mov\trcx, rdi",
+      "0034CEDD  movzx\tebx, al",
+      "0034CEE0  call\t0x1de970",
+      "0034CEE5  test\tbl, bl",
+      "0034CEE7  setne\tal",
+      "0034CEEA  add\trsp, 0xa0",
+      "0034CEF1  pop\tr14",
+      "0034CEF3  pop\trdi",
+      "0034CEF4  pop\trsi",
+      "0034CEF5  pop\trbp",
+      "0034CEF6  pop\trbx",
+      "0034CEF7  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117651,
+   "label": "FM_GamePlugin_IGamePlugin_SendEvent",
+   "entries": [
+    "0x34D06C",
+    "0x34D083",
+    "0x34D0DB",
+    "0x34D107",
+    "0x34D9D0",
+    "0x34D9E2",
+    "0x34D9FB"
+   ],
+   "analyses": [
+    {
+     "rva": 3461228,
+     "rva_hex": "0x34D06C",
+     "symbol": "FM_GamePlugin_IGamePlugin_SendEvent",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 37,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D105",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D08A",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov qword ptr [rsp + 0x58], 0xb"
+      },
+      {
+       "insn": "0x34D093",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov qword ptr [rsp + 0x50], rax"
+      },
+      {
+       "insn": "0x34D098",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rcx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34D0A4",
+       "base": "rsp",
+       "disp": "0x68",
+       "text": "mov qword ptr [rsp + 0x68], 0x35"
+      },
+      {
+       "insn": "0x34D0AD",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "mov qword ptr [rsp + 0x60], rax"
+      },
+      {
+       "insn": "0x34D0B2",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov dword ptr [rsp + 0x70], 0"
+      },
+      {
+       "insn": "0x34D0BA",
+       "base": "rsp",
+       "disp": "0x74",
+       "text": "mov dword ptr [rsp + 0x74], 2"
+      },
+      {
+       "insn": "0x34D0C2",
+       "base": "rsp",
+       "disp": "0x78",
+       "text": "mov dword ptr [rsp + 0x78], 0x34"
+      },
+      {
+       "insn": "0x34D0CA",
+       "base": "rsp",
+       "disp": "0x7C",
+       "text": "mov byte ptr [rsp + 0x7c], 1"
+      },
+      {
+       "insn": "0x34D0DB",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D0DE",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r9, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D0E5",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D0E8",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r8, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D0ED",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D0F2",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D0F7",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34D0FB",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D100",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm0"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D06C",
+       "target_rva": "0x35666F8",
+       "qword": "0x030468A000002C7F",
+       "symbol": "",
+       "text": "mov rax, qword ptr [rip + 0x3219685]"
+      },
+      {
+       "insn": "0x34D083",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092ede]"
+      },
+      {
+       "insn": "0x34D09D",
+       "target_rva": "0x23E1210",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209416c]"
+      },
+      {
+       "insn": "0x34D0D4",
+       "target_rva": "0x35666F8",
+       "qword": "0x030468A000002C7F",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x321961d], rax"
+      }
+     ],
+     "disasm": [
+      "0034D06C  mov\trax, qword ptr [rip + 0x3219685]",
+      "0034D073  mov\trbx, r9",
+      "0034D076  mov\trdi, r8",
+      "0034D079  mov\tesi, edx",
+      "0034D07B  mov\trbp, rcx",
+      "0034D07E  test\trax, rax",
+      "0034D081  jne\t0x34d0db",
+      "0034D083  lea\trax, [rip + 0x2092ede]",
+      "0034D08A  mov\tqword ptr [rsp + 0x58], 0xb",
+      "0034D093  mov\tqword ptr [rsp + 0x50], rax",
+      "0034D098  lea\trcx, [rsp + 0x50]",
+      "0034D09D  lea\trax, [rip + 0x209416c]",
+      "0034D0A4  mov\tqword ptr [rsp + 0x68], 0x35",
+      "0034D0AD  mov\tqword ptr [rsp + 0x60], rax",
+      "0034D0B2  mov\tdword ptr [rsp + 0x70], 0",
+      "0034D0BA  mov\tdword ptr [rsp + 0x74], 2",
+      "0034D0C2  mov\tdword ptr [rsp + 0x78], 0x34",
+      "0034D0CA  mov\tbyte ptr [rsp + 0x7c], 1",
+      "0034D0CF  call\t0x1deb50",
+      "0034D0D4  mov\tqword ptr [rip + 0x321961d], rax",
+      "0034D0DB  movups\txmm0, xmmword ptr [rbx]",
+      "0034D0DE  lea\tr9, [rsp + 0x20]",
+      "0034D0E3  mov\tedx, esi",
+      "0034D0E5  movups\txmm1, xmmword ptr [rdi]",
+      "0034D0E8  lea\tr8, [rsp + 0x30]",
+      "0034D0ED  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D0F2  lea\trcx, [rsp + 0x40]",
+      "0034D0F7  movups\txmm0, xmmword ptr [rbp]",
+      "0034D0FB  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D100  movaps\txmmword ptr [rsp + 0x40], xmm0",
+      "0034D105  call\trax",
+      "0034D107  add\trsp, 0x88",
+      "0034D10E  pop\trdi",
+      "0034D10F  pop\trsi",
+      "0034D110  pop\trbp",
+      "0034D111  pop\trbx",
+      "0034D112  ret\t"
+     ]
+    },
+    {
+     "rva": 3461251,
+     "rva_hex": "0x34D083",
+     "symbol": "FM_GamePlugin_IGamePlugin_SendEvent",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 30,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D105",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D08A",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov qword ptr [rsp + 0x58], 0xb"
+      },
+      {
+       "insn": "0x34D093",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov qword ptr [rsp + 0x50], rax"
+      },
+      {
+       "insn": "0x34D098",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "lea rcx, [rsp + 0x50]"
+      },
+      {
+       "insn": "0x34D0A4",
+       "base": "rsp",
+       "disp": "0x68",
+       "text": "mov qword ptr [rsp + 0x68], 0x35"
+      },
+      {
+       "insn": "0x34D0AD",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "mov qword ptr [rsp + 0x60], rax"
+      },
+      {
+       "insn": "0x34D0B2",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov dword ptr [rsp + 0x70], 0"
+      },
+      {
+       "insn": "0x34D0BA",
+       "base": "rsp",
+       "disp": "0x74",
+       "text": "mov dword ptr [rsp + 0x74], 2"
+      },
+      {
+       "insn": "0x34D0C2",
+       "base": "rsp",
+       "disp": "0x78",
+       "text": "mov dword ptr [rsp + 0x78], 0x34"
+      },
+      {
+       "insn": "0x34D0CA",
+       "base": "rsp",
+       "disp": "0x7C",
+       "text": "mov byte ptr [rsp + 0x7c], 1"
+      },
+      {
+       "insn": "0x34D0DB",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D0DE",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r9, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D0E5",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D0E8",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r8, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D0ED",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D0F2",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D0F7",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34D0FB",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D100",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm0"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D083",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092ede]"
+      },
+      {
+       "insn": "0x34D09D",
+       "target_rva": "0x23E1210",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209416c]"
+      },
+      {
+       "insn": "0x34D0D4",
+       "target_rva": "0x35666F8",
+       "qword": "0x030468A000002C7F",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x321961d], rax"
+      }
+     ],
+     "disasm": [
+      "0034D083  lea\trax, [rip + 0x2092ede]",
+      "0034D08A  mov\tqword ptr [rsp + 0x58], 0xb",
+      "0034D093  mov\tqword ptr [rsp + 0x50], rax",
+      "0034D098  lea\trcx, [rsp + 0x50]",
+      "0034D09D  lea\trax, [rip + 0x209416c]",
+      "0034D0A4  mov\tqword ptr [rsp + 0x68], 0x35",
+      "0034D0AD  mov\tqword ptr [rsp + 0x60], rax",
+      "0034D0B2  mov\tdword ptr [rsp + 0x70], 0",
+      "0034D0BA  mov\tdword ptr [rsp + 0x74], 2",
+      "0034D0C2  mov\tdword ptr [rsp + 0x78], 0x34",
+      "0034D0CA  mov\tbyte ptr [rsp + 0x7c], 1",
+      "0034D0CF  call\t0x1deb50",
+      "0034D0D4  mov\tqword ptr [rip + 0x321961d], rax",
+      "0034D0DB  movups\txmm0, xmmword ptr [rbx]",
+      "0034D0DE  lea\tr9, [rsp + 0x20]",
+      "0034D0E3  mov\tedx, esi",
+      "0034D0E5  movups\txmm1, xmmword ptr [rdi]",
+      "0034D0E8  lea\tr8, [rsp + 0x30]",
+      "0034D0ED  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D0F2  lea\trcx, [rsp + 0x40]",
+      "0034D0F7  movups\txmm0, xmmword ptr [rbp]",
+      "0034D0FB  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D100  movaps\txmmword ptr [rsp + 0x40], xmm0",
+      "0034D105  call\trax",
+      "0034D107  add\trsp, 0x88",
+      "0034D10E  pop\trdi",
+      "0034D10F  pop\trsi",
+      "0034D110  pop\trbp",
+      "0034D111  pop\trbx",
+      "0034D112  ret\t"
+     ]
+    },
+    {
+     "rva": 3461339,
+     "rva_hex": "0x34D0DB",
+     "symbol": "FM_GamePlugin_IGamePlugin_SendEvent",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 17,
+     "calls": [],
+     "indirect_calls": [
+      {
+       "insn": "0x34D105",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D0DB",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D0DE",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r9, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D0E5",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D0E8",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea r8, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D0ED",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D0F2",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D0F7",
+       "base": "rbp",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbp]"
+      },
+      {
+       "insn": "0x34D0FB",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D100",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm0"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "0034D0DB  movups\txmm0, xmmword ptr [rbx]",
+      "0034D0DE  lea\tr9, [rsp + 0x20]",
+      "0034D0E3  mov\tedx, esi",
+      "0034D0E5  movups\txmm1, xmmword ptr [rdi]",
+      "0034D0E8  lea\tr8, [rsp + 0x30]",
+      "0034D0ED  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D0F2  lea\trcx, [rsp + 0x40]",
+      "0034D0F7  movups\txmm0, xmmword ptr [rbp]",
+      "0034D0FB  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D100  movaps\txmmword ptr [rsp + 0x40], xmm0",
+      "0034D105  call\trax",
+      "0034D107  add\trsp, 0x88",
+      "0034D10E  pop\trdi",
+      "0034D10F  pop\trsi",
+      "0034D110  pop\trbp",
+      "0034D111  pop\trbx",
+      "0034D112  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117653,
+   "label": "FM_GamePlugin_IGamePlugin_SendSicoreEvent",
+   "entries": [
+    "0x34D12A",
+    "0x34D13B",
+    "0x34D193",
+    "0x34D1A4",
+    "0x34DAF0",
+    "0x34DAFD"
+   ],
+   "analyses": [
+    {
+     "rva": 3461418,
+     "rva_hex": "0x34D12A",
+     "symbol": "FM_GamePlugin_IGamePlugin_SendSicoreEvent",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 27,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D1A2",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D142",
+       "base": "rsp",
+       "disp": "0x38",
+       "text": "mov qword ptr [rsp + 0x38], 0xb"
+      },
+      {
+       "insn": "0x34D14B",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov qword ptr [rsp + 0x30], rax"
+      },
+      {
+       "insn": "0x34D150",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D15C",
+       "base": "rsp",
+       "disp": "0x48",
+       "text": "mov qword ptr [rsp + 0x48], 0x3c"
+      },
+      {
+       "insn": "0x34D165",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "mov qword ptr [rsp + 0x40], rax"
+      },
+      {
+       "insn": "0x34D16A",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov dword ptr [rsp + 0x50], 0"
+      },
+      {
+       "insn": "0x34D172",
+       "base": "rsp",
+       "disp": "0x54",
+       "text": "mov dword ptr [rsp + 0x54], 2"
+      },
+      {
+       "insn": "0x34D17A",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov dword ptr [rsp + 0x58], 0x14"
+      },
+      {
+       "insn": "0x34D182",
+       "base": "rsp",
+       "disp": "0x5C",
+       "text": "mov byte ptr [rsp + 0x5c], 1"
+      },
+      {
+       "insn": "0x34D193",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D198",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rcx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D19D",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D1A4",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov rbx, qword ptr [rsp + 0x70]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D12A",
+       "target_rva": "0x3566700",
+       "qword": "0x00002CEA00002C80",
+       "symbol": "",
+       "text": "mov rax, qword ptr [rip + 0x32195cf]"
+      },
+      {
+       "insn": "0x34D13B",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092e26]"
+      },
+      {
+       "insn": "0x34D155",
+       "target_rva": "0x23E1248",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x20940ec]"
+      },
+      {
+       "insn": "0x34D18C",
+       "target_rva": "0x3566700",
+       "qword": "0x00002CEA00002C80",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x321956d], rax"
+      }
+     ],
+     "disasm": [
+      "0034D12A  mov\trax, qword ptr [rip + 0x32195cf]",
+      "0034D131  mov\tebx, edx",
+      "0034D133  mov\trdi, rcx",
+      "0034D136  test\trax, rax",
+      "0034D139  jne\t0x34d193",
+      "0034D13B  lea\trax, [rip + 0x2092e26]",
+      "0034D142  mov\tqword ptr [rsp + 0x38], 0xb",
+      "0034D14B  mov\tqword ptr [rsp + 0x30], rax",
+      "0034D150  lea\trcx, [rsp + 0x30]",
+      "0034D155  lea\trax, [rip + 0x20940ec]",
+      "0034D15C  mov\tqword ptr [rsp + 0x48], 0x3c",
+      "0034D165  mov\tqword ptr [rsp + 0x40], rax",
+      "0034D16A  mov\tdword ptr [rsp + 0x50], 0",
+      "0034D172  mov\tdword ptr [rsp + 0x54], 2",
+      "0034D17A  mov\tdword ptr [rsp + 0x58], 0x14",
+      "0034D182  mov\tbyte ptr [rsp + 0x5c], 1",
+      "0034D187  call\t0x1deb50",
+      "0034D18C  mov\tqword ptr [rip + 0x321956d], rax",
+      "0034D193  movups\txmm0, xmmword ptr [rdi]",
+      "0034D196  mov\tedx, ebx",
+      "0034D198  lea\trcx, [rsp + 0x20]",
+      "0034D19D  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D1A2  call\trax",
+      "0034D1A4  mov\trbx, qword ptr [rsp + 0x70]",
+      "0034D1A9  add\trsp, 0x60",
+      "0034D1AD  pop\trdi",
+      "0034D1AE  ret\t"
+     ]
+    },
+    {
+     "rva": 3461435,
+     "rva_hex": "0x34D13B",
+     "symbol": "FM_GamePlugin_IGamePlugin_SendSicoreEvent",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 22,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D1A2",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D142",
+       "base": "rsp",
+       "disp": "0x38",
+       "text": "mov qword ptr [rsp + 0x38], 0xb"
+      },
+      {
+       "insn": "0x34D14B",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov qword ptr [rsp + 0x30], rax"
+      },
+      {
+       "insn": "0x34D150",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D15C",
+       "base": "rsp",
+       "disp": "0x48",
+       "text": "mov qword ptr [rsp + 0x48], 0x3c"
+      },
+      {
+       "insn": "0x34D165",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "mov qword ptr [rsp + 0x40], rax"
+      },
+      {
+       "insn": "0x34D16A",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov dword ptr [rsp + 0x50], 0"
+      },
+      {
+       "insn": "0x34D172",
+       "base": "rsp",
+       "disp": "0x54",
+       "text": "mov dword ptr [rsp + 0x54], 2"
+      },
+      {
+       "insn": "0x34D17A",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov dword ptr [rsp + 0x58], 0x14"
+      },
+      {
+       "insn": "0x34D182",
+       "base": "rsp",
+       "disp": "0x5C",
+       "text": "mov byte ptr [rsp + 0x5c], 1"
+      },
+      {
+       "insn": "0x34D193",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D198",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rcx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D19D",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D1A4",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov rbx, qword ptr [rsp + 0x70]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D13B",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092e26]"
+      },
+      {
+       "insn": "0x34D155",
+       "target_rva": "0x23E1248",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x20940ec]"
+      },
+      {
+       "insn": "0x34D18C",
+       "target_rva": "0x3566700",
+       "qword": "0x00002CEA00002C80",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x321956d], rax"
+      }
+     ],
+     "disasm": [
+      "0034D13B  lea\trax, [rip + 0x2092e26]",
+      "0034D142  mov\tqword ptr [rsp + 0x38], 0xb",
+      "0034D14B  mov\tqword ptr [rsp + 0x30], rax",
+      "0034D150  lea\trcx, [rsp + 0x30]",
+      "0034D155  lea\trax, [rip + 0x20940ec]",
+      "0034D15C  mov\tqword ptr [rsp + 0x48], 0x3c",
+      "0034D165  mov\tqword ptr [rsp + 0x40], rax",
+      "0034D16A  mov\tdword ptr [rsp + 0x50], 0",
+      "0034D172  mov\tdword ptr [rsp + 0x54], 2",
+      "0034D17A  mov\tdword ptr [rsp + 0x58], 0x14",
+      "0034D182  mov\tbyte ptr [rsp + 0x5c], 1",
+      "0034D187  call\t0x1deb50",
+      "0034D18C  mov\tqword ptr [rip + 0x321956d], rax",
+      "0034D193  movups\txmm0, xmmword ptr [rdi]",
+      "0034D196  mov\tedx, ebx",
+      "0034D198  lea\trcx, [rsp + 0x20]",
+      "0034D19D  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D1A2  call\trax",
+      "0034D1A4  mov\trbx, qword ptr [rsp + 0x70]",
+      "0034D1A9  add\trsp, 0x60",
+      "0034D1AD  pop\trdi",
+      "0034D1AE  ret\t"
+     ]
+    },
+    {
+     "rva": 3461523,
+     "rva_hex": "0x34D193",
+     "symbol": "FM_GamePlugin_IGamePlugin_SendSicoreEvent",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 9,
+     "calls": [],
+     "indirect_calls": [
+      {
+       "insn": "0x34D1A2",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D193",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D198",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rcx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D19D",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D1A4",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov rbx, qword ptr [rsp + 0x70]"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "0034D193  movups\txmm0, xmmword ptr [rdi]",
+      "0034D196  mov\tedx, ebx",
+      "0034D198  lea\trcx, [rsp + 0x20]",
+      "0034D19D  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D1A2  call\trax",
+      "0034D1A4  mov\trbx, qword ptr [rsp + 0x70]",
+      "0034D1A9  add\trsp, 0x60",
+      "0034D1AD  pop\trdi",
+      "0034D1AE  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117655,
+   "label": "FM_GamePlugin_IGamePlugin_OpenChannels",
+   "entries": [
+    "0x34CF13",
+    "0x34CF28",
+    "0x34CF7B",
+    "0x34CFA4",
+    "0x34D7E0",
+    "0x34D7EF",
+    "0x34D806"
+   ],
+   "analyses": [
+    {
+     "rva": 3460883,
+     "rva_hex": "0x34CF13",
+     "symbol": "FM_GamePlugin_IGamePlugin_OpenChannels",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 35,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34CFA2",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CF28",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov qword ptr [r11 - 0x30], 0xb"
+      },
+      {
+       "insn": "0x34CF37",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov qword ptr [r11 - 0x38], rax"
+      },
+      {
+       "insn": "0x34CF3B",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "lea rcx, [r11 - 0x38]"
+      },
+      {
+       "insn": "0x34CF3F",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFE0",
+       "text": "mov qword ptr [r11 - 0x20], 0x38"
+      },
+      {
+       "insn": "0x34CF4E",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "mov qword ptr [r11 - 0x28], rax"
+      },
+      {
+       "insn": "0x34CF52",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov dword ptr [rsp + 0x70], 0"
+      },
+      {
+       "insn": "0x34CF5A",
+       "base": "rsp",
+       "disp": "0x74",
+       "text": "mov dword ptr [rsp + 0x74], 2"
+      },
+      {
+       "insn": "0x34CF62",
+       "base": "rsp",
+       "disp": "0x78",
+       "text": "mov dword ptr [rsp + 0x78], 0x30"
+      },
+      {
+       "insn": "0x34CF6A",
+       "base": "rsp",
+       "disp": "0x7C",
+       "text": "mov byte ptr [rsp + 0x7c], 1"
+      },
+      {
+       "insn": "0x34CF7B",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CF7E",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r8, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34CF83",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34CF86",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rdx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CF8B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34CF90",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CF95",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CF98",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34CF9D",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm0"
+      },
+      {
+       "insn": "0x34CFA4",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "lea r11, [rsp + 0x80]"
+      },
+      {
+       "insn": "0x34CFAC",
+       "base": "r11",
+       "disp": "0x10",
+       "text": "mov rbx, qword ptr [r11 + 0x10]"
+      },
+      {
+       "insn": "0x34CFB0",
+       "base": "r11",
+       "disp": "0x18",
+       "text": "mov rsi, qword ptr [r11 + 0x18]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CF13",
+       "target_rva": "0x3566708",
+       "qword": "0x00002CF003048C74",
+       "symbol": "",
+       "text": "mov rax, qword ptr [rip + 0x32197ee]"
+      },
+      {
+       "insn": "0x34CF30",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2093031]"
+      },
+      {
+       "insn": "0x34CF47",
+       "target_rva": "0x23E1288",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209433a]"
+      },
+      {
+       "insn": "0x34CF74",
+       "target_rva": "0x3566708",
+       "qword": "0x00002CF003048C74",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x321978d], rax"
+      }
+     ],
+     "disasm": [
+      "0034CF13  mov\trax, qword ptr [rip + 0x32197ee]",
+      "0034CF1A  mov\trbx, r8",
+      "0034CF1D  mov\trdi, rdx",
+      "0034CF20  mov\trsi, rcx",
+      "0034CF23  test\trax, rax",
+      "0034CF26  jne\t0x34cf7b",
+      "0034CF28  mov\tqword ptr [r11 - 0x30], 0xb",
+      "0034CF30  lea\trax, [rip + 0x2093031]",
+      "0034CF37  mov\tqword ptr [r11 - 0x38], rax",
+      "0034CF3B  lea\trcx, [r11 - 0x38]",
+      "0034CF3F  mov\tqword ptr [r11 - 0x20], 0x38",
+      "0034CF47  lea\trax, [rip + 0x209433a]",
+      "0034CF4E  mov\tqword ptr [r11 - 0x28], rax",
+      "0034CF52  mov\tdword ptr [rsp + 0x70], 0",
+      "0034CF5A  mov\tdword ptr [rsp + 0x74], 2",
+      "0034CF62  mov\tdword ptr [rsp + 0x78], 0x30",
+      "0034CF6A  mov\tbyte ptr [rsp + 0x7c], 1",
+      "0034CF6F  call\t0x1deb50",
+      "0034CF74  mov\tqword ptr [rip + 0x321978d], rax",
+      "0034CF7B  movups\txmm0, xmmword ptr [rbx]",
+      "0034CF7E  lea\tr8, [rsp + 0x20]",
+      "0034CF83  movups\txmm1, xmmword ptr [rdi]",
+      "0034CF86  lea\trdx, [rsp + 0x30]",
+      "0034CF8B  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034CF90  lea\trcx, [rsp + 0x40]",
+      "0034CF95  movups\txmm0, xmmword ptr [rsi]",
+      "0034CF98  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034CF9D  movaps\txmmword ptr [rsp + 0x40], xmm0",
+      "0034CFA2  call\trax",
+      "0034CFA4  lea\tr11, [rsp + 0x80]",
+      "0034CFAC  mov\trbx, qword ptr [r11 + 0x10]",
+      "0034CFB0  mov\trsi, qword ptr [r11 + 0x18]",
+      "0034CFB4  mov\trsp, r11",
+      "0034CFB7  pop\trdi",
+      "0034CFB8  ret\t"
+     ]
+    },
+    {
+     "rva": 3460904,
+     "rva_hex": "0x34CF28",
+     "symbol": "FM_GamePlugin_IGamePlugin_OpenChannels",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 29,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34CFA2",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CF28",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov qword ptr [r11 - 0x30], 0xb"
+      },
+      {
+       "insn": "0x34CF37",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov qword ptr [r11 - 0x38], rax"
+      },
+      {
+       "insn": "0x34CF3B",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "lea rcx, [r11 - 0x38]"
+      },
+      {
+       "insn": "0x34CF3F",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFE0",
+       "text": "mov qword ptr [r11 - 0x20], 0x38"
+      },
+      {
+       "insn": "0x34CF4E",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "mov qword ptr [r11 - 0x28], rax"
+      },
+      {
+       "insn": "0x34CF52",
+       "base": "rsp",
+       "disp": "0x70",
+       "text": "mov dword ptr [rsp + 0x70], 0"
+      },
+      {
+       "insn": "0x34CF5A",
+       "base": "rsp",
+       "disp": "0x74",
+       "text": "mov dword ptr [rsp + 0x74], 2"
+      },
+      {
+       "insn": "0x34CF62",
+       "base": "rsp",
+       "disp": "0x78",
+       "text": "mov dword ptr [rsp + 0x78], 0x30"
+      },
+      {
+       "insn": "0x34CF6A",
+       "base": "rsp",
+       "disp": "0x7C",
+       "text": "mov byte ptr [rsp + 0x7c], 1"
+      },
+      {
+       "insn": "0x34CF7B",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CF7E",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r8, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34CF83",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34CF86",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rdx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CF8B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34CF90",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CF95",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CF98",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34CF9D",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm0"
+      },
+      {
+       "insn": "0x34CFA4",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "lea r11, [rsp + 0x80]"
+      },
+      {
+       "insn": "0x34CFAC",
+       "base": "r11",
+       "disp": "0x10",
+       "text": "mov rbx, qword ptr [r11 + 0x10]"
+      },
+      {
+       "insn": "0x34CFB0",
+       "base": "r11",
+       "disp": "0x18",
+       "text": "mov rsi, qword ptr [r11 + 0x18]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CF30",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2093031]"
+      },
+      {
+       "insn": "0x34CF47",
+       "target_rva": "0x23E1288",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x209433a]"
+      },
+      {
+       "insn": "0x34CF74",
+       "target_rva": "0x3566708",
+       "qword": "0x00002CF003048C74",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x321978d], rax"
+      }
+     ],
+     "disasm": [
+      "0034CF28  mov\tqword ptr [r11 - 0x30], 0xb",
+      "0034CF30  lea\trax, [rip + 0x2093031]",
+      "0034CF37  mov\tqword ptr [r11 - 0x38], rax",
+      "0034CF3B  lea\trcx, [r11 - 0x38]",
+      "0034CF3F  mov\tqword ptr [r11 - 0x20], 0x38",
+      "0034CF47  lea\trax, [rip + 0x209433a]",
+      "0034CF4E  mov\tqword ptr [r11 - 0x28], rax",
+      "0034CF52  mov\tdword ptr [rsp + 0x70], 0",
+      "0034CF5A  mov\tdword ptr [rsp + 0x74], 2",
+      "0034CF62  mov\tdword ptr [rsp + 0x78], 0x30",
+      "0034CF6A  mov\tbyte ptr [rsp + 0x7c], 1",
+      "0034CF6F  call\t0x1deb50",
+      "0034CF74  mov\tqword ptr [rip + 0x321978d], rax",
+      "0034CF7B  movups\txmm0, xmmword ptr [rbx]",
+      "0034CF7E  lea\tr8, [rsp + 0x20]",
+      "0034CF83  movups\txmm1, xmmword ptr [rdi]",
+      "0034CF86  lea\trdx, [rsp + 0x30]",
+      "0034CF8B  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034CF90  lea\trcx, [rsp + 0x40]",
+      "0034CF95  movups\txmm0, xmmword ptr [rsi]",
+      "0034CF98  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034CF9D  movaps\txmmword ptr [rsp + 0x40], xmm0",
+      "0034CFA2  call\trax",
+      "0034CFA4  lea\tr11, [rsp + 0x80]",
+      "0034CFAC  mov\trbx, qword ptr [r11 + 0x10]",
+      "0034CFB0  mov\trsi, qword ptr [r11 + 0x18]",
+      "0034CFB4  mov\trsp, r11",
+      "0034CFB7  pop\trdi",
+      "0034CFB8  ret\t"
+     ]
+    },
+    {
+     "rva": 3460987,
+     "rva_hex": "0x34CF7B",
+     "symbol": "FM_GamePlugin_IGamePlugin_OpenChannels",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 16,
+     "calls": [],
+     "indirect_calls": [
+      {
+       "insn": "0x34CFA2",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CF7B",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34CF7E",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r8, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34CF83",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34CF86",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rdx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34CF8B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34CF90",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CF95",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34CF98",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34CF9D",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm0"
+      },
+      {
+       "insn": "0x34CFA4",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "lea r11, [rsp + 0x80]"
+      },
+      {
+       "insn": "0x34CFAC",
+       "base": "r11",
+       "disp": "0x10",
+       "text": "mov rbx, qword ptr [r11 + 0x10]"
+      },
+      {
+       "insn": "0x34CFB0",
+       "base": "r11",
+       "disp": "0x18",
+       "text": "mov rsi, qword ptr [r11 + 0x18]"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "0034CF7B  movups\txmm0, xmmword ptr [rbx]",
+      "0034CF7E  lea\tr8, [rsp + 0x20]",
+      "0034CF83  movups\txmm1, xmmword ptr [rdi]",
+      "0034CF86  lea\trdx, [rsp + 0x30]",
+      "0034CF8B  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034CF90  lea\trcx, [rsp + 0x40]",
+      "0034CF95  movups\txmm0, xmmword ptr [rsi]",
+      "0034CF98  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034CF9D  movaps\txmmword ptr [rsp + 0x40], xmm0",
+      "0034CFA2  call\trax",
+      "0034CFA4  lea\tr11, [rsp + 0x80]",
+      "0034CFAC  mov\trbx, qword ptr [r11 + 0x10]",
+      "0034CFB0  mov\trsi, qword ptr [r11 + 0x18]",
+      "0034CFB4  mov\trsp, r11",
+      "0034CFB7  pop\trdi",
+      "0034CFB8  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117657,
+   "label": "FM_GamePlugin_IGamePlugin_PerformChannelActions",
+   "entries": [
+    "0x34CFCA",
+    "0x34CFDC",
+    "0x34D034",
+    "0x34D050",
+    "0x34D8F0",
+    "0x34D906"
+   ],
+   "analyses": [
+    {
+     "rva": 3461066,
+     "rva_hex": "0x34CFCA",
+     "symbol": "FM_GamePlugin_IGamePlugin_PerformChannelActions",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 29,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D04E",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CFE3",
+       "base": "rsp",
+       "disp": "0x48",
+       "text": "mov qword ptr [rsp + 0x48], 0xb"
+      },
+      {
+       "insn": "0x34CFEC",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "mov qword ptr [rsp + 0x40], rax"
+      },
+      {
+       "insn": "0x34CFF1",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CFFD",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov qword ptr [rsp + 0x58], 0x42"
+      },
+      {
+       "insn": "0x34D006",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov qword ptr [rsp + 0x50], rax"
+      },
+      {
+       "insn": "0x34D00B",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "mov dword ptr [rsp + 0x60], 0"
+      },
+      {
+       "insn": "0x34D013",
+       "base": "rsp",
+       "disp": "0x64",
+       "text": "mov dword ptr [rsp + 0x64], 2"
+      },
+      {
+       "insn": "0x34D01B",
+       "base": "rsp",
+       "disp": "0x68",
+       "text": "mov dword ptr [rsp + 0x68], 0x20"
+      },
+      {
+       "insn": "0x34D023",
+       "base": "rsp",
+       "disp": "0x6C",
+       "text": "mov byte ptr [rsp + 0x6c], 1"
+      },
+      {
+       "insn": "0x34D034",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D037",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rdx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D03C",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D03F",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D044",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D049",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D050",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov rbx, qword ptr [rsp + 0x80]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CFCA",
+       "target_rva": "0x3566710",
+       "qword": "0x0304517000002D3A",
+       "symbol": "",
+       "text": "mov rax, qword ptr [rip + 0x321973f]"
+      },
+      {
+       "insn": "0x34CFDC",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092f85]"
+      },
+      {
+       "insn": "0x34CFF6",
+       "target_rva": "0x23E12D0",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x20942d3]"
+      },
+      {
+       "insn": "0x34D02D",
+       "target_rva": "0x3566710",
+       "qword": "0x0304517000002D3A",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x32196dc], rax"
+      }
+     ],
+     "disasm": [
+      "0034CFCA  mov\trax, qword ptr [rip + 0x321973f]",
+      "0034CFD1  mov\trbx, rdx",
+      "0034CFD4  mov\trdi, rcx",
+      "0034CFD7  test\trax, rax",
+      "0034CFDA  jne\t0x34d034",
+      "0034CFDC  lea\trax, [rip + 0x2092f85]",
+      "0034CFE3  mov\tqword ptr [rsp + 0x48], 0xb",
+      "0034CFEC  mov\tqword ptr [rsp + 0x40], rax",
+      "0034CFF1  lea\trcx, [rsp + 0x40]",
+      "0034CFF6  lea\trax, [rip + 0x20942d3]",
+      "0034CFFD  mov\tqword ptr [rsp + 0x58], 0x42",
+      "0034D006  mov\tqword ptr [rsp + 0x50], rax",
+      "0034D00B  mov\tdword ptr [rsp + 0x60], 0",
+      "0034D013  mov\tdword ptr [rsp + 0x64], 2",
+      "0034D01B  mov\tdword ptr [rsp + 0x68], 0x20",
+      "0034D023  mov\tbyte ptr [rsp + 0x6c], 1",
+      "0034D028  call\t0x1deb50",
+      "0034D02D  mov\tqword ptr [rip + 0x32196dc], rax",
+      "0034D034  movups\txmm0, xmmword ptr [rbx]",
+      "0034D037  lea\trdx, [rsp + 0x20]",
+      "0034D03C  movups\txmm1, xmmword ptr [rdi]",
+      "0034D03F  lea\trcx, [rsp + 0x30]",
+      "0034D044  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D049  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D04E  call\trax",
+      "0034D050  mov\trbx, qword ptr [rsp + 0x80]",
+      "0034D058  add\trsp, 0x70",
+      "0034D05C  pop\trdi",
+      "0034D05D  ret\t"
+     ]
+    },
+    {
+     "rva": 3461084,
+     "rva_hex": "0x34CFDC",
+     "symbol": "FM_GamePlugin_IGamePlugin_PerformChannelActions",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 24,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D04E",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34CFE3",
+       "base": "rsp",
+       "disp": "0x48",
+       "text": "mov qword ptr [rsp + 0x48], 0xb"
+      },
+      {
+       "insn": "0x34CFEC",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "mov qword ptr [rsp + 0x40], rax"
+      },
+      {
+       "insn": "0x34CFF1",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rcx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34CFFD",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov qword ptr [rsp + 0x58], 0x42"
+      },
+      {
+       "insn": "0x34D006",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov qword ptr [rsp + 0x50], rax"
+      },
+      {
+       "insn": "0x34D00B",
+       "base": "rsp",
+       "disp": "0x60",
+       "text": "mov dword ptr [rsp + 0x60], 0"
+      },
+      {
+       "insn": "0x34D013",
+       "base": "rsp",
+       "disp": "0x64",
+       "text": "mov dword ptr [rsp + 0x64], 2"
+      },
+      {
+       "insn": "0x34D01B",
+       "base": "rsp",
+       "disp": "0x68",
+       "text": "mov dword ptr [rsp + 0x68], 0x20"
+      },
+      {
+       "insn": "0x34D023",
+       "base": "rsp",
+       "disp": "0x6C",
+       "text": "mov byte ptr [rsp + 0x6c], 1"
+      },
+      {
+       "insn": "0x34D034",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D037",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rdx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D03C",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D03F",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D044",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D049",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D050",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov rbx, qword ptr [rsp + 0x80]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34CFDC",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092f85]"
+      },
+      {
+       "insn": "0x34CFF6",
+       "target_rva": "0x23E12D0",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x20942d3]"
+      },
+      {
+       "insn": "0x34D02D",
+       "target_rva": "0x3566710",
+       "qword": "0x0304517000002D3A",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x32196dc], rax"
+      }
+     ],
+     "disasm": [
+      "0034CFDC  lea\trax, [rip + 0x2092f85]",
+      "0034CFE3  mov\tqword ptr [rsp + 0x48], 0xb",
+      "0034CFEC  mov\tqword ptr [rsp + 0x40], rax",
+      "0034CFF1  lea\trcx, [rsp + 0x40]",
+      "0034CFF6  lea\trax, [rip + 0x20942d3]",
+      "0034CFFD  mov\tqword ptr [rsp + 0x58], 0x42",
+      "0034D006  mov\tqword ptr [rsp + 0x50], rax",
+      "0034D00B  mov\tdword ptr [rsp + 0x60], 0",
+      "0034D013  mov\tdword ptr [rsp + 0x64], 2",
+      "0034D01B  mov\tdword ptr [rsp + 0x68], 0x20",
+      "0034D023  mov\tbyte ptr [rsp + 0x6c], 1",
+      "0034D028  call\t0x1deb50",
+      "0034D02D  mov\tqword ptr [rip + 0x32196dc], rax",
+      "0034D034  movups\txmm0, xmmword ptr [rbx]",
+      "0034D037  lea\trdx, [rsp + 0x20]",
+      "0034D03C  movups\txmm1, xmmword ptr [rdi]",
+      "0034D03F  lea\trcx, [rsp + 0x30]",
+      "0034D044  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D049  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D04E  call\trax",
+      "0034D050  mov\trbx, qword ptr [rsp + 0x80]",
+      "0034D058  add\trsp, 0x70",
+      "0034D05C  pop\trdi",
+      "0034D05D  ret\t"
+     ]
+    },
+    {
+     "rva": 3461172,
+     "rva_hex": "0x34D034",
+     "symbol": "FM_GamePlugin_IGamePlugin_PerformChannelActions",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 11,
+     "calls": [],
+     "indirect_calls": [
+      {
+       "insn": "0x34D04E",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D034",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D037",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rdx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D03C",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D03F",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D044",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D049",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D050",
+       "base": "rsp",
+       "disp": "0x80",
+       "text": "mov rbx, qword ptr [rsp + 0x80]"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "0034D034  movups\txmm0, xmmword ptr [rbx]",
+      "0034D037  lea\trdx, [rsp + 0x20]",
+      "0034D03C  movups\txmm1, xmmword ptr [rdi]",
+      "0034D03F  lea\trcx, [rsp + 0x30]",
+      "0034D044  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D049  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D04E  call\trax",
+      "0034D050  mov\trbx, qword ptr [rsp + 0x80]",
+      "0034D058  add\trsp, 0x70",
+      "0034D05C  pop\trdi",
+      "0034D05D  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117659,
+   "label": "FM_GamePlugin_IGamePlugin_UpdateChannelData",
+   "entries": [
+    "0x34D2E3",
+    "0x34D2F8",
+    "0x34D34B",
+    "0x34D37F",
+    "0x34DCA0",
+    "0x34DCB0"
+   ],
+   "analyses": [
+    {
+     "rva": 3461859,
+     "rva_hex": "0x34D2E3",
+     "symbol": "FM_GamePlugin_IGamePlugin_UpdateChannelData",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 37,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D37D",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D2FF",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov qword ptr [r11 - 0x30], 0xb"
+      },
+      {
+       "insn": "0x34D307",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov qword ptr [r11 - 0x38], rax"
+      },
+      {
+       "insn": "0x34D30B",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "lea rcx, [r11 - 0x38]"
+      },
+      {
+       "insn": "0x34D316",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFE0",
+       "text": "mov qword ptr [r11 - 0x20], 0x3e"
+      },
+      {
+       "insn": "0x34D31E",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "mov qword ptr [r11 - 0x28], rax"
+      },
+      {
+       "insn": "0x34D322",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFE8",
+       "text": "mov dword ptr [r11 - 0x18], 0"
+      },
+      {
+       "insn": "0x34D32A",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFEC",
+       "text": "mov dword ptr [r11 - 0x14], 2"
+      },
+      {
+       "insn": "0x34D332",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFF0",
+       "text": "mov dword ptr [r11 - 0x10], 0x38"
+      },
+      {
+       "insn": "0x34D33A",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFF4",
+       "text": "mov byte ptr [r11 - 0xc], 1"
+      },
+      {
+       "insn": "0x34D34B",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D34E",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r8, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D353",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D356",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rdx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D35B",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34D360",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D365",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34D368",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D36D",
+       "base": "rbx",
+       "disp": "0x10",
+       "text": "movsd xmm0, qword ptr [rbx + 0x10]"
+      },
+      {
+       "insn": "0x34D372",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D377",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movsd qword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34D37F",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "lea r11, [rsp + 0x90]"
+      },
+      {
+       "insn": "0x34D387",
+       "base": "r11",
+       "disp": "0x10",
+       "text": "mov rbx, qword ptr [r11 + 0x10]"
+      },
+      {
+       "insn": "0x34D38B",
+       "base": "r11",
+       "disp": "0x18",
+       "text": "mov rsi, qword ptr [r11 + 0x18]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D2E3",
+       "target_rva": "0x3566718",
+       "qword": "0x00002D8900002D60",
+       "symbol": "",
+       "text": "mov rax, qword ptr [rip + 0x321942e]"
+      },
+      {
+       "insn": "0x34D2F8",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092c69]"
+      },
+      {
+       "insn": "0x34D30F",
+       "target_rva": "0x23E1318",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2094002]"
+      },
+      {
+       "insn": "0x34D344",
+       "target_rva": "0x3566718",
+       "qword": "0x00002D8900002D60",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x32193cd], rax"
+      }
+     ],
+     "disasm": [
+      "0034D2E3  mov\trax, qword ptr [rip + 0x321942e]",
+      "0034D2EA  mov\trdi, r8",
+      "0034D2ED  mov\trbx, rdx",
+      "0034D2F0  mov\trsi, rcx",
+      "0034D2F3  test\trax, rax",
+      "0034D2F6  jne\t0x34d34b",
+      "0034D2F8  lea\trax, [rip + 0x2092c69]",
+      "0034D2FF  mov\tqword ptr [r11 - 0x30], 0xb",
+      "0034D307  mov\tqword ptr [r11 - 0x38], rax",
+      "0034D30B  lea\trcx, [r11 - 0x38]",
+      "0034D30F  lea\trax, [rip + 0x2094002]",
+      "0034D316  mov\tqword ptr [r11 - 0x20], 0x3e",
+      "0034D31E  mov\tqword ptr [r11 - 0x28], rax",
+      "0034D322  mov\tdword ptr [r11 - 0x18], 0",
+      "0034D32A  mov\tdword ptr [r11 - 0x14], 2",
+      "0034D332  mov\tdword ptr [r11 - 0x10], 0x38",
+      "0034D33A  mov\tbyte ptr [r11 - 0xc], 1",
+      "0034D33F  call\t0x1deb50",
+      "0034D344  mov\tqword ptr [rip + 0x32193cd], rax",
+      "0034D34B  movups\txmm1, xmmword ptr [rbx]",
+      "0034D34E  lea\tr8, [rsp + 0x20]",
+      "0034D353  movups\txmm0, xmmword ptr [rdi]",
+      "0034D356  lea\trdx, [rsp + 0x40]",
+      "0034D35B  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034D360  lea\trcx, [rsp + 0x30]",
+      "0034D365  movups\txmm1, xmmword ptr [rsi]",
+      "0034D368  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D36D  movsd\txmm0, qword ptr [rbx + 0x10]",
+      "0034D372  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D377  movsd\tqword ptr [rsp + 0x50], xmm0",
+      "0034D37D  call\trax",
+      "0034D37F  lea\tr11, [rsp + 0x90]",
+      "0034D387  mov\trbx, qword ptr [r11 + 0x10]",
+      "0034D38B  mov\trsi, qword ptr [r11 + 0x18]",
+      "0034D38F  mov\trsp, r11",
+      "0034D392  pop\trdi",
+      "0034D393  ret\t"
+     ]
+    },
+    {
+     "rva": 3461880,
+     "rva_hex": "0x34D2F8",
+     "symbol": "FM_GamePlugin_IGamePlugin_UpdateChannelData",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 31,
+     "calls": [
+      {
+       "rva": "0x1DEB50",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 28184
+       },
+       "text": "call 0x1deb50"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x34D37D",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D2FF",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD0",
+       "text": "mov qword ptr [r11 - 0x30], 0xb"
+      },
+      {
+       "insn": "0x34D307",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "mov qword ptr [r11 - 0x38], rax"
+      },
+      {
+       "insn": "0x34D30B",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFC8",
+       "text": "lea rcx, [r11 - 0x38]"
+      },
+      {
+       "insn": "0x34D316",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFE0",
+       "text": "mov qword ptr [r11 - 0x20], 0x3e"
+      },
+      {
+       "insn": "0x34D31E",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "mov qword ptr [r11 - 0x28], rax"
+      },
+      {
+       "insn": "0x34D322",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFE8",
+       "text": "mov dword ptr [r11 - 0x18], 0"
+      },
+      {
+       "insn": "0x34D32A",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFEC",
+       "text": "mov dword ptr [r11 - 0x14], 2"
+      },
+      {
+       "insn": "0x34D332",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFF0",
+       "text": "mov dword ptr [r11 - 0x10], 0x38"
+      },
+      {
+       "insn": "0x34D33A",
+       "base": "r11",
+       "disp": "0xFFFFFFFFFFFFFFF4",
+       "text": "mov byte ptr [r11 - 0xc], 1"
+      },
+      {
+       "insn": "0x34D34B",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D34E",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r8, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D353",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D356",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rdx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D35B",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34D360",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D365",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34D368",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D36D",
+       "base": "rbx",
+       "disp": "0x10",
+       "text": "movsd xmm0, qword ptr [rbx + 0x10]"
+      },
+      {
+       "insn": "0x34D372",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D377",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movsd qword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34D37F",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "lea r11, [rsp + 0x90]"
+      },
+      {
+       "insn": "0x34D387",
+       "base": "r11",
+       "disp": "0x10",
+       "text": "mov rbx, qword ptr [r11 + 0x10]"
+      },
+      {
+       "insn": "0x34D38B",
+       "base": "r11",
+       "disp": "0x18",
+       "text": "mov rsi, qword ptr [r11 + 0x18]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x34D2F8",
+       "target_rva": "0x23DFF68",
+       "qword": "0x0065006D00610067",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2092c69]"
+      },
+      {
+       "insn": "0x34D30F",
+       "target_rva": "0x23E1318",
+       "qword": "0x756C705F656D6167",
+       "symbol": "",
+       "text": "lea rax, [rip + 0x2094002]"
+      },
+      {
+       "insn": "0x34D344",
+       "target_rva": "0x3566718",
+       "qword": "0x00002D8900002D60",
+       "symbol": "",
+       "text": "mov qword ptr [rip + 0x32193cd], rax"
+      }
+     ],
+     "disasm": [
+      "0034D2F8  lea\trax, [rip + 0x2092c69]",
+      "0034D2FF  mov\tqword ptr [r11 - 0x30], 0xb",
+      "0034D307  mov\tqword ptr [r11 - 0x38], rax",
+      "0034D30B  lea\trcx, [r11 - 0x38]",
+      "0034D30F  lea\trax, [rip + 0x2094002]",
+      "0034D316  mov\tqword ptr [r11 - 0x20], 0x3e",
+      "0034D31E  mov\tqword ptr [r11 - 0x28], rax",
+      "0034D322  mov\tdword ptr [r11 - 0x18], 0",
+      "0034D32A  mov\tdword ptr [r11 - 0x14], 2",
+      "0034D332  mov\tdword ptr [r11 - 0x10], 0x38",
+      "0034D33A  mov\tbyte ptr [r11 - 0xc], 1",
+      "0034D33F  call\t0x1deb50",
+      "0034D344  mov\tqword ptr [rip + 0x32193cd], rax",
+      "0034D34B  movups\txmm1, xmmword ptr [rbx]",
+      "0034D34E  lea\tr8, [rsp + 0x20]",
+      "0034D353  movups\txmm0, xmmword ptr [rdi]",
+      "0034D356  lea\trdx, [rsp + 0x40]",
+      "0034D35B  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034D360  lea\trcx, [rsp + 0x30]",
+      "0034D365  movups\txmm1, xmmword ptr [rsi]",
+      "0034D368  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D36D  movsd\txmm0, qword ptr [rbx + 0x10]",
+      "0034D372  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D377  movsd\tqword ptr [rsp + 0x50], xmm0",
+      "0034D37D  call\trax",
+      "0034D37F  lea\tr11, [rsp + 0x90]",
+      "0034D387  mov\trbx, qword ptr [r11 + 0x10]",
+      "0034D38B  mov\trsi, qword ptr [r11 + 0x18]",
+      "0034D38F  mov\trsp, r11",
+      "0034D392  pop\trdi",
+      "0034D393  ret\t"
+     ]
+    },
+    {
+     "rva": 3461963,
+     "rva_hex": "0x34D34B",
+     "symbol": "FM_GamePlugin_IGamePlugin_UpdateChannelData",
+     "declaring_type": "FM_GamePlugin_IGamePlugin_NativeWrapper",
+     "insn_count": 18,
+     "calls": [],
+     "indirect_calls": [
+      {
+       "insn": "0x34D37D",
+       "text": "call rax"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x34D34B",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rbx]"
+      },
+      {
+       "insn": "0x34D34E",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea r8, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x34D353",
+       "base": "rdi",
+       "disp": "0x0",
+       "text": "movups xmm0, xmmword ptr [rdi]"
+      },
+      {
+       "insn": "0x34D356",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "lea rdx, [rsp + 0x40]"
+      },
+      {
+       "insn": "0x34D35B",
+       "base": "rsp",
+       "disp": "0x40",
+       "text": "movaps xmmword ptr [rsp + 0x40], xmm1"
+      },
+      {
+       "insn": "0x34D360",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "lea rcx, [rsp + 0x30]"
+      },
+      {
+       "insn": "0x34D365",
+       "base": "rsi",
+       "disp": "0x0",
+       "text": "movups xmm1, xmmword ptr [rsi]"
+      },
+      {
+       "insn": "0x34D368",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x34D36D",
+       "base": "rbx",
+       "disp": "0x10",
+       "text": "movsd xmm0, qword ptr [rbx + 0x10]"
+      },
+      {
+       "insn": "0x34D372",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movaps xmmword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x34D377",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "movsd qword ptr [rsp + 0x50], xmm0"
+      },
+      {
+       "insn": "0x34D37F",
+       "base": "rsp",
+       "disp": "0x90",
+       "text": "lea r11, [rsp + 0x90]"
+      },
+      {
+       "insn": "0x34D387",
+       "base": "r11",
+       "disp": "0x10",
+       "text": "mov rbx, qword ptr [r11 + 0x10]"
+      },
+      {
+       "insn": "0x34D38B",
+       "base": "r11",
+       "disp": "0x18",
+       "text": "mov rsi, qword ptr [r11 + 0x18]"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "0034D34B  movups\txmm1, xmmword ptr [rbx]",
+      "0034D34E  lea\tr8, [rsp + 0x20]",
+      "0034D353  movups\txmm0, xmmword ptr [rdi]",
+      "0034D356  lea\trdx, [rsp + 0x40]",
+      "0034D35B  movaps\txmmword ptr [rsp + 0x40], xmm1",
+      "0034D360  lea\trcx, [rsp + 0x30]",
+      "0034D365  movups\txmm1, xmmword ptr [rsi]",
+      "0034D368  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "0034D36D  movsd\txmm0, qword ptr [rbx + 0x10]",
+      "0034D372  movaps\txmmword ptr [rsp + 0x30], xmm1",
+      "0034D377  movsd\tqword ptr [rsp + 0x50], xmm0",
+      "0034D37D  call\trax",
+      "0034D37F  lea\tr11, [rsp + 0x90]",
+      "0034D387  mov\trbx, qword ptr [r11 + 0x10]",
+      "0034D38B  mov\trsi, qword ptr [r11 + 0x18]",
+      "0034D38F  mov\trsp, r11",
+      "0034D392  pop\trdi",
+      "0034D393  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117307,
+   "label": "GameInteropSubsystem.SendEvent",
+   "entries": [
+    "0x337450",
+    "0x337454",
+    "0x337459",
+    "0x337467",
+    "0x337470"
+   ],
+   "analyses": [
+    {
+     "rva": 3372112,
+     "rva_hex": "0x337450",
+     "symbol": "Tick",
+     "declaring_type": "FM.GamePlugin.GameInteropSubsystem",
+     "insn_count": 6,
+     "calls": [],
+     "indirect_calls": [],
+     "mem_ops": [
+      {
+       "insn": "0x337450",
+       "base": "rcx",
+       "disp": "0x30",
+       "text": "mov rcx, qword ptr [rcx + 0x30]"
+      },
+      {
+       "insn": "0x337459",
+       "base": "rsp",
+       "disp": "0x28",
+       "text": "mov qword ptr [rsp + 0x28], 0"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "00337450  mov\trcx, qword ptr [rcx + 0x30]",
+      "00337454  test\trcx, rcx",
+      "00337457  je\t0x337467",
+      "00337459  mov\tqword ptr [rsp + 0x28], 0",
+      "00337462  jmp\t0x338330",
+      "00337467  ret\t"
+     ]
+    },
+    {
+     "rva": 3372116,
+     "rva_hex": "0x337454",
+     "symbol": "SendEvent",
+     "declaring_type": "FM.GamePlugin.GameInteropSubsystem",
+     "insn_count": 5,
+     "calls": [],
+     "indirect_calls": [],
+     "mem_ops": [
+      {
+       "insn": "0x337459",
+       "base": "rsp",
+       "disp": "0x28",
+       "text": "mov qword ptr [rsp + 0x28], 0"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "00337454  test\trcx, rcx",
+      "00337457  je\t0x337467",
+      "00337459  mov\tqword ptr [rsp + 0x28], 0",
+      "00337462  jmp\t0x338330",
+      "00337467  ret\t"
+     ]
+    },
+    {
+     "rva": 3372121,
+     "rva_hex": "0x337459",
+     "symbol": "SendEvent",
+     "declaring_type": "FM.GamePlugin.GameInteropSubsystem",
+     "insn_count": 3,
+     "calls": [],
+     "indirect_calls": [],
+     "mem_ops": [
+      {
+       "insn": "0x337459",
+       "base": "rsp",
+       "disp": "0x28",
+       "text": "mov qword ptr [rsp + 0x28], 0"
+      }
+     ],
+     "rip_data": [],
+     "disasm": [
+      "00337459  mov\tqword ptr [rsp + 0x28], 0",
+      "00337462  jmp\t0x338330",
+      "00337467  ret\t"
+     ]
+    }
+   ]
+  },
+  {
+   "method_index": 117308,
+   "label": "GameInteropSubsystem.SendSicoreEvent",
+   "entries": [
+    "0x336BF0",
+    "0x337476",
+    "0x33747C",
+    "0x337481",
+    "0x3374F5",
+    "0x3374FB"
+   ],
+   "analyses": [
+    {
+     "rva": 3369968,
+     "rva_hex": "0x336BF0",
+     "symbol": "SendSicoreEvent",
+     "declaring_type": "FM.GamePlugin.GameInteropSubsystem",
+     "insn_count": 66,
+     "calls": [
+      {
+       "rva": "0xE70B00",
+       "symbol": "Add",
+       "type": "System.Collections.Generic.List`1",
+       "nearest": null,
+       "text": "call 0xe70b00"
+      },
+      {
+       "rva": "0xB990A0",
+       "symbol": "GetName",
+       "type": "SI.Bindable.Reference.Core.IdentifierUtils",
+       "nearest": null,
+       "text": "call 0xb990a0"
+      },
+      {
+       "rva": "0xE70B00",
+       "symbol": "Add",
+       "type": "System.Collections.Generic.List`1",
+       "nearest": null,
+       "text": "call 0xe70b00"
+      }
+     ],
+     "indirect_calls": [],
+     "mem_ops": [
+      {
+       "insn": "0x336BF3",
+       "base": "rax",
+       "disp": "0x8",
+       "text": "mov qword ptr [rax + 8], rbx"
+      },
+      {
+       "insn": "0x336BF7",
+       "base": "rax",
+       "disp": "0x10",
+       "text": "mov qword ptr [rax + 0x10], rsi"
+      },
+      {
+       "insn": "0x336C06",
+       "base": "rcx",
+       "disp": "0x20",
+       "text": "mov rcx, qword ptr [rcx + 0x20]"
+      },
+      {
+       "insn": "0x336C0D",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFE8",
+       "text": "mov qword ptr [rax - 0x18], 0"
+      },
+      {
+       "insn": "0x336C15",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "mov qword ptr [rax - 0x28], rdx"
+      },
+      {
+       "insn": "0x336C19",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFE0",
+       "text": "mov qword ptr [rax - 0x20], r8"
+      },
+      {
+       "insn": "0x336C2D",
+       "base": "rcx",
+       "disp": "0x1C",
+       "text": "inc dword ptr [rcx + 0x1c]"
+      },
+      {
+       "insn": "0x336C30",
+       "base": "rcx",
+       "disp": "0x10",
+       "text": "mov rdx, qword ptr [rcx + 0x10]"
+      },
+      {
+       "insn": "0x336C34",
+       "base": "rcx",
+       "disp": "0x18",
+       "text": "movsxd r8, dword ptr [rcx + 0x18]"
+      },
+      {
+       "insn": "0x336C38",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "movups xmm0, xmmword ptr [rax - 0x28]"
+      },
+      {
+       "insn": "0x336C3C",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFE8",
+       "text": "movsd xmm1, qword ptr [rax - 0x18]"
+      },
+      {
+       "insn": "0x336C41",
+       "base": "rdx",
+       "disp": "0x18",
+       "text": "cmp r8d, dword ptr [rdx + 0x18]"
+      },
+      {
+       "insn": "0x336C47",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFD8",
+       "text": "movaps xmmword ptr [rax - 0x28], xmm0"
+      },
+      {
+       "insn": "0x336C4B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rdx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x336C50",
+       "base": "rax",
+       "disp": "0xFFFFFFFFFFFFFFE8",
+       "text": "movsd qword ptr [rax - 0x18], xmm1"
+      },
+      {
+       "insn": "0x336C55",
+       "base": "r9",
+       "disp": "0x20",
+       "text": "mov rax, qword ptr [r9 + 0x20]"
+      },
+      {
+       "insn": "0x336C59",
+       "base": "rax",
+       "disp": "0xC0",
+       "text": "mov r8, qword ptr [rax + 0xc0]"
+      },
+      {
+       "insn": "0x336C60",
+       "base": "r8",
+       "disp": "0x70",
+       "text": "mov r8, qword ptr [r8 + 0x70]"
+      },
+      {
+       "insn": "0x336C6B",
+       "base": "r8",
+       "disp": "0x1",
+       "text": "lea eax, [r8 + 1]"
+      },
+      {
+       "insn": "0x336C6F",
+       "base": "rcx",
+       "disp": "0x18",
+       "text": "mov dword ptr [rcx + 0x18], eax"
+      },
+      {
+       "insn": "0x336C72",
+       "base": "r8",
+       "disp": "0x0",
+       "text": "lea rcx, [r8 + r8*2]"
+      },
+      {
+       "insn": "0x336C76",
+       "base": "rdx",
+       "disp": "0x20",
+       "text": "movups xmmword ptr [rdx + rcx*8 + 0x20], xmm0"
+      },
+      {
+       "insn": "0x336C7B",
+       "base": "rdx",
+       "disp": "0x30",
+       "text": "movsd qword ptr [rdx + rcx*8 + 0x30], xmm1"
+      },
+      {
+       "insn": "0x336C8E",
+       "base": "rsi",
+       "disp": "0x20",
+       "text": "mov rcx, qword ptr [rsi + 0x20]"
+      },
+      {
+       "insn": "0x336C92",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov qword ptr [rsp + 0x30], 9"
+      },
+      {
+       "insn": "0x336C9B",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "mov qword ptr [rsp + 0x20], rdi"
+      },
+      {
+       "insn": "0x336CA0",
+       "base": "rsp",
+       "disp": "0x28",
+       "text": "mov qword ptr [rsp + 0x28], rbx"
+      },
+      {
+       "insn": "0x336CAA",
+       "base": "rcx",
+       "disp": "0x10",
+       "text": "mov rdx, qword ptr [rcx + 0x10]"
+      },
+      {
+       "insn": "0x336CB5",
+       "base": "rcx",
+       "disp": "0x1C",
+       "text": "inc dword ptr [rcx + 0x1c]"
+      },
+      {
+       "insn": "0x336CB8",
+       "base": "rcx",
+       "disp": "0x18",
+       "text": "movsxd r8, dword ptr [rcx + 0x18]"
+      },
+      {
+       "insn": "0x336CBC",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movups xmm0, xmmword ptr [rsp + 0x20]"
+      },
+      {
+       "insn": "0x336CC1",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movsd xmm1, qword ptr [rsp + 0x30]"
+      },
+      {
+       "insn": "0x336CC7",
+       "base": "rdx",
+       "disp": "0x18",
+       "text": "cmp r8d, dword ptr [rdx + 0x18]"
+      },
+      {
+       "insn": "0x336CCD",
+       "base": "r9",
+       "disp": "0x20",
+       "text": "mov rax, qword ptr [r9 + 0x20]"
+      },
+      {
+       "insn": "0x336CD1",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "lea rdx, [rsp + 0x20]"
+      },
+      {
+       "insn": "0x336CD6",
+       "base": "rsp",
+       "disp": "0x20",
+       "text": "movaps xmmword ptr [rsp + 0x20], xmm0"
+      },
+      {
+       "insn": "0x336CDB",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "movsd qword ptr [rsp + 0x30], xmm1"
+      },
+      {
+       "insn": "0x336CE1",
+       "base": "rax",
+       "disp": "0xC0",
+       "text": "mov r8, qword ptr [rax + 0xc0]"
+      },
+      {
+       "insn": "0x336CE8",
+       "base": "r8",
+       "disp": "0x70",
+       "text": "mov r8, qword ptr [r8 + 0x70]"
+      },
+      {
+       "insn": "0x336CF1",
+       "base": "rsp",
+       "disp": "0x50",
+       "text": "mov rbx, qword ptr [rsp + 0x50]"
+      },
+      {
+       "insn": "0x336CF6",
+       "base": "rsp",
+       "disp": "0x58",
+       "text": "mov rsi, qword ptr [rsp + 0x58]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x336C26",
+       "target_rva": "0x333DEC0",
+       "qword": "0x00000000C0030F17",
+       "symbol": "",
+       "text": "mov r9, qword ptr [rip + 0x3007293]"
+      },
+      {
+       "insn": "0x336CAE",
+       "target_rva": "0x333DEC0",
+       "qword": "0x00000000C0030F17",
+       "symbol": "",
+       "text": "mov r9, qword ptr [rip + 0x300720b]"
+      }
+     ],
+     "disasm": [
+      "00336BF0  mov\trax, rsp",
+      "00336BF3  mov\tqword ptr [rax + 8], rbx",
+      "00336BF7  mov\tqword ptr [rax + 0x10], rsi",
+      "00336BFB  push\trdi",
+      "00336BFC  sub\trsp, 0x40",
+      "00336C00  mov\trsi, rcx",
+      "00336C03  mov\tebx, r9d",
+      "00336C06  mov\trcx, qword ptr [rcx + 0x20]",
+      "00336C0A  mov\trdi, rdx",
+      "00336C0D  mov\tqword ptr [rax - 0x18], 0",
+      "00336C15  mov\tqword ptr [rax - 0x28], rdx",
+      "00336C19  mov\tqword ptr [rax - 0x20], r8",
+      "00336C1D  test\trcx, rcx",
+      "00336C20  je\t0x336d27",
+      "00336C26  mov\tr9, qword ptr [rip + 0x3007293]",
+      "00336C2D  inc\tdword ptr [rcx + 0x1c]",
+      "00336C30  mov\trdx, qword ptr [rcx + 0x10]",
+      "00336C34  movsxd\tr8, dword ptr [rcx + 0x18]",
+      "00336C38  movups\txmm0, xmmword ptr [rax - 0x28]",
+      "00336C3C  movsd\txmm1, qword ptr [rax - 0x18]",
+      "00336C41  cmp\tr8d, dword ptr [rdx + 0x18]",
+      "00336C45  jb\t0x336c6b",
+      "00336C47  movaps\txmmword ptr [rax - 0x28], xmm0",
+      "00336C4B  lea\trdx, [rsp + 0x20]",
+      "00336C50  movsd\tqword ptr [rax - 0x18], xmm1",
+      "00336C55  mov\trax, qword ptr [r9 + 0x20]",
+      "00336C59  mov\tr8, qword ptr [rax + 0xc0]",
+      "00336C60  mov\tr8, qword ptr [r8 + 0x70]",
+      "00336C64  call\t0xe70b00",
+      "00336C69  jmp\t0x336c81",
+      "00336C6B  lea\teax, [r8 + 1]",
+      "00336C6F  mov\tdword ptr [rcx + 0x18], eax",
+      "00336C72  lea\trcx, [r8 + r8*2]",
+      "00336C76  movups\txmmword ptr [rdx + rcx*8 + 0x20], xmm0",
+      "00336C7B  movsd\tqword ptr [rdx + rcx*8 + 0x30], xmm1",
+      "00336C81  xor\tedx, edx",
+      "00336C83  mov\tecx, ebx",
+      "00336C85  call\t0xb990a0",
+      "00336C8A  test\tal, al",
+      "00336C8C  je\t0x336cf1",
+      "00336C8E  mov\trcx, qword ptr [rsi + 0x20]",
+      "00336C92  mov\tqword ptr [rsp + 0x30], 9",
+      "00336C9B  mov\tqword ptr [rsp + 0x20], rdi",
+      "00336CA0  mov\tqword ptr [rsp + 0x28], rbx",
+      "00336CA5  test\trcx, rcx",
+      "00336CA8  je\t0x336d27",
+      "00336CAA  mov\trdx, qword ptr [rcx + 0x10]",
+      "00336CAE  mov\tr9, qword ptr [rip + 0x300720b]",
+      "00336CB5  inc\tdword ptr [rcx + 0x1c]",
+      "00336CB8  movsxd\tr8, dword ptr [rcx + 0x18]",
+      "00336CBC  movups\txmm0, xmmword ptr [rsp + 0x20]",
+      "00336CC1  movsd\txmm1, qword ptr [rsp + 0x30]",
+      "00336CC7  cmp\tr8d, dword ptr [rdx + 0x18]",
+      "00336CCB  jb\t0x336d01",
+      "00336CCD  mov\trax, qword ptr [r9 + 0x20]",
+      "00336CD1  lea\trdx, [rsp + 0x20]",
+      "00336CD6  movaps\txmmword ptr [rsp + 0x20], xmm0",
+      "00336CDB  movsd\tqword ptr [rsp + 0x30], xmm1",
+      "00336CE1  mov\tr8, qword ptr [rax + 0xc0]",
+      "00336CE8  mov\tr8, qword ptr [r8 + 0x70]",
+      "00336CEC  call\t0xe70b00",
+      "00336CF1  mov\trbx, qword ptr [rsp + 0x50]",
+      "00336CF6  mov\trsi, qword ptr [rsp + 0x58]",
+      "00336CFB  add\trsp, 0x40",
+      "00336CFF  pop\trdi",
+      "00336D00  ret\t"
+     ]
+    },
+    {
+     "rva": 3372150,
+     "rva_hex": "0x337476",
+     "symbol": "SendSicoreEvent",
+     "declaring_type": "FM.GamePlugin.GameInteropSubsystem",
+     "insn_count": 38,
+     "calls": [
+      {
+       "rva": "0x1DBD80",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 16456
+       },
+       "text": "call 0x1dbd80"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x3374EE",
+       "text": "call qword ptr [rax]"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x337476",
+       "base": "rcx",
+       "disp": "0x30",
+       "text": "mov rax, qword ptr [rcx + 0x30]"
+      },
+      {
+       "insn": "0x337481",
+       "base": "rax",
+       "disp": "0x38",
+       "text": "cmp byte ptr [rax + 0x38], 0"
+      },
+      {
+       "insn": "0x337487",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov qword ptr [rsp + 0x30], rbx"
+      },
+      {
+       "insn": "0x33748C",
+       "base": "rax",
+       "disp": "0x28",
+       "text": "mov rbx, qword ptr [rax + 0x28]"
+      },
+      {
+       "insn": "0x337499",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "mov r10, qword ptr [rbx]"
+      },
+      {
+       "insn": "0x3374A5",
+       "base": "r10",
+       "disp": "0x12E",
+       "text": "movzx edx, word ptr [r10 + 0x12e]"
+      },
+      {
+       "insn": "0x3374B2",
+       "base": "r10",
+       "disp": "0xB0",
+       "text": "mov r8, qword ptr [r10 + 0xb0]"
+      },
+      {
+       "insn": "0x3374BB",
+       "base": "rax",
+       "disp": "0x0",
+       "text": "nop dword ptr [rax + rax]"
+      },
+      {
+       "insn": "0x3374C6",
+       "base": "r8",
+       "disp": "0x0",
+       "text": "cmp qword ptr [r8 + rax*8], r9"
+      },
+      {
+       "insn": "0x3374E5",
+       "base": "rax",
+       "disp": "0x8",
+       "text": "mov r8, qword ptr [rax + 8]"
+      },
+      {
+       "insn": "0x3374EE",
+       "base": "rax",
+       "disp": "0x0",
+       "text": "call qword ptr [rax]"
+      },
+      {
+       "insn": "0x3374F0",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov rbx, qword ptr [rsp + 0x30]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x33749E",
+       "target_rva": "0x3312788",
+       "qword": "0x000000002000F977",
+       "symbol": "",
+       "text": "mov r9, qword ptr [rip + 0x2fdb2e3]"
+      }
+     ],
+     "disasm": [
+      "00337476  mov\trax, qword ptr [rcx + 0x30]",
+      "0033747A  mov\tedi, edx",
+      "0033747C  test\trax, rax",
+      "0033747F  je\t0x3374f5",
+      "00337481  cmp\tbyte ptr [rax + 0x38], 0",
+      "00337485  jne\t0x3374f5",
+      "00337487  mov\tqword ptr [rsp + 0x30], rbx",
+      "0033748C  mov\trbx, qword ptr [rax + 0x28]",
+      "00337490  test\trbx, rbx",
+      "00337493  je\t0x33751a",
+      "00337499  mov\tr10, qword ptr [rbx]",
+      "0033749C  xor\teax, eax",
+      "0033749E  mov\tr9, qword ptr [rip + 0x2fdb2e3]",
+      "003374A5  movzx\tedx, word ptr [r10 + 0x12e]",
+      "003374AD  cmp\tax, dx",
+      "003374B0  jae\t0x3374d4",
+      "003374B2  mov\tr8, qword ptr [r10 + 0xb0]",
+      "003374B9  xor\tecx, ecx",
+      "003374BB  nop\tdword ptr [rax + rax]",
+      "003374C0  movzx\teax, cx",
+      "003374C3  add\trax, rax",
+      "003374C6  cmp\tqword ptr [r8 + rax*8], r9",
+      "003374CA  je\t0x3374fb",
+      "003374CC  inc\tcx",
+      "003374CF  cmp\tcx, dx",
+      "003374D2  jb\t0x3374c0",
+      "003374D4  mov\tr8d, 4",
+      "003374DA  mov\trdx, r9",
+      "003374DD  mov\trcx, rbx",
+      "003374E0  call\t0x1dbd80",
+      "003374E5  mov\tr8, qword ptr [rax + 8]",
+      "003374E9  mov\tedx, edi",
+      "003374EB  mov\trcx, rbx",
+      "003374EE  call\tqword ptr [rax]",
+      "003374F0  mov\trbx, qword ptr [rsp + 0x30]",
+      "003374F5  add\trsp, 0x20",
+      "003374F9  pop\trdi",
+      "003374FA  ret\t"
+     ]
+    },
+    {
+     "rva": 3372156,
+     "rva_hex": "0x33747C",
+     "symbol": "SendSicoreEvent",
+     "declaring_type": "FM.GamePlugin.GameInteropSubsystem",
+     "insn_count": 36,
+     "calls": [
+      {
+       "rva": "0x1DBD80",
+       "symbol": "",
+       "type": "",
+       "nearest": {
+        "symbol": "",
+        "type": "",
+        "delta": 16456
+       },
+       "text": "call 0x1dbd80"
+      }
+     ],
+     "indirect_calls": [
+      {
+       "insn": "0x3374EE",
+       "text": "call qword ptr [rax]"
+      }
+     ],
+     "mem_ops": [
+      {
+       "insn": "0x337481",
+       "base": "rax",
+       "disp": "0x38",
+       "text": "cmp byte ptr [rax + 0x38], 0"
+      },
+      {
+       "insn": "0x337487",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov qword ptr [rsp + 0x30], rbx"
+      },
+      {
+       "insn": "0x33748C",
+       "base": "rax",
+       "disp": "0x28",
+       "text": "mov rbx, qword ptr [rax + 0x28]"
+      },
+      {
+       "insn": "0x337499",
+       "base": "rbx",
+       "disp": "0x0",
+       "text": "mov r10, qword ptr [rbx]"
+      },
+      {
+       "insn": "0x3374A5",
+       "base": "r10",
+       "disp": "0x12E",
+       "text": "movzx edx, word ptr [r10 + 0x12e]"
+      },
+      {
+       "insn": "0x3374B2",
+       "base": "r10",
+       "disp": "0xB0",
+       "text": "mov r8, qword ptr [r10 + 0xb0]"
+      },
+      {
+       "insn": "0x3374BB",
+       "base": "rax",
+       "disp": "0x0",
+       "text": "nop dword ptr [rax + rax]"
+      },
+      {
+       "insn": "0x3374C6",
+       "base": "r8",
+       "disp": "0x0",
+       "text": "cmp qword ptr [r8 + rax*8], r9"
+      },
+      {
+       "insn": "0x3374E5",
+       "base": "rax",
+       "disp": "0x8",
+       "text": "mov r8, qword ptr [rax + 8]"
+      },
+      {
+       "insn": "0x3374EE",
+       "base": "rax",
+       "disp": "0x0",
+       "text": "call qword ptr [rax]"
+      },
+      {
+       "insn": "0x3374F0",
+       "base": "rsp",
+       "disp": "0x30",
+       "text": "mov rbx, qword ptr [rsp + 0x30]"
+      }
+     ],
+     "rip_data": [
+      {
+       "insn": "0x33749E",
+       "target_rva": "0x3312788",
+       "qword": "0x000000002000F977",
+       "symbol": "",
+       "text": "mov r9, qword ptr [rip + 0x2fdb2e3]"
+      }
+     ],
+     "disasm": [
+      "0033747C  test\trax, rax",
+      "0033747F  je\t0x3374f5",
+      "00337481  cmp\tbyte ptr [rax + 0x38], 0",
+      "00337485  jne\t0x3374f5",
+      "00337487  mov\tqword ptr [rsp + 0x30], rbx",
+      "0033748C  mov\trbx, qword ptr [rax + 0x28]",
+      "00337490  test\trbx, rbx",
+      "00337493  je\t0x33751a",
+      "00337499  mov\tr10, qword ptr [rbx]",
+      "0033749C  xor\teax, eax",
+      "0033749E  mov\tr9, qword ptr [rip + 0x2fdb2e3]",
+      "003374A5  movzx\tedx, word ptr [r10 + 0x12e]",
+      "003374AD  cmp\tax, dx",
+      "003374B0  jae\t0x3374d4",
+      "003374B2  mov\tr8, qword ptr [r10 + 0xb0]",
+      "003374B9  xor\tecx, ecx",
+      "003374BB  nop\tdword ptr [rax + rax]",
+      "003374C0  movzx\teax, cx",
+      "003374C3  add\trax, rax",
+      "003374C6  cmp\tqword ptr [r8 + rax*8], r9",
+      "003374CA  je\t0x3374fb",
+      "003374CC  inc\tcx",
+      "003374CF  cmp\tcx, dx",
+      "003374D2  jb\t0x3374c0",
+      "003374D4  mov\tr8d, 4",
+      "003374DA  mov\trdx, r9",
+      "003374DD  mov\trcx, rbx",
+      "003374E0  call\t0x1dbd80",
+      "003374E5  mov\tr8, qword ptr [rax + 8]",
+      "003374E9  mov\tedx, edi",
+      "003374EB  mov\trcx, rbx",
+      "003374EE  call\tqword ptr [rax]",
+      "003374F0  mov\trbx, qword ptr [rsp + 0x30]",
+      "003374F5  add\trsp, 0x20",
+      "003374F9  pop\trdi",
+      "003374FA  ret\t"
+     ]
+    }
+   ]
+  }
+ ]
+}

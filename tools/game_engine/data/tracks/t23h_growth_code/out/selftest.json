@@ -1,0 +1,50 @@
+{
+ "ok": true,
+ "checks": [
+  {
+   "check": "PE32+ x86-64",
+   "ok": true,
+   "detail": "0x8664"
+  },
+  {
+   "check": "dll size == 398661632",
+   "ok": true,
+   "detail": 398661632
+  },
+  {
+   "check": "course_names@0x16AE040 可读出课程名串",
+   "ok": true,
+   "detail": "0x16ae040"
+  },
+  {
+   "check": "course_names 附近字符串 >= 8",
+   "ok": true,
+   "detail": 59
+  },
+  {
+   "check": "RUNTIME_FUNCTION entries sane",
+   "ok": true,
+   "detail": 144550
+  },
+  {
+   "check": "找到 >= 1 个成长函数候选",
+   "ok": true,
+   "detail": 141008
+  },
+  {
+   "check": "Top 候选落在可执行节",
+   "ok": true,
+   "detail": "0x1407a80"
+  },
+  {
+   "check": "至少识别 3 个 f32 常量",
+   "ok": true,
+   "detail": 483
+  },
+  {
+   "check": "attr_name_id@0x3A12660 RVA 在镜像范围内",
+   "ok": true,
+   "detail": "0x3a12660"
+  }
+ ]
+}

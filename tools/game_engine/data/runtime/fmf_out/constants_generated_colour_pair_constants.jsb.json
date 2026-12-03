@@ -1,0 +1,11 @@
+{
+ "records": [
+  {
+   "path": [
+    "root",
+    "DARK_LUMINANCE_CUTOFF"
+   ],
+   "value": 128.0
+  }
+ ]
+}
