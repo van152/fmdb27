@@ -1,6 +1,6 @@
 # W6 baseline and later research waves
 
-The previously published open-source snapshot stopped at Wave 6. The source database workspace continued with W7–W11; their sanitized scripts and reports are now in this repository. All numbered waves are offline/static research with `L4 = 0` unless a report explicitly says otherwise.
+The previously published open-source snapshot stopped at Wave 6. The source database workspace continued with W7–W11; their sanitized scripts and reports are now in this repository. For the later combined database and game-logic snapshot, see [FM27 research status (2026-12-05)](FM27_RESEARCH_STATUS_2026-12-05.md). All numbered waves are offline/static research with `L4 = 0` unless a report explicitly says otherwise; the experimental editor workflow in the source workspace was not imported or independently rerun here.
 
 | Wave | Scope | Status recorded in source reports |
 | :--- | :--- | :--- |

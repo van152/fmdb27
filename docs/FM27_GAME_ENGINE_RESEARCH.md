@@ -4,6 +4,8 @@ This repository now includes a sanitized import of the FM27 engine research work
 
 ## What is included
 
+The archive below describes the original T01–T21 format/tooling snapshot. Later T25–T37 native-logic work is summarized separately in [FM27 research status (2026-12-05)](FM27_RESEARCH_STATUS_2026-12-05.md), with sanitized T37 reports under [`reports/game_logic/t37/`](../reports/game_logic/t37/). Those reports are historical text snapshots and are not a claim that this toolkit includes the source workspace's native-logic reimplementations or raw evidence.
+
 - `tools/game_engine/lib/` — 22 pure-Python codec/parser modules (JSB, FMF, TAC, PKM, BTA, sianim, LTF/LTC, UnityFS/SerializedFile/TypeTree, IL2CPP v39 metadata, USYM, PE/RIP static probes, database evolution).
 - `tools/game_engine/scripts/` — 58 verification and research entry points. Most accept `--help`; game-dependent checks require your own installation and samples.
 - `tools/game_engine/prompts/` and `reports/` — sanitized research task books and track reports. Local absolute paths and internal orchestration labels were removed.

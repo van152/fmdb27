@@ -84,13 +84,13 @@ Machine-readable metadata lives in [`schemas/`](schemas/). Large source dictiona
 python scripts/rebuild_schemas.py --output .work/rebuilt
 ```
 
-Documentation is in [`docs/`](docs), including the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, FM27/FM24 atlas, and the [database evolution and localization format research](docs/FM27_FORMAT_RESEARCH.md). The original task books are kept in [`prompts/`](prompts) for provenance: internal tool/channel names, orchestration labels, and local absolute paths were removed, while personal mod names such as `世界0.3.8` are retained as workflow examples.
+Start with the [project guide](docs/PROJECT_GUIDE.md). The [`docs/`](docs) directory includes the user guide, field dictionary, rule-group dictionary, league master dictionary, FMF guide, FM27/FM24 atlas, [database evolution research](docs/FM27_FORMAT_RESEARCH.md), and the combined [research status snapshot](docs/FM27_RESEARCH_STATUS_2026-12-05.md). Sanitized task books are kept in [`prompts/`](prompts) for provenance.
 
 ## Research archive
 
-[`docs/FM27_GAME_ENGINE_RESEARCH.md`](docs/FM27_GAME_ENGINE_RESEARCH.md) indexes the engine-side toolkit under `tools/game_engine/` (codecs, verification scripts, track reports and small sanitized evidence). [`docs/W7_W11_PROGRESS.md`](docs/W7_W11_PROGRESS.md) summarizes the database research that followed the W6 baseline; its reports live in `reports/research/`. IDA-dependent helpers are isolated in `tools/reverse_engineering/` and require user-supplied databases.
+[`docs/FM27_GAME_ENGINE_RESEARCH.md`](docs/FM27_GAME_ENGINE_RESEARCH.md) indexes the engine-side codecs and early format research under `tools/game_engine/`. [`docs/W7_W11_PROGRESS.md`](docs/W7_W11_PROGRESS.md) covers later database research and [`docs/FM27_RESEARCH_STATUS_2026-12-05.md`](docs/FM27_RESEARCH_STATUS_2026-12-05.md) consolidates the latest database and T25–T37 native-logic status. Sanitized T37 report snapshots are under [`reports/game_logic/t37/`](reports/game_logic/t37/). IDA-dependent helpers are isolated in `tools/reverse_engineering/` and require user-supplied databases.
 
-No game assets, installation paths, decompiler output, or large generated databases are distributed. All such inputs stay with the user and are configured through environment variables.
+No game assets, installation paths, process dumps, IDA databases, Hex-Rays decompilation output, or large generated databases are distributed. All such inputs stay with the user and are configured through environment variables.
 
 ## Validation
 
@@ -101,7 +101,7 @@ python -m compileall -q scripts tools
 python tools/game_engine/lib/jsb_codec.py --help
 ```
 
-The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 10 MiB, and a payload of 30 MiB or more. Personal mod names are intentionally allowed.
+The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 25 MiB, and a payload of 80 MiB or more. Research reports retain explicit unknowns and historical evidence limits.
 
 ## Runtime safety
 

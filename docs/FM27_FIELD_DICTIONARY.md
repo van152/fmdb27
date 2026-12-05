@@ -9,6 +9,8 @@
 `ext1_people_l3_schema.json`；中文名按 FM 通用中文术语翻译；
 XML 中不存在的纯内部偏移一律标 `internal_no_xml_name`，不臆造业务含义。
 
+> **版本/覆盖提示**：本词典是 EXT1–EXT3 阶段的快照。Wave 6 对 CLUB、STADIUM、NTC、NATION、TEAM、COMP 和规则码新增了 L3 映射，见 [Wave 6 总结](../reports/research/w6_master_summary.md)；这些结果尚未合并进本页及对应 JSON，勿将两份覆盖率直接相加。
+
 ---
 
 ## 目录
