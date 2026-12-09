@@ -1,0 +1,3 @@
+{
+  "report": "# t148 — comp 剩余 20 缺口 + comp 集合层业务语义闭合 (REPORT)\n\n## 缺口 (comp_gaps_v5.json)\n- 总计: 20 (guard: 20)\n- held: 20, resolved: 0\n- status: partial\n- 类分布: gap_helper_computed=12, gap_delegated_or_empty=5, gap_other_table_same_tag=3\n\n全部 20 条缺口的 blocker 均未在静态层闭合 (需 actual receiver-to-sink / 持久化 sink / helper 输入输出闭合 / 记录类型存在), 故诚实标注 held, 不升 L2/L3。\n\n## 集合层业务语义 (comp_collections_semantic.json)\n- 集合总数: 7 (vec18, +0xe8, +0xc0, +0xc8, +0xd0, +0xd8, +0x100)\n- L3 闭合: 5 (vec18, +0xc8, +0xd0, +0xd8, +0x100)\n- held: 2 (+0xe8 item+2 无 t23/t24 绑定; +0xc0 inner+4/+8 不入 t10)\n- 证据分级: L3 针对物理文法及 t66 观察值; 业务域枚举未以 raw 值冒充; held 保留原块不删改。"
+}

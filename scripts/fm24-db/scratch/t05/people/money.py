@@ -1,0 +1,17 @@
+import numpy as np
+c2=np.load('cls2.npy'); c1=np.load('cls1.npy'); c3=np.load('cls3.npy')
+def g32(a,i): return a[:,i:i+4].copy().view('<u4').ravel().astype(np.int64)
+v=g32(c2,34)
+u,cnt=np.unique(v,return_counts=True)
+print('class2 +34 unique values:',len(u))
+print('sorted:', u[:80].tolist())
+print('...')
+print('tail:', u[-40:].tolist())
+print('div by 25:', float((v%25==0).mean()), 'div1000:', float((v%1000==0).mean()))
+w=g32(c2,38); m=w!=0xffffffff
+print('class2 +38 non-null n=',int(m.sum()),'uniq',len(np.unique(w[m])),'div25',float((w[m]%25==0).mean()),'div1000',float((w[m]%1000==0).mean()))
+print('+38 value percentiles:', np.percentile(w[m],[1,5,25,50,75,95,99]).tolist())
+print('+34 percentiles', np.percentile(v,[1,5,25,50,75,95,99]).tolist())
+u2,c2c=np.unique(w[m],return_counts=True)
+print('+38 top vals:', u2[np.argsort(c2c)[::-1][:20]].tolist())
+print('+38 max',w[m].max())

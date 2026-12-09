@@ -1,0 +1,24 @@
+import sys, struct, runpy, collections, json
+sys.path.insert(0,'<work-root>/fm24/tools/python'); sys.path.insert(0,'scripts')
+d=json.load(open('scratch/t104/path.json'))
+m=runpy.run_path('scripts/t38_multiframe.py', run_name='p')
+codec=m['_codec'](); cache={}
+raw=m['load_payload_mf'](codec,'server',24,cache)
+n=len(d['ident']); H=14; T=13
+def body(i):
+    s=H if i==0 else d['ident'][i-1][0]+T
+    return raw[s:d['ident'][i][0]]
+sel=[x[2] for x in d['ident']]
+# hypothesis: team block = 53 + 4*c at base; nat has 49B prefix
+bad=collections.Counter(); okn=0; oknat=0; rem=collections.Counter()
+for i in range(n):
+    b=body(i); off=49 if sel[i]==11 else 0
+    if len(b) < off+53: bad['short']+=1; continue
+    c=struct.unpack_from('<H',b,off+33)[0]
+    r=len(b)-(off+53+4*c)
+    rem[(sel[i],r)]+=1
+    if r==0:
+        if sel[i]==11: oknat+=1
+        else: okn+=1
+print('okn',okn,'oknat',oknat)
+print('remainder hist top', rem.most_common(10))

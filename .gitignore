@@ -35,7 +35,7 @@ htmlcov/
 
 # Local working data and generated reports
 .work/
-scratch/
+/scratch/   # live scratch stays local; archived scratch under reports|scripts/*-*/ is published
 output/
 outputs/
 local/

@@ -1,0 +1,37 @@
+import numpy as np
+c={k:np.load(f'cls{k}.npy') for k in (1,2,3,4,5)}
+a2=c[2]
+def u32(x,o): return x[:,o:o+4].copy().view('<u4').ravel().astype(np.int64)
+def u16(x,o): return x[:,o:o+2].copy().view('<u2').ravel().astype(np.int64)
+ca=u16(a2,48); pa=u16(a2,50)
+print('=== PCAB vs PPAB ===')
+print(' PCAB uniq',len(np.unique(ca)),'min',ca.min(),'max',ca.max())
+print(' PPAB uniq',len(np.unique(pa)),'min',pa.min(),'max',pa.max())
+m=pa>=ca
+print(' PPAB>=PCAB:',int(m.sum()),'/',len(ca),f'({100*m.mean():.2f}%)')
+print(' PA-PCA mean',int((pa-ca).mean()))
+print()
+print('=== ro42 PWRP raw i16 ===')
+p=a2[:,42:44].copy().view('<i2').ravel().astype(np.int64)
+print(' uniq',len(np.unique(p)),'min',p.min(),'max',p.max())
+u,cn=np.unique(p,return_counts=True)
+print(' top:',sorted(zip(u.tolist(),cn.tolist()),key=lambda t:-t[1])[:12])
+print(' negatives:',int((p<0).sum()))
+print()
+print('=== ro42..50 as i16: any negatives? ===')
+for o in (42,44,46,48,50):
+    v=a2[:,o:o+2].copy().view('<i2').ravel().astype(np.int64)
+    print(f'  ro{o}: neg={int((v<0).sum()):>7} min={v.min()} max={v.max()}')
+print()
+print('=== Ptyp==2 rows: is every class2 genuinely a player? CA>0 ? ===')
+print('  CA==0 rows in class2:',int((ca==0).sum()))
+print()
+print('=== ro54: cross tab with Ptyp and ro61 (player job?) ===')
+v54=u16(a2,54); v61=a2[:,61].astype(np.int64)
+import collections
+t=collections.Counter(zip(v61.tolist(),(v54==11).tolist()))
+for k,v in sorted(t.items()): print('  ro61=%d v54==11=%s -> %d'%(k[0],k[1],v))
+print()
+print('=== ro54 full distribution vs official schema PCJO enum? ===')
+u,cn=np.unique(v54,return_counts=True)
+print(' all values:',sorted(zip(u.tolist(),cn.tolist()),key=lambda t:-t[1]))
