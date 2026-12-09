@@ -1,0 +1,158 @@
+{
+  "verification_id": "w1_10",
+  "status": "PASS_WITH_GAPS",
+  "input_counts": {
+    "players": 12815,
+    "clubs": 5000,
+    "staff": 3000,
+    "snapshot": 12815
+  },
+  "checks": {
+    "CA": {
+      "n": 12815,
+      "range": {
+        "min": 5,
+        "max": 192,
+        "mean": 97.045,
+        "n": 12815
+      },
+      "bounds": [
+        0,
+        200
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "PA": {
+      "n": 12815,
+      "range": {
+        "min": 15,
+        "max": 200,
+        "mean": 112.036,
+        "n": 12815
+      },
+      "bounds": [
+        -10,
+        200
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "pos15": {
+      "n": 192225,
+      "range": {
+        "min": 1,
+        "max": 20,
+        "mean": 4.605,
+        "n": 192225
+      },
+      "bounds": [
+        1,
+        20
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "attrs54": {
+      "n": 692010,
+      "range": {
+        "min": 1,
+        "max": 100,
+        "mean": 42.744,
+        "n": 692010
+      },
+      "bounds": [
+        1,
+        100
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "rep": {
+      "n": 38445,
+      "range": {
+        "min": 126,
+        "max": 9689,
+        "mean": 4167.261,
+        "n": 38445
+      },
+      "bounds": [
+        0,
+        10000
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "staff_JPA": {
+      "n": 3000,
+      "range": {
+        "min": 1,
+        "max": 100,
+        "mean": 52.615,
+        "n": 3000
+      },
+      "bounds": [
+        0,
+        100
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "staff_JPP": {
+      "n": 3000,
+      "range": {
+        "min": 1,
+        "max": 100,
+        "mean": 52.886,
+        "n": 3000
+      },
+      "bounds": [
+        0,
+        100
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "staff_physio": {
+      "n": 3000,
+      "range": {
+        "min": 5,
+        "max": 100,
+        "mean": 16.531,
+        "n": 3000
+      },
+      "bounds": [
+        0,
+        100
+      ],
+      "out_of_range_n": 0,
+      "out_of_range_examples": []
+    },
+    "height": {
+      "n": 12815,
+      "range": {
+        "min": 155,
+        "max": 205,
+        "mean": 180.623,
+        "n": 12815
+      },
+      "plausible_140_220_out_of_range_n": 0
+    }
+  },
+  "shift_counts": {
+    "0": 12769,
+    "352": 46
+  },
+  "mapping_field_count": 85,
+  "claims": {
+    "player_attr_schema_count": 54,
+    "position_schema_count": 15,
+    "static_dictionary_wire_fields": 12930,
+    "L4_member_offsets_confirmed": 1
+  },
+  "limitations": [
+    "动态语料无成员地址/字段读取关联，除俱乐部 rep_0xa8 明示值外不推断对象成员偏移。",
+    "合同与俱乐部财务未建立逐字段映射。",
+    "FM24对比仅静态源，需Wave4同存档实机采集。"
+  ]
+}

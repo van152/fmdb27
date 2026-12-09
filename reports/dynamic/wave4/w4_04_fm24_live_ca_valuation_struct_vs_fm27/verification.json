@@ -1,0 +1,203 @@
+{
+  "all_pass": true,
+  "scope": "离线证据和回归校验通过率。未取得 FM24 运行时原表或正确 ABI 的动态矩阵。",
+  "checks": {
+    "matrix_model": true,
+    "matrix_shifted": true,
+    "alternate": true,
+    "weights27_model": true,
+    "feet_shifted": true,
+    "feet_model27": true,
+    "penalty24": true,
+    "penalty27": true,
+    "penalty_common": true,
+    "paired_output_difference": true,
+    "matrix_distribution": true,
+    "sensitivity": true,
+    "weakfoot_profiles": true,
+    "penalty_outputs": true,
+    "back_front_masks": true,
+    "penalty_keys": true,
+    "fallback": true,
+    "branch_24": true,
+    "updater_24": true,
+    "rtti_24": true,
+    "branch_27": true,
+    "updater_27": true,
+    "rtti_27": true,
+    "pool_identity": true,
+    "player_shape": true,
+    "player_fields": true,
+    "layout27": true,
+    "hook_window": true
+  },
+  "metrics": {
+    "weights27_model": {
+      "n": 756,
+      "exact": 756,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "matrix_native": {
+      "n": 1540,
+      "exact": 0,
+      "exact_rate": 0.0,
+      "min_delta": -165,
+      "max_delta": -78,
+      "max_abs": 165,
+      "mae": 118.69285714285714,
+      "rmse": 124.25497194055477
+    },
+    "matrix_model": {
+      "n": 1540,
+      "exact": 1540,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "matrix_shifted": {
+      "n": 1540,
+      "exact": 1540,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "alternate": {
+      "n": 1540,
+      "exact": 1540,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "sensitivity": {
+      "n": 1512,
+      "exact": 572,
+      "exact_rate": 0.3783068783068783,
+      "min_delta": -23,
+      "max_delta": 1,
+      "max_abs": 23,
+      "mae": 3.078042328042328,
+      "rmse": 5.204673317185656
+    },
+    "feet_model27": {
+      "n": 205,
+      "exact": 205,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "feet_model_vs_24": {
+      "n": 205,
+      "exact": 0,
+      "exact_rate": 0.0,
+      "min_delta": 62,
+      "max_delta": 136,
+      "max_abs": 136,
+      "mae": 113.4829268292683,
+      "rmse": 114.00984125258233
+    },
+    "feet_shifted": {
+      "n": 205,
+      "exact": 205,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "penalty24": {
+      "n": 130,
+      "exact": 130,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "penalty27": {
+      "n": 234,
+      "exact": 234,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    },
+    "penalty_common": {
+      "n": 6,
+      "exact": 6,
+      "exact_rate": 1.0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "max_abs": 0,
+      "mae": 0.0,
+      "rmse": 0.0
+    }
+  },
+  "ca_original_equal": false,
+  "raw_weights24_equal_to_27": null,
+  "correct_abi_fm24_matrix_calls": 0,
+  "alternate_weight_witness": {
+    "position": "DL",
+    "attr_index": 0,
+    "original": 2,
+    "alternative": 3,
+    "matrix_changes": 0
+  },
+  "findings": {
+    "ca": "[L4-真机动态实锤] 同一采集缓冲的两代返回值 0/1540 相等。模型按 FM24 ABI 错位解释后 1540/1540 命中。",
+    "pos": "[L4-真机动态实锤] FM24 有 130 个唯一输入。与 FM27 的同参交集为 6 个，返回值全部匹配。",
+    "feet": "[L3-静态反汇编确认] 两脚选择分支及 15 个回退 float 一致。两套 205 行实测的模式和完整预期输入交集为空。",
+    "pools": "[L4-真机动态实锤] pool1 T0 为 3000 个球员或球员兼职员对象，T1 同指针数为 0。",
+    "updater": "[L3-静态反汇编确认] 两代各 16 对槽，成对偏移差 +0x40，跨代同号槽迁移 +0x44。"
+  },
+  "samples": {
+    "matrix_each": 1540,
+    "feet24": 205,
+    "feet27": 205,
+    "feet_native_key_overlap": 0,
+    "penalty24": 130,
+    "penalty27": 234,
+    "penalty_common": 6,
+    "pools": [
+      {
+        "t0": 3000,
+        "t1": 3000,
+        "same_ptr": 0,
+        "changed_bytes": 0
+      },
+      {
+        "t0": 3000,
+        "t1": 3000,
+        "same_ptr": 0,
+        "changed_bytes": 0
+      },
+      {
+        "t0": 3000,
+        "t1": 40,
+        "same_ptr": 10,
+        "changed_bytes": 9
+      }
+    ]
+  },
+  "detail_file": "comparison.json"
+}

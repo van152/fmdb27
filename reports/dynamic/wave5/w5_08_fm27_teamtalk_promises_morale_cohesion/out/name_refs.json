@@ -1,0 +1,14 @@
+[
+  {
+    "name": "pointer to broken promise",
+    "target": "0x4c9eed0",
+    "site": "0x77e0f9",
+    "function": "0x77e0e0"
+  },
+  {
+    "name": "INTERACTION_MANAGER_seed_promise_progress_counters_fm27",
+    "target": "0x4e6d2ab",
+    "site": "0x15fb729",
+    "function": "0x15fb5c0"
+  }
+]

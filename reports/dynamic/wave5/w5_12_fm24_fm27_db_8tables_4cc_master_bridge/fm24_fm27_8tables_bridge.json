@@ -1,0 +1,344 @@
+{
+  "schema_id": "w5_12_fm24_fm27_8tables_4cc_master_bridge",
+  "schema_version": 1,
+  "track_id": "w5_12",
+  "created_utc": "2026-12-09T22:30:00Z",
+  "evidence_policy": "Every field is sourced and graded; null means not established, not zero. No invented offsets or semantics.",
+  "sources": {
+    "fm27_binary": "bin/game_plugin.dll (406,938,072 B, ImageBase 0x180000000, SHA-256 4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee)",
+    "fm24_binary": "bin/fm24/fm.exe (491,339,776 B, .sdata VA 0x1000..0x557F000, ImageBase 0x140000000, SHA-256 e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48)",
+    "truth_table": "docs/TRUTH_TABLE.md",
+    "fm27_field_dictionary": "legacy_mirror/fm27db/reports/fm27_field_dictionary.json",
+    "fm27_atlas": "legacy_mirror/fm27db/reports/fm27_vs_fm24_atlas.json",
+    "fm27_people_l3_schema": "legacy_mirror/fm27db/reports/ext1_people_l3_schema.json",
+    "fm24_editor_entities": "legacy_mirror/fm24db/evidence/fm24/reports/editor_schema/entities.json",
+    "fm24_db_reports": "legacy_mirror/fm24db/evidence/fm24/reports/dbdat_decode/",
+    "captures_wave1": "captures/wave1/",
+    "captures_wave4_fm27": "captures/wave4_fm27/",
+    "captures_wave4_fm24": "captures/wave4_fm24/",
+    "w4_12_bridge": "wave4/w4_12_fm24_fm27_db_live_schema_master_bridge/"
+  },
+  "binary_baseline": {
+    "fm27": {
+      "path": "bin/game_plugin.dll",
+      "size_bytes": 406938072,
+      "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "image_base": "0x180000000",
+      "size_of_image": "0x1849a000",
+      "db_version": 4000,
+      "tad_header_bytes": 12,
+      "tad_header_hex": "03017461642ea00fa90e0900",
+      "fmf_magic_hex": "0201666d662e080000",
+      "evidence": "[L3-静态反汇编确认] docs/TRUTH_TABLE.md 段 A; legacy_mirror/fm27db/reports/fm27_vs_fm24_atlas.json container.fm27"
+    },
+    "fm24": {
+      "path": "bin/fm24/fm.exe",
+      "size_bytes": 491339776,
+      "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+      "image_base": "0x140000000",
+      "sdata_va": "0x1000..0x557F000",
+      "db_version": 3569,
+      "tad_header_bytes": 8,
+      "evidence": "[L3-静态反汇编确认] docs/TRUTH_TABLE.md 段 A"
+    }
+  },
+  "database_container": {
+    "fm24": {
+      "db_version": 3569,
+      "tad_header_bytes": 8,
+      "fmf_members": {"server_db": 77, "client_db": 31, "lang_update_db": 352, "lang_db_2400": 352},
+      "evidence": "[L3-静态反汇编确认] fm27_vs_fm24_atlas.container.fm24"
+    },
+    "fm27": {
+      "db_version": 4000,
+      "tad_header_bytes": 12,
+      "fmf_members": {"server_db.dat": 77, "client_db.dat": 31, "lang_db.dat": 400, "lang_db_general.dat": 400},
+      "evidence": "[L3-静态反汇编确认] fm27_vs_fm24_atlas.container.fm27"
+    },
+    "delta": {
+      "total_bytes_fm27": 389257858,
+      "total_bytes_fm24": 328388522,
+      "delta_bytes": 60869336,
+      "delta_pct": 0.18535768433465527,
+      "evidence": "[L3-静态反汇编确认] fm27_vs_fm24_atlas.container"
+    }
+  },
+  "tables79_summary": {
+    "total": 79,
+    "server": 59,
+    "client": 20,
+    "by_classification": {"fixed_exact": 47, "variable": 28, "empty": 4},
+    "changed": 65,
+    "row_count_changed": 63,
+    "stride_changed": 4,
+    "total_rows_fm27": 3301147,
+    "evidence": "[L3-静态反汇编确认] fm27_vs_fm24_atlas.tables79.counts"
+  },
+  "stride_changed_tables": [
+    {"archive": "client", "table_id": 19, "class": "REGION", "fm24_stride": 45, "fm27_stride": 77, "delta": 32, "fm24_rows": 28, "fm27_rows": 28},
+    {"archive": "server", "table_id": 6, "class": "INJURY", "fm24_stride": 40, "fm27_stride": 48, "delta": 8, "fm24_rows": 115, "fm27_rows": 136},
+    {"archive": "server", "table_id": 19, "class": "REGION", "fm24_stride": 46, "fm27_stride": 79, "delta": 33, "fm24_rows": 28, "fm27_rows": 28},
+    {"archive": "server", "table_id": 29, "class": "STARTING_LOAN", "fm24_stride": 51, "fm27_stride": 79, "delta": 28, "fm24_rows": 13278, "fm27_rows": 11796}
+  ],
+  "core_8tables": [
+    {
+      "entity": "Player",
+      "chinese": "球员",
+      "fm24_table_id": 1,
+      "fm24_archive": "server",
+      "fm27_table_id": null,
+      "fm27_archive": null,
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": null,
+      "fm27_rows": null,
+      "fourcc": [],
+      "status": "FM24 identity known; FM27 table ID/stride not closed by supplied atlas",
+      "evidence": "[L3-静态反汇编确认] FM24 stage2 identity; FM27 core ID/stride not closed",
+      "memory_struct": {
+        "name": "ACTUAL_PLAYER",
+        "candidate_size_bytes": "0x3C8",
+        "fm27_record_stride_bytes": 1416,
+        "fm24_record_stride_bytes": null,
+        "members_verified": [],
+        "members_claimed": [
+          {"name": "pos15+attrs54", "fm24_offset": "+0x208", "fm27_offset": "+0x150", "delta": "-0xB8", "type": "69 x u8", "evidence": "[L4-真机动态实锤] docs/TRUTH_TABLE.md 段 B"},
+          {"name": "CA", "fm24_offset": "+0x200", "fm27_offset": "+0x264", "delta": "+0x64", "type": "int16", "evidence": "[L4-真机动态实锤] docs/TRUTH_TABLE.md 段 B"},
+          {"name": "PA", "fm24_offset": "+0x202", "fm27_offset": "+0x266", "delta": "+0x64", "type": "int16", "evidence": "[L4-真机动态实锤] docs/TRUTH_TABLE.md 段 B"},
+          {"name": "market_value", "fm24_offset": "+0x1D0", "fm27_offset": "+0x234", "delta": "+0x64", "type": "int32", "evidence": "[L4-真机动态实锤] docs/TRUTH_TABLE.md 段 B"},
+          {"name": "three_reputations", "fm24_offset": "+0x1FA", "fm27_offset": "+0x25E", "delta": "+0x64", "type": "3 x u16", "evidence": "[L3-静态反汇编确认] docs/TRUTH_TABLE.md 段 B"},
+          {"name": "training_accumulators", "fm24_offset": "+0x1C3", "fm27_offset": "+0x1F4", "delta": "+0x31", "type": "9 x int8 (FM24: 11 classes)", "evidence": "[L4-真机动态实锤] docs/TRUTH_TABLE.md 段 B; FM24 11->FM27 9 classes [L3]"},
+          {"name": "newgen_flag", "fm24_offset": null, "fm27_offset": "+0x2A0 bit3", "delta": null, "type": "bitfield", "evidence": "[L3-静态反汇编确认] docs/TRUTH_TABLE.md 段 B"}
+        ],
+        "size_evidence": "[L4-真机动态实锤] FM27 索引观测到 1216 B 对象切片，+0x3C8 处为相邻对象 vtable 0x4E893D8；C++ sizeof 仍 [待进一步动态验证]",
+        "vtable_rva": "0x4E893D8",
+        "evidence_level": "[L4-真机动态实锤] slice 大小可观察；成员语义因需指令与对象基址关联，部分保留 claimed"
+      }
+    },
+    {
+      "entity": "Club",
+      "chinese": "俱乐部",
+      "fm24_table_id": 3,
+      "fm24_archive": "server",
+      "fm27_table_id": 3,
+      "fm27_archive": "server",
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": 84259,
+      "fm27_rows": 100432,
+      "fourcc": ["play", "Cprs"],
+      "status": "FM24/FM27 table ID resolved (3/3); member offsets partially closed",
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables server/3 CLUB",
+      "memory_struct": {
+        "name": "CLUB",
+        "candidate_size_bytes": null,
+        "members_verified": [
+          {"fourcc": "play", "name": "Player", "mem_off": "0x8", "type": null, "evidence": "[L3] fm27_field_dictionary server/3"},
+          {"fourcc": "Cprs", "name": "Status", "mem_off": "0x16a", "type": "_BYTE", "evidence": "[L3] fm27_field_dictionary server/3"}
+        ],
+        "fields_total": 84,
+        "fields_xml_named": 24,
+        "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables"
+      }
+    },
+    {
+      "entity": "Non-Player/Staff",
+      "chinese": "职员",
+      "fm24_table_id": null,
+      "fm24_archive": null,
+      "fm27_table_id": null,
+      "fm27_archive": null,
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": null,
+      "fm27_rows": null,
+      "fourcc": [],
+      "status": "Table identity ambiguous; staff semantic type != DB table identity",
+      "evidence": "[待进一步动态验证] w4_12 bridge 结论保留",
+      "memory_struct": {
+        "name": "ACTUAL_NON_PLAYER / STAFF",
+        "candidate_size_bytes": null,
+        "members_verified": [],
+        "attributes": {
+          "public_34": ["Ncha","Nchd","Nchf","Nchm","Ncte","Ncta","Ncsp","Npgh","Npgd","Npgs","Nhat","Nrot","Ntem","Nwid", "..."],
+          "internal_38": ["NDat","NDbs","NDdi","NDld","NDin", "..."]
+        },
+        "evidence": "[L3-静态反汇编确认] ext1_people_l3_schema attributes.nonplayer_public_34 / nonplayer_internal"
+      }
+    },
+    {
+      "entity": "Nation",
+      "chinese": "国家",
+      "fm24_table_id": 10,
+      "fm24_archive": "server",
+      "fm27_table_id": 10,
+      "fm27_archive": "server",
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": null,
+      "fm27_rows": 251,
+      "fourcc": ["Nagr","Nndn","Necf","Nfmp","Ngct","Nsod","Nygn"],
+      "status": "FM24/FM27 table ID resolved (10/10); member offsets partially closed",
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables server/10 NATION",
+      "memory_struct": {
+        "name": "NATION",
+        "candidate_size_bytes": null,
+        "members_verified": [
+          {"fourcc": "Nagr", "name": "Agreements", "mem_off": "0x184,0x18c,0x188,0x17c,0x180", "type": "_DWORD", "evidence": "[L3] fm27_field_dictionary server/10"},
+          {"fourcc": "Nndn", "name": "Does Not Allow Dual Nationality", "mem_off": "0x1e8", "type": "_WORD", "evidence": "[L3]"},
+          {"fourcc": "Nfrp", "name": "Ranking Points", "mem_off": "0x274", "type": "float", "evidence": "[L3] (fm27_vs_fm24_atlas type_changed integer->real)"},
+          {"fourcc": "NYRt", "name": "Youth Rating", "mem_off": "0x86c", "type": "__int16", "evidence": "[L3]"}
+        ],
+        "fields_total": 492,
+        "fields_xml_named": 7,
+        "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables"
+      }
+    },
+    {
+      "entity": "Competition",
+      "chinese": "赛事",
+      "fm24_table_id": 4,
+      "fm24_archive": null,
+      "fm27_table_id": 25,
+      "fm27_archive": "server",
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": null,
+      "fm27_rows": 8084,
+      "fourcc": ["levl","LAUC","cmxl","cmxw","cmnl","cmnw","cosr","PLgn","CPdl","crgt","crep","c3ln","CTty","dbty","cuae","csso","VARs","wben","wbst"],
+      "status": "FM24 table ID known (4); FM27 table ID resolved (25/25); member offsets partially closed",
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables server/25 COMP",
+      "memory_struct": {
+        "name": "COMP",
+        "candidate_size_bytes": null,
+        "members_verified": [
+          {"fourcc": "crep", "name": "Reputation", "mem_off": "0x188", "type": "__int16", "evidence": "[L3] fm27_field_dictionary server/25"},
+          {"fourcc": "levl", "name": "Division Level", "mem_off": "0x1aa", "type": "_BYTE", "evidence": "[L3]"},
+          {"fourcc": "crgt", "name": "Registered Teams", "mem_off": "0x32", "type": "_QWORD", "evidence": "[L3]"}
+        ],
+        "fields_total": 732,
+        "fields_xml_named": 19,
+        "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables"
+      }
+    },
+    {
+      "entity": "Team",
+      "chinese": "球队",
+      "fm24_table_id": null,
+      "fm24_archive": null,
+      "fm27_table_id": 24,
+      "fm27_archive": "server",
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": null,
+      "fm27_rows": 100930,
+      "fourcc": ["Cbni","Cnag","Mper","Sprr","Sprl","SsfT","play","Crgs","Trep","PMsq","Sste","Sunt","VARt"],
+      "status": "FM27 table ID resolved (24/24); FM24 table ID not closed",
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables server/24 TEAM",
+      "memory_struct": {
+        "name": "TEAM",
+        "candidate_size_bytes": null,
+        "members_verified": [
+          {"fourcc": "Trep", "name": "Reputation", "mem_off": "0xa8", "type": "_WORD", "evidence": "[L3] fm27_field_dictionary server/24"},
+          {"fourcc": "Crgs", "name": "Regional Strength", "mem_off": "0xe4", "type": "float", "evidence": "[L3]"}
+        ],
+        "fields_total": 432,
+        "fields_xml_named": 13,
+        "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables"
+      }
+    },
+    {
+      "entity": "Stadium/City",
+      "chinese": "球场/城市",
+      "fm24_table_id": 21,
+      "fm24_archive": "server",
+      "fm27_table_id": 21,
+      "fm27_archive": "server",
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": 48413,
+      "fm27_rows": 52406,
+      "fourcc": ["Sbld","Scpy","Scas","Doco","endt","Senv","Secy","Sdah","Slat","Slon","Smxl","Smxw","Smnl","Smnw","Nucf","Soty","Sptc","Sdtr","SlIM","Sprr","Sprl","SsfT","Spwd","SwIM","Srbd","Sscy","Sdcy","Snam","Sste","Sunt","Su19","Su21","Sucy"],
+      "status": "FM24/FM27 table ID resolved (21/21); member offsets partially closed",
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables server/21 STADIUM",
+      "memory_struct": {
+        "name": "STADIUM",
+        "candidate_size_bytes": null,
+        "members_verified": [
+          {"fourcc": "Scpy", "name": "Capacity", "mem_off": "0x7c", "type": "_DWORD", "evidence": "[L3] fm27_field_dictionary server/21"},
+          {"fourcc": "Slat", "name": "Latitude", "mem_off": "0x70", "type": "float", "evidence": "[L3]"},
+          {"fourcc": "Slon", "name": "Longitude", "mem_off": "0x74", "type": "float", "evidence": "[L3]"}
+        ],
+        "fields_total": 492,
+        "fields_xml_named": 33,
+        "evidence": "[L3-静态反汇编确认] fm27_field_dictionary focus_tables"
+      }
+    },
+    {
+      "entity": "Contract/History",
+      "chinese": "合同与履历",
+      "fm24_table_id": null,
+      "fm24_archive": null,
+      "fm27_table_id": null,
+      "fm27_archive": null,
+      "fm24_row_stride_bytes": null,
+      "fm27_row_stride_bytes": null,
+      "fm24_rows": null,
+      "fm27_rows": null,
+      "fourcc": [],
+      "status": "No validated core-table row mapping; object slice observed",
+      "evidence": "[L4-真机动态实锤] 200 B contract slice; [待进一步动态验证] vtable",
+      "memory_struct": {
+        "name": "FULL_CONTRACT",
+        "candidate_size_bytes": 200,
+        "members_verified": [],
+        "vtable_rva_claimed": "0x4C5DFB8",
+        "vtable_evidence": "[L4-真机动态实锤] W1-05 9,889/9,889 命中；本地二进制/capture 未独立校验，保留 claimed",
+        "terms_layout_claimed": "u32 amount@+0 / u16 cond@+4 / u8 kind@+6 / u8 tag@+7",
+        "wage_cap": "0x1DCD6500 = 500,000,000",
+        "evidence": "[L4-真机动态实锤] slice 尺寸; vtable/成员偏移 [待进一步动态验证]"
+      }
+    }
+  ],
+  "fm24_vs_fm27_offset_deltas": [
+    {"field": "CA / PA", "fm24": "+0x200 / +0x202", "fm27": "+0x264 / +0x266", "delta": "+0x64", "evidence": "[L4-真机动态实锤] W4-04"},
+    {"field": "pos15 + attrs54", "fm24": "+0x208..+0x24C", "fm27": "+0x150..+0x194", "delta": "-0xB8", "evidence": "[L4-真机动态实锤] W4-04"},
+    {"field": "market_value", "fm24": "+0x1D0", "fm27": "+0x234", "delta": "+0x64", "evidence": "[L4-真机动态实锤] W4-04"},
+    {"field": "three_reputations", "fm24": "+0x1FA..+0x1FE", "fm27": "+0x25E..+0x262", "delta": "+0x64", "evidence": "[L3-静态反汇编确认] W4-04"},
+    {"field": "training_classes", "fm24": "11 classes +0x1C3..+0x1CD", "fm27": "9 classes +0x1F4..+0x1FC", "delta": "精简 2 类", "evidence": "[L3-静态反汇编确认] W4-06"},
+    {"field": "national_team_container_chain", "fm24": "+0x1A8->+0x1E8 @0x2625970", "fm27": "+0x1EC->+0x22C @0x1407F20", "delta": "+0x44 (slot), +0x40 (internal distance)", "evidence": "[L3-静态反汇编确认] W4-04"}
+  ],
+  "fm27_field_coverage": {
+    "CLUB": {"wire_fields": 84, "xml_named": 2, "named_codes": 2},
+    "NATION": {"wire_fields": 492, "xml_named": 7, "named_codes": 7},
+    "NATIONAL_TEAM_CONTAINER": {"wire_fields": 1200, "xml_named": 30, "named_codes": 30},
+    "COMP": {"wire_fields": 732, "xml_named": 19, "named_codes": 19},
+    "TEAM": {"wire_fields": 432, "xml_named": 13, "named_codes": 13},
+    "STADIUM": {"wire_fields": 492, "xml_named": 33, "named_codes": 33},
+    "CITY": {"wire_fields": 72, "xml_named": 5, "named_codes": 5}
+  },
+  "fourcc_delta": {
+    "same_code_same_type": 2951,
+    "same_code_type_changed": 2,
+    "added": 354,
+    "removed": 56,
+    "type_changed": [
+      {"code": "Nfrp", "class": "NATION", "old_new": "integer -> real", "mem_off": "0x274", "cite": "0x140adcea0:3326"},
+      {"code": "lpnd", "class": null, "old_new": "string -> date (not in editor)", "mem_off": null, "cite": null}
+    ],
+    "added_by_class": {"CLUB": 15, "HUMAN_NON_PLAYER": 13, "PLAYER": 6, "COMP": 4, "INJURY": 2, "AWARD_BONUS_INFO": 2, "PLAYER_BUY_BACK_INFO": 2, "AWARD": 1, "CONTINENT": 1, "LOCAL_REGION": 1, "STARTING_LOAN": 1, "ACTUAL_PLAYER_AND_NON_PLAYER": 1}
+  },
+  "verification_scope": {
+    "required_samples": 1000,
+    "actual_sample_sources": ["captures/wave1/live_players_native_ca_oracle_2000.json (2,000 rows)", "captures/wave4_fm27/snap_t0/players_sample.json (13,362 rows)", "captures/wave4_fm24/fm24_pool{0,1,2}_t{0,1}.bin (total 9,040 rows)"],
+    "cross_checks": ["CA stored vs native 0x017590D0 solver", "FM24/FM27 offset delta consistency", "Table row counts FM24 vs FM27", "Binary SHA-256 integrity"]
+  },
+  "limitations": [
+    "FM27 table ID for Player not closed by supplied atlas (fm27_table_id=null).",
+    "FM24/FM27 row strides for core tables mostly null (raw file length / count != struct stride due to interleaved slots).",
+    "ACTUAL_PLAYER C++ sizeof 0x3C8 not independently corroborated by instruction-level field-address joins; preserved as claimed.",
+    "FULL_CONTRACT vtable 0x4C5DFB8 not validated against local binary/capture; preserved as claimed.",
+    "Club->Team reputation path club+0x18 -> team+0xA8 not independently validated.",
+    "No DRM/Denuvo/anti-cheat sections analyzed."
+  ]
+}

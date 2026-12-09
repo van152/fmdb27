@@ -1,0 +1,335 @@
+{
+  "task": "W1-05",
+  "overall_pass": true,
+  "passed": 42,
+  "total": 42,
+  "checks": [
+    {
+      "name": "live_contract_count",
+      "status": "PASS",
+      "measured": 9889,
+      "expected": 9889,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "vtable_rva_all",
+      "status": "PASS",
+      "measured": [
+        80076728
+      ],
+      "expected": [
+        80076728
+      ],
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "vtable_rva_value",
+      "status": "PASS",
+      "measured": "0x4c5dfb8",
+      "expected": "0x4c5dfb8",
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "wage_min",
+      "status": "PASS",
+      "measured": 0,
+      "expected": 0,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "wage_max",
+      "status": "PASS",
+      "measured": 3413698,
+      "expected": 3413698,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "wage_mean",
+      "status": "PASS",
+      "measured": 17331.274244109616,
+      "expected": 17331.274244109616,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "wage_median",
+      "status": "PASS",
+      "measured": 2662.0,
+      "expected": 2662.0,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "wage_zero_count",
+      "status": "PASS",
+      "measured": 57,
+      "expected": 57,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "expiry_year_histogram",
+      "status": "PASS",
+      "measured": {
+        "1900": 58,
+        "2026": 2120,
+        "2027": 4413,
+        "2028": 1565,
+        "2029": 874,
+        "2030": 546,
+        "2031": 275,
+        "2032": 27,
+        "2034": 3,
+        "2033": 7,
+        "2035": 1
+      },
+      "expected": {
+        "1900": 58,
+        "2026": 2120,
+        "2027": 4413,
+        "2028": 1565,
+        "2029": 874,
+        "2030": 546,
+        "2031": 275,
+        "2032": 27,
+        "2033": 7,
+        "2034": 3,
+        "2035": 1
+      },
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "clause_vector_present_count",
+      "status": "PASS",
+      "measured": 9776,
+      "expected": 9776,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "pool_slot_size_AGENT",
+      "status": "PASS",
+      "measured": 224,
+      "expected": 224,
+      "evidence": "[L4-动态实机闭环]+[已证伪旧结论]"
+    },
+    {
+      "name": "pool_slot_size_BASIC_CONTRACT",
+      "status": "PASS",
+      "measured": 40,
+      "expected": 40,
+      "evidence": "[L4-动态实机闭环]+[已证伪旧结论]"
+    },
+    {
+      "name": "pool_slot_size_ACTUAL_PERSON_EXTRA_CONTRACTS",
+      "status": "PASS",
+      "measured": 32,
+      "expected": 32,
+      "evidence": "[L4-动态实机闭环]+[已证伪旧结论]"
+    },
+    {
+      "name": "pool_slot_size_B_CLUB_CONTRACT",
+      "status": "PASS",
+      "measured": 104,
+      "expected": 104,
+      "evidence": "[L4-动态实机闭环]+[已证伪旧结论]"
+    },
+    {
+      "name": "legacy_used_reproduced_BASIC_CONTRACT",
+      "status": "PASS",
+      "measured": 130,
+      "expected": 130,
+      "evidence": "[已证伪旧结论]"
+    },
+    {
+      "name": "legacy_used_reproduced_AGENT",
+      "status": "PASS",
+      "measured": 130,
+      "expected": 130,
+      "evidence": "[已证伪旧结论]"
+    },
+    {
+      "name": "pe_image_base",
+      "status": "PASS",
+      "measured": "0x180000000",
+      "expected": "0x180000000",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "wage_cap_bytes",
+      "status": "PASS",
+      "measured": "0065cd1d",
+      "expected": "0065cd1d",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "wage_cap_value",
+      "status": "PASS",
+      "measured": 500000000,
+      "expected": 500000000,
+      "evidence": "[L3-静态反汇编确认]+[已证伪旧结论]"
+    },
+    {
+      "name": "renew_mul_f32",
+      "status": "PASS",
+      "measured": 1.100000023841858,
+      "expected": 1.100000023841858,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "demand_step_f32",
+      "status": "PASS",
+      "measured": 0.03999999910593033,
+      "expected": 0.03999999910593033,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "clause_kind_is_byte",
+      "status": "PASS",
+      "measured": "385806",
+      "expected": "385806",
+      "evidence": "[已证伪旧结论]"
+    },
+    {
+      "name": "clause_condition_is_u16",
+      "status": "PASS",
+      "measured": "66c74204ffff",
+      "expected": "66c74204ffff",
+      "evidence": "[已证伪旧结论]"
+    },
+    {
+      "name": "clause_kind_store_is_byte",
+      "status": "PASS",
+      "measured": "885a06",
+      "expected": "885a06",
+      "evidence": "[已证伪旧结论]"
+    },
+    {
+      "name": "clause_tag_zero",
+      "status": "PASS",
+      "measured": "c6420700",
+      "expected": "c6420700",
+      "evidence": "[已证伪旧结论]"
+    },
+    {
+      "name": "condition_mask",
+      "status": "PASS",
+      "measured": "0x3002778ef38",
+      "expected": "0x3002778ef38",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "clamp_wage_below_cap",
+      "status": "PASS",
+      "measured": 3000,
+      "expected": 3000,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "clamp_wage_at_cap",
+      "status": "PASS",
+      "measured": 500000000,
+      "expected": 500000000,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "renew_flag_zero",
+      "status": "PASS",
+      "measured": 1000,
+      "expected": 1000,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "renew_flag_one",
+      "status": "PASS",
+      "measured": 1100,
+      "expected": 1100,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "renew_f32_rounding",
+      "status": "PASS",
+      "measured": 3,
+      "expected": 3,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "deduction_tier2",
+      "status": "PASS",
+      "measured": 79,
+      "expected": 79,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "deduction_tier20",
+      "status": "PASS",
+      "measured": 799,
+      "expected": 799,
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "regression_n",
+      "status": "PASS",
+      "measured": 9889,
+      "expected": 9889,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "regression_r2",
+      "status": "PASS",
+      "measured": 0.27293596083722804,
+      "expected": 0.27293596083722804,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "regression_mae",
+      "status": "PASS",
+      "measured": 17115.89999101677,
+      "expected": 17115.89999101677,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "regression_max_error",
+      "status": "PASS",
+      "measured": 3330592.481673778,
+      "expected": 3330592.481673778,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "summary_reproducible",
+      "status": "PASS",
+      "measured": true,
+      "expected": true,
+      "evidence": "[L4-动态实机闭环]"
+    },
+    {
+      "name": "call_24136a0_from_2413ca0",
+      "status": "PASS",
+      "measured": "e8d6f9ffff",
+      "expected": "e8d6f9ffff",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "call_1ad84e0_from_dbb790",
+      "status": "PASS",
+      "measured": "e80bcdd100",
+      "expected": "e80bcdd100",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "jump_table_1ad8be0",
+      "status": "PASS",
+      "measured": "0x4f14aac",
+      "expected": "0x4f14aac",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "clause_loop_limit_0x3c",
+      "status": "PASS",
+      "measured": "4883fe3c",
+      "expected": "4883fe3c",
+      "evidence": "[L3-静态反汇编确认]"
+    }
+  ],
+  "notes": [
+    "所有 L4 数字来自本地 2026-12-09 实机抓包，未使用合成样本回测。",
+    "L3 常量/机器码由 pefile 从 game_plugin.dll 现读，未手抄。",
+    "堆外条款向量与谈判状态机未抓包，标为 [待Wave2/3动态Hook]，未伪造。"
+  ]
+}

@@ -1,0 +1,5445 @@
+{
+  "binary": {
+    "path": "bin/fm24/fm.exe",
+    "size": 491339776,
+    "image_base": "0x140000000",
+    "timestamp": "0x67ff9a80",
+    "image_size": "0x1d807000",
+    "read_ranges": {
+      ".sdata": {
+        "rva": "0x1000",
+        "offset": "0x600",
+        "size": 89644544,
+        "sha256": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03"
+      },
+      ".idata": {
+        "rva": "0x557f000",
+        "offset": "0x557e400",
+        "size": 13518848,
+        "sha256": "71c2fe7aa85f71aa28fc6aaae14f29bb92e0fc0d0df0dc213f3e4fc255b44e01"
+      },
+      ".xtls": {
+        "rva": "0x6264000",
+        "offset": "0x6262c00",
+        "size": 1040896,
+        "sha256": "a17ca08808190047ef225a08b531851dbdf0d3055eaaa80e0f17c93bb3ab5161"
+      },
+      ".xcode": {
+        "rva": "0x1d61b000",
+        "offset": "0x1d2a8200",
+        "size": 2014392,
+        "sha256": "3c54bde55a769ce3fbb0b0cbd0b744dad4cb858a73f371c6d57494c817c399fd"
+      }
+    }
+  },
+  "strings": {
+    "0x557f7ac": {
+      "name": "feeder club",
+      "refs": [
+        [
+          "0x1d55",
+          "0x1650",
+          "lea"
+        ]
+      ]
+    },
+    "0x557fc5c": {
+      "name": "news_category_colour_affiliates",
+      "refs": [
+        [
+          "0x223b",
+          "0x1650",
+          "lea"
+        ]
+      ]
+    },
+    "0x5588b4c": {
+      "name": "suggest_affiliate_loan_move",
+      "refs": [
+        [
+          "0x3d3a0",
+          "0x3ca60",
+          "lea"
+        ]
+      ]
+    },
+    "0x5588b6d": {
+      "name": "move_to_affiliate_club",
+      "refs": [
+        [
+          "0x3db68",
+          "0x3ca60",
+          "lea"
+        ]
+      ]
+    },
+    "0x559bce0": {
+      "name": "dialogs/move to affiliate dialog",
+      "refs": [
+        [
+          "0xef76c",
+          "0xef480",
+          "lea"
+        ]
+      ]
+    },
+    "0x559bdc8": {
+      "name": "MOVE_TO_AFFILIATE_DIALOG",
+      "refs": [
+        [
+          "0xf069d",
+          "0xef7b0",
+          "lea"
+        ],
+        [
+          "0xf104d",
+          "0xf1000",
+          "lea"
+        ],
+        [
+          "0x1b3666",
+          "0x199b10",
+          "lea"
+        ]
+      ]
+    },
+    "0x55b691c": {
+      "name": "CLUB_AFFILIATED_CLUBS_PANEL",
+      "refs": [
+        [
+          "0x176304",
+          "0x168a30",
+          "lea"
+        ],
+        [
+          "0x5aee0d",
+          "0x5aedc0",
+          "lea"
+        ]
+      ]
+    },
+    "0x55bdbcc": {
+      "name": "CLUB_AFFILIATE_CLUB_PROPOSAL_PANEL",
+      "refs": [
+        [
+          "0x17a418",
+          "0x168a30",
+          "lea"
+        ],
+        [
+          "0x5aecad",
+          "0x5aec60",
+          "lea"
+        ]
+      ]
+    },
+    "0x55d823c": {
+      "name": "TRANSFER_OFFER_LOAN_OPTIONS_PANEL",
+      "refs": [
+        [
+          "0x1ae664",
+          "0x199b10",
+          "lea"
+        ],
+        [
+          "0xa93cad",
+          "0xa93c60",
+          "lea"
+        ]
+      ]
+    },
+    "0x5611d5c": {
+      "name": "news_item_panels/inbox content with board takeover news",
+      "refs": [
+        [
+          "0x2a9430",
+          "0x2a93c0",
+          "lea"
+        ],
+        [
+          "0x2a9870",
+          "0x2a9800",
+          "lea"
+        ]
+      ]
+    },
+    "0x561dbb9": {
+      "name": "news_item_panels/loan contract expiring player list panel",
+      "refs": [
+        [
+          "0x2c84f3",
+          "0x2c8330",
+          "lea"
+        ]
+      ]
+    },
+    "0x562232c": {
+      "name": "FEEDER_CLUB_SELECT_TYPE_RESPONSE",
+      "refs": [
+        [
+          "0x2d689d",
+          "0x2d6850",
+          "lea"
+        ],
+        [
+          "0x41e5e97",
+          "0x41e2f00",
+          "lea"
+        ]
+      ]
+    },
+    "0x562260c": {
+      "name": "FEEDER_CLUB_REPLACEMENT_PARENT_RESPONSE",
+      "refs": [
+        [
+          "0x2d6bdd",
+          "0x2d6b90",
+          "lea"
+        ],
+        [
+          "0x41e5e03",
+          "0x41e2f00",
+          "lea"
+        ]
+      ]
+    },
+    "0x5628e2c": {
+      "name": "LOAN_MANAGER_INTERACTION_TRIGGER",
+      "refs": [
+        [
+          "0x2e5aad",
+          "0x2e5a60",
+          "lea"
+        ],
+        [
+          "0x2e61b7",
+          "0x2e5b00",
+          "lea"
+        ],
+        [
+          "0x3dad2f0",
+          "0x3dad1a0",
+          "lea"
+        ]
+      ]
+    },
+    "0x562fd8c": {
+      "name": "MLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_RESPONSE_OBJECT",
+      "refs": [
+        [
+          "0x2f732d",
+          "0x2f72e0",
+          "lea"
+        ],
+        [
+          "0x2f855f",
+          "0x2f7f50",
+          "lea"
+        ],
+        [
+          "0x41e6ec7",
+          "0x41e2f00",
+          "lea"
+        ]
+      ]
+    },
+    "0x564021c": {
+      "name": "MOVE_PLAYER_TO_AFFILIATE_RESPONSE",
+      "refs": [
+        [
+          "0x338aad",
+          "0x337150",
+          "lea"
+        ],
+        [
+          "0x3e5a760",
+          "0x3e5a610",
+          "lea"
+        ]
+      ]
+    },
+    "0x56434dc": {
+      "name": "PLAYER_REQUEST_LOAN_RECALL_RESPONSE",
+      "refs": [
+        [
+          "0x3370dd",
+          "0x337090",
+          "lea"
+        ],
+        [
+          "0x33879d",
+          "0x337150",
+          "lea"
+        ],
+        [
+          "0x41e7a57",
+          "0x41e2f00",
+          "lea"
+        ]
+      ]
+    },
+    "0x565fbe8": {
+      "name": "club info transfer embargo",
+      "refs": []
+    },
+    "0x56a1557": {
+      "name": "dont_colour_feeder_club",
+      "refs": [
+        [
+          "0x4e430e",
+          "0x4e42f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x56bfc30": {
+      "name": "club/club affiliate club proposal panel",
+      "refs": [
+        [
+          "0x59994d",
+          "0x599600",
+          "lea"
+        ]
+      ]
+    },
+    "0x56bfc58": {
+      "name": "club/affiliated club item panel",
+      "refs": [
+        [
+          "0x59a042",
+          "0x599f40",
+          "lea"
+        ],
+        [
+          "0x59a1fa",
+          "0x599f40",
+          "lea"
+        ],
+        [
+          "0x59e8fb",
+          "0x59e640",
+          "lea"
+        ]
+      ]
+    },
+    "0x56bff20": {
+      "name": "club/club affiliated clubs panel",
+      "refs": [
+        [
+          "0x59c36a",
+          "0x59c0d0",
+          "lea"
+        ]
+      ]
+    },
+    "0x56c4ae9": {
+      "name": "FEEDER_CLUB_TEMP_LINK",
+      "refs": [
+        [
+          "0x59bfca",
+          "0x59bf50",
+          "lea"
+        ],
+        [
+          "0x59c086",
+          "0x59c000",
+          "lea"
+        ],
+        [
+          "0x3041e21",
+          "0x3041db0",
+          "lea"
+        ],
+        [
+          "0x3043134",
+          "0x3042d60",
+          "lea"
+        ],
+        [
+          "0x304347b",
+          "0x3042d60",
+          "lea"
+        ],
+        [
+          "0x30447aa",
+          "0x30442b0",
+          "lea"
+        ],
+        [
+          "0x3044967",
+          "0x3044840",
+          "lea"
+        ],
+        [
+          "0x32b7026",
+          "0x32b6010",
+          "lea"
+        ],
+        [
+          "0x32ba08b",
+          "0x32b9180",
+          "lea"
+        ],
+        [
+          "0x32baba1",
+          "0x32ba2d0",
+          "lea"
+        ],
+        [
+          "0x32c6d57",
+          "0x32c6c20",
+          "lea"
+        ],
+        [
+          "0x3d552ea",
+          "0x3d54fa0",
+          "lea"
+        ],
+        [
+          "0x3d55701",
+          "0x3d55690",
+          "lea"
+        ],
+        [
+          "0x3d5bc4f",
+          "0x3d5bb10",
+          "lea"
+        ]
+      ]
+    },
+    "0x56c7894": {
+      "name": "news_category_text_colour_affiliates",
+      "refs": []
+    },
+    "0x575be20": {
+      "name": "player/transfer offer loan options panel",
+      "refs": [
+        [
+          "0xa6e7d4",
+          "0xa6e620",
+          "lea"
+        ]
+      ]
+    },
+    "0x57a66d9": {
+      "name": "photos/website articles/affiliate",
+      "refs": [
+        [
+          "0xd3802e",
+          "0xd37f20",
+          "lea"
+        ]
+      ]
+    },
+    "0x57e5aa3": {
+      "name": "widgets/edit/club affiliates only edit",
+      "refs": [
+        [
+          "0xf185df",
+          "0xf17480",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a25c21": {
+      "name": "affiliate_clubs",
+      "refs": []
+    },
+    "0x5a25d5f": {
+      "name": "loan_fee",
+      "refs": []
+    },
+    "0x5a47c62": {
+      "name": "loans_from_affiliate_clubs_where_players_go_loan_only",
+      "refs": []
+    },
+    "0x5a47e02": {
+      "name": "max_players_on_loan_at_one_time_excluding_affiliate_loans",
+      "refs": []
+    },
+    "0x5a4811a": {
+      "name": "max_players_on_loan_from_affiliate_club_where_players_go_on_loan",
+      "refs": []
+    },
+    "0x5a51ee3": {
+      "name": ":club_link_type",
+      "refs": []
+    },
+    "0x5a544ed": {
+      "name": "sugar_daddy",
+      "refs": [
+        [
+          "0x22970d1",
+          "0x2296e70",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a54928": {
+      "name": "CLUB_LINK",
+      "refs": [
+        [
+          "0x22dbbec",
+          "0x22db610",
+          "lea"
+        ],
+        [
+          "0x23e6656",
+          "0x23e63a0",
+          "lea"
+        ],
+        [
+          "0x48b3a14",
+          "0x48b36e0",
+          "lea"
+        ],
+        [
+          "0x48b3d34",
+          "0x48b3c70",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a559df": {
+      "name": "NEW_CLUB_LINK",
+      "refs": [
+        [
+          "0x2304e97",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55acf": {
+      "name": "FFP_BOARD_TAKEOVER",
+      "refs": [
+        [
+          "0x2305143",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55d13": {
+      "name": "TRANSFER_EMBARGO_AGE_RESTRICTION",
+      "refs": [
+        [
+          "0x2305714",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55d34": {
+      "name": "TRANSFER_EMBARGO",
+      "refs": [
+        [
+          "0x230574d",
+          "0x23046f0",
+          "lea"
+        ],
+        [
+          "0x293258c",
+          "0x2932140",
+          "lea"
+        ],
+        [
+          "0x2932a38",
+          "0x2932770",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55dec": {
+      "name": "BOARD_TAKEOVER",
+      "refs": [
+        [
+          "0x230597d",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55dfb": {
+      "name": "NO_RICH_INDIVIDUAL_TAKEOVER",
+      "refs": [
+        [
+          "0x23059b6",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55e17": {
+      "name": "NO_CONSORTIUM_TAKEOVER",
+      "refs": [
+        [
+          "0x23059ef",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55e2e": {
+      "name": "NO_PLC_TAKEOVER",
+      "refs": [
+        [
+          "0x2305a28",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55e3e": {
+      "name": "NO_FANS_TRUST_TAKEOVER",
+      "refs": [
+        [
+          "0x2305a61",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a55e55": {
+      "name": "NO_LOCAL_BUSINESSMAN_TAKEOVER",
+      "refs": [
+        [
+          "0x2305a9a",
+          "0x23046f0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a566c7": {
+      "name": "INVALID EDT: ATTACHED_PLAYER_TRANSFER_EMBARGO, CAN BE REMOVED NOW",
+      "refs": [
+        [
+          "0x2312c78",
+          "0x2312c20",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a5674b": {
+      "name": "INVALID EDT: TRANSFER_EMBARGO_AGE_RESTRICTION, CAN BE REMOVED NOW",
+      "refs": [
+        [
+          "0x2312f58",
+          "0x2312f00",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a577fc": {
+      "name": "FUTURE_BOARD_TAKEOVER",
+      "refs": [
+        [
+          "0x2318a96",
+          "0x23183d0",
+          "lea"
+        ],
+        [
+          "0x2318b06",
+          "0x23183d0",
+          "lea"
+        ],
+        [
+          "0x232a1d4",
+          "0x232a160",
+          "lea"
+        ],
+        [
+          "0x25e55e4",
+          "0x25e4d90",
+          "lea"
+        ],
+        [
+          "0x499559b",
+          "0x49954d0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a5874c": {
+      "name": "LOAN_CONTRACT",
+      "refs": [
+        [
+          "0x2341c93",
+          "0x2341640",
+          "lea"
+        ],
+        [
+          "0x3a1e051",
+          "0x3a1db80",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a5cf19": {
+      "name": "ignore_minor_affiliated_teams",
+      "refs": [
+        [
+          "0x2431264",
+          "0x242c670",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a5cf37": {
+      "name": "ignore_affiliated_teams_with_same_board_as_main",
+      "refs": [
+        [
+          "0x2431281",
+          "0x242c670",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a5d8ca": {
+      "name": "loan_contract_end_month",
+      "refs": [
+        [
+          "0x2431f14",
+          "0x242c670",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a5ee5b": {
+      "name": "min_age_for_loan_contract",
+      "refs": [
+        [
+          "0x2433735",
+          "0x242c670",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a7ddfc": {
+      "name": "ALREADY_MADE_A_LOAN_OFFER_FOR_ANOTHER_PLAYER",
+      "refs": [
+        [
+          "0x29325b0",
+          "0x2932140",
+          "lea"
+        ],
+        [
+          "0x2932a4c",
+          "0x2932770",
+          "lea"
+        ]
+      ]
+    },
+    "0x5a86860": {
+      "name": "LOAN_OFFER",
+      "refs": [
+        [
+          "0x2a04dfb",
+          "0x2a04770",
+          "lea"
+        ],
+        [
+          "0x2a1361b",
+          "0x2a133f0",
+          "lea"
+        ],
+        [
+          "0x3099682",
+          "0x30981b0",
+          "lea"
+        ],
+        [
+          "0x32bda30",
+          "0x32bd360",
+          "lea"
+        ],
+        [
+          "0x364e2ef",
+          "0x364df00",
+          "lea"
+        ],
+        [
+          "0x395ac51",
+          "0x3954c90",
+          "lea"
+        ],
+        [
+          "0x396d935",
+          "0x396a7e0",
+          "lea"
+        ],
+        [
+          "0x39cdd37",
+          "0x39cd950",
+          "lea"
+        ],
+        [
+          "0x39e9471",
+          "0x39e7b00",
+          "lea"
+        ],
+        [
+          "0x3a04000",
+          "0x3a02280",
+          "lea"
+        ],
+        [
+          "0x3a1943e",
+          "0x3a190a0",
+          "lea"
+        ],
+        [
+          "0x3a3fb51",
+          "0x3a38fd0",
+          "lea"
+        ],
+        [
+          "0x3a646aa",
+          "0x3a63190",
+          "lea"
+        ],
+        [
+          "0x3a68464",
+          "0x3a67fd0",
+          "lea"
+        ],
+        [
+          "0x4d78dd0",
+          "0x4d78870",
+          "lea"
+        ],
+        [
+          "0x50e93aa",
+          "0x50e8430",
+          "lea"
+        ]
+      ]
+    },
+    "0x5aa6ff1": {
+      "name": "last_enable_managed_takeover",
+      "refs": [
+        [
+          "0x2d3af34",
+          "0x2d3aab0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5ab8d67": {
+      "name": "icons/16px/affiliate",
+      "refs": []
+    },
+    "0x5ac0a76": {
+      "name": "SETTING_UP_BOARD_TAKEOVER_MANAGER",
+      "refs": []
+    },
+    "0x5ac29c5": {
+      "name": "allow_takeover_of_managed_teams",
+      "refs": [
+        [
+          "0x31d3c4b",
+          "0x31d2cf0",
+          "lea"
+        ]
+      ]
+    },
+    "0x5ad1c68": {
+      "name": "FEEDER_CLUB_MANAGER_patch_club_link_relevant_transfer_dates",
+      "refs": []
+    },
+    "0x5ad1d74": {
+      "name": "FEEDER_CLUBS",
+      "refs": []
+    },
+    "0x5b033ac": {
+      "name": "PROCESSING_MINIMUM_LOAN_PLAYERS_TO_BE_SENT_TO_AFFILIATES",
+      "refs": []
+    },
+    "0x5b0843b": {
+      "name": "TRANSFER_MANAGER_patch_old_save_games_unwanted_loan_fees",
+      "refs": []
+    },
+    "0x5c0fe9e": {
+      "name": "[%person#author-I] don't even know why we're under a transfer embargo.",
+      "refs": [
+        [
+          "0x417d723",
+          "0x4178f40",
+          "lea"
+        ]
+      ]
+    },
+    "0x5c4fe93": {
+      "name": "loan_players_in_squad_excluding_affiliate_loans",
+      "refs": []
+    },
+    "0x5c6104b": {
+      "name": "place_affiliated_teams_together",
+      "refs": []
+    },
+    "0x5c87aa8": {
+      "name": "PROCESSING_BOARD_TAKEOVERS",
+      "refs": []
+    },
+    "0x5c87ac3": {
+      "name": "BOARD_TAKEOVERS",
+      "refs": []
+    },
+    "0x5c87ad3": {
+      "name": "GETTING_CANDIDATE_FOR_TAKEOVER",
+      "refs": []
+    },
+    "0x5d2116c": {
+      "name": "Looks like [%team#1-short] could be the subject of a takeover bid from a mystery foreign tycoon with money to burn. Could they be about to get even richer?",
+      "refs": [
+        [
+          "0x5207c02",
+          "0x5207a10",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d212cb": {
+      "name": "[%team#1-short] supporters, how do you feel about the takeover rumours suggesting your club could be changing hands to another wealthy owner?",
+      "refs": [
+        [
+          "0x520826c",
+          "0x5207a10",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2192b": {
+      "name": "[%team#1-short] fans - get to know [%person#2]. [%person#2-He]'s reportedly in takeover talks.",
+      "refs": [
+        [
+          "0x520c99b",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2198a": {
+      "name": "[%person#2] is being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway.",
+      "refs": [
+        [
+          "0x520d12e",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d219fa": {
+      "name": "[%team#1-short]{s} future is now believed to be in the hands of [%person#2] following recent takeover talks.",
+      "refs": [
+        [
+          "0x520d21a",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d21a67": {
+      "name": "[%person#2]{s} [%cash#1-roundlarge] takeover bid at [%team#1-short] is something to keep an eye on.",
+      "refs": [
+        [
+          "0x520cdcb",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d21acb": {
+      "name": "Are [%team#1-short] set for a takeover? Let us know what you think!",
+      "refs": [
+        [
+          "0x520cc05",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d186",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d29b",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d2af",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d32f",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d6db",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d9c8",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d21d19": {
+      "name": "[%person#author-I]'ll have more on this takeover story as it develops.",
+      "refs": [
+        [
+          "0x520c511",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520ca30",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520cefb",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520cffe",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d8c2",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d8d6",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d21d60": {
+      "name": "There's nothing quite like a takeover to get the fans talking.",
+      "refs": [
+        [
+          "0x520c525",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d36b",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520d3c3",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520db6e",
+          "0x520a330",
+          "lea"
+        ],
+        [
+          "0x520db82",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2208a": {
+      "name": "[%team#1-short] fans - get to know [%person#2]. [%person#2-He]'s reportedly in takeover talks through his [%city#1]-based consortium, and there is also interest from [%person#3].",
+      "refs": [
+        [
+          "0x520dcca",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2213d": {
+      "name": "[%person#2] and [%person#3] are being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway with both.",
+      "refs": [
+        [
+          "0x520e08a",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d22247": {
+      "name": "[%person#2]{s} [%cash#1-roundlarge] takeover bid at [%team#1-short] is something to keep an eye on. The [%city#1]-based consortium are up against a rival offer from [%person#3].",
+      "refs": [
+        [
+          "0x520dea7",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d227a2": {
+      "name": "[%team#1-short] fans - get to know [%person#2], [%person#3] and [%person#4]. They are each reportedly in takeover talks.",
+      "refs": [
+        [
+          "0x520e8d1",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2281b": {
+      "name": "[%person#2], [%person#3] and [%person#4] are being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway with all three.",
+      "refs": [
+        [
+          "0x520e95f",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d22e5c": {
+      "name": "[%team#1-short] fans - get to know [%person#2]. [%person#2-He]'s reportedly in takeover talks through his [%city#1]-based consortium.",
+      "refs": [
+        [
+          "0x520d703",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d22ee2": {
+      "name": "[%person#2] is being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway with the [%city#1]-based consortium.",
+      "refs": [
+        [
+          "0x520d963",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d22f76": {
+      "name": "[%team#1-short]{s} future is now believed to be in the hands of [%person#2] following recent takeover talks with the [%city#1]-based consortium.",
+      "refs": [
+        [
+          "0x520d9a0",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d23007": {
+      "name": "[%person#2]{s} [%cash#1-roundlarge] takeover bid at [%team#1-short] is something to keep an eye on. The [%city#1]-based consortium are serious bidders.",
+      "refs": [
+        [
+          "0x520d80c",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d232db": {
+      "name": "[%team#1-short] supporters: get to know [%person#2]. [%person#2-He]'s reportedly in takeover talks through the fans' trust.",
+      "refs": [
+        [
+          "0x520c8dd",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d23357": {
+      "name": "[%person#2] is being increasingly linked with a fans' trust takeover at [%team#1-short].",
+      "refs": [
+        [
+          "0x520d056",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d233b0": {
+      "name": "[%team#1-short]{s} future is now believed to be in the hands of [%person#2] following recent takeover talks with the fans' trust.",
+      "refs": [
+        [
+          "0x520d0ae",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d23432": {
+      "name": "[%person#2]{s} takeover bid at [%team#1-short] is something to keep an eye on. The fans' trust is believed to be a popular option.",
+      "refs": [
+        [
+          "0x520cc86",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d23ff3": {
+      "name": "[%team#1-short] fans - get to know local business owner [%person#2]. [%person#2-He]'s reportedly in takeover talks.",
+      "refs": [
+        [
+          "0x520cbf1",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d24067": {
+      "name": "Local business owner [%person#2] is being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway.",
+      "refs": [
+        [
+          "0x520d307",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d240ec": {
+      "name": "[%team#1-short]{s} future is now believed to be in the hands of local business owner [%person#2] following recent takeover talks.",
+      "refs": [
+        [
+          "0x520d31b",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2416e": {
+      "name": "Local business owner [%person#2]{s} [%cash#1-roundlarge] takeover bid at [%team#1-short] is something to keep an eye on.",
+      "refs": [
+        [
+          "0x520d1de",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d24363": {
+      "name": "[%person#2] is being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway for a promotion from within.",
+      "refs": [
+        [
+          "0x520d11a",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2447a": {
+      "name": "[%person#2]{s} takeover bid at [%team#1-short] is something to keep an eye on.",
+      "refs": [
+        [
+          "0x520cdb7",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d24694": {
+      "name": "[%person#2] is being increasingly linked with a takeover at [%team#1-short]. Talks are believed to be underway with the [%nation#1-nationality] investor.",
+      "refs": [
+        [
+          "0x520cb8a",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d2472e": {
+      "name": "[%team#1-short]{s} future is now believed to be in the hands of [%nation#1-nationality] investor [%person#2] following recent takeover talks.",
+      "refs": [
+        [
+          "0x520cbdd",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d247bc": {
+      "name": "[%person#2]{s} [%cash#1-roundlarge] takeover bid at [%team#1-short] is something to keep an eye on. He has considerable wealth.",
+      "refs": [
+        [
+          "0x520c94a",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d248a9": {
+      "name": "There's nothing quite like a big-money takeover to get the fans talking.",
+      "refs": [
+        [
+          "0x520d343",
+          "0x520a330",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d3a6ce": {
+      "name": "Plenty of better loan options out there.",
+      "refs": [
+        [
+          "0x5481a1d",
+          "0x547cf40",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d3ae54": {
+      "name": "Now that our loan offer has been turned down can we forget about [%male#1-surname]?",
+      "refs": [
+        [
+          "0x5481dd5",
+          "0x547cf40",
+          "lea"
+        ],
+        [
+          "0x5482558",
+          "0x547cf40",
+          "lea"
+        ]
+      ]
+    },
+    "0x5d3b70a": {
+      "name": "[%person#author-I] think he's worth the trouble of an improved loan offer.",
+      "refs": [
+        [
+          "0x5482bb8",
+          "0x547cf40",
+          "lea"
+        ]
+      ]
+    }
+  },
+  "types": {
+    ".?AVCLUB_AFFILIATED_CLUB_LINK_ACTION_UI@@": {
+      "descriptor": "0x6264620",
+      "tables": [
+        {
+          "td": "0x6264620",
+          "col": "0x55839b0",
+          "vtable": "0x5583998",
+          "this_offset": 0,
+          "slots": [
+            "0x17380",
+            "0x173a0",
+            "0x175c0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVCLUB_REQUEST_AFFILIATE_LINK_ACTION_UI@@": {
+      "descriptor": "0x6264f40",
+      "tables": [
+        {
+          "td": "0x6264f40",
+          "col": "0x5584fe0",
+          "vtable": "0x5584f98",
+          "this_offset": 0,
+          "slots": [
+            "0x1d5e0",
+            "0x1c580",
+            "0x1c5f0",
+            "0x1c690",
+            "0x1c7d0",
+            "0x1d600",
+            "0x1d690",
+            "0x1d6f0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVMOVE_PLAYERS_TO_AFFILIATES_ACTION_UI@@": {
+      "descriptor": "0x6266910",
+      "tables": [
+        {
+          "td": "0x6266910",
+          "col": "0x5588ab0",
+          "vtable": "0x5588a98",
+          "this_offset": 0,
+          "slots": [
+            "0x3c5a0",
+            "0x3c5c0",
+            "0x3ca30"
+          ],
+          "refs": [
+            [
+              "0x6096b",
+              "0x5fe50",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMOVE_PLAYERS_TO_AFFILIATES_ACTION_BASE_UI@@": {
+      "descriptor": "0x6266950",
+      "tables": []
+    },
+    ".?AVMOVE_TO_CHILD_TEAM_AFFILIATE_ACTION_UI@@": {
+      "descriptor": "0x6266990",
+      "tables": [
+        {
+          "td": "0x6266990",
+          "col": "0x5588bb0",
+          "vtable": "0x5588b98",
+          "this_offset": 0,
+          "slots": [
+            "0x3df00",
+            "0x3df20",
+            "0x3ca30"
+          ],
+          "refs": [
+            [
+              "0x60996",
+              "0x5fe50",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMOVE_TO_AFFILIATE_DIALOG@@": {
+      "descriptor": "0x626b360",
+      "tables": [
+        {
+          "td": "0x626b360",
+          "col": "0x559bd10",
+          "vtable": "0x559bae8",
+          "this_offset": 0,
+          "slots": [
+            "0xf0f40",
+            "0x6b230",
+            "0x6b240",
+            "0x6b250",
+            "0x109b2d0",
+            "0xf0820",
+            "0x11fc300",
+            "0x11f5240",
+            "0x6b260",
+            "0x109bb60",
+            "0x6b270",
+            "0xb08a0",
+            "0x11fe030",
+            "0x1098e60",
+            "0x11fb330",
+            "0x11fb380",
+            "0x109b710",
+            "0x11fb760",
+            "0x11fbf20",
+            "0x109b6c0",
+            "0x11fb720",
+            "0x11fb750",
+            "0x10983c0",
+            "0x10985f0",
+            "0x1098940",
+            "0x109a5e0",
+            "0x1098900",
+            "0x109bbb0",
+            "0xb08b0",
+            "0x6b2d0",
+            "0x6b2e0",
+            "0x6b2f0",
+            "0x6b300",
+            "0x6b310",
+            "0x1099a30",
+            "0x10989a0",
+            "0x1099000",
+            "0x10998d0",
+            "0x10995f0",
+            "0x10996d0",
+            "0x109b260",
+            "0x109afa0",
+            "0xb08c0",
+            "0x1098510",
+            "0x10ab8c0",
+            "0x10aa990",
+            "0x10ab1a0",
+            "0x10ab3a0"
+          ],
+          "refs": [
+            [
+              "0xef48f",
+              "0xef480",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x626b360",
+          "col": "0x559bd90",
+          "vtable": "0x559bc78",
+          "this_offset": 56,
+          "slots": [
+            "0xf0f80",
+            "0x19071d0",
+            "0x10a9580",
+            "0x10a8db0"
+          ],
+          "refs": [
+            [
+              "0xef49d",
+              "0xef480",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x626b360",
+          "col": "0x559bdb0",
+          "vtable": "0x559bca8",
+          "this_offset": 64,
+          "slots": [
+            "0xf0fc0",
+            "0xf1000",
+            "0x1906660",
+            "0x1906860",
+            "0x11fc2e0",
+            "0x6b460",
+            "0x11f4f40"
+          ],
+          "refs": [
+            [
+              "0xef4a8",
+              "0xef480",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VMOVE_TO_AFFILIATE_DIALOG@@@sicore@@": {
+      "descriptor": "0x626b390",
+      "tables": [
+        {
+          "td": "0x626b390",
+          "col": "0x559be10",
+          "vtable": "0x559bdf8",
+          "this_offset": 0,
+          "slots": [
+            "0xf10b0",
+            "0xf10e0",
+            "0xf1120"
+          ],
+          "refs": [
+            [
+              "0xf06b4",
+              "0xef7b0",
+              "lea"
+            ],
+            [
+              "0xf1064",
+              "0xf1000",
+              "lea"
+            ],
+            [
+              "0x1b367d",
+              "0x199b10",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VCLUB_AFFILIATED_CLUBS_PANEL@@@sicore@@": {
+      "descriptor": "0x6273c70",
+      "tables": [
+        {
+          "td": "0x6273c70",
+          "col": "0x55b6960",
+          "vtable": "0x55b6948",
+          "this_offset": 0,
+          "slots": [
+            "0x1897e0",
+            "0x189810",
+            "0x189850"
+          ],
+          "refs": [
+            [
+              "0x17631b",
+              "0x168a30",
+              "lea"
+            ],
+            [
+              "0x5aee24",
+              "0x5aedc0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VCLUB_AFFILIATE_CLUB_PROPOSAL_PANEL@@@sicore@@": {
+      "descriptor": "0x6277710",
+      "tables": [
+        {
+          "td": "0x6277710",
+          "col": "0x55bdc10",
+          "vtable": "0x55bdbf8",
+          "this_offset": 0,
+          "slots": [
+            "0x18fa90",
+            "0x18fac0",
+            "0x18fb00"
+          ],
+          "refs": [
+            [
+              "0x17a42f",
+              "0x168a30",
+              "lea"
+            ],
+            [
+              "0x5aecc4",
+              "0x5aec60",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VTRANSFER_OFFER_LOAN_OPTIONS_PANEL@@@sicore@@": {
+      "descriptor": "0x62832b0",
+      "tables": [
+        {
+          "td": "0x62832b0",
+          "col": "0x55d8280",
+          "vtable": "0x55d8268",
+          "this_offset": 0,
+          "slots": [
+            "0x1cf7f0",
+            "0x1cf820",
+            "0x1cf860"
+          ],
+          "refs": [
+            [
+              "0x1ae67b",
+              "0x199b10",
+              "lea"
+            ],
+            [
+              "0xa93cc4",
+              "0xa93c60",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_RUMOUR_MILL_NEWS_UI@@": {
+      "descriptor": "0x629bbb0",
+      "tables": [
+        {
+          "td": "0x629bbb0",
+          "col": "0x5611cc0",
+          "vtable": "0x5611c68",
+          "this_offset": 0,
+          "slots": [
+            "0x2a9300",
+            "0x2a9320",
+            "0x2a9330",
+            "0x2a9340",
+            "0x2a9350",
+            "0x2a9360",
+            "0x2a9370",
+            "0x2a93a0",
+            "0x2a93b0",
+            "0x2a93c0",
+            "0x2a95f0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VBOARD_TAKEOVER_RUMOUR_MILL_NEWS@@@news_ui@@": {
+      "descriptor": "0x629bbf0",
+      "tables": []
+    },
+    ".?AVBOARD_TAKEOVER_IN_TALKS_NEWS_UI@@": {
+      "descriptor": "0x629bc50",
+      "tables": [
+        {
+          "td": "0x629bc50",
+          "col": "0x5611e00",
+          "vtable": "0x5611da8",
+          "this_offset": 0,
+          "slots": [
+            "0x2a9610",
+            "0x2a9630",
+            "0x2a9640",
+            "0x2a9650",
+            "0x2a9660",
+            "0x2a9670",
+            "0x2a9680",
+            "0x2a96b0",
+            "0x2a96c0",
+            "0x2a96d0",
+            "0x2a96e0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VBOARD_TAKEOVER_IN_TALKS_NEWS@@@news_ui@@": {
+      "descriptor": "0x629bc90",
+      "tables": []
+    },
+    ".?AVBOARD_TAKEOVER_TALKS_PROGRESS_NEWS_UI@@": {
+      "descriptor": "0x629bcf0",
+      "tables": [
+        {
+          "td": "0x629bcf0",
+          "col": "0x5611f00",
+          "vtable": "0x5611ea8",
+          "this_offset": 0,
+          "slots": [
+            "0x2a9730",
+            "0x2a9750",
+            "0x2a9760",
+            "0x2a9770",
+            "0x2a9780",
+            "0x2a9790",
+            "0x2a97a0",
+            "0x2a97e0",
+            "0x2a97f0",
+            "0x2a9800",
+            "0x2a9a70"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VBOARD_TAKEOVER_TALKS_PROGRESS_NEWS@@@news_ui@@": {
+      "descriptor": "0x629bd30",
+      "tables": []
+    },
+    ".?AVBOARD_TAKEOVER_NEW_CHAIRMAN_NEWS_UI@@": {
+      "descriptor": "0x629bd90",
+      "tables": [
+        {
+          "td": "0x629bd90",
+          "col": "0x5612000",
+          "vtable": "0x5611fa8",
+          "this_offset": 0,
+          "slots": [
+            "0x2a9a80",
+            "0x2a9aa0",
+            "0x2a9ab0",
+            "0x2a9ac0",
+            "0x2a9ad0",
+            "0x2a9ae0",
+            "0x2a9af0",
+            "0x2a9b20",
+            "0x2a9b30",
+            "0x2a9b40",
+            "0x2a9b50"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VBOARD_TAKEOVER_NEW_CHAIRMAN_NEWS@@@news_ui@@": {
+      "descriptor": "0x629bdd0",
+      "tables": []
+    },
+    ".?AVTRANSFER_EMBARGO_NEWS_UI@@": {
+      "descriptor": "0x629c8b0",
+      "tables": [
+        {
+          "td": "0x629c8b0",
+          "col": "0x5613320",
+          "vtable": "0x56132c8",
+          "this_offset": 0,
+          "slots": [
+            "0x2ad5f0",
+            "0x2ad610",
+            "0x2ad620",
+            "0x2ad630",
+            "0x2ad640",
+            "0x2ad650",
+            "0x2ad660",
+            "0x2ad690",
+            "0x2ad6a0",
+            "0x2ad6b0",
+            "0x2ad6c0"
+          ],
+          "refs": [
+            [
+              "0x2af93e",
+              "0x2af7b0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VTRANSFER_EMBARGO_NEWS@@@news_ui@@": {
+      "descriptor": "0x629c8e0",
+      "tables": []
+    },
+    ".?AVSUGAR_DADDY_WITHDRAWS_FUNDING_NEWS_UI@@": {
+      "descriptor": "0x629c9d0",
+      "tables": [
+        {
+          "td": "0x629c9d0",
+          "col": "0x5613520",
+          "vtable": "0x56134c8",
+          "this_offset": 0,
+          "slots": [
+            "0x2ad830",
+            "0x2ad850",
+            "0x2ad860",
+            "0x2ad870",
+            "0x2ad880",
+            "0x2ad890",
+            "0x2ad8a0",
+            "0x2ad8d0",
+            "0x2ad8e0",
+            "0x2ad8f0",
+            "0x2ad900"
+          ],
+          "refs": [
+            [
+              "0x2af992",
+              "0x2af7b0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VSUGAR_DADDY_WITHDRAWS_FUNDING_NEWS@@@news_ui@@": {
+      "descriptor": "0x629ca10",
+      "tables": []
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VAPPLY_FOR_WORK_PERMIT_RESPONSE_OBJECT@@VLOAN_CONTRACT_EXPIRES_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a2b70",
+      "tables": []
+    },
+    ".?AV?$SPECIFIC_NEWS_ITEM_RESPONSE_OBJECT@VLOAN_CONTRACT_EXPIRES_NEWS@@@db@@": {
+      "descriptor": "0x62a2c90",
+      "tables": []
+    },
+    ".?AVLOAN_CONTRACT_EXPIRES_NEWS_ITEM_UI@@": {
+      "descriptor": "0x62a2cf0",
+      "tables": [
+        {
+          "td": "0x62a2cf0",
+          "col": "0x561d9f0",
+          "vtable": "0x561d998",
+          "this_offset": 0,
+          "slots": [
+            "0x2c7ea0",
+            "0x2c7ec0",
+            "0x2c7ed0",
+            "0x2c7ee0",
+            "0x2c7ef0",
+            "0x2c7f00",
+            "0x2c7f10",
+            "0x2c7f40",
+            "0x2c7f50",
+            "0x2c7f60",
+            "0x2c81e0"
+          ],
+          "refs": [
+            [
+              "0x2cfd84",
+              "0x2cfc50",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VLOAN_CONTRACT_EXPIRES_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a2d30",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_BOARD_RESPONSE_NEWS_UI@@": {
+      "descriptor": "0x62a54f0",
+      "tables": [
+        {
+          "td": "0x62a54f0",
+          "col": "0x5621c00",
+          "vtable": "0x5621ba8",
+          "this_offset": 0,
+          "slots": [
+            "0x2d5d90",
+            "0x2d5db0",
+            "0x2d5dc0",
+            "0x2d5dd0",
+            "0x2d5de0",
+            "0x2d5df0",
+            "0x2d5e00",
+            "0x2d5e10",
+            "0x2d5e20",
+            "0x2d5e30",
+            "0x2d5e40"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VFEEDER_CLUB_BOARD_RESPONSE_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a5530",
+      "tables": []
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VMAKE_FEEDER_RECOMMENDATION_RESPONSE@@VFEEDER_CLUB_BOARD_RESPONSE_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a55d0",
+      "tables": []
+    },
+    ".?AV?$SPECIFIC_NEWS_ITEM_RESPONSE_OBJECT@VFEEDER_CLUB_BOARD_RESPONSE_NEWS@@@db@@": {
+      "descriptor": "0x62a5700",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_NEW_LINK_ANNOUNCED_NEWS_UI@@": {
+      "descriptor": "0x62a5770",
+      "tables": [
+        {
+          "td": "0x62a5770",
+          "col": "0x5621fc0",
+          "vtable": "0x5621f88",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6200",
+            "0x2d6220",
+            "0x2c53a0",
+            "0x2c53b0",
+            "0x305040",
+            "0x2d6250"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_NEWS_ITEM_UI@@": {
+      "descriptor": "0x62a57b0",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_TERMINATION_NEWS_UI@@": {
+      "descriptor": "0x62a57e0",
+      "tables": [
+        {
+          "td": "0x62a57e0",
+          "col": "0x56220c0",
+          "vtable": "0x5622068",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6290",
+            "0x2d62b0",
+            "0x2d62c0",
+            "0x2d62d0",
+            "0x2d62e0",
+            "0x2d62f0",
+            "0x2d6300",
+            "0x2d6330",
+            "0x2d6340",
+            "0x2d6350",
+            "0x2d6360"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VFEEDER_CLUB_TERMINATION_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a5820",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_SWAP_NEWS_UI@@": {
+      "descriptor": "0x62a5880",
+      "tables": [
+        {
+          "td": "0x62a5880",
+          "col": "0x56221c0",
+          "vtable": "0x5622168",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6370",
+            "0x2d6390",
+            "0x2d63a0",
+            "0x2d63b0",
+            "0x2d63c0",
+            "0x2d63d0",
+            "0x2d63e0",
+            "0x2d6410",
+            "0x2d6420",
+            "0x2d6430",
+            "0x2d6440"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_ITEM_UI_SPECIFIC@VFEEDER_CLUB_SWAP_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a58b0",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_SELECT_TYPE_RESPONSE_UI@@": {
+      "descriptor": "0x62a5900",
+      "tables": [
+        {
+          "td": "0x62a5900",
+          "col": "0x5622290",
+          "vtable": "0x5622268",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6450",
+            "0x2d6470",
+            "0x2d6480",
+            "0x2d6490",
+            "0x2d6610"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VFEEDER_CLUB_SELECT_TYPE_RESPONSE@@VFEEDER_CLUB_SELECT_TYPE_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a5940",
+      "tables": []
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VFEEDER_CLUB_SELECT_TYPE_RESPONSE@@@sicore@@": {
+      "descriptor": "0x62a59c0",
+      "tables": [
+        {
+          "td": "0x62a59c0",
+          "col": "0x5622370",
+          "vtable": "0x5622358",
+          "this_offset": 0,
+          "slots": [
+            "0x2d67a0",
+            "0x2d67d0",
+            "0x2d6820"
+          ],
+          "refs": [
+            [
+              "0x2d68b4",
+              "0x2d6850",
+              "lea"
+            ],
+            [
+              "0x41e5eb1",
+              "0x41e2f00",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_SELECT_TYPE_RESPONSE@@": {
+      "descriptor": "0x62a5a20",
+      "tables": [
+        {
+          "td": "0x62a5a20",
+          "col": "0x5622490",
+          "vtable": "0x56223d8",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6830",
+            "0x2d6850",
+            "0x264d2c0",
+            "0x264d330",
+            "0x19061b0",
+            "0x1906290",
+            "0x1906420",
+            "0x2d68f0",
+            "0x2d6900",
+            "0x2d6910",
+            "0x2a6f70",
+            "0x2d6920",
+            "0x2d6930",
+            "0x2a6fa0",
+            "0x3d5b5a0",
+            "0x3d5b540",
+            "0x2a6fb0",
+            "0x2d6940",
+            "0x3d5b1f0",
+            "0x3d5b260",
+            "0x3d5b530",
+            "0x2d6950"
+          ],
+          "refs": [
+            [
+              "0x2d67f0",
+              "0x2d67d0",
+              "lea"
+            ],
+            [
+              "0x33d0260",
+              "0x33d0120",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$SPECIFIC_NEWS_ITEM_RESPONSE_OBJECT@VFEEDER_CLUB_SELECT_TYPE_NEWS@@@db@@": {
+      "descriptor": "0x62a5a60",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_REPLACEMENT_PARENT_RESPONSE_UI@@": {
+      "descriptor": "0x62a5ac0",
+      "tables": [
+        {
+          "td": "0x62a5ac0",
+          "col": "0x5622570",
+          "vtable": "0x5622548",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6960",
+            "0x2d6980",
+            "0x2d6990",
+            "0x2d69a0",
+            "0x2d6ad0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VFEEDER_CLUB_REPLACEMENT_PARENT_RESPONSE@@VFEEDER_CLUB_REPLACEMENT_PARENT_NEWS@@@news_ui@@": {
+      "descriptor": "0x62a5b10",
+      "tables": []
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VFEEDER_CLUB_REPLACEMENT_PARENT_RESPONSE@@@sicore@@": {
+      "descriptor": "0x62a5ba0",
+      "tables": [
+        {
+          "td": "0x62a5ba0",
+          "col": "0x5622660",
+          "vtable": "0x5622648",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6af0",
+            "0x2d6b20",
+            "0x2d6b60"
+          ],
+          "refs": [
+            [
+              "0x2d6bf4",
+              "0x2d6b90",
+              "lea"
+            ],
+            [
+              "0x41e5e1d",
+              "0x41e2f00",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_REPLACEMENT_PARENT_RESPONSE@@": {
+      "descriptor": "0x62a5c00",
+      "tables": [
+        {
+          "td": "0x62a5c00",
+          "col": "0x5622780",
+          "vtable": "0x56226c8",
+          "this_offset": 0,
+          "slots": [
+            "0x2d6b70",
+            "0x2d6b90",
+            "0x264d2c0",
+            "0x264d330",
+            "0x19061b0",
+            "0x1906290",
+            "0x1906420",
+            "0x2d6c30",
+            "0x2d6c40",
+            "0x2d6c50",
+            "0x2a6f70",
+            "0x2d6c60",
+            "0x2d6c70",
+            "0x2a6fa0",
+            "0x264d3a0",
+            "0x264d3b0",
+            "0x2a6fb0",
+            "0x2d6c80",
+            "0x3d5bc90",
+            "0x3d5bca0",
+            "0x3d5bd10",
+            "0x2d6c90"
+          ],
+          "refs": [
+            [
+              "0x2d6b40",
+              "0x2d6b20",
+              "lea"
+            ],
+            [
+              "0x3d5b66a",
+              "0x3d5b640",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$SPECIFIC_NEWS_ITEM_RESPONSE_OBJECT@VFEEDER_CLUB_REPLACEMENT_PARENT_NEWS@@@db@@": {
+      "descriptor": "0x62a5c40",
+      "tables": []
+    },
+    ".?AV?$INTERACTION_TRIGGER_UI@VLOAN_MANAGER_INTERACTION_TRIGGER@@@@": {
+      "descriptor": "0x62a9bd0",
+      "tables": [
+        {
+          "td": "0x62a9bd0",
+          "col": "0x5628dc0",
+          "vtable": "0x5628d88",
+          "this_offset": 0,
+          "slots": [
+            "0x2e5920",
+            "0x2de6d0",
+            "0x2de6e0",
+            "0x2e6200",
+            "0x2e6580",
+            "0x2e5940",
+            "0x2e5950"
+          ],
+          "refs": [
+            [
+              "0x2e5ff1",
+              "0x2e5b00",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VLOAN_MANAGER_INTERACTION_TRIGGER@@@sicore@@": {
+      "descriptor": "0x62a9c30",
+      "tables": [
+        {
+          "td": "0x62a9c30",
+          "col": "0x5628e70",
+          "vtable": "0x5628e58",
+          "this_offset": 0,
+          "slots": [
+            "0x2e5970",
+            "0x2e59a0",
+            "0x2e5a30"
+          ],
+          "refs": [
+            [
+              "0x2e5ac4",
+              "0x2e5a60",
+              "lea"
+            ],
+            [
+              "0x2e61ce",
+              "0x2e5b00",
+              "lea"
+            ],
+            [
+              "0x3dad307",
+              "0x3dad1a0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_MANAGER_INTERACTION_TRIGGER@@": {
+      "descriptor": "0x62a9c90",
+      "tables": [
+        {
+          "td": "0x62a9c90",
+          "col": "0x5628f90",
+          "vtable": "0x5628ed8",
+          "this_offset": 0,
+          "slots": [
+            "0x2e5a40",
+            "0x2e5a60",
+            "0x264d2c0",
+            "0x264d330",
+            "0x19061b0",
+            "0x1906290",
+            "0x1906420",
+            "0x4164ca0",
+            "0x41658a0",
+            "0x4165ce0",
+            "0x2a6f70",
+            "0x2de8b0",
+            "0x4165d00",
+            "0x2a6fa0",
+            "0x4169ef0",
+            "0x416a0c0",
+            "0x2a6fb0",
+            "0x4165cf0",
+            "0x2de8c0",
+            "0x2de9d0",
+            "0x3dacec0",
+            "0x3dacf00",
+            "0x3daccc0"
+          ],
+          "refs": [
+            [
+              "0x2e59fb",
+              "0x2e59a0",
+              "lea"
+            ],
+            [
+              "0x3daef18",
+              "0x3dad3a0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_RESPONSE_OBJECT_UI@@": {
+      "descriptor": "0x62adeb0",
+      "tables": [
+        {
+          "td": "0x62adeb0",
+          "col": "0x562fcf0",
+          "vtable": "0x562fcc8",
+          "this_offset": 0,
+          "slots": [
+            "0x2f7120",
+            "0x2f7140",
+            "0x2f7150",
+            "0x2f7160",
+            "0x2f7210"
+          ],
+          "refs": [
+            [
+              "0x2f829d",
+              "0x2f7f50",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_RESPONSE_OBJECT@@VMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_NEWS@@@news_ui@@": {
+      "descriptor": "0x62adf10",
+      "tables": []
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_RESPONSE_OBJECT@@@sicore@@": {
+      "descriptor": "0x62adfd0",
+      "tables": [
+        {
+          "td": "0x62adfd0",
+          "col": "0x562fdf0",
+          "vtable": "0x562fdd8",
+          "this_offset": 0,
+          "slots": [
+            "0x2f7230",
+            "0x2f7260",
+            "0x2f72b0"
+          ],
+          "refs": [
+            [
+              "0x2f7344",
+              "0x2f72e0",
+              "lea"
+            ],
+            [
+              "0x2f8576",
+              "0x2f7f50",
+              "lea"
+            ],
+            [
+              "0x41e6ee1",
+              "0x41e2f00",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_RESPONSE_OBJECT@@": {
+      "descriptor": "0x62ae050",
+      "tables": [
+        {
+          "td": "0x62ae050",
+          "col": "0x562ff10",
+          "vtable": "0x562fe58",
+          "this_offset": 0,
+          "slots": [
+            "0x2f72c0",
+            "0x2f72e0",
+            "0x264d2c0",
+            "0x264d330",
+            "0x19061b0",
+            "0x1906290",
+            "0x1906420",
+            "0x2f7380",
+            "0x2f7390",
+            "0x2f73a0",
+            "0x2a6f70",
+            "0x2f73b0",
+            "0x2f73c0",
+            "0x2a6fa0",
+            "0x3ebba60",
+            "0x3ebba20",
+            "0x2a6fb0",
+            "0x3ebb8b0",
+            "0x3ebb930",
+            "0x3ebb9b0",
+            "0x2f73d0",
+            "0x2f73e0"
+          ],
+          "refs": [
+            [
+              "0x2f7280",
+              "0x2f7260",
+              "lea"
+            ],
+            [
+              "0x3ebbadd",
+              "0x3ebbaa0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$SPECIFIC_NEWS_ITEM_RESPONSE_OBJECT@VMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_NEWS@@@db@@": {
+      "descriptor": "0x62ae0b0",
+      "tables": []
+    },
+    ".?AVMOVE_PLAYER_TO_AFFILIATE_RESPONSE_OBJECT_UI@@": {
+      "descriptor": "0x62b7980",
+      "tables": [
+        {
+          "td": "0x62b7980",
+          "col": "0x5640180",
+          "vtable": "0x5640158",
+          "this_offset": 0,
+          "slots": [
+            "0x331760",
+            "0x331780",
+            "0x331790",
+            "0x3317a0",
+            "0x3318e0"
+          ],
+          "refs": [
+            [
+              "0x337a16",
+              "0x337150",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VMOVE_PLAYER_TO_AFFILIATE_RESPONSE@@VNEWS_ITEM@db@@@news_ui@@": {
+      "descriptor": "0x62b79d0",
+      "tables": []
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VMOVE_PLAYER_TO_AFFILIATE_RESPONSE@@@sicore@@": {
+      "descriptor": "0x62b7a40",
+      "tables": [
+        {
+          "td": "0x62b7a40",
+          "col": "0x5640260",
+          "vtable": "0x5640248",
+          "this_offset": 0,
+          "slots": [
+            "0x331900",
+            "0x331930",
+            "0x331990"
+          ],
+          "refs": [
+            [
+              "0x338ac4",
+              "0x337150",
+              "lea"
+            ],
+            [
+              "0x3e5a777",
+              "0x3e5a610",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMOVE_PLAYER_TO_AFFILIATE_RESPONSE@@": {
+      "descriptor": "0x62b7aa0",
+      "tables": [
+        {
+          "td": "0x62b7aa0",
+          "col": "0x5640350",
+          "vtable": "0x56402c8",
+          "this_offset": 0,
+          "slots": [
+            "0x3319a0",
+            "0x3319c0",
+            "0x264d2c0",
+            "0x264d330",
+            "0x19061b0",
+            "0x1906290",
+            "0x1906420",
+            "0x416bdf0",
+            "0x416bfd0",
+            "0x416bd70",
+            "0x2a6f70",
+            "0x331a60",
+            "0x264d220",
+            "0x2a6fa0",
+            "0x416bfe0",
+            "0x416c050",
+            "0x2a6fb0"
+          ],
+          "refs": [
+            [
+              "0x3e5bf6d",
+              "0x3e5b990",
+              "lea"
+            ],
+            [
+              "0x410e088",
+              "0x410d4d0",
+              "lea"
+            ],
+            [
+              "0x4122437",
+              "0x4121fd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$END_PLAYER_LOAN_RESPONSE_DERIVABLE_UI@VPLAYER_REQUEST_LOAN_RECALL_RESPONSE@@@@": {
+      "descriptor": "0x62b9600",
+      "tables": [
+        {
+          "td": "0x62b9600",
+          "col": "0x5643470",
+          "vtable": "0x5643448",
+          "this_offset": 0,
+          "slots": [
+            "0x336fa0",
+            "0x336b90",
+            "0x336ba0",
+            "0x336bb0",
+            "0x336c30"
+          ],
+          "refs": [
+            [
+              "0x33778e",
+              "0x337150",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$CLASS_INFO_TEMPLATE@VPLAYER_REQUEST_LOAN_RECALL_RESPONSE@@@sicore@@": {
+      "descriptor": "0x62b9670",
+      "tables": [
+        {
+          "td": "0x62b9670",
+          "col": "0x5643520",
+          "vtable": "0x5643508",
+          "this_offset": 0,
+          "slots": [
+            "0x336fd0",
+            "0x337000",
+            "0x337060"
+          ],
+          "refs": [
+            [
+              "0x3370f4",
+              "0x337090",
+              "lea"
+            ],
+            [
+              "0x3387b4",
+              "0x337150",
+              "lea"
+            ],
+            [
+              "0x41e7a71",
+              "0x41e2f00",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_REQUEST_LOAN_RECALL_RESPONSE@@": {
+      "descriptor": "0x62b96d0",
+      "tables": [
+        {
+          "td": "0x62b96d0",
+          "col": "0x5643610",
+          "vtable": "0x5643588",
+          "this_offset": 0,
+          "slots": [
+            "0x337070",
+            "0x337090",
+            "0x264d2c0",
+            "0x264d330",
+            "0x19061b0",
+            "0x1906290",
+            "0x1906420",
+            "0x41633d0",
+            "0x3f602e0",
+            "0x41634b0",
+            "0x2a6f70",
+            "0x4163500",
+            "0x264d220",
+            "0x2a6fa0",
+            "0x4163510",
+            "0x41635a0",
+            "0x2a6fb0"
+          ],
+          "refs": [
+            [
+              "0x33703c",
+              "0x337000",
+              "lea"
+            ],
+            [
+              "0x3f60432",
+              "0x3f603b0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$NEWS_RESPONSE_UI_SPECIFIC@VBUY_BACK_LOAN_CLAUSE_RESPONSE_OBJECT@@VBUY_BACK_CLAUSE_FOR_LOAN_USED_NEWS_ITEM@@@news_ui@@": {
+      "descriptor": "0x62c0890",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_PROPOSAL_HELPER@@": {
+      "descriptor": "0x62cafe0",
+      "tables": [
+        {
+          "td": "0x62cafe0",
+          "col": "0x56c2d60",
+          "vtable": "0x56bf938",
+          "this_offset": 0,
+          "slots": [
+            "0x5aea30",
+            "0x5990e0",
+            "0x599350",
+            "0x5994c0",
+            "0x5aea50",
+            "0x5994e0",
+            "0x599530",
+            "0x599590",
+            "0x5995b0",
+            "0x5995e0",
+            "0x599510",
+            "0x5aea60",
+            "0x5aea70",
+            "0x5aea80"
+          ],
+          "refs": [
+            [
+              "0x599e8d",
+              "0x599e80",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_AFFILIATE_CLUB_PROPOSAL_PANEL@@": {
+      "descriptor": "0x62cb050",
+      "tables": [
+        {
+          "td": "0x62cb050",
+          "col": "0x56c2e00",
+          "vtable": "0x56bf9b8",
+          "this_offset": 0,
+          "slots": [
+            "0x5aea90",
+            "0x6b230",
+            "0x6b240",
+            "0x6b250",
+            "0x109b2d0",
+            "0x59a570",
+            "0x11fc300",
+            "0x11f5240",
+            "0x6b260",
+            "0x109bb60",
+            "0x6b270",
+            "0xb08a0",
+            "0x11fe030",
+            "0x1098e60",
+            "0x11fb330",
+            "0x11fb380",
+            "0x109b710",
+            "0x11fb760",
+            "0x11fbf20",
+            "0x109b6c0",
+            "0x11fb720",
+            "0x11fb750",
+            "0x10983c0",
+            "0x10985f0",
+            "0x1098940",
+            "0x109a5e0",
+            "0x1098900",
+            "0x109bbb0",
+            "0xb08b0",
+            "0x6b2d0",
+            "0x6b2e0",
+            "0x6b2f0",
+            "0x6b300",
+            "0x6b310",
+            "0x1099a30",
+            "0x10989a0",
+            "0x1099000",
+            "0x10998d0",
+            "0x10995f0",
+            "0x10996d0",
+            "0x109b260",
+            "0x109afa0",
+            "0xb08c0",
+            "0x1098510",
+            "0x1278a0",
+            "0x599f40",
+            "0x59a470",
+            "0x59b9c0"
+          ],
+          "refs": [
+            [
+              "0x59960f",
+              "0x599600",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62cb050",
+          "col": "0x56c2f40",
+          "vtable": "0x56bfbc8",
+          "this_offset": 56,
+          "slots": [
+            "0x5aebe0",
+            "0x19071d0",
+            "0x599d00",
+            "0x599b40"
+          ],
+          "refs": [
+            [
+              "0x59961d",
+              "0x599600",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62cb050",
+          "col": "0x56c2f60",
+          "vtable": "0x56bfbf8",
+          "this_offset": 64,
+          "slots": [
+            "0x5aec20",
+            "0x5aec60",
+            "0x1906660",
+            "0x1906860",
+            "0x11fc2e0",
+            "0x6b460",
+            "0x11f4f40"
+          ],
+          "refs": [
+            [
+              "0x599628",
+              "0x599600",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$SIMPLE_FORM_PANEL@VFEEDER_CLUB_PROPOSAL_STATE@@@@": {
+      "descriptor": "0x62cb090",
+      "tables": [
+        {
+          "td": "0x62cb090",
+          "col": "0x56c4ef0",
+          "vtable": "0x56c4c78",
+          "this_offset": 0,
+          "slots": [
+            "0x5b5b10",
+            "0x6b230",
+            "0x6b240",
+            "0x6b250",
+            "0x109b2d0",
+            "0xeff3a0",
+            "0x11fc300",
+            "0x11f5240",
+            "0x6b260",
+            "0x109bb60",
+            "0x6b270",
+            "0xb08a0",
+            "0x11fe030",
+            "0x1098e60",
+            "0x11fb330",
+            "0x11fb380",
+            "0x109b710",
+            "0x11fb760",
+            "0x11fbf20",
+            "0x109b6c0",
+            "0x11fb720",
+            "0x11fb750",
+            "0x10983c0",
+            "0x10985f0",
+            "0x1098940",
+            "0x109a5e0",
+            "0x1098900",
+            "0x109bbb0",
+            "0xb08b0",
+            "0x6b2d0",
+            "0x6b2e0",
+            "0x6b2f0",
+            "0x6b300",
+            "0x6b310",
+            "0x1099a30",
+            "0x10989a0",
+            "0x1099000",
+            "0x10998d0",
+            "0x10995f0",
+            "0x10996d0",
+            "0x109b260",
+            "0x109afa0",
+            "0xb08c0",
+            "0x1098510",
+            "0x1278a0",
+            "0x557e6d0",
+            "0x557e6d0",
+            "0x557e6d0"
+          ],
+          "refs": [
+            [
+              "0x599b01",
+              "0x599990",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62cb090",
+          "col": "0x56c4f10",
+          "vtable": "0x56c4e88",
+          "this_offset": 56,
+          "slots": [
+            "0x5b5b30",
+            "0x19071d0",
+            "0x1096850",
+            "0xf003e0"
+          ],
+          "refs": [
+            [
+              "0x599b0b",
+              "0x599990",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62cb090",
+          "col": "0x56c4f30",
+          "vtable": "0x56c4eb8",
+          "this_offset": 64,
+          "slots": [
+            "0x5b5b40",
+            "0x4cc170",
+            "0x1906660",
+            "0x1906860",
+            "0x11fc2e0",
+            "0x6b460",
+            "0x11f4f40"
+          ],
+          "refs": [
+            [
+              "0x599b16",
+              "0x599990",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_AFFILIATED_CLUBS_PANEL@@": {
+      "descriptor": "0x62cb110",
+      "tables": [
+        {
+          "td": "0x62cb110",
+          "col": "0x56c2f80",
+          "vtable": "0x56bfca8",
+          "this_offset": 0,
+          "slots": [
+            "0x5aed00",
+            "0x6b230",
+            "0x6b240",
+            "0x6b250",
+            "0x109b2d0",
+            "0x59c3b0",
+            "0x11fc300",
+            "0x11f5240",
+            "0x6b260",
+            "0x109bb60",
+            "0x6b270",
+            "0xb08a0",
+            "0x11fe030",
+            "0x1098e60",
+            "0x11fb330",
+            "0x11fb380",
+            "0x109b710",
+            "0x11fb760",
+            "0x11fbf20",
+            "0x109b6c0",
+            "0x11fb720",
+            "0x11fb750",
+            "0x10983c0",
+            "0x10985f0",
+            "0x1098940",
+            "0x109a5e0",
+            "0x1098900",
+            "0x109bbb0",
+            "0xb08b0",
+            "0x6b2d0",
+            "0x6b2e0",
+            "0x6b2f0",
+            "0x6b300",
+            "0x6b310",
+            "0x1099a30",
+            "0x10989a0",
+            "0x1099000",
+            "0x10998d0",
+            "0x10995f0",
+            "0x10996d0",
+            "0x109b260",
+            "0x109afa0",
+            "0xb08c0",
+            "0x1098510",
+            "0x1278a0",
+            "0x1121950",
+            "0x1121800",
+            "0x1121890"
+          ],
+          "refs": [
+            [
+              "0x59c0df",
+              "0x59c0d0",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62cb110",
+          "col": "0x56c3010",
+          "vtable": "0x56bfeb8",
+          "this_offset": 56,
+          "slots": [
+            "0x5aed40",
+            "0x19071d0",
+            "0x111fa70",
+            "0x111fb70"
+          ],
+          "refs": [
+            [
+              "0x59c0ed",
+              "0x59c0d0",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62cb110",
+          "col": "0x56c3030",
+          "vtable": "0x56bfee8",
+          "this_offset": 64,
+          "slots": [
+            "0x5aed80",
+            "0x5aedc0",
+            "0x1906660",
+            "0x1906860",
+            "0x11fc2e0",
+            "0x6b460",
+            "0x11f4f40"
+          ],
+          "refs": [
+            [
+              "0x59c0f8",
+              "0x59c0d0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVTRANSFER_OFFER_LOAN_OPTIONS_PANEL@@": {
+      "descriptor": "0x62d7110",
+      "tables": [
+        {
+          "td": "0x62d7110",
+          "col": "0x575f930",
+          "vtable": "0x575bc18",
+          "this_offset": 0,
+          "slots": [
+            "0xa93b40",
+            "0x6b230",
+            "0x6b240",
+            "0x6b250",
+            "0x109b2d0",
+            "0xa679b0",
+            "0x11fc300",
+            "0x11f5240",
+            "0x6b260",
+            "0x109bb60",
+            "0x6b270",
+            "0xb08a0",
+            "0x11fe030",
+            "0x1098e60",
+            "0x11fb330",
+            "0x11fb380",
+            "0x109b710",
+            "0x11fb760",
+            "0x11fbf20",
+            "0x109b6c0",
+            "0x11fb720",
+            "0x11fb750",
+            "0x10983c0",
+            "0x10985f0",
+            "0x1098940",
+            "0x109a5e0",
+            "0x1098900",
+            "0x109bbb0",
+            "0xb08b0",
+            "0x6b2d0",
+            "0x6b2e0",
+            "0x6b2f0",
+            "0x6b300",
+            "0x6b310",
+            "0x1099a30",
+            "0x10989a0",
+            "0x1099000",
+            "0x10998d0",
+            "0x10995f0",
+            "0x10996d0",
+            "0x109b260",
+            "0x109afa0",
+            "0xb08c0",
+            "0x1098510",
+            "0x1278a0",
+            "0xa6e940",
+            "0xa6e810",
+            "0xa6e850"
+          ],
+          "refs": [
+            [
+              "0xa6e762",
+              "0xa6e620",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62d7110",
+          "col": "0x575f9b0",
+          "vtable": "0x575bdb8",
+          "this_offset": 56,
+          "slots": [
+            "0xa93c40",
+            "0x19071d0",
+            "0x1096850",
+            "0xa52e10"
+          ],
+          "refs": [
+            [
+              "0xa6e76c",
+              "0xa6e620",
+              "lea"
+            ]
+          ]
+        },
+        {
+          "td": "0x62d7110",
+          "col": "0x575f9d0",
+          "vtable": "0x575bde8",
+          "this_offset": 64,
+          "slots": [
+            "0xa93c50",
+            "0xa93c60",
+            "0x1906660",
+            "0x1906860",
+            "0x11fc2e0",
+            "0x6b460",
+            "0x11f4f40"
+          ],
+          "refs": [
+            [
+              "0xa6e777",
+              "0xa6e620",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_LINK_TYPE_TRANSLATABLE@db@@": {
+      "descriptor": "0x62e16a0",
+      "tables": [
+        {
+          "td": "0x62e16a0",
+          "col": "0x57e09d0",
+          "vtable": "0x57e0988",
+          "this_offset": 0,
+          "slots": [
+            "0xee2230",
+            "0xee2260",
+            "0x1956790",
+            "0x19567a0",
+            "0x1956780",
+            "0xc6d0",
+            "0xc6e0",
+            "0x19567b0",
+            "0x1956770"
+          ],
+          "refs": [
+            [
+              "0xec9577",
+              "0xec9080",
+              "lea"
+            ],
+            [
+              "0xeca592",
+              "0xec98f0",
+              "lea"
+            ],
+            [
+              "0x22060bf",
+              "0x22060b0",
+              "lea"
+            ],
+            [
+              "0x31563b3",
+              "0x3156360",
+              "lea"
+            ],
+            [
+              "0x3bbc598",
+              "0x3bbc3f0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_LINK_TYPE_DEFAULT_FORMATTER@?A0x71DA2C1@db@@": {
+      "descriptor": "0x631d070",
+      "tables": [
+        {
+          "td": "0x631d070",
+          "col": "0x5a52d10",
+          "vtable": "0x5a52cd8",
+          "this_offset": 0,
+          "slots": [
+            "0x22733c0",
+            "0x43655b0",
+            "0x22733e0",
+            "0x1965390",
+            "0x22733f0",
+            "0x2273400"
+          ],
+          "refs": [
+            [
+              "0x220611c",
+              "0x22060b0",
+              "lea"
+            ],
+            [
+              "0x3bbca53",
+              "0x3bbc3f0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMAX_PLAYERS_MOVED_BETWEEN_MAIN_CLUB_AND_AFFILIATE_CLUB_INFO@db@@": {
+      "descriptor": "0x6323020",
+      "tables": [
+        {
+          "td": "0x6323020",
+          "col": "0x5a7b9d0",
+          "vtable": "0x5a7b928",
+          "this_offset": 0,
+          "slots": [
+            "0x291fa90",
+            "0x291c840",
+            "0x2913ad0",
+            "0x2913cf0",
+            "0x2913d60",
+            "0x290e0d0",
+            "0x290e420",
+            "0x291fb80",
+            "0x291c960",
+            "0x291c870",
+            "0x291c880",
+            "0x291fb90",
+            "0x291c8a0",
+            "0x291c8b0",
+            "0x291c8c0",
+            "0x291c8d0",
+            "0x291fba0",
+            "0x291c8f0",
+            "0x291c9b0",
+            "0x291c910",
+            "0x291c920"
+          ],
+          "refs": [
+            [
+              "0x2909976",
+              "0x2909100",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_CONTRACT@db@@": {
+      "descriptor": "0x6324b40",
+      "tables": [
+        {
+          "td": "0x6324b40",
+          "col": "0x5c78830",
+          "vtable": "0x5c78638",
+          "this_offset": 0,
+          "slots": [
+            "0x488b4a0",
+            "0x19071d0",
+            "0x48892e0",
+            "0x488a9b0",
+            "0x4887850",
+            "0x21f78c0",
+            "0x48889b0",
+            "0x4888ee0",
+            "0x488afb0",
+            "0x488b5b0",
+            "0x488b5c0",
+            "0x488b5d0",
+            "0x488b5e0",
+            "0x488b5f0",
+            "0x488b600",
+            "0x488b610",
+            "0x488b620",
+            "0x488b630",
+            "0x488b640",
+            "0x488b650",
+            "0x488b660",
+            "0x233a3c0",
+            "0x2340d50",
+            "0x488b670",
+            "0x488b680",
+            "0x488b690",
+            "0x488b6a0",
+            "0x488b6b0",
+            "0x488aa10",
+            "0x488afc0",
+            "0x488b6c0",
+            "0x488b6d0",
+            "0x4887690",
+            "0x488b6e0",
+            "0x488b6f0",
+            "0x488b700",
+            "0x488b710",
+            "0x488b720",
+            "0x488b730",
+            "0x488b740",
+            "0x488b750",
+            "0x488b760",
+            "0x488b770",
+            "0x488b780",
+            "0x488b790",
+            "0x488b7a0",
+            "0x488b7b0",
+            "0x488b7c0"
+          ],
+          "refs": [
+            [
+              "0x488713a",
+              "0x48870c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_OFFER@@": {
+      "descriptor": "0x6324c50",
+      "tables": [
+        {
+          "td": "0x6324c50",
+          "col": "0x5a86d30",
+          "vtable": "0x5a86988",
+          "this_offset": 0,
+          "slots": [
+            "0x2a133f0",
+            "0x2a37e40",
+            "0x2a0ce70",
+            "0x2a0c4e0",
+            "0x2a0c7d0",
+            "0x2a0ba80",
+            "0x2a3cfe0",
+            "0x2a0a5c0",
+            "0x2a0a5d0",
+            "0x2a0a5e0",
+            "0x2a0a5f0",
+            "0x2a0a600",
+            "0x2a0a610",
+            "0x2a0ece0",
+            "0x2a13650",
+            "0x2a0fd30",
+            "0x2a3c150",
+            "0x2a0fa40",
+            "0x2a0faf0",
+            "0x2a0fb40",
+            "0x2a0fb80",
+            "0x2a0fcb0",
+            "0x2a0fcd0",
+            "0x2a0fd00",
+            "0x2a0fc70",
+            "0x2a0c400",
+            "0x2a0a6e0",
+            "0x2a0a6f0",
+            "0x2a0a700",
+            "0x2a0a710",
+            "0x2a0a720",
+            "0x2a0a730",
+            "0x2a0a740",
+            "0x2a0a750",
+            "0x2a0a760",
+            "0x2a0db50",
+            "0x2a0dac0",
+            "0x2a0d9a0",
+            "0x2a0e0e0",
+            "0x2a0e100",
+            "0x2a0e120",
+            "0x2a0e140",
+            "0x2a0e160",
+            "0x2a0e170",
+            "0x2a0e3a0",
+            "0x2a0e2e0",
+            "0x2a0e310",
+            "0x2a0e340"
+          ],
+          "refs": [
+            [
+              "0x2a0b519",
+              "0x2a0b460",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_AFFILIATED_CLUB_LINK_ACTION@@": {
+      "descriptor": "0x6325500",
+      "tables": [
+        {
+          "td": "0x6325500",
+          "col": "0x5a89790",
+          "vtable": "0x5a89778",
+          "this_offset": 0,
+          "slots": [
+            "0x2aacee0",
+            "0x2aacf00",
+            "0x2a4b080"
+          ],
+          "refs": [
+            [
+              "0x2aa73eb",
+              "0x2aa6b80",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_REQUEST_AFFILIATE_LINK_ACTION@@": {
+      "descriptor": "0x63256d0",
+      "tables": [
+        {
+          "td": "0x63256d0",
+          "col": "0x5a89c00",
+          "vtable": "0x5a89bc8",
+          "this_offset": 0,
+          "slots": [
+            "0x2aad060",
+            "0x2aad080",
+            "0x2a4fcc0",
+            "0x2a50030",
+            "0x2a4bae0",
+            "0x2a4d120"
+          ],
+          "refs": [
+            [
+              "0x2aa7513",
+              "0x2aa6b80",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMOVE_PLAYERS_TO_AFFILIATES_ACTION@@": {
+      "descriptor": "0x6326fe0",
+      "tables": [
+        {
+          "td": "0x6326fe0",
+          "col": "0x5a8d160",
+          "vtable": "0x5a8d128",
+          "this_offset": 0,
+          "slots": [
+            "0x2aae310",
+            "0x2aae330",
+            "0x2a78af0",
+            "0x2aae340",
+            "0x2aae350",
+            "0x2aae360"
+          ],
+          "refs": [
+            [
+              "0x2aa85c4",
+              "0x2aa6b80",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMOVE_TO_CHILD_TEAM_AFFILIATE_ACTION@@": {
+      "descriptor": "0x6327060",
+      "tables": [
+        {
+          "td": "0x6327060",
+          "col": "0x5a8d280",
+          "vtable": "0x5a8d248",
+          "this_offset": 0,
+          "slots": [
+            "0x2aae3a0",
+            "0x2aae3c0",
+            "0x2a78af0",
+            "0x2aae3d0",
+            "0x2aae3e0",
+            "0x2aae3f0"
+          ],
+          "refs": [
+            [
+              "0x2aa860e",
+              "0x2aa6b80",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_BOARD_RESPONSE_NEWS@@": {
+      "descriptor": "0x632e270",
+      "tables": [
+        {
+          "td": "0x632e270",
+          "col": "0x5ad2150",
+          "vtable": "0x5ad1fc8",
+          "this_offset": 0,
+          "slots": [
+            "0x32cc0e0",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32cc110",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32cc120",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d557a0",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d55740",
+            "0x3d54db0",
+            "0x3d54fa0"
+          ],
+          "refs": [
+            [
+              "0x32b72d6",
+              "0x32b6010",
+              "lea"
+            ],
+            [
+              "0x32b74c8",
+              "0x32b6010",
+              "lea"
+            ],
+            [
+              "0x32b930f",
+              "0x32b9180",
+              "lea"
+            ],
+            [
+              "0x32b96d1",
+              "0x32b9180",
+              "lea"
+            ],
+            [
+              "0x32b9815",
+              "0x32b9180",
+              "lea"
+            ],
+            [
+              "0x32b9c1a",
+              "0x32b9180",
+              "lea"
+            ],
+            [
+              "0x32c725b",
+              "0x32c7240",
+              "lea"
+            ],
+            [
+              "0x41b2f5c",
+              "0x41b2f20",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_PROPOSAL_EDIT_SESSION@@": {
+      "descriptor": "0x632e2b0",
+      "tables": [
+        {
+          "td": "0x632e2b0",
+          "col": "0x5abc6b0",
+          "vtable": "0x5abc638",
+          "this_offset": 0,
+          "slots": [
+            "0x3043e20",
+            "0x3044290",
+            "0x3042780",
+            "0x303ed80",
+            "0x303ecc0",
+            "0x30439d0",
+            "0x3043a30",
+            "0x303ed30",
+            "0x303ed40",
+            "0x303ed50",
+            "0x303ed60",
+            "0x303ed70",
+            "0x3042ab0",
+            "0x3042d60",
+            "0x4f37480"
+          ],
+          "refs": [
+            [
+              "0x3041e82",
+              "0x3041e60",
+              "lea"
+            ],
+            [
+              "0x30421cb",
+              "0x30421a0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AV?$MANUAL_SINGLETON@VFEEDER_CLUB_MANAGER@@@sicore@@": {
+      "descriptor": "0x632ff00",
+      "tables": [
+        {
+          "td": "0x632ff00",
+          "col": "0x5ac12f0",
+          "vtable": "0x5ac10b0",
+          "this_offset": 0,
+          "slots": [
+            "0x31b7ab0"
+          ],
+          "refs": [
+            [
+              "0x31b7ab8",
+              "0x31b7ab0",
+              "lea"
+            ],
+            [
+              "0x32cc00d",
+              "0x32cbf00",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_SELECT_TYPE_NEWS@@": {
+      "descriptor": "0x6334130",
+      "tables": [
+        {
+          "td": "0x6334130",
+          "col": "0x5adcce0",
+          "vtable": "0x5adcb58",
+          "this_offset": 0,
+          "slots": [
+            "0x33ea730",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x33ea760",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x33ea770",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d5ac90",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d5afe0",
+            "0x3d5b0d0",
+            "0x3d5b160"
+          ],
+          "refs": [
+            [
+              "0x33d0225",
+              "0x33d0120",
+              "lea"
+            ],
+            [
+              "0x41b3317",
+              "0x41b32b0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_MANAGER@@": {
+      "descriptor": "0x6334170",
+      "tables": [
+        {
+          "td": "0x6334170",
+          "col": "0x5ad1cf0",
+          "vtable": "0x5ad1cb0",
+          "this_offset": 0,
+          "slots": [
+            "0x32cbf00"
+          ],
+          "refs": []
+        },
+        {
+          "td": "0x6334170",
+          "col": "0x5ad1d50",
+          "vtable": "0x5ad1cc8",
+          "this_offset": 8,
+          "slots": [
+            "0x32cc050",
+            "0x32b6010",
+            "0x32cc060",
+            "0x32cc070"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_YEARLY_COST_NEWS@@": {
+      "descriptor": "0x6334220",
+      "tables": [
+        {
+          "td": "0x6334220",
+          "col": "0x5ad1f20",
+          "vtable": "0x5ad1d98",
+          "this_offset": 0,
+          "slots": [
+            "0x32cc080",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32cc0b0",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32cc0c0",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d58be0",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d56ef0",
+            "0x3d58a80",
+            "0x3d58b30"
+          ],
+          "refs": [
+            [
+              "0x32b815b",
+              "0x32b6010",
+              "lea"
+            ],
+            [
+              "0x32b81f0",
+              "0x32b6010",
+              "lea"
+            ],
+            [
+              "0x32b826a",
+              "0x32b6010",
+              "lea"
+            ],
+            [
+              "0x41b378b",
+              "0x41b3700",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_NEWS_ITEM@@": {
+      "descriptor": "0x6334260",
+      "tables": []
+    },
+    ".?AVFEEDER_CLUB_REPLACEMENT_PARENT_NEWS@@": {
+      "descriptor": "0x6334290",
+      "tables": [
+        {
+          "td": "0x6334290",
+          "col": "0x5ad2340",
+          "vtable": "0x5ad21b8",
+          "this_offset": 0,
+          "slots": [
+            "0x32cc200",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32cc250",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32cc260",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d5b730",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d5b690",
+            "0x3d5bab0",
+            "0x3d5bb10"
+          ],
+          "refs": [
+            [
+              "0x32b9f78",
+              "0x32b9180",
+              "lea"
+            ],
+            [
+              "0x41b3227",
+              "0x41b31c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_NEW_LINK_ANNOUNCED_NEWS@@": {
+      "descriptor": "0x63342d0",
+      "tables": [
+        {
+          "td": "0x63342d0",
+          "col": "0x5ad2530",
+          "vtable": "0x5ad23a8",
+          "this_offset": 0,
+          "slots": [
+            "0x32cc270",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32cc0b0",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32cc2a0",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d57700",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d56ef0",
+            "0x3d572e0",
+            "0x3d574f0"
+          ],
+          "refs": [
+            [
+              "0x32c79b0",
+              "0x32c7710",
+              "lea"
+            ],
+            [
+              "0x41b311b",
+              "0x41b30d0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_SWAP_NEWS@@": {
+      "descriptor": "0x6334350",
+      "tables": [
+        {
+          "td": "0x6334350",
+          "col": "0x5ad2aa0",
+          "vtable": "0x5ad2918",
+          "this_offset": 0,
+          "slots": [
+            "0x32ccc10",
+            "0x3d5a740",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32ccc40",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32ccc50",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d5a9b0",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d5a920",
+            "0x3d5a780",
+            "0x3d5a850"
+          ],
+          "refs": [
+            [
+              "0x32ca03e",
+              "0x32c9ee0",
+              "lea"
+            ],
+            [
+              "0x41b33ea",
+              "0x41b3380",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVFEEDER_CLUB_TERMINATION_NEWS@@": {
+      "descriptor": "0x6334380",
+      "tables": [
+        {
+          "td": "0x6334380",
+          "col": "0x5ad2b00",
+          "vtable": "0x5ad2788",
+          "this_offset": 0,
+          "slots": [
+            "0x32ccae0",
+            "0x3d59080",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32ccbe0",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32ccbf0",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d59990",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d59880",
+            "0x3d59360",
+            "0x3d594c0"
+          ],
+          "refs": [
+            [
+              "0x32bf543",
+              "0x32bf4e0",
+              "lea"
+            ],
+            [
+              "0x3315cd4",
+              "0x3315200",
+              "lea"
+            ],
+            [
+              "0x41b34ea",
+              "0x41b3460",
+              "lea"
+            ],
+            [
+              "0x4be842b",
+              "0x4be6410",
+              "lea"
+            ],
+            [
+              "0x4be863b",
+              "0x4be6410",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVTRANSFER_EMBARGO_NEWS@@": {
+      "descriptor": "0x6334750",
+      "tables": [
+        {
+          "td": "0x6334750",
+          "col": "0x5ad3680",
+          "vtable": "0x5ad34f8",
+          "this_offset": 0,
+          "slots": [
+            "0x32eb930",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x32eb960",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x32eb970",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x3c168d0",
+            "0x2649f50",
+            "0x3c16a70",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649380",
+            "0x3c16870",
+            "0x3c17c70",
+            "0x3c17ec0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVIS_FEEDER_CLUB_REQUEST_VALID@@": {
+      "descriptor": "0x63361f0",
+      "tables": [
+        {
+          "td": "0x63361f0",
+          "col": "0x5adcd60",
+          "vtable": "0x5adcd48",
+          "this_offset": 0,
+          "slots": [
+            "0x33ea920",
+            "0x50ed400"
+          ],
+          "refs": [
+            [
+              "0x338fbd7",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_IS_AFFILIATE_TO_SUBJECT_CLUB@@": {
+      "descriptor": "0x63364d0",
+      "tables": [
+        {
+          "td": "0x63364d0",
+          "col": "0x5add320",
+          "vtable": "0x5add308",
+          "this_offset": 0,
+          "slots": [
+            "0x33eaa80",
+            "0x50ee7e0"
+          ],
+          "refs": [
+            [
+              "0x338fda5",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_CAN_ADD_LOANS_TO_CLUB_LINK@@": {
+      "descriptor": "0x6336510",
+      "tables": [
+        {
+          "td": "0x6336510",
+          "col": "0x5add3a0",
+          "vtable": "0x5add388",
+          "this_offset": 0,
+          "slots": [
+            "0x33eaaa0",
+            "0x50ee9a0"
+          ],
+          "refs": [
+            [
+              "0x338fdcf",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_CAN_REMOVE_LOANS_FROM_CLUB_LINK@@": {
+      "descriptor": "0x6336550",
+      "tables": [
+        {
+          "td": "0x6336550",
+          "col": "0x5add420",
+          "vtable": "0x5add408",
+          "this_offset": 0,
+          "slots": [
+            "0x33eaac0",
+            "0x50eeb90"
+          ],
+          "refs": [
+            [
+              "0x338fdf9",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_CAN_ADD_COMMERCIAL_LINK_TO_CLUB_LINK@@": {
+      "descriptor": "0x6336590",
+      "tables": [
+        {
+          "td": "0x6336590",
+          "col": "0x5add4a0",
+          "vtable": "0x5add488",
+          "this_offset": 0,
+          "slots": [
+            "0x33eaae0",
+            "0x50eed50"
+          ],
+          "refs": [
+            [
+              "0x338fe23",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_CAN_ADD_FIRST_OPTION_ON_PLAYERS_TO_CLUB_LINK@@": {
+      "descriptor": "0x63365d0",
+      "tables": [
+        {
+          "td": "0x63365d0",
+          "col": "0x5add520",
+          "vtable": "0x5add508",
+          "this_offset": 0,
+          "slots": [
+            "0x33eab00",
+            "0x50eef10"
+          ],
+          "refs": [
+            [
+              "0x338fe4d",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVCLUB_CAN_ADD_FOREIGN_YOUTH_ACADEMY_TO_CLUB_LINK@@": {
+      "descriptor": "0x6336620",
+      "tables": [
+        {
+          "td": "0x6336620",
+          "col": "0x5add5a0",
+          "vtable": "0x5add588",
+          "this_offset": 0,
+          "slots": [
+            "0x33eab20",
+            "0x50ef0e0"
+          ],
+          "refs": [
+            [
+              "0x338fe77",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVAFFILIATE_HAS_HIGHER_REP_THAN_SENIOR_AFFILIATE@@": {
+      "descriptor": "0x6336700",
+      "tables": [
+        {
+          "td": "0x6336700",
+          "col": "0x5add720",
+          "vtable": "0x5add708",
+          "this_offset": 0,
+          "slots": [
+            "0x33eab80",
+            "0x50ef5f0"
+          ],
+          "refs": [
+            [
+              "0x338fef5",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMANAGER_ASK_FEEDER_CLUB_RULE@@": {
+      "descriptor": "0x63386e0",
+      "tables": [
+        {
+          "td": "0x63386e0",
+          "col": "0x5ae16f0",
+          "vtable": "0x5ae16d8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ebaa0",
+            "0x50fb620"
+          ],
+          "refs": [
+            [
+              "0x33912cf",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVJOB_INTERVIEW_IS_NOT_AFFILIATE_CLUB@@": {
+      "descriptor": "0x6338c00",
+      "tables": [
+        {
+          "td": "0x6338c00",
+          "col": "0x5ae2110",
+          "vtable": "0x5ae20f8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ebce0",
+            "0x50fd2f0"
+          ],
+          "refs": [
+            [
+              "0x33915c3",
+              "0x338e6c0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVOWN_PLAYER_HAS_OVER_THREE_MONTHS_ON_LOAN_CONTRACT@@": {
+      "descriptor": "0x6339f80",
+      "tables": [
+        {
+          "td": "0x6339f80",
+          "col": "0x5ae4940",
+          "vtable": "0x5ae4928",
+          "this_offset": 0,
+          "slots": [
+            "0x33ec620",
+            "0x5116a10"
+          ],
+          "refs": [
+            [
+              "0x33e57ba",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_LOAN_CONTRACT_HAS_ORIGINAL_AGREED_PLAYING_TIME@@": {
+      "descriptor": "0x633b4e0",
+      "tables": [
+        {
+          "td": "0x633b4e0",
+          "col": "0x5ae70d0",
+          "vtable": "0x5ae70b8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ecfe0",
+            "0x51066a0"
+          ],
+          "refs": [
+            [
+              "0x33e6486",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_CAN_HAVE_LOAN_CONTRACT_PLAYING_TIME_INCREASED_TO@@": {
+      "descriptor": "0x633b530",
+      "tables": [
+        {
+          "td": "0x633b530",
+          "col": "0x5ae7150",
+          "vtable": "0x5ae7138",
+          "this_offset": 0,
+          "slots": [
+            "0x33ed000",
+            "0x5106780"
+          ],
+          "refs": [
+            [
+              "0x33e64b0",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_CAN_HAVE_LOAN_CONTRACT_PLAYING_TIME_DECREASED_TO@@": {
+      "descriptor": "0x633b580",
+      "tables": [
+        {
+          "td": "0x633b580",
+          "col": "0x5ae71d0",
+          "vtable": "0x5ae71b8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ed020",
+            "0x5106910"
+          ],
+          "refs": [
+            [
+              "0x33e64da",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_WANTS_LOAN_TO_FEEDER_CLUB_DUE_TO_NO_WORK_PERMIT@@": {
+      "descriptor": "0x633c210",
+      "tables": [
+        {
+          "td": "0x633c210",
+          "col": "0x5ae88d0",
+          "vtable": "0x5ae88b8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ed580",
+            "0x510c8e0"
+          ],
+          "refs": [
+            [
+              "0x33e6be8",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_LOAN_OFFER_BY_TEAM_HAS_POSITION_TO_USE_RULE@@": {
+      "descriptor": "0x633c880",
+      "tables": [
+        {
+          "td": "0x633c880",
+          "col": "0x5ae93d0",
+          "vtable": "0x5ae93b8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ed840",
+            "0x510ec20"
+          ],
+          "refs": [
+            [
+              "0x33e6f84",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_LOAN_OFFER_BY_TEAM_HAS_ROLE_TO_USE_RULE@@": {
+      "descriptor": "0x633c8d0",
+      "tables": [
+        {
+          "td": "0x633c8d0",
+          "col": "0x5ae9450",
+          "vtable": "0x5ae9438",
+          "this_offset": 0,
+          "slots": [
+            "0x33ed860",
+            "0x510ede0"
+          ],
+          "refs": [
+            [
+              "0x33e6fae",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVPLAYER_AGENT_OFFER_TO_CLUBS_ONLY_INCLUDES_POTENTIAL_LOAN_TO_BUY_OFFERS@@": {
+      "descriptor": "0x633dee0",
+      "tables": [
+        {
+          "td": "0x633dee0",
+          "col": "0x5aeb7d0",
+          "vtable": "0x5aeb7b8",
+          "this_offset": 0,
+          "slots": [
+            "0x33ee0e0",
+            "0x5113300"
+          ],
+          "refs": [
+            [
+              "0x33e7a58",
+              "0x33e4bd0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMLS_MINIMUM_LOANS_TO_AFFILIATE_RULE_EXPLANATION_RULE_NEWS@@": {
+      "descriptor": "0x6341400",
+      "tables": [
+        {
+          "td": "0x6341400",
+          "col": "0x5af3e70",
+          "vtable": "0x5af3ce8",
+          "this_offset": 0,
+          "slots": [
+            "0x342a450",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x342a480",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x342a490",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3ebc560",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3ebc760",
+            "0x3ebc7f0",
+            "0x3ebc880"
+          ],
+          "refs": [
+            [
+              "0x3418eac",
+              "0x3417a60",
+              "lea"
+            ],
+            [
+              "0x41c0e73",
+              "0x41c0e10",
+              "lea"
+            ],
+            [
+              "0x45a70bf",
+              "0x45a7080",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVMLS_AFFILIATE_CLUB_MINIMUM_PLAYERS_ON_LOAN_RULE_NEWS@@": {
+      "descriptor": "0x6344e70",
+      "tables": [
+        {
+          "td": "0x6344e70",
+          "col": "0x5b03580",
+          "vtable": "0x5b033f8",
+          "this_offset": 0,
+          "slots": [
+            "0x38b5f20",
+            "0x3ebbaa0",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x38b5f50",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x38b5f60",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3ebbba0",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3ebbb10",
+            "0x3ebc390",
+            "0x3ebc480"
+          ],
+          "refs": [
+            [
+              "0x38a990c",
+              "0x38a5280",
+              "lea"
+            ],
+            [
+              "0x41bfa8e",
+              "0x41bfa20",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_CONTRACT_EXPIRES_NEWS@@": {
+      "descriptor": "0x6346b40",
+      "tables": [
+        {
+          "td": "0x6346b40",
+          "col": "0x5b0ceb0",
+          "vtable": "0x5b0cd28",
+          "this_offset": 0,
+          "slots": [
+            "0x3a6e1f0",
+            "0x3d20c10",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x3a6e220",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x3d212d0",
+            "0x3d212e0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x3a6e230",
+            "0x2644290",
+            "0x3d23050",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3d21740",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x3d20fa0",
+            "0x3d23060",
+            "0x3d23310"
+          ],
+          "refs": [
+            [
+              "0x397dc67",
+              "0x397c510",
+              "lea"
+            ],
+            [
+              "0x41ba32e",
+              "0x41ba300",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_OFFER_BASIC_EXTRA_DATA@@": {
+      "descriptor": "0x6349360",
+      "tables": [
+        {
+          "td": "0x6349360",
+          "col": "0x5c0c4b0",
+          "vtable": "0x5c0c458",
+          "this_offset": 0,
+          "slots": [
+            "0x41553c0",
+            "0x41554d0",
+            "0x40b9e40",
+            "0x40ba3b0",
+            "0x40ba9f0",
+            "0x40bab30",
+            "0x41554e0",
+            "0x41554f0",
+            "0x4155500",
+            "0x4155510"
+          ],
+          "refs": [
+            [
+              "0x40b8d9f",
+              "0x40b8b20",
+              "lea"
+            ],
+            [
+              "0x40b9248",
+              "0x40b9160",
+              "lea"
+            ],
+            [
+              "0x40cd5ed",
+              "0x40cd0d0",
+              "lea"
+            ],
+            [
+              "0x40f43a6",
+              "0x40f3000",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_OFFER_EXTRA_DATA_BASE@@": {
+      "descriptor": "0x63493a0",
+      "tables": [
+        {
+          "td": "0x63493a0",
+          "col": "0x5c0c5b0",
+          "vtable": "0x5c0c558",
+          "this_offset": 0,
+          "slots": [
+            "0x4155520",
+            "0x557e6d0",
+            "0x40b9e40",
+            "0x40ba3b0",
+            "0x40ba9f0",
+            "0x40bab30",
+            "0x557e6d0",
+            "0x557e6d0",
+            "0x557e6d0",
+            "0x557e6d0"
+          ],
+          "refs": [
+            [
+              "0x40b92f5",
+              "0x40b92e0",
+              "lea"
+            ],
+            [
+              "0x40b9775",
+              "0x40b9760",
+              "lea"
+            ],
+            [
+              "0x41553d0",
+              "0x41553c0",
+              "lea"
+            ],
+            [
+              "0x4155540",
+              "0x4155530",
+              "lea"
+            ],
+            [
+              "0x4155660",
+              "0x4155650",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_OFFER_WITH_PLAYING_DATA@@": {
+      "descriptor": "0x63493e0",
+      "tables": [
+        {
+          "td": "0x63493e0",
+          "col": "0x5c0c630",
+          "vtable": "0x5c0c5d8",
+          "this_offset": 0,
+          "slots": [
+            "0x4155530",
+            "0x4155640",
+            "0x40b9e40",
+            "0x40ba3b0",
+            "0x40ba9f0",
+            "0x40bab30",
+            "0x40bac70",
+            "0x40bae40",
+            "0x40baff0",
+            "0x40bb0a0"
+          ],
+          "refs": [
+            [
+              "0x40b8e8e",
+              "0x40b8b20",
+              "lea"
+            ],
+            [
+              "0x40b94f7",
+              "0x40b9400",
+              "lea"
+            ],
+            [
+              "0x40d8794",
+              "0x40d8410",
+              "lea"
+            ],
+            [
+              "0x410b731",
+              "0x410b0e0",
+              "lea"
+            ],
+            [
+              "0x414836b",
+              "0x4148080",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVLOAN_OFFER_WITH_ALL_DATA@@": {
+      "descriptor": "0x6349420",
+      "tables": [
+        {
+          "td": "0x6349420",
+          "col": "0x5c0c6f0",
+          "vtable": "0x5c0c698",
+          "this_offset": 0,
+          "slots": [
+            "0x4155650",
+            "0x4155760",
+            "0x40b9e40",
+            "0x40ba3b0",
+            "0x40ba9f0",
+            "0x40bab30",
+            "0x40bb150",
+            "0x40bb340",
+            "0x40bb680",
+            "0x40bb7e0"
+          ],
+          "refs": [
+            [
+              "0x40b8c9b",
+              "0x40b8b20",
+              "lea"
+            ],
+            [
+              "0x40b96b5",
+              "0x40b95a0",
+              "lea"
+            ],
+            [
+              "0x40dd344",
+              "0x40dc710",
+              "lea"
+            ],
+            [
+              "0x40e736d",
+              "0x40e6f80",
+              "lea"
+            ],
+            [
+              "0x411c6e9",
+              "0x411c310",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_RUMOUR_MILL_NEWS@@": {
+      "descriptor": "0x6349890",
+      "tables": [
+        {
+          "td": "0x6349890",
+          "col": "0x5c23dd0",
+          "vtable": "0x5c23c48",
+          "this_offset": 0,
+          "slots": [
+            "0x41ec920",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x41ec970",
+            "0x2649dd0",
+            "0x41ec980",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x5207a00",
+            "0x5207a10",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x41ec990",
+            "0x2644290",
+            "0x41ec9a0",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x5208750",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x5207990",
+            "0x52092b0",
+            "0x52096d0"
+          ],
+          "refs": [
+            [
+              "0x4be5a1d",
+              "0x4be54e0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVSUGAR_DADDY_WITHDRAWS_FUNDING_NEWS@@": {
+      "descriptor": "0x634bab0",
+      "tables": [
+        {
+          "td": "0x634bab0",
+          "col": "0x5c35b00",
+          "vtable": "0x5c35978",
+          "this_offset": 0,
+          "slots": [
+            "0x41fe560",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x41fe590",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x3c1a250",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x41fe5a0",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x3c1a5b0",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649380",
+            "0x3c1a1f0",
+            "0x3c1a880",
+            "0x3c1a940"
+          ],
+          "refs": [
+            [
+              "0x41d966e",
+              "0x41d9600",
+              "lea"
+            ],
+            [
+              "0x4fc0277",
+              "0x4fbfed0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_MANAGER@@": {
+      "descriptor": "0x6356720",
+      "tables": [
+        {
+          "td": "0x6356720",
+          "col": "0x5c879f0",
+          "vtable": "0x5c879b8",
+          "this_offset": 0,
+          "slots": [
+            "0x4bf0710"
+          ],
+          "refs": []
+        },
+        {
+          "td": "0x6356720",
+          "col": "0x5c87a90",
+          "vtable": "0x5c879c8",
+          "this_offset": 8,
+          "slots": [
+            "0x4bf0740",
+            "0x4bdc6c0",
+            "0x4bf0770",
+            "0x4bf0780"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AV?$MANUAL_SINGLETON@VBOARD_TAKEOVER_MANAGER@@@sicore@@": {
+      "descriptor": "0x6356750",
+      "tables": [
+        {
+          "td": "0x6356750",
+          "col": "0x5c87b20",
+          "vtable": "0x5c87b10",
+          "this_offset": 0,
+          "slots": [
+            "0x4bf0bf0"
+          ],
+          "refs": [
+            [
+              "0x4be3d1a",
+              "0x4be3b40",
+              "lea"
+            ],
+            [
+              "0x4bf0bf8",
+              "0x4bf0bf0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_IN_TALKS_NEWS@@": {
+      "descriptor": "0x635de70",
+      "tables": [
+        {
+          "td": "0x635de70",
+          "col": "0x5d24f50",
+          "vtable": "0x5d21498",
+          "this_offset": 0,
+          "slots": [
+            "0x5222890",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x52228c0",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x520a330",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x52228d0",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x520ff70",
+            "0x2649f50",
+            "0x5210080",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x520a2c0",
+            "0x5211f80",
+            "0x52122a0"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_TALKS_PROGRESS_NEWS@@": {
+      "descriptor": "0x635deb0",
+      "tables": [
+        {
+          "td": "0x635deb0",
+          "col": "0x5d24fb0",
+          "vtable": "0x5d24a08",
+          "this_offset": 0,
+          "slots": [
+            "0x52228e0",
+            "0x5212e20",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x5222910",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x5212f00",
+            "0x5212f10",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x5222920",
+            "0x2644290",
+            "0x5222930",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x5216bd0",
+            "0x2649f50",
+            "0x5216ca0",
+            "0x2649f60",
+            "0x2649f70",
+            "0x2649f80",
+            "0x5212e90",
+            "0x521d0b0",
+            "0x521d460"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_FAILED_CHAIRMAN_MESSAGE_NEWS@@": {
+      "descriptor": "0x635def0",
+      "tables": [
+        {
+          "td": "0x635def0",
+          "col": "0x5d25010",
+          "vtable": "0x5d24b98",
+          "this_offset": 0,
+          "slots": [
+            "0x5222940",
+            "0x2649d80",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x5222970",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x5222980",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x521dd60",
+            "0x5222990",
+            "0x2649f70",
+            "0x2649f80",
+            "0x521dcf0",
+            "0x521e180",
+            "0x521e290"
+          ],
+          "refs": [
+            [
+              "0x521d85b",
+              "0x521d840",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    },
+    ".?AVBOARD_TAKEOVER_NEW_CHAIRMAN_NEWS@@": {
+      "descriptor": "0x635df40",
+      "tables": [
+        {
+          "td": "0x635df40",
+          "col": "0x5d25070",
+          "vtable": "0x5d24d28",
+          "this_offset": 0,
+          "slots": [
+            "0x52229b0",
+            "0x521f3e0",
+            "0x2649d90",
+            "0x2649da0",
+            "0x2649db0",
+            "0x2649dc0",
+            "0x26408c0",
+            "0x52229e0",
+            "0x2649dd0",
+            "0x2649de0",
+            "0x2649df0",
+            "0x2649e00",
+            "0x2649e10",
+            "0x2649e20",
+            "0x2649e30",
+            "0x2649e40",
+            "0x2649e50",
+            "0x2649e60",
+            "0x2649e70",
+            "0x2649e80",
+            "0x2649e90",
+            "0x2649ea0",
+            "0x2647090",
+            "0x2649eb0",
+            "0x2649ec0",
+            "0x2649ed0",
+            "0x2649ee0",
+            "0x2649ef0",
+            "0x2649f00",
+            "0x2649f10",
+            "0x2649f20",
+            "0x52229f0",
+            "0x2644290",
+            "0x2649f30",
+            "0x263f930",
+            "0x263fba0",
+            "0x263fbd0",
+            "0x263fd90",
+            "0x2649f40",
+            "0x263d930",
+            "0x2649f50",
+            "0x521f640",
+            "0x52221c0",
+            "0x2649f70",
+            "0x2649f80",
+            "0x521f5d0",
+            "0x52221e0",
+            "0x5222520"
+          ],
+          "refs": [
+            [
+              "0x521e3cb",
+              "0x521e3b0",
+              "lea"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

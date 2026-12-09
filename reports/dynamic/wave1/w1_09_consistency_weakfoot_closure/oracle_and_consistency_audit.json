@@ -1,0 +1,46 @@
+{
+  "schema": "w1-09-audit/1",
+  "build": 26797085,
+  "evidence_grade_policy": "L4仅指本地捕获文件中明确记录的原生Oracle结果/实机数据；L3仅指已有反汇编报告；动态调用语义未闭环则标待Wave2/3。",
+  "oracles": {
+    "0x0175C030": {
+      "grade": "[L4-动态实机闭环] observed input/output pairs; [已证伪旧结论] generalized exact formula not established here",
+      "cases": 234,
+      "unique_pairs": 234,
+      "exact_replay": "234/234 via observed-domain lookup",
+      "limitation": "Not a generalized formula or independent old Python implementation comparison. Inputs outside 234 pairs are rejected."
+    },
+    "0x017590D0": {
+      "grade": "[L4-动态实机闭环] synthetic native output samples",
+      "cases": 205,
+      "suite_counts": {"weak_foot_sweep": 144, "st_single_attr_bump": 54, "multi_pos_sweep": 7},
+      "return_field": "capture calls it native_rca; observed range 61..200. This supports an RCA-like integer, not a bool or raw foot value.",
+      "abi": "[待Wave2/3动态Hook] synthetic input records do not by themselves establish person69 pointer ABI. Prior static report claims pos15 at person69+0x08..0x16 and attrs54 at +0x17..+0x4C; this task did not independently disassemble entry prologue/call site."
+    },
+    "live_2000": {"grade":"[L4-动态实机闭环] captured native calls", "samples":2000, "metric_caveat":"RCA compared to stored CA is not like-for-like; do not treat as solver validation error."}
+  },
+  "corpus": {"grade":"[L4-动态实机闭环] captured roster", "players":12815,"positions_gt1_threshold":"ratings >1, not proof of trained proficiency or position count semantics beyond capture encoding","height":"height_u16 presumed cm as prior static report; histogram computed directly."},
+  "consistency_chain": {
+    "grade":"[L3-静态反汇编确认] inherited prior evidence; [待Wave2/3动态Hook] business context",
+    "target":"0x2550CE0 (range 0x2550CE0..0x25512C4)",
+    "field_read":"0x2550E0F movzx eax, byte ptr [rbx+0x18B]",
+    "direct_callers":["0x2520E40","0x2561CB0"],
+    "downstream_call":"0x2550E58 -> 0x016B23C0",
+    "related_candidate":"0x344E820 reads +0x18B/+0x18E and calls 0x01AB06B0; match semantic not verified",
+    "pressure":"+0x2FB reports belong to prior T36/T27 field catalog; no consumer closure established",
+    "conclusion":"Cannot classify as match initialization, scouting, or AI lineup with current evidence."
+  },
+  "training_write_search": {
+    "grade":"[L3-静态反汇编确认] candidates only; [待Wave2/3动态Hook] actual write target",
+    "new_position_action_rtti_vtable":"0x04E2EE68",
+    "candidate_vfuncs":["0x03BA9630","0x03BA9640","0x03BA9710","0x03BA97E0"],
+    "finding":"Existing evidence classifies these as action resolution/serialization/event dispatch, not daily proficiency tick. No verified writer of pos15 or height +0x22E.",
+    "height_field":"player+0x22E u16 per inherited T25/T36 report; write site unknown."
+  },
+  "wave2_wave3_recipe": {
+    "target_addresses":"Do not set a hardware breakpoint on the candidate action vfuncs as if they were writers. Wave2 first capture caller/RIP when training day advances and inspect write instructions; Wave3 set data breakpoints only after live object base is safely identified.",
+    "trigger":"Use a disposable copy of a test save; select a player with at least one position rating below 20 and age 15-19; schedule new-position training, advance exactly one training day; repeat a matched no-new-position control. Separately advance across birthday/weekly ticks for height cohort. Record object base, old/new bytes at pos15 offsets +0x08..+0x16 and height +0x22E; record writer RIP and caller stack. No save overwrite.",
+    "required_register_memory_capture":"At confirmed writer instruction capture effective address, base object pointer, old/new value, index/register carrying position slot, and caller return addresses. No defensible exact writer RVA exists yet."
+  },
+  "safety": {"remote_access":false,"debugger_used":false,"memory_written":false,"source_artifacts_modified":false}
+}

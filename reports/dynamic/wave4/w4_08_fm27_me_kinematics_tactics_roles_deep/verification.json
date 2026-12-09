@@ -1,0 +1,535 @@
+{
+ "all_pass": true,
+ "checks_total": 56,
+ "checks_passed": 56,
+ "pass_rate": 1.0,
+ "by_group": {
+  "A": {
+   "passed": 7,
+   "total": 7
+  },
+  "B": {
+   "passed": 4,
+   "total": 4
+  },
+  "C": {
+   "passed": 21,
+   "total": 21
+  },
+  "D": {
+   "passed": 13,
+   "total": 13
+  },
+  "E": {
+   "passed": 10,
+   "total": 10
+  },
+  "F": {
+   "passed": 1,
+   "total": 1
+  }
+ },
+ "samples": {
+  "hot_rips": 22,
+  "mapped": 20,
+  "unique_functions": 18,
+  "instructions_profiled": 67525,
+  "float_const_refs": 2289,
+  "registry_records": 19,
+  "registry_qwords": 209,
+  "tactics_accessor_sites": 50,
+  "team_instructions": 18,
+  "air_density_20C": 1.204085
+ },
+ "key_findings": [
+  "air density rho=max(p*0.0289644/(8.31446*(T+273.15)),0.95) at 0x47D374F-0x47D3786, T clamped [-30,43] C [L3]",
+  "pitch geometry block in metres at 0x4DDA234 (18yd=16.459, 22yd=20.13, 10yd=9.15, goal 2.44x7.32) [L3]",
+  "24 Hz tick constants 1/24 and -1/48 driving a quadratic gate at 0x47473C1 [L3]",
+  "19x0x58 live table is 11 pointers per record, 209/209 distinct, zero scalar fields -> legacy role_id/position_mask layout falsified [L4+L3]",
+  "0 of 50 TACTICS_MANAGER accessor sites lie in the match hot region -> engine consumes a snapshot, not the singleton [L3]",
+  "team-instruction ordinal list (18 entries) recovered from .rdata at 0x50A9F00 [L3]"
+ ],
+ "unresolved": [
+  "per-instruction tactical multipliers (need live snapshot trace)",
+  "gravity as a single literal (not present; integrated by vector kernels)"
+ ],
+ "evidence_grades": {
+  "L4_live_capture": [
+   "19x0x58 table bytes",
+   "all pointers distinct"
+  ],
+  "L3_static": [
+   "all RVAs, constants, formulas, xref counts"
+  ],
+  "falsified": [
+   "t28 0x58 role layout",
+   "539-entry registry count"
+  ],
+  "pending_dynamic": [
+   "tactical multipliers",
+   "role->engine parameter map"
+  ]
+ },
+ "checks": [
+  {
+   "group": "A",
+   "name": "image_base",
+   "expected": "0x180000000",
+   "actual": "0x180000000",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "pdata_runtime_functions",
+   "expected": 144876,
+   "actual": 144876,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "hot_rips_total",
+   "expected": 22,
+   "actual": 22,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "hot_rips_mapped",
+   "expected": 20,
+   "actual": 20,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "unique_hot_functions",
+   "expected": 18,
+   "actual": 18,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "every_rip_inside_its_function",
+   "expected": 0,
+   "actual": 0,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "unmapped_rips",
+   "expected": [
+    "0x9805ba5",
+    "0x499c4f5"
+   ],
+   "actual": [
+    "0x9805ba5",
+    "0x499c4f5"
+   ],
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "profile_function_count",
+   "expected": 18,
+   "actual": 18,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "size_insn_f32_match",
+   "expected": 0,
+   "actual": 0,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "total_instructions_profiled",
+   "expected": 67525,
+   "actual": 67525,
+   "pass_": true,
+   "note": "sum over 18 unique functions"
+  },
+  {
+   "group": "B",
+   "name": "total_float_const_refs",
+   "expected": 2289,
+   "actual": 2289,
+   "pass_": true,
+   "note": "sum over 18 unique functions"
+  },
+  {
+   "group": "C",
+   "name": "pitch_block_matches_reimpl",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": "{\"twenty_five\": 25.0, \"yards_per_metre\": 1.093000054359436, \"penalty_area_depth_m\": 16.458999633789062, \"ten_yards_m\": 9.149999618530273, \"minus_penalty_area_depth_m\": -16.458999633789062, \"twenty_two_yards_m\": 20.1299991607666, \"one_third\": 0.3333333432674408}"
+  },
+  {
+   "group": "C",
+   "name": "pitch_18yd_exact",
+   "expected": 16.459,
+   "actual": 16.458999633789062,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_22yd_exact",
+   "expected": 20.13,
+   "actual": 20.1299991607666,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_273p15",
+   "expected": 273.15,
+   "actual": 273.1499938964844,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_R_8p31446",
+   "expected": 8.31446,
+   "actual": 8.314459800720215,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_M_0p0289644",
+   "expected": 0.0289644,
+   "actual": 0.02896440029144287,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_code_addss_273",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_code_mulss_R",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_code_mulss_M",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "air_code_divss",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "rho_floor_0p95",
+   "expected": 0.95,
+   "actual": 0.949999988079071,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "rho_floor_fallback_loads_0p95",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "temp_clamp_high_43",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "temp_clamp_low_minus30",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "reimpl_rho_20C",
+   "expected": 1.2041,
+   "actual": 1.2041,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "tick_1_over_24",
+   "expected": 0.041666666666666664,
+   "actual": 0.0416666679084301,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "tick_sq_minus_1_over_48",
+   "expected": -0.020833333333333332,
+   "actual": -0.02083333395421505,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "tick_used_in_quadratic",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "cell_eps_0p01",
+   "expected": 0.01,
+   "actual": 0.009999999776482582,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "cell_half_table",
+   "expected": [
+    -0.5,
+    0.5
+   ],
+   "actual": [
+    -0.5,
+    0.5
+   ],
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "no_gravity_literal_9p81",
+   "expected": 0,
+   "actual": 0,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "raw_bytes",
+   "expected": 1672,
+   "actual": 1672,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "records",
+   "expected": 19,
+   "actual": 19,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "qwords",
+   "expected": 209,
+   "actual": 209,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "all_qwords_distinct",
+   "expected": 209,
+   "actual": 209,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "all_qwords_are_heap_pointers",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "lookup_entry_push",
+   "expected": "b'U'",
+   "actual": "b'U'",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "count_magic_0x2e8ba2e8ba2e8ba3",
+   "expected": "0x2e8ba2e8ba2e8ba3",
+   "actual": "0x2e8ba2e8ba2e8ba3",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "stride_imm_0x58",
+   "expected": 1,
+   "actual": 1,
+   "pass_": true,
+   "note": 15959311
+  },
+  {
+   "group": "D",
+   "name": "index_domain_1_to_10",
+   "expected": 1,
+   "actual": 1,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "legacy_position_mask_falsified",
+   "expected": true,
+   "actual": "0xe1b4fae0",
+   "pass_": true,
+   "note": "position mask must be < 0x8000 for 15 positions"
+  },
+  {
+   "group": "D",
+   "name": "legacy_good_threshold_95f_falsified",
+   "expected": true,
+   "actual": 1.807675018979014e-43,
+   "pass_": true,
+   "note": "stored float is 1.8e-43, not 95.0"
+  },
+  {
+   "group": "D",
+   "name": "legacy_role_id_small_falsified",
+   "expected": true,
+   "actual": "0xe1b26a80",
+   "pass_": true,
+   "note": "first u32 is a heap pointer low half"
+  },
+  {
+   "group": "D",
+   "name": "legacy_count_539_falsified",
+   "expected": true,
+   "actual": 19,
+   "pass_": true,
+   "note": "observed 19 records of 0x58, not 539"
+  },
+  {
+   "group": "E",
+   "name": "tactics_global_accessor_sites",
+   "expected": 50,
+   "actual": 50,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "accessors_inside_match_region",
+   "expected": 0,
+   "actual": 0,
+   "pass_": true,
+   "note": []
+  },
+  {
+   "group": "E",
+   "name": "team_instruction_count",
+   "expected": 18,
+   "actual": 18,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "required_instruction_names_present",
+   "expected": [],
+   "actual": [],
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "directness_index",
+   "expected": 0,
+   "actual": 0,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "line_of_engagement_index",
+   "expected": 5,
+   "actual": 5,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "schema_has_mentality_id",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "schema_has_team_instructions_list",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "schema_has_tactical_style_id",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "tactics_manager_vtable_live_match",
+   "expected": "0x50369F8",
+   "actual": "0x50369F8",
+   "pass_": true,
+   "note": "live vtable 0x7ffb8f3069f8 - module base 0x7ffb8a2d0000 = 0x50369F8"
+  },
+  {
+   "group": "F",
+   "name": "reimpl_selftest",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": "12/12"
+  }
+ ]
+}

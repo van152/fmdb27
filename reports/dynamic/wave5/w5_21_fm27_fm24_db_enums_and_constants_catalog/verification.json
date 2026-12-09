@@ -1,0 +1,277 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "FM24": {
+      "label_records_by_family": {
+        "contract_clause_kind": 2,
+        "injury_type": 3,
+        "injury_body_part": 45,
+        "weather": 9,
+        "pitch_condition": 8,
+        "personality": 1,
+        "media_handling": 3,
+        "transfer_status": 1,
+        "loan_type": 1,
+        "release_clause_type": 4,
+        "competition_flag": 30,
+        "registration_rule": 114,
+        "position": 4,
+        "award_type": 0,
+        "transfer_offer_display_flag": 2
+      },
+      "confirmed_id_to_label_rows": 2,
+      "constants": 0
+    },
+    "FM27": {
+      "label_records_by_family": {
+        "contract_clause_kind": 4,
+        "injury_type": 5,
+        "injury_body_part": 1,
+        "weather": 2,
+        "pitch_condition": 0,
+        "personality": 3,
+        "media_handling": 2,
+        "transfer_status": 1,
+        "loan_type": 2,
+        "release_clause_type": 4,
+        "competition_flag": 33,
+        "registration_rule": 122,
+        "position": 4,
+        "award_type": 0,
+        "transfer_offer_display_flag": 2
+      },
+      "confirmed_id_to_label_rows": 2,
+      "constants": 5
+    }
+  },
+  "checks": [
+    {
+      "name": "catalog_replays",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "report_replays",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "truth_table_u8_kind",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "fm24_allowlist",
+      "expected": [
+        ".sdata",
+        ".idata",
+        ".xtls"
+      ],
+      "actual": [
+        ".sdata",
+        ".idata",
+        ".xtls"
+      ],
+      "pass": true
+    },
+    {
+      "name": "fm24_arch_payload_excluded",
+      "expected": true,
+      "actual": true,
+      "pass": true
+    },
+    {
+      "name": "FM24_display_flags",
+      "expected": [
+        [
+          128,
+          "agent fee"
+        ],
+        [
+          256,
+          "min fee release clause"
+        ]
+      ],
+      "actual": [
+        [
+          128,
+          "agent fee"
+        ],
+        [
+          256,
+          "min fee release clause"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "FM27_display_flags",
+      "expected": [
+        [
+          128,
+          "agent fee"
+        ],
+        [
+          256,
+          "min fee release clause"
+        ]
+      ],
+      "actual": [
+        [
+          128,
+          "agent fee"
+        ],
+        [
+          256,
+          "min fee release clause"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "fm27_contract_constants",
+      "expected": [
+        500000000,
+        3299197120312,
+        41,
+        1066192077,
+        1025758986
+      ],
+      "actual": [
+        500000000,
+        3299197120312,
+        41,
+        1066192077,
+        1025758986
+      ],
+      "pass": true
+    },
+    {
+      "name": "fm27_contract_u8_kind_tag",
+      "expected": [
+        "385806",
+        "885a06",
+        "c6420700"
+      ],
+      "actual": [
+        "385806",
+        "885a06",
+        "c6420700"
+      ],
+      "pass": true
+    }
+  ],
+  "scope": {
+    "truth_table": "docs/TRUTH_TABLE.md",
+    "truth_table_sha256": "d975e623d4c8acd3c6887b2f383ab3a210027d7a0b5d9714fd50fa2e68068972",
+    "dynamic_capture_collected": false,
+    "comparison_unit": "unique normalized literal or asset label"
+  },
+  "binary": {
+    "FM24": {
+      "file": "bin/fm24/fm.exe",
+      "file_size": 491339776,
+      "image_base": 5368709120,
+      "coff_timestamp": 1744804480,
+      "header_read_through": 1232,
+      "excluded_sections": [
+        ".udata",
+        ".debug$P",
+        ".rdata",
+        ".xpdata",
+        ".tls",
+        ".tls$",
+        ".sbss",
+        ".debug",
+        ".arch",
+        ".trace",
+        ".bss",
+        ".xtext",
+        ".sxdata",
+        ".impdata",
+        ".ecode",
+        ".link",
+        ".shared",
+        ".xcode"
+      ],
+      "arch_file_offset": 104360448,
+      "sections_read": [
+        {
+          "name": ".sdata",
+          "rva": 4096,
+          "file_offset": 1536,
+          "bytes_read": 89644544,
+          "sha256": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03"
+        },
+        {
+          "name": ".idata",
+          "rva": 89649152,
+          "file_offset": 89646080,
+          "bytes_read": 13518848,
+          "sha256": "71c2fe7aa85f71aa28fc6aaae14f29bb92e0fc0d0df0dc213f3e4fc255b44e01"
+        },
+        {
+          "name": ".xtls",
+          "rva": 103170048,
+          "file_offset": 103164928,
+          "bytes_read": 1040896,
+          "sha256": "a17ca08808190047ef225a08b531851dbdf0d3055eaaa80e0f17c93bb3ab5161"
+        }
+      ]
+    },
+    "FM27": {
+      "file": "bin/game_plugin.dll",
+      "file_size": 406938072,
+      "image_base": 6442450944,
+      "coff_timestamp": 1795119010,
+      "header_read_through": 912,
+      "excluded_sections": [
+        ".rsrc",
+        ".data2",
+        ".sxdata",
+        ".tls$",
+        ".text1",
+        ".bss",
+        ".shared",
+        ".xcode",
+        ".idata"
+      ],
+      "arch_file_offset": null,
+      "sections_read": [
+        {
+          "name": ".xtext",
+          "rva": 4096,
+          "file_offset": 1024,
+          "bytes_read": 79908864,
+          "sha256": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b"
+        },
+        {
+          "name": ".text",
+          "rva": 79912960,
+          "file_offset": 79909888,
+          "bytes_read": 12263424,
+          "sha256": "01190e5789242a60135c5109b50afabde9a202b2407912a9b3a1e53a7f21fad6"
+        },
+        {
+          "name": ".xdata",
+          "rva": 92176384,
+          "file_offset": 92173312,
+          "bytes_read": 536064,
+          "sha256": "4bdc2e8c8b3e2e96c9fdb89bb5099d8ec7cce6caedcf8f0e116e8c70c8739ad1"
+        },
+        {
+          "name": ".sdata",
+          "rva": 93200384,
+          "file_offset": 92709376,
+          "bytes_read": 1740800,
+          "sha256": "a57916ab44ac69deb21ba5bed1434591e644002dcc5fafad933a8e77810d9017"
+        }
+      ]
+    }
+  }
+}

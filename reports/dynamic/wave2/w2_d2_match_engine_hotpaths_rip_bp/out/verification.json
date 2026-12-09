@@ -1,0 +1,2092 @@
+{
+  "track": "w2_d2_match_engine_hotpaths_rip_bp",
+  "verification_id": "verify_w2_d2",
+  "script": "verify_w2_d2.py",
+  "summary": {
+    "total_hotpath_entries": 61,
+    "passed_checks": 226,
+    "failed_checks": 0,
+    "total_checks": 226,
+    "all_pass": true,
+    "breakpoint_count": 7
+  },
+  "checks": [
+    {
+      "rip_rva": "0x48bcba0",
+      "rip_va": "0x1848bcba0",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 76268528,
+          "func_end": 76289613,
+          "func_size": 21085
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x48bc3f0",
+          "claimed_end": "0x48c164d",
+          "actual_begin": "0x48bc3f0",
+          "actual_end": "0x48c164d"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x479bc2f",
+      "rip_va": "0x18479bc2f",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75083440,
+          "func_end": 75090058,
+          "func_size": 6618
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x479aeb0",
+          "claimed_end": "0x479c88a",
+          "actual_begin": "0x479aeb0",
+          "actual_end": "0x479c88a"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x480fdb3",
+      "rip_va": "0x18480fdb3",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75533840,
+          "func_end": 75566479,
+          "func_size": 32639
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4808e10",
+          "claimed_end": "0x4810d8f",
+          "actual_begin": "0x4808e10",
+          "actual_end": "0x4810d8f"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x9805ba5",
+      "rip_va": "0x189805ba5",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x47476dc",
+      "rip_va": "0x1847476dc",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 74739312,
+          "func_end": 74746567,
+          "func_size": 7255
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4746e70",
+          "claimed_end": "0x4748ac7",
+          "actual_begin": "0x4746e70",
+          "actual_end": "0x4748ac7"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x48af547",
+      "rip_va": "0x1848af547",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 76213904,
+          "func_end": 76229828,
+          "func_size": 15924
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x48aee90",
+          "claimed_end": "0x48b2cc4",
+          "actual_begin": "0x48aee90",
+          "actual_end": "0x48b2cc4"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x4709802",
+      "rip_va": "0x184709802",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 74487808,
+          "func_end": 74502597,
+          "func_size": 14789
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4709800",
+          "claimed_end": "0x470d1c5",
+          "actual_begin": "0x4709800",
+          "actual_end": "0x470d1c5"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x477a89c",
+      "rip_va": "0x18477a89c",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 74946528,
+          "func_end": 74974985,
+          "func_size": 28457
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x47797e0",
+          "claimed_end": "0x4780709",
+          "actual_begin": "0x47797e0",
+          "actual_end": "0x4780709"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x48afe45",
+      "rip_va": "0x1848afe45",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 76213904,
+          "func_end": 76229828,
+          "func_size": 15924
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x48aee90",
+          "claimed_end": "0x48b2cc4",
+          "actual_begin": "0x48aee90",
+          "actual_end": "0x48b2cc4"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x488568f",
+      "rip_va": "0x18488568f",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 76043248,
+          "func_end": 76045265,
+          "func_size": 2017
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x48853f0",
+          "claimed_end": "0x4885bd1",
+          "actual_begin": "0x48853f0",
+          "actual_end": "0x4885bd1"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 3,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x470d6c5",
+      "rip_va": "0x18470d6c5",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 74502608,
+          "func_end": 74524426,
+          "func_size": 21818
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x470d1d0",
+          "claimed_end": "0x471270a",
+          "actual_begin": "0x470d1d0",
+          "actual_end": "0x471270a"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x2e2a3",
+      "rip_va": "0x18002e2a3",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 188240,
+          "func_end": 192603,
+          "func_size": 4363
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x2df50",
+          "claimed_end": "0x2f05b",
+          "actual_begin": "0x2df50",
+          "actual_end": "0x2f05b"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x49796d7",
+      "rip_va": "0x1849796d7",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 77002816,
+          "func_end": 77055779,
+          "func_size": 52963
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x496f840",
+          "claimed_end": "0x497c723",
+          "actual_begin": "0x496f840",
+          "actual_end": "0x497c723"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x481b110",
+      "rip_va": "0x18481b110",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75605664,
+          "func_end": 75627712,
+          "func_size": 22048
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x481a6a0",
+          "claimed_end": "0x481fcc0",
+          "actual_begin": "0x481a6a0",
+          "actual_end": "0x481fcc0"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x47faa95",
+      "rip_va": "0x1847faa95",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75475344,
+          "func_end": 75478858,
+          "func_size": 3514
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x47fa990",
+          "claimed_end": "0x47fb74a",
+          "actual_begin": "0x47fa990",
+          "actual_end": "0x47fb74a"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x499c4f5",
+      "rip_va": "0x18499c4f5",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x48667ca",
+      "rip_va": "0x1848667ca",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75913472,
+          "func_end": 75968845,
+          "func_size": 55373
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4865900",
+          "claimed_end": "0x487314d",
+          "actual_begin": "0x4865900",
+          "actual_end": "0x487314d"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 1,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x4742023",
+      "rip_va": "0x184742023",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 74713936,
+          "func_end": 74727566,
+          "func_size": 13630
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4740b50",
+          "claimed_end": "0x474408e",
+          "actual_begin": "0x4740b50",
+          "actual_end": "0x474408e"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x47e342a",
+      "rip_va": "0x1847e342a",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75376512,
+          "func_end": 75382841,
+          "func_size": 6329
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x47e2780",
+          "claimed_end": "0x47e4039",
+          "actual_begin": "0x47e2780",
+          "actual_end": "0x47e4039"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x48bd6fe",
+      "rip_va": "0x1848bd6fe",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 76268528,
+          "func_end": 76289613,
+          "func_size": 21085
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x48bc3f0",
+          "claimed_end": "0x48c164d",
+          "actual_begin": "0x48bc3f0",
+          "actual_end": "0x48c164d"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x4817980",
+      "rip_va": "0x184817980",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75590528,
+          "func_end": 75605663,
+          "func_size": 15135
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4816b80",
+          "claimed_end": "0x481a69f",
+          "actual_begin": "0x4816b80",
+          "actual_end": "0x481a69f"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x47c29f2",
+      "rip_va": "0x1847c29f2",
+      "active_hits": 67,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 75243456,
+          "func_end": 75247333,
+          "func_size": 3877
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x47c1fc0",
+          "claimed_end": "0x47c2ee5",
+          "actual_begin": "0x47c1fc0",
+          "actual_end": "0x47c2ee5"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 67,
+          "recorded_hit": 67
+        }
+      }
+    },
+    {
+      "rip_rva": "0x75414",
+      "rip_va": "0x180075414",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 480256,
+          "func_end": 480819,
+          "func_size": 563
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x75400",
+          "claimed_end": "0x75633",
+          "actual_begin": "0x75400",
+          "actual_end": "0x75633"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 130,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0xc62ed",
+      "rip_va": "0x1800c62ed",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 811696,
+          "func_end": 811882,
+          "func_size": 186
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0xc62b0",
+          "claimed_end": "0xc636a",
+          "actual_begin": "0xc62b0",
+          "actual_end": "0xc636a"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 39,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x11073a",
+      "rip_va": "0x18011073a",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 1115936,
+          "func_end": 1116939,
+          "func_size": 1003
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x110720",
+          "claimed_end": "0x110b0b",
+          "actual_begin": "0x110720",
+          "actual_end": "0x110b0b"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 238,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0xd14dfe",
+      "rip_va": "0x180d14dfe",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 13715648,
+          "func_end": 13717881,
+          "func_size": 2233
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0xd148c0",
+          "claimed_end": "0xd15179",
+          "actual_begin": "0xd148c0",
+          "actual_end": "0xd15179"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 0,
+          "error": null,
+          "note": "disassembly_unavailable_at_entry"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0xdae969",
+      "rip_va": "0x180dae969",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 14346528,
+          "func_end": 14346962,
+          "func_size": 434
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0xdae920",
+          "claimed_end": "0xdaead2",
+          "actual_begin": "0xdae920",
+          "actual_end": "0xdaead2"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 112,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0xfdbab4",
+      "rip_va": "0x180fdbab4",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 16627664,
+          "func_end": 16629727,
+          "func_size": 2063
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0xfdb7d0",
+          "claimed_end": "0xfdbfdf",
+          "actual_begin": "0xfdb7d0",
+          "actual_end": "0xfdbfdf"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 1,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x1134773",
+      "rip_va": "0x181134773",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x113770b",
+      "rip_va": "0x18113770b",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 18052656,
+          "func_end": 18052944,
+          "func_size": 288
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x1137630",
+          "claimed_end": "0x1137750",
+          "actual_begin": "0x1137630",
+          "actual_end": "0x1137750"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 85,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x114c33f",
+      "rip_va": "0x18114c33f",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 18137776,
+          "func_end": 18138329,
+          "func_size": 553
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x114c2b0",
+          "claimed_end": "0x114c4d9",
+          "actual_begin": "0x114c2b0",
+          "actual_end": "0x114c4d9"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 133,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x134bb2d",
+      "rip_va": "0x18134bb2d",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 20228688,
+          "func_end": 20250244,
+          "func_size": 21556
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x134aa50",
+          "claimed_end": "0x134fe84",
+          "actual_begin": "0x134aa50",
+          "actual_end": "0x134fe84"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x1647f5e",
+      "rip_va": "0x181647f5e",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 23363392,
+          "func_end": 23363502,
+          "func_size": 110
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x1647f40",
+          "claimed_end": "0x1647fae",
+          "actual_begin": "0x1647f40",
+          "actual_end": "0x1647fae"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 30,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x16542d7",
+      "rip_va": "0x1816542d7",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x16609b3",
+      "rip_va": "0x1816609b3",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x167248e",
+      "rip_va": "0x18167248e",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 23536112,
+          "func_end": 23539534,
+          "func_size": 3422
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x16721f0",
+          "claimed_end": "0x1672f4e",
+          "actual_begin": "0x16721f0",
+          "actual_end": "0x1672f4e"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x168a631",
+      "rip_va": "0x18168a631",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 23635360,
+          "func_end": 23635752,
+          "func_size": 392
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x168a5a0",
+          "claimed_end": "0x168a728",
+          "actual_begin": "0x168a5a0",
+          "actual_end": "0x168a728"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 91,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x16b4cfe",
+      "rip_va": "0x1816b4cfe",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 23809232,
+          "func_end": 23809433,
+          "func_size": 201
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x16b4cd0",
+          "claimed_end": "0x16b4d99",
+          "actual_begin": "0x16b4cd0",
+          "actual_end": "0x16b4d99"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 58,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x175899e",
+      "rip_va": "0x18175899e",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 24480064,
+          "func_end": 24480480,
+          "func_size": 416
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x1758940",
+          "claimed_end": "0x1758ae0",
+          "actual_begin": "0x1758940",
+          "actual_end": "0x1758ae0"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 1,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x19a5f4c",
+      "rip_va": "0x1819a5f4c",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 26894128,
+          "func_end": 26895512,
+          "func_size": 1384
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x19a5f30",
+          "claimed_end": "0x19a6498",
+          "actual_begin": "0x19a5f30",
+          "actual_end": "0x19a6498"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 405,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x1d78740",
+      "rip_va": "0x181d78740",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x1d913e0",
+      "rip_va": "0x181d913e0",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x1e4d60d",
+      "rip_va": "0x181e4d60d",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 31771792,
+          "func_end": 31777569,
+          "func_size": 5777
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x1e4cc90",
+          "claimed_end": "0x1e4e321",
+          "actual_begin": "0x1e4cc90",
+          "actual_end": "0x1e4e321"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x1e4e876",
+      "rip_va": "0x181e4e876",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 31777744,
+          "func_end": 31781846,
+          "func_size": 4102
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x1e4e3d0",
+          "claimed_end": "0x1e4f3d6",
+          "actual_begin": "0x1e4e3d0",
+          "actual_end": "0x1e4f3d6"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x2121280",
+      "rip_va": "0x182121280",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x2208b31",
+      "rip_va": "0x182208b31",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 35686672,
+          "func_end": 35687890,
+          "func_size": 1218
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x2208910",
+          "claimed_end": "0x2208dd2",
+          "actual_begin": "0x2208910",
+          "actual_end": "0x2208dd2"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 317,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x22e8861",
+      "rip_va": "0x1822e8861",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 36602656,
+          "func_end": 36608574,
+          "func_size": 5918
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x22e8320",
+          "claimed_end": "0x22e9a3e",
+          "actual_begin": "0x22e8320",
+          "actual_end": "0x22e9a3e"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x22eb37a",
+      "rip_va": "0x1822eb37a",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 36613680,
+          "func_end": 36617530,
+          "func_size": 3850
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x22eae30",
+          "claimed_end": "0x22ebd3a",
+          "actual_begin": "0x22eae30",
+          "actual_end": "0x22ebd3a"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x22eb786",
+      "rip_va": "0x1822eb786",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 36613680,
+          "func_end": 36617530,
+          "func_size": 3850
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x22eae30",
+          "claimed_end": "0x22ebd3a",
+          "actual_begin": "0x22eae30",
+          "actual_end": "0x22ebd3a"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x241c604",
+      "rip_va": "0x18241c604",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 37864720,
+          "func_end": 37865403,
+          "func_size": 683
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x241c510",
+          "claimed_end": "0x241c7bb",
+          "actual_begin": "0x241c510",
+          "actual_end": "0x241c7bb"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 207,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x2519e01",
+      "rip_va": "0x182519e01",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 38870256,
+          "func_end": 38904335,
+          "func_size": 34079
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x2511cf0",
+          "claimed_end": "0x251a20f",
+          "actual_begin": "0x2511cf0",
+          "actual_end": "0x251a20f"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x280586a",
+      "rip_va": "0x18280586a",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 41965360,
+          "func_end": 41967592,
+          "func_size": 2232
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x2805730",
+          "claimed_end": "0x2805fe8",
+          "actual_begin": "0x2805730",
+          "actual_end": "0x2805fe8"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 236,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x31770d1",
+      "rip_va": "0x1831770d1",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 51867776,
+          "func_end": 51870217,
+          "func_size": 2441
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x3177080",
+          "claimed_end": "0x3177a09",
+          "actual_begin": "0x3177080",
+          "actual_end": "0x3177a09"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 0,
+          "error": null,
+          "note": "disassembly_unavailable_at_entry"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x31ac566",
+      "rip_va": "0x1831ac566",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 52085808,
+          "func_end": 52086126,
+          "func_size": 318
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x31ac430",
+          "claimed_end": "0x31ac56e",
+          "actual_begin": "0x31ac430",
+          "actual_end": "0x31ac56e"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 1,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x33de348",
+      "rip_va": "0x1833de348",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": false,
+          "func_begin": null,
+          "func_end": null,
+          "func_size": null
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x363eba1",
+      "rip_va": "0x18363eba1",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 56880032,
+          "func_end": 56884524,
+          "func_size": 4492
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x363eba0",
+          "claimed_end": "0x363fd2c",
+          "actual_begin": "0x363eba0",
+          "actual_end": "0x363fd2c"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 2,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x3671672",
+      "rip_va": "0x183671672",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 57086752,
+          "func_end": 57088541,
+          "func_size": 1789
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x3671320",
+          "claimed_end": "0x3671a1d",
+          "actual_begin": "0x3671320",
+          "actual_end": "0x3671a1d"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 501,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x38313ec",
+      "rip_va": "0x1838313ec",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 58920256,
+          "func_end": 58922433,
+          "func_size": 2177
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x3830d40",
+          "claimed_end": "0x38315c1",
+          "actual_begin": "0x3830d40",
+          "actual_end": "0x38315c1"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 3,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x4558ead",
+      "rip_va": "0x184558ead",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 72715680,
+          "func_end": 72716195,
+          "func_size": 515
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4558da0",
+          "claimed_end": "0x4558fa3",
+          "actual_begin": "0x4558da0",
+          "actual_end": "0x4558fa3"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 0,
+          "error": null,
+          "note": "disassembly_unavailable_at_entry"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x4558f77",
+      "rip_va": "0x184558f77",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 72715680,
+          "func_end": 72716195,
+          "func_size": 515
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x4558da0",
+          "claimed_end": "0x4558fa3",
+          "actual_begin": "0x4558da0",
+          "actual_end": "0x4558fa3"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 0,
+          "error": null,
+          "note": "disassembly_unavailable_at_entry"
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    },
+    {
+      "rip_rva": "0x8361eba",
+      "rip_va": "0x188361eba",
+      "active_hits": 1,
+      "checks": {
+        "independent_mapping": {
+          "mapped": true,
+          "func_begin": 137764512,
+          "func_end": 137764816,
+          "func_size": 304
+        },
+        "mapping_consistency": {
+          "valid": true,
+          "note": "Analysis and independent re-derivation agree"
+        },
+        "function_boundary_match": {
+          "valid": true,
+          "claimed_begin": "0x8361ea0",
+          "claimed_end": "0x8361fd0",
+          "actual_begin": "0x8361ea0",
+          "actual_end": "0x8361fd0"
+        },
+        "disassembly_valid": {
+          "valid": true,
+          "instruction_count": 68,
+          "error": null,
+          "note": null
+        },
+        "hit_count_matches_source": {
+          "valid": true,
+          "source_hit": 1,
+          "recorded_hit": 1
+        }
+      }
+    }
+  ],
+  "breakpoint_checks": [
+    {
+      "breakpoint": "valuation_0x1605D50",
+      "rva": "valuation_0x1605D50",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    },
+    {
+      "breakpoint": "injury_daily_0x2F1F1A0",
+      "rva": "injury_daily_0x2F1F1A0",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    },
+    {
+      "breakpoint": "consistency_0x2550CE0",
+      "rva": "consistency_0x2550CE0",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    },
+    {
+      "breakpoint": "match_xg_0x348B00",
+      "rva": "match_xg_0x348B00",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    },
+    {
+      "breakpoint": "training_0x1450290",
+      "rva": "training_0x1450290",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    },
+    {
+      "breakpoint": "ca_entry_0x1762EE0",
+      "rva": "ca_entry_0x1762EE0",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    },
+    {
+      "breakpoint": "role_lookup_0xF38470",
+      "rva": "role_lookup_0xF38470",
+      "hit_count": 0,
+      "has_entries": false,
+      "evidence_level": "L4-真机动态实锤（无命中，断点未触发）"
+    }
+  ],
+  "dll_path": "<fm-dynamic>\\bin\\game_plugin.dll",
+  "imagebase": "0x180000000",
+  "evidence_levels": {
+    "L4-真机动态实锤": "RIP hit counts verified against rip_active_vs_idle_diff.json source data",
+    "L3-静态反汇编确认": "Function boundaries from .pdata, disassembly from capstone x86-64",
+    "证伪旧结论": "N/A - no prior conclusions contradicted in this wave",
+    "待后续定向断点": "7 breakpoints in live_breakpoints_passb.json currently have 0 hits - need targeted INT3 validation"
+  }
+}

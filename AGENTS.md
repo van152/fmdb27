@@ -49,3 +49,29 @@ FM27 (`2700_fm`, DB version `0x0FA0` = 4000) 全库 13 个 `.dat` 档案零误�
     - `<fm27 worktree>/fm27main\data\fm27_vs_fm24_fields.json`（3,307 distinct codes：2,951 同码同型、2 异型、354 新增、56 删除；`nation.xml` 拆为 `nation.xml` 63 + `national team container.xml` 377）
     - `<fm27 worktree>/fm27main\data\fm27_enum_diff.json`
   - FM24 全套参考实现：`<fm24 worktree>\scripts\`（`t14`, `t95`, `t96c`, `t106`, `t108`, `t112`, `t119`, `t120`, `t126`, `t127`, `t128`, `t133`, `t137`, `t138`, `t140`, `t143`, `t151`, `t155`, `t157`, `t160`）。
+
+## 3. 动态黑箱研究线（`reports/dynamic/`）
+
+FM27 `game_plugin.dll` 与 FM24 `fm.exe` 的运行时逆向账本，五波共 67 轨（10 + 4 + 6 + 14 + 33），
+每轨交付四件套：`REPORT.md` + `verify_<track>.py` + 脚本自产的 `verification.json` + 重实现代码。
+定案地址/偏移/公式只认 `docs/dynamic/TRUTH_TABLE.md`；证据分级沿用本文件 §1.5 的 L1–L4 口径，
+动态线的 `L4` 指真机内存实锤，与数据库线的 `L4=0` 默认互不覆盖。两处已知缺口（`w3_a1` 无报告、
+`w2_d2` 无 `verification.json`）按缺口登记，不得补写伪证。
+
+### 收录规则（2026-12 修订）
+
+| 类别 | 处置 |
+|---|---|
+| 游戏二进制、`.dat`/`.fmf`/`.dbc` 容器、内存快照 `.bin`、`.i64`、反汇编全文、代理日志与会话原文 | **一律不入库**，按 `scripts/dynamic/` 采集器自行复现 |
+| 本地化文案、DLL 内字符串表、真实实体名清单 | **一律不入库**（属游戏原生内容，与体积无关） |
+| 派生测量表（偏移、stride、计数、拟合常量、差分热图） | **可入库**：单文件 ≤ 256 KiB，整批 ≤ 4 MiB，且必须登记到 `reports/dynamic/RAW_DATA_MANIFEST.json`（`path` / `bytes` / `sha256`） |
+| `verification.json` | 属四件套交付物，随轨道入库，不需登记 |
+
+`scripts/audit_oss_cleanliness.py` 会对未登记的表、体积越界的表、以及 sha256/字节数漂移直接失败。
+新增或改动原始表后，先重新生成清单再跑审计。
+
+### 对外表述边界
+
+模型标识（如 `gpt-6.2-astra:high`）可以出现在报告与评分表里；**渠道、宿主与调度工具名不得出现**，
+统一写成 `CH-A`…`CH-H` 别名，映射表只留在私有工作区。个人绝对路径一律写成 `<work-root>` /
+`<fm-dynamic>` / `<game-root>` 占位符。

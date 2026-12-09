@@ -1,0 +1,543 @@
+{
+  "track": "w5_20_fm27_media_press_social_and_manager_reputation",
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "synthetic": {
+      "level": "[L3-静态反汇编确认]",
+      "quote_predicate_results": 1200,
+      "preset_rule_combinations": 60006,
+      "observed_game_decisions": 0
+    },
+    "archived_hybrid_staff": {
+      "level": "[L4-真机动态实锤]",
+      "source": "captures/wave2_dynamic",
+      "field_order": [
+        "home",
+        "current",
+        "world",
+        "ca",
+        "pa"
+      ],
+      "hybrids_by_date": {
+        "2026-d210": 38,
+        "2026-d218": 37,
+        "2026-d256": 35
+      },
+      "paired_windows": [
+        {
+          "from": "2026-d210",
+          "to": "2026-d218",
+          "same_session": true,
+          "matched_pointer_and_uid": 37,
+          "changed": {
+            "home": 1,
+            "current": 1,
+            "world": 1,
+            "ca": 1,
+            "pa": 0
+          }
+        },
+        {
+          "from": "2026-d210",
+          "to": "2026-d256",
+          "same_session": true,
+          "matched_pointer_and_uid": 35,
+          "changed": {
+            "home": 6,
+            "current": 6,
+            "world": 6,
+            "ca": 6,
+            "pa": 0
+          }
+        }
+      ],
+      "labeled_manager_or_press_events": 0
+    }
+  },
+  "checks": {
+    "interpreter_and_pe_identity": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 5,
+      "tested": 5,
+      "ok": true
+    },
+    "exception_table_ranges": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 8,
+      "tested": 8,
+      "ok": true
+    },
+    "direct_call_edges": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 13,
+      "tested": 13,
+      "ok": true
+    },
+    "named_rip_references": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 6,
+      "tested": 6,
+      "ok": true
+    },
+    "rtti_and_vtable_slots": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 8,
+      "tested": 8,
+      "ok": true
+    },
+    "binary_constants": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 9,
+      "tested": 9,
+      "ok": true
+    },
+    "board_dispatch": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 3,
+      "tested": 3,
+      "ok": true
+    },
+    "block_operations": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 15,
+      "tested": 15,
+      "ok": true
+    },
+    "quote_gates_and_shift": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 1200,
+      "tested": 1200,
+      "ok": true
+    },
+    "third_gate_boundaries_and_wrap": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 6,
+      "tested": 6,
+      "ok": true
+    },
+    "staff_delta_all_cutoffs": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 24,
+      "tested": 24,
+      "ok": true
+    },
+    "staff_callback_guard": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 5,
+      "tested": 5,
+      "ok": true
+    },
+    "preset_rule_grid": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 60006,
+      "tested": 60006,
+      "ok": true
+    },
+    "interview_history_boundaries": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 7,
+      "tested": 7,
+      "ok": true
+    },
+    "archived_hybrid_subobject_identity": {
+      "level": "[L4-真机动态实锤]",
+      "passed": 220,
+      "tested": 220,
+      "ok": true
+    },
+    "archived_hybrid_field_ranges": {
+      "level": "[L4-真机动态实锤]",
+      "passed": 110,
+      "tested": 110,
+      "ok": true
+    },
+    "archived_snapshot_timeline": {
+      "level": "[L4-真机动态实锤]",
+      "passed": 2,
+      "tested": 2,
+      "ok": true
+    },
+    "required_artifacts": {
+      "level": "[L3-静态反汇编确认]",
+      "passed": 4,
+      "tested": 4,
+      "ok": true
+    }
+  },
+  "binary": {
+    "level": "[L3-静态反汇编确认]",
+    "path": "bin/game_plugin.dll",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "expected_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size": 406938072,
+    "image_base": "0x180000000",
+    "python": "3.14.10",
+    "runtime_ranges": {
+      "0x1605d50": [
+        "0x1605d50",
+        "0x16314a5"
+      ],
+      "0x159e275": [
+        "0x159dee0",
+        "0x159ec30"
+      ],
+      "0x15ae6ca": [
+        "0x15ada20",
+        "0x15b23e7"
+      ],
+      "0x163e450": [
+        "0x163e080",
+        "0x163e830"
+      ],
+      "0x295b71e": [
+        "0x295b090",
+        "0x295bc8f"
+      ],
+      "0x185f8ea": [
+        "0x185f310",
+        "0x185fc1f"
+      ],
+      "0x43fba60": [
+        "0x43fba60",
+        "0x43fbba9"
+      ],
+      "0x21cbfcb": [
+        "0x21cbdd0",
+        "0x21cce37"
+      ]
+    },
+    "instructions": {
+      "0x159e275": {
+        "asm": "call 0x1605d50",
+        "target": "0x1605d50",
+        "ok": true
+      },
+      "0x15ae6ca": {
+        "asm": "call 0x1605d50",
+        "target": "0x1605d50",
+        "ok": true
+      },
+      "0x161ea93": {
+        "asm": "call 0x1605d50",
+        "target": "0x1605d50",
+        "ok": true
+      },
+      "0x163e450": {
+        "asm": "call 0x1605d50",
+        "target": "0x1605d50",
+        "ok": true
+      },
+      "0x1627219": {
+        "asm": "call 0x166e970",
+        "target": "0x166e970",
+        "ok": true
+      },
+      "0x1628eb4": {
+        "asm": "call 0x166e970",
+        "target": "0x166e970",
+        "ok": true
+      },
+      "0x16298a3": {
+        "asm": "call 0x166e970",
+        "target": "0x166e970",
+        "ok": true
+      },
+      "0x162987a": {
+        "asm": "call 0x16aded0",
+        "target": "0x16aded0",
+        "ok": true
+      },
+      "0x295b736": {
+        "asm": "call 0x9e8c40",
+        "target": "0x9e8c40",
+        "ok": true
+      },
+      "0xf19c3c": {
+        "asm": "call 0x1d27cf0",
+        "target": "0x1d27cf0",
+        "ok": true
+      },
+      "0x100c521": {
+        "asm": "call 0x1d27cf0",
+        "target": "0x1d27cf0",
+        "ok": true
+      },
+      "0x156cff2": {
+        "asm": "call 0x22b5800",
+        "target": "0x22b5800",
+        "ok": true
+      },
+      "0x15823e8": {
+        "asm": "call 0x22b5800",
+        "target": "0x22b5800",
+        "ok": true
+      },
+      "0x295b71e": {
+        "asm": "lea rdx, [rip + 0x263c2e4]",
+        "target": "0x4f97a09",
+        "string": "scale_by_interviewee_media_handling",
+        "ok": true
+      },
+      "0xa6c3cf": {
+        "asm": "lea rdx, [rip + 0x43787f7]",
+        "target": "0x4de4bcd",
+        "string": "disable_human_managers_sackings",
+        "ok": true
+      },
+      "0xa6c3eb": {
+        "asm": "lea rdx, [rip + 0x43787fb]",
+        "target": "0x4de4bed",
+        "string": "disable_ai_managers_sackings",
+        "ok": true
+      },
+      "0xe98667": {
+        "asm": "lea rdx, [rip + 0x3f80cb1]",
+        "target": "0x4e1931f",
+        "string": "last_no_sacking",
+        "ok": true
+      },
+      "0xf2ba87": {
+        "asm": "lea rdx, [rip + 0x3ef261c]",
+        "target": "0x4e1e0aa",
+        "string": "SHORTLIST_MANAGER_patch_add_in_missing_playing_style_manager_appointment_objectives_to_shortlist",
+        "ok": true
+      },
+      "0x1d2ce55": {
+        "asm": "movups xmm0, xmmword ptr [rip + 0x31f7318]",
+        "target": "0x4f24174",
+        "string": "board_confidence",
+        "ok": true
+      },
+      "0x15ae6d6": {
+        "asm": "cmp eax, -1",
+        "bytes": "83f8ff",
+        "ok": true
+      },
+      "0x162722e": {
+        "asm": "setg al",
+        "bytes": "0f9fc0",
+        "ok": true
+      },
+      "0x1627240": {
+        "asm": "setle al",
+        "bytes": "0f9ec0",
+        "ok": true
+      },
+      "0x1628ee9": {
+        "asm": "shl dword ptr [rbp + 0x40], 1",
+        "bytes": "d16540",
+        "ok": true
+      },
+      "0x1629887": {
+        "asm": "lea ebx, [rbx + rax*2]",
+        "bytes": "8d1c43",
+        "ok": true
+      },
+      "0x185f8ea": {
+        "asm": "mov word ptr [rsi + 0xd6], ax",
+        "bytes": "668986d6000000",
+        "ok": true
+      },
+      "0x185f934": {
+        "asm": "mov word ptr [rsi + 0xd6], di",
+        "bytes": "6689bed6000000",
+        "ok": true
+      },
+      "0x185f98b": {
+        "asm": "mov word ptr [rsi + 0xd4], r15w",
+        "bytes": "664489bed4000000",
+        "ok": true
+      },
+      "0x185faf2": {
+        "asm": "mov word ptr [rsi + 0xd8], r14w",
+        "bytes": "664489b6d8000000",
+        "ok": true
+      },
+      "0x43fbaa8": {
+        "asm": "mov word ptr [rsi + 0xda], ax",
+        "bytes": "668986da000000",
+        "ok": true
+      },
+      "0x43fbaaf": {
+        "asm": "mov word ptr [rsi + 0xd6], di",
+        "bytes": "6689bed6000000",
+        "ok": true
+      },
+      "0x43fbb52": {
+        "asm": "mov word ptr [rsi + 0xd8], cx",
+        "bytes": "66898ed8000000",
+        "ok": true
+      },
+      "0x43fbb98": {
+        "asm": "mov word ptr [rsi + 0xd4], di",
+        "bytes": "6689bed4000000",
+        "ok": true
+      },
+      "0x1d2bd95": {
+        "asm": "mov word ptr [rbx + 0xd6], ax",
+        "bytes": "668983d6000000",
+        "ok": true
+      },
+      "0x1d2be15": {
+        "asm": "mov word ptr [rbx + 0xd4], cx",
+        "bytes": "66898bd4000000",
+        "ok": true
+      }
+    },
+    "class_slots": {
+      "0x4c68e58": {
+        "class": "PRESS_CONFERENCE_QUESTION",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x2919dc0",
+        "ok": true
+      },
+      "0x4f97578": {
+        "class": "PRESS_CONFERENCE_MANAGER",
+        "this_offset": 8,
+        "slot": "0x8",
+        "target": "0x2956500",
+        "ok": true
+      },
+      "0x5050c38": {
+        "class": "SET_MANAGER_REPUTATIONS_RULE",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x43fba60",
+        "ok": true
+      },
+      "0x4e1e168": {
+        "class": "SHORTLIST_MANAGER",
+        "this_offset": 8,
+        "slot": "0x8",
+        "target": "0xf173e0",
+        "ok": true
+      },
+      "0x4e254e8": {
+        "class": "JOB_CENTRE_MANAGER",
+        "this_offset": 8,
+        "slot": "0x8",
+        "target": "0x100bf00",
+        "ok": true
+      },
+      "0x51ee528": {
+        "class": "JOB_SECURITY_FILTER_RULE",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x41d5db0",
+        "ok": true
+      },
+      "0x4e746f8": {
+        "class": "JOB_INTERVIEW_MANAGER_CAN_CLAIM_MANAGED_CLUB_THIS_SMALL",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x3e133a0",
+        "ok": true
+      },
+      "0x4e74788": {
+        "class": "JOB_INTERVIEW_MANAGER_CAN_CLAIM_MANAGED_CLUB_THIS_LARGE",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x3e13710",
+        "ok": true
+      }
+    },
+    "constants": {
+      "0x4cbdc80": {
+        "value": 0.6000000238418579,
+        "bytes": "9a99193f",
+        "ok": true
+      },
+      "0x4dfa0a8": {
+        "value": 0.800000011920929,
+        "bytes": "cdcc4c3f",
+        "ok": true
+      },
+      "0x4c5d400": {
+        "value": 1.100000023841858,
+        "bytes": "cdcc8c3f",
+        "ok": true
+      },
+      "0x4dfd068": {
+        "value": 0.8999999761581421,
+        "bytes": "6666663f",
+        "ok": true
+      },
+      "0x4c8d840": {
+        "value": 1.5,
+        "bytes": "000000000000f83f",
+        "ok": true
+      },
+      "0x4c58c00": {
+        "value": 0.5,
+        "bytes": "000000000000e03f",
+        "ok": true
+      },
+      "0x4dff0f0": {
+        "value": 0.25,
+        "bytes": "000000000000d03f",
+        "ok": true
+      },
+      "0x4f23d18": {
+        "value": 0.9700000286102295,
+        "bytes": "ec51783f",
+        "ok": true
+      },
+      "0x4eecee4": {
+        "value": 0.9800000190734863,
+        "bytes": "48e17a3f",
+        "ok": true
+      }
+    },
+    "board_categories": [
+      0,
+      1,
+      3,
+      4,
+      7,
+      11,
+      14
+    ],
+    "board_jump_targets": [
+      "0x21cbfed",
+      "0x21cc0a2",
+      "0x21cbfbe",
+      "0x21cc1ed",
+      "0x21cc2b4",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cc2dd",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cc023",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cc13d"
+    ]
+  },
+  "scope": {
+    "confirmed": {
+      "level": "[L3-静态反汇编确认]",
+      "areas": [
+        "valuation consumer gates",
+        "staff reputation preset and resolved-delta blocks",
+        "job interview history predicates",
+        "board dispatch and registration references"
+      ]
+    },
+    "open": {
+      "level": "[待进一步动态验证]",
+      "areas": [
+        "question generation and response effects",
+        "specific match and season event inputs",
+        "appointment candidate scoring and selection",
+        "dismissal thresholds and grace period"
+      ],
+      "event_input_output_pairs": 0,
+      "decision_accuracy": null
+    }
+  }
+}

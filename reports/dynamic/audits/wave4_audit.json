@@ -1,0 +1,100 @@
+{
+  "w4_01_fm27_valuation_0x234_halfseason_closure": {
+    "report_bytes": 18603,
+    "py_files": 3,
+    "py_lines": 294,
+    "pass_val": false,
+    "ver_size": 50790
+  },
+  "w4_02_fm27_winter_transfer_ai_contracts": {
+    "report_bytes": 14945,
+    "py_files": 2,
+    "py_lines": 370,
+    "pass_val": true,
+    "ver_size": 21322
+  },
+  "w4_03_fm27_newgen_youth_intake_engine": {
+    "report_bytes": 15982,
+    "py_files": 2,
+    "py_lines": 265,
+    "pass_val": true,
+    "ver_size": 254612
+  },
+  "w4_04_fm24_live_ca_valuation_struct_vs_fm27": {
+    "report_bytes": 15132,
+    "py_files": 2,
+    "py_lines": 340,
+    "pass_val": true,
+    "ver_size": 5012
+  },
+  "w4_05_fm24_match_engine_oi_momentum_vs_fm27": {
+    "report_bytes": 15099,
+    "py_files": 1,
+    "py_lines": 226,
+    "pass_val": true,
+    "ver_size": 237021
+  },
+  "w4_06_fm24_transfer_contract_scouting_training_vs_fm27": {
+    "report_bytes": 16294,
+    "py_files": 1,
+    "py_lines": 258,
+    "pass_val": true,
+    "ver_size": 54817
+  },
+  "w4_07_fm27_halfseason_lifecycle_growth_decline": {
+    "report_bytes": 25344,
+    "py_files": 2,
+    "py_lines": 680,
+    "pass_val": true,
+    "ver_size": 7016
+  },
+  "w4_08_fm27_me_kinematics_tactics_roles_deep": {
+    "report_bytes": 37592,
+    "py_files": 7,
+    "py_lines": 1679,
+    "pass_val": true,
+    "ver_size": 10731
+  },
+  "w4_09_fm27_manager_ai_board_intl_awards": {
+    "report_bytes": 21934,
+    "py_files": 2,
+    "py_lines": 453,
+    "pass_val": true,
+    "ver_size": 20779
+  },
+  "w4_10_fm27_training_condition_sharpness_jadedness": {
+    "report_bytes": 18643,
+    "py_files": 7,
+    "py_lines": 949,
+    "pass_val": true,
+    "ver_size": 5756
+  },
+  "w4_11_w3_a1_a6_closure_and_audit": {
+    "report_bytes": 9301,
+    "py_files": 2,
+    "py_lines": 94,
+    "pass_val": false,
+    "ver_size": 14164
+  },
+  "w4_12_fm24_fm27_db_live_schema_master_bridge": {
+    "report_bytes": 6621,
+    "py_files": 1,
+    "py_lines": 84,
+    "pass_val": true,
+    "ver_size": 3777
+  },
+  "w4_13_fm27_competition_rules_reputation_coefficients": {
+    "report_bytes": 4833,
+    "py_files": 2,
+    "py_lines": 114,
+    "pass_val": true,
+    "ver_size": 1681
+  },
+  "w4_14_fm_unified_sdk_and_truth_registry": {
+    "report_bytes": 5815,
+    "py_files": 8,
+    "py_lines": 766,
+    "pass_val": true,
+    "ver_size": 1549
+  }
+}

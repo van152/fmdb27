@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "errors": [],
+  "track_directory_count": 143,
+  "catalog_record_count": 143,
+  "tracks_with_report": 136,
+  "tracks_with_done": 138,
+  "tracks_with_verify_result": 101,
+  "tracks_with_reimpl": 47,
+  "missing_report_or_done": [
+    "t17_blackbox:REPORT.md",
+    "t17_blackbox:DONE.md",
+    "t22h_attr_code:DONE.md",
+    "t24a_basic_people:REPORT.md",
+    "t24a_basic_people:DONE.md",
+    "t24b_usym_symbols:REPORT.md",
+    "t24b_usym_symbols:DONE.md",
+    "t24c_weight_tables:REPORT.md",
+    "t24c_weight_tables:DONE.md",
+    "t24e_verify_basic:REPORT.md",
+    "t24f_ca_semantics:REPORT.md",
+    "t24g_independent:REPORT.md"
+  ],
+  "domain_counts": {
+    "engine_base_singletons_pools_il2cpp": 49,
+    "match_engine_me_qme": 18,
+    "social_talk_promises": 5,
+    "training_growth_retraining": 15,
+    "ca_rca_attributes": 14,
+    "transfer_valuation_contracts": 12,
+    "tactics_roles_oi": 14,
+    "finance_board_reputation": 3,
+    "competition_referee_var": 6,
+    "scouting_stars_youth": 5,
+    "medical_injury_condition": 2
+  },
+  "T25_T36_legacy_audit_track_count": 87,
+  "T25_T36_audit_tracks_missing_from_mirror": [],
+  "verification_scope": "文件/引用/目录计数机器校验；不验证旧公式正确性，不代表任何动态实机闭环。"
+}

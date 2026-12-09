@@ -1,0 +1,319 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": true,
+  "samples": {
+    "fm24_total_strings": 1304116,
+    "fm27_total_strings": 5295198,
+    "ns_db_added": 5,
+    "ns_db_retained": 0,
+    "ns_simatch_added": 9,
+    "ns_simatch_retained": 0,
+    "ns_sicomps_added": 56,
+    "ns_sicomps_retained": 0,
+    "total_added_classes": 70,
+    "total_removed_classes": 0,
+    "total_retained_classes": 0,
+    "const_16.459_fm24": 2,
+    "const_16.459_fm27": 8,
+    "const_7.32_fm24": 1,
+    "const_7.32_fm27": 3,
+    "const_2.44_fm24": 1,
+    "const_2.44_fm27": 2,
+    "const_105.0_fm24": 31,
+    "const_105.0_fm27": 33,
+    "const_68.0_fm24": 39,
+    "const_68.0_fm27": 56,
+    "const_1/24_fm24": 0,
+    "const_1/24_fm27": 4,
+    "const_-1/48_fm24": 0,
+    "const_-1/48_fm27": 1,
+    "const_0.0289644_fm24": 0,
+    "const_0.0289644_fm27": 1,
+    "const_8.31446_fm24": 0,
+    "const_8.31446_fm27": 1,
+    "const_273.15_fm24": 1,
+    "const_273.15_fm27": 1,
+    "const_0x1DCD6500_fm24": 26,
+    "const_0x1DCD6500_fm27": 34,
+    "const_PCG64_mult_0x5851F42D4C957F2D_fm24": 3561,
+    "const_PCG64_mult_0x5851F42D4C957F2D_fm27": 3630,
+    "fm24_sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+    "fm27_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+  },
+  "checks": [
+    {
+      "name": "census_json_exists_nonempty",
+      "pass": true,
+      "detail": "path=<fm-dynamic>\\wave5\\w5_16_fm24_fm27_prng_constants_and_strings_diff\\fm24_fm27_module_census.json size=57426"
+    },
+    {
+      "name": "has_schema",
+      "pass": true,
+      "detail": "schema=w5_16_module_census"
+    },
+    {
+      "name": "has_scope",
+      "pass": true,
+      "detail": "scope_keys=['fm24_binary', 'fm27_binary', 'fm24_sections_scanned', 'fm27_sections_scanned', 'banned_sections', 'evidence_level']"
+    },
+    {
+      "name": "has_strings",
+      "pass": true,
+      "detail": "strings_keys=['fm24_total_strings', 'fm27_total_strings']"
+    },
+    {
+      "name": "has_namespace_census",
+      "pass": true,
+      "detail": "ns_count=3"
+    },
+    {
+      "name": "has_float_constants",
+      "pass": true,
+      "detail": "fm24_consts=['16.459', '7.32', '2.44', '105.0', '68.0', '1/24', '-1/48', '0.0289644', '8.31446', '273.15', '0x1DCD6500', 'PCG64_mult_0x5851F42D4C957F2D']"
+    },
+    {
+      "name": "fm24_scans_sdata_idata",
+      "pass": true,
+      "detail": "fm24=['.sdata', '.idata']"
+    },
+    {
+      "name": "fm27_scans_nonempty",
+      "pass": true,
+      "detail": "fm27=['.xtext', '.text', '.xdata', '.sdata', '.rsrc', '.data2', '.sxdata', '.tls$', '.text1', '.bss', '.shared', '.xcode', '.idata']"
+    },
+    {
+      "name": "arch_is_banned",
+      "pass": true,
+      "detail": "banned=['.arch']"
+    },
+    {
+      "name": "fm24_strings_positive",
+      "pass": true,
+      "detail": "count=1304116"
+    },
+    {
+      "name": "fm27_strings_positive",
+      "pass": true,
+      "detail": "count=5295198"
+    },
+    {
+      "name": "namespaces_present",
+      "pass": true,
+      "detail": "found=['db', 'sicomps', 'simatch']"
+    },
+    {
+      "name": "ns_db_has_counts",
+      "pass": true,
+      "detail": "keys=['fm24_class_count', 'fm27_class_count', 'added_classes', 'removed_classes', 'retained_classes', 'added_class_count', 'removed_class_count', 'retained_class_count', 'added_symbols', 'removed_symbols', 'retained_symbols', 'added_symbol_count', 'removed_symbol_count', 'retained_symbol_count', 'jaccard_classes', 'dice_classes', 'jaccard_symbols', 'dice_symbols']"
+    },
+    {
+      "name": "ns_simatch_has_counts",
+      "pass": true,
+      "detail": "keys=['fm24_class_count', 'fm27_class_count', 'added_classes', 'removed_classes', 'retained_classes', 'added_class_count', 'removed_class_count', 'retained_class_count', 'added_symbols', 'removed_symbols', 'retained_symbols', 'added_symbol_count', 'removed_symbol_count', 'retained_symbol_count', 'jaccard_classes', 'dice_classes', 'jaccard_symbols', 'dice_symbols']"
+    },
+    {
+      "name": "ns_sicomps_has_counts",
+      "pass": true,
+      "detail": "keys=['fm24_class_count', 'fm27_class_count', 'added_classes', 'removed_classes', 'retained_classes', 'added_class_count', 'removed_class_count', 'retained_class_count', 'added_symbols', 'removed_symbols', 'retained_symbols', 'added_symbol_count', 'removed_symbol_count', 'retained_symbol_count', 'jaccard_classes', 'dice_classes', 'jaccard_symbols', 'dice_symbols']"
+    },
+    {
+      "name": "namespace_total_added_nonneg",
+      "pass": true,
+      "detail": "total_added=70"
+    },
+    {
+      "name": "namespace_total_removed_nonneg",
+      "pass": true,
+      "detail": "total_removed=0"
+    },
+    {
+      "name": "namespace_total_retained_nonneg",
+      "pass": true,
+      "detail": "total_retained=0"
+    },
+    {
+      "name": "const_16.459_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=2"
+    },
+    {
+      "name": "const_16.459_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=8"
+    },
+    {
+      "name": "const_7.32_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=1"
+    },
+    {
+      "name": "const_7.32_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=3"
+    },
+    {
+      "name": "const_2.44_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=1"
+    },
+    {
+      "name": "const_2.44_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=2"
+    },
+    {
+      "name": "const_105.0_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=31"
+    },
+    {
+      "name": "const_105.0_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=33"
+    },
+    {
+      "name": "const_68.0_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=39"
+    },
+    {
+      "name": "const_68.0_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=56"
+    },
+    {
+      "name": "const_1/24_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=0"
+    },
+    {
+      "name": "const_1/24_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=4"
+    },
+    {
+      "name": "const_-1/48_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=0"
+    },
+    {
+      "name": "const_-1/48_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=1"
+    },
+    {
+      "name": "const_0.0289644_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=0"
+    },
+    {
+      "name": "const_0.0289644_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=1"
+    },
+    {
+      "name": "const_8.31446_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=0"
+    },
+    {
+      "name": "const_8.31446_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=1"
+    },
+    {
+      "name": "const_273.15_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=1"
+    },
+    {
+      "name": "const_273.15_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=1"
+    },
+    {
+      "name": "const_0x1DCD6500_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=26"
+    },
+    {
+      "name": "const_0x1DCD6500_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=34"
+    },
+    {
+      "name": "const_PCG64_mult_0x5851F42D4C957F2D_in_fm24",
+      "pass": true,
+      "detail": "fm24_count=3561"
+    },
+    {
+      "name": "const_PCG64_mult_0x5851F42D4C957F2D_in_fm27",
+      "pass": true,
+      "detail": "fm27_count=3630"
+    },
+    {
+      "name": "PCG64_mult_fm24_gt0",
+      "pass": true,
+      "detail": "count=3561"
+    },
+    {
+      "name": "PCG64_mult_fm27_gt0",
+      "pass": true,
+      "detail": "count=3630"
+    },
+    {
+      "name": "fm24_sha256_matches_truth",
+      "pass": true,
+      "detail": "computed=e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48"
+    },
+    {
+      "name": "fm27_sha256_matches_truth",
+      "pass": true,
+      "detail": "computed=4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+    },
+    {
+      "name": "exact_engine_closed",
+      "pass": true,
+      "detail": "PCG64 + pitch constants present"
+    }
+  ],
+  "scope": {
+    "fm24_binary": "<fm-dynamic>\\bin\\fm24\\fm.exe",
+    "fm27_binary": "<fm-dynamic>\\bin\\game_plugin.dll",
+    "fm24_sections_scanned": [
+      ".sdata",
+      ".idata"
+    ],
+    "fm27_sections_scanned": [
+      ".xtext",
+      ".text",
+      ".xdata",
+      ".sdata",
+      ".rsrc",
+      ".data2",
+      ".sxdata",
+      ".tls$",
+      ".text1",
+      ".bss",
+      ".shared",
+      ".xcode",
+      ".idata"
+    ],
+    "banned_sections": [
+      ".arch"
+    ]
+  },
+  "binary": {
+    "fm24": {
+      "path": "<fm-dynamic>\\bin\\fm24\\fm.exe",
+      "size": 491339776,
+      "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48"
+    },
+    "fm27": {
+      "path": "<fm-dynamic>\\bin\\game_plugin.dll",
+      "size": 406938072,
+      "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+    }
+  }
+}

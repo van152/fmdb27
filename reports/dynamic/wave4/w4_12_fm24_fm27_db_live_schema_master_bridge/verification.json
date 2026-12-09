@@ -1,0 +1,129 @@
+{
+  "verification_id": "w4_12_integrity_stride_validation",
+  "status": "PASS_EVIDENCE_BOUNDED",
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "schema_has_all_eight_requested_entities",
+      "pass": true
+    },
+    {
+      "name": "source_table_identity_rows_well_formed",
+      "rows": 45,
+      "pass": true
+    },
+    {
+      "name": "atlas_change_totals_preserved",
+      "observed": {
+        "total": 79,
+        "server": 59,
+        "client": 20,
+        "by_classification": {
+          "fixed_exact": 47,
+          "variable": 28,
+          "empty": 4
+        },
+        "changed": 65,
+        "row_count_changed": 63,
+        "stride_changed": 4
+      },
+      "pass": true
+    },
+    {
+      "name": "fm24_oracle_count_matches_capture_manifest",
+      "observed": 1540,
+      "pass": true
+    }
+  ],
+  "snapshot_checks": [
+    {
+      "name": "fm24_pool0_t0",
+      "file": "captures/wave4_fm24/fm24_pool0_t0.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true
+    },
+    {
+      "name": "fm24_pool0_t1",
+      "file": "captures/wave4_fm24/fm24_pool0_t1.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true
+    },
+    {
+      "name": "fm24_pool1_t0",
+      "file": "captures/wave4_fm24/fm24_pool1_t0.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true
+    },
+    {
+      "name": "fm24_pool1_t1",
+      "file": "captures/wave4_fm24/fm24_pool1_t1.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true
+    },
+    {
+      "name": "fm24_pool2_t1_truncated",
+      "file": "captures/wave4_fm24/fm24_pool2_t1.bin",
+      "bytes": 40960,
+      "records": 40,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true
+    },
+    {
+      "name": "fm27_wave4_t0_players",
+      "file": "captures/wave4_fm27/snap_t0/players_sample.bin",
+      "bytes": 18488992,
+      "records": 13362,
+      "indexed_object_bytes": 16248192,
+      "interleaved_slot_stride_bytes": 1416,
+      "pass": true
+    },
+    {
+      "name": "fm27_wave4_hook10_players",
+      "file": "captures/wave4_fm27/snap_t_hook10/players_sample.bin",
+      "bytes": 18493576,
+      "records": 13361,
+      "indexed_object_bytes": 16246976,
+      "interleaved_slot_stride_bytes": 1416,
+      "pass": true
+    },
+    {
+      "name": "fm27_wave1_players",
+      "file": "captures/wave1/live_snapshot/players_sample.bin",
+      "bytes": 17560840,
+      "records": 12815,
+      "indexed_object_bytes": 15583040,
+      "interleaved_slot_stride_bytes": 1416,
+      "pass": true
+    }
+  ],
+  "sample_count": 51578,
+  "claims": {
+    "semantic_member_offsets_verified": false,
+    "database_full_bridge_verified": false,
+    "fm24_fm27_core_table_ids_all_resolved": false,
+    "reason": "Input assets do not provide field-address/runtime instruction joins for the requested comprehensive claims."
+  },
+  "limitations": [
+    "This verifies artifact integrity and declared/derived raw record strides, not semantic object decoding.",
+    "FM24 pool2 t1 capture is intentionally partial (40 rows).",
+    "Task-provided memory offsets and vtable values are not upgraded to evidence without independent corroboration."
+  ]
+}

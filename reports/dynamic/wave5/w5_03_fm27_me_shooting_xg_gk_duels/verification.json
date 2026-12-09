@@ -1,0 +1,40 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "aligned_anchors": 13,
+    "basis_cases": 1306,
+    "absolute_error_histogram": {
+      "0": 1306
+    },
+    "paired_native_actions": 0,
+    "native_error_distribution": null
+  },
+  "checks": {
+    "baseline": true,
+    "instruction_bytes": true,
+    "coordinate_store": true,
+    "python_314": true,
+    "model_inventory": true,
+    "raw_basis": true,
+    "evidence_readback": true,
+    "report_readback": true
+  },
+  "scope": {
+    "verified": "static local instructions and mirrored xG integer fields",
+    "open": [
+      "native shot and xG",
+      "goalkeeper outcome",
+      "pass decision and error",
+      "dribble, tackle, foul and cards"
+    ]
+  },
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "bytes": 406938072,
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "image_base": "0x180000000"
+  },
+  "report_sha256": "9f4167fd763cd3191ba08c1bef47687022724303ff03836ce7e068220455b812"
+}

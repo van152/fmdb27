@@ -1,0 +1,293 @@
+{
+  "evidence": "[L4-动态实机闭环] capture counts/record comparisons; [L3-静态反汇编确认] disassembly",
+  "summary": {
+    "reimpl_modules": 33,
+    "live_testable_modules_with_paired_truth": 0,
+    "live_players": 12815,
+    "clubs": 5000,
+    "staff": 3000,
+    "native_player_oracle_rows": 2000
+  },
+  "modules": [
+    {
+      "module": "reimpl_ai_squad_building.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 40,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_aob_relocator.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 156,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_bridge_catalog_audit.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 56,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_cohesion_partnerships.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 65,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_competition_rules.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 80,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_discipline_unhappiness.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 144,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_full_progression_engine.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 256,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_goalkeeper_ai.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 63,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_intl_womens_logic.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 116,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_ip_oop_tactics.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 133,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_kinematics_stamina.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 77,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_loan_development_engine.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 42,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_manager_board_owner.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 106,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_match_ai_fsm.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 73,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_match_form_scaling.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 37,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_me_duels_engine.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 85,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_medical_sports_science.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 141,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_momentum_rng_audit.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 56,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_newgen_ecosystem.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 82,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_oi_and_ai_tactical_counter.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 52,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_ppm_64_engine.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 104,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_qme_simulator.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 85,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_reputation_commercial_economy.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 99,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_scouting_knowledge_focus.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 156,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_setpiece_routine_ai.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 55,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_specialist_staff_impact.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 78,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_star_rating_scouting.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 76,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_teamtalk_interaction.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 68,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_ti_pi_modifiers.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 147,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_transfer_economy.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 104,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_transfer_valuation.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 80,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_var_offside_stoppage.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 94,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    },
+    {
+      "module": "reimpl_weak_foot_retraining.py",
+      "classification": "仅静态/动态情境不可由当前快照核验",
+      "evidence": "[待Wave2/3动态Hook]",
+      "source_lines": 106,
+      "live_backtest": null,
+      "reason": "当前快照没有该模块输出所需的配对真值/触发态；未把静态或合成数据伪称实机回测"
+    }
+  ],
+  "oracle_metrics": {
+    "590d0_rca_vs_row_ca": {
+      "N": 2000,
+      "mean": -1.461,
+      "min": -21,
+      "max": 2
+    },
+    "5cc50_packed_result_vs_ca": {
+      "N": 2000,
+      "mean": 31808.4265,
+      "min": -137,
+      "max": 65213
+    },
+    "position_oracle_record_count": 234,
+    "synthetic_ca_record_count": 205
+  }
+}

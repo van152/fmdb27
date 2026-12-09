@@ -1,0 +1,22 @@
+{
+  "all_pass": false,
+  "status": "blocked_not_claimed_complete",
+  "checks": {
+    "rva_catalog": false,
+    "wave4_event_captures": false
+  },
+  "existing_a1_files": [
+    "verify_w3_a1.py"
+  ],
+  "missing_evidence": [
+    "rva_catalog",
+    "wave4_event_captures"
+  ],
+  "required_analysis": [
+    "VAR intervention/reversal probability and tolerance",
+    "offside geometry and interference",
+    "penalty decision and taker conversion",
+    "first/second-half added-time accumulation"
+  ],
+  "note": "This inventory is not a substitute for the requested reverse-engineering closure. No unsupported RVA, formula, or result is emitted."
+}

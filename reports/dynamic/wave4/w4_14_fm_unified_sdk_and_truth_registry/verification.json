@@ -1,0 +1,50 @@
+{
+  "task": "w4_14_fm_unified_sdk_and_truth_registry",
+  "all_pass": true,
+  "scope": "package smoke/regression checks and evidence inventory; does not claim the complete requested SDK or FM24 parity",
+  "checks": [
+    {
+      "name": "CA validation and deterministic output",
+      "passed": true
+    },
+    {
+      "name": "Scouting conversion and PA unresolved sentinel",
+      "passed": true
+    },
+    {
+      "name": "Momentum and PCG arithmetic",
+      "passed": true
+    },
+    {
+      "name": "Player structure offsets separated",
+      "passed": true
+    },
+    {
+      "name": "Finance signed arithmetic helpers",
+      "passed": true
+    },
+    {
+      "name": "CA capture oracle baseline artifact exists",
+      "passed": true
+    }
+  ],
+  "samples": {
+    "FM27_CA_source_verified_matrix": 1540,
+    "FM27_CA_source_verified_independent_players": 2000,
+    "FM24_capture": {
+      "available": true,
+      "position_entries": 14,
+      "delta_values": 756,
+      "note": "capture inventory only; not an engine parity comparison"
+    }
+  },
+  "metrics": {
+    "FM27_source_verification_MAE": 0.0,
+    "FM27_source_verification_exact_rate": 1.0
+  },
+  "limitations": [
+    "Full W2 verifier not rerun because it requires non-stdlib PE/Capstone dependencies and writes to its source directory.",
+    "FM24 JSON capture was inventoried but not asserted against FM27 algorithm.",
+    "OI constants, full ROI, complete T01-T37 ledger, and entire FM27 0x3C8 schema remain incomplete."
+  ]
+}

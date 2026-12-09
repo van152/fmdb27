@@ -1,0 +1,2451 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "static_replay": {
+      "playing_time": {
+        "count": 15420,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              24,
+              "-1",
+              0
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              1
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              2
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              3
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              4
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              5
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              6
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              7
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              8
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              9
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              10
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              24,
+              "-1",
+              11
+            ],
+            "expected": 1,
+            "actual": 1
+          }
+        ]
+      },
+      "loan_duration_result": {
+        "count": 5,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              null
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              false
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              true
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              255
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              256
+            ],
+            "expected": 1,
+            "actual": 1
+          }
+        ]
+      },
+      "commercial_rule": {
+        "count": 65536,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              0,
+              0
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              1
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              2
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              3
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              4
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              5
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              6
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              7
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              8
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              9
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              10
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              0,
+              11
+            ],
+            "expected": 2,
+            "actual": 2
+          }
+        ]
+      },
+      "academy_rule": {
+        "count": 256,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              0
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              1
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              2
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              3
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              4
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              5
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              6
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              7
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              8
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              9
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              10
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              11
+            ],
+            "expected": 2,
+            "actual": 2
+          }
+        ]
+      },
+      "missing_link": {
+        "count": 2,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              "commercial"
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              "academy"
+            ],
+            "expected": 0,
+            "actual": 0
+          }
+        ]
+      },
+      "funding_threshold": {
+        "count": 18,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000,
+              1000
+            ],
+            "expected": 750,
+            "actual": 750
+          },
+          {
+            "input": [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2,
+              -2
+            ],
+            "expected": -1,
+            "actual": -1
+          },
+          {
+            "input": [
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000,
+              -1000
+            ],
+            "expected": -750,
+            "actual": -750
+          },
+          {
+            "input": [
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647,
+              2147483647
+            ],
+            "expected": 107374182,
+            "actual": 107374182
+          },
+          {
+            "input": [
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648,
+              -2147483648
+            ],
+            "expected": -107374182,
+            "actual": -107374182
+          },
+          {
+            "input": [
+              -21,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": -1,
+            "actual": -1
+          },
+          {
+            "input": [
+              -20,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": -1,
+            "actual": -1
+          },
+          {
+            "input": [
+              -19,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "expected": 0,
+            "actual": 0
+          }
+        ]
+      },
+      "funding_branch": {
+        "count": 4,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              -1,
+              100
+            ],
+            "expected": "negative_candidate",
+            "actual": "negative_candidate"
+          },
+          {
+            "input": [
+              4,
+              100
+            ],
+            "expected": "below_or_equal_threshold",
+            "actual": "below_or_equal_threshold"
+          },
+          {
+            "input": [
+              5,
+              100
+            ],
+            "expected": "below_or_equal_threshold",
+            "actual": "below_or_equal_threshold"
+          },
+          {
+            "input": [
+              6,
+              100
+            ],
+            "expected": "above_threshold",
+            "actual": "above_threshold"
+          }
+        ]
+      },
+      "takeover_date_branch": {
+        "count": 8,
+        "mismatches": 0,
+        "examples": [
+          {
+            "input": [
+              -1,
+              false
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              59,
+              true
+            ],
+            "expected": 2,
+            "actual": 2
+          },
+          {
+            "input": [
+              60,
+              false
+            ],
+            "expected": 1,
+            "actual": 1
+          },
+          {
+            "input": [
+              61,
+              true
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              1460,
+              true
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              1461,
+              false
+            ],
+            "expected": 0,
+            "actual": 0
+          },
+          {
+            "input": [
+              1461,
+              true
+            ],
+            "expected": "long_delay",
+            "actual": "long_delay"
+          },
+          {
+            "input": [
+              1462,
+              true
+            ],
+            "expected": "long_delay",
+            "actual": "long_delay"
+          }
+        ]
+      }
+    },
+    "live_business_runs": {
+      "fm24": 0,
+      "fm27": 0
+    }
+  },
+  "checks": {
+    "python_3_14": true,
+    "report_present": true,
+    "report_contains_scope": true,
+    "fm24:pe_header": true,
+    "fm24:range_hashes": true,
+    "fm24:site:playing_time_value": true,
+    "fm24:site:playing_time_dispatch": true,
+    "fm24:site:playing_time_invalid_zero": true,
+    "fm24:site:playing_time_compare": true,
+    "fm24:site:playing_time_result": true,
+    "fm24:site:playing_time_increment": true,
+    "fm24:site:loan_duration_threshold": true,
+    "fm24:site:loan_duration_call": true,
+    "fm24:site:loan_duration_result": true,
+    "fm24:site:offer_constructor_table": true,
+    "fm24:site:offer_constructor_defaults": true,
+    "fm24:site:commercial_flags1": true,
+    "fm24:site:commercial_flags2": true,
+    "fm24:site:academy_flags": true,
+    "fm24:site:academy_mask": true,
+    "fm24:site:academy_result": true,
+    "fm24:site:takeover_date_multiplier": true,
+    "fm24:site:takeover_first_boundary": true,
+    "fm24:site:takeover_second_boundary": true,
+    "fm24:site:takeover_long_branch_call": true,
+    "fm24:site:takeover_random_range": true,
+    "fm24:site:takeover_dispatch_gate": true,
+    "fm24:site:funding_candidate_call": true,
+    "fm24:site:funding_clamp": true,
+    "fm24:site:funding_convert": true,
+    "fm24:site:funding_multiplier": true,
+    "fm24:site:funding_truncate": true,
+    "fm24:site:funding_compare": true,
+    "fm24:site:funding_skip": true,
+    "fm24:site:funding_mode": true,
+    "fm24:site:funding_withdraw_news": true,
+    "fm24:site:funding_dispatch": true,
+    "fm24:site:funding_mode_name": true,
+    "fm24:rtti:LOAN_OFFER": true,
+    "fm24:rtti:LOAN_OFFER_WITH_ALL_DATA": true,
+    "fm24:rtti:PLAYER_LOAN_CONTRACT_HAS_ORIGINAL_AGREED_PLAYING_TIME": true,
+    "fm24:rtti:OWN_PLAYER_HAS_OVER_THREE_MONTHS_ON_LOAN_CONTRACT": true,
+    "fm24:rtti:PLAYER_LOAN_OFFER_BY_TEAM_HAS_POSITION_TO_USE_RULE": true,
+    "fm24:rtti:PLAYER_WANTS_LOAN_TO_FEEDER_CLUB_DUE_TO_NO_WORK_PERMIT": true,
+    "fm24:rtti:CLUB_CAN_ADD_LOANS_TO_CLUB_LINK": true,
+    "fm24:rtti:CLUB_CAN_ADD_COMMERCIAL_LINK_TO_CLUB_LINK": true,
+    "fm24:rtti:CLUB_CAN_ADD_FOREIGN_YOUTH_ACADEMY_TO_CLUB_LINK": true,
+    "fm24:rtti:CLUB_CAN_ADD_FIRST_OPTION_ON_PLAYERS_TO_CLUB_LINK": true,
+    "fm24:rtti:FEEDER_CLUB_MANAGER": true,
+    "fm24:rtti:BOARD_TAKEOVER_MANAGER": true,
+    "fm24:rtti:SUGAR_DADDY_WITHDRAWS_FUNDING_NEWS": true,
+    "fm24:rtti:TRANSFER_EMBARGO_NEWS": true,
+    "fm24:offer_constructor_rtti_edge": true,
+    "fm24:funding_news_rtti_edge": true,
+    "fm24:funding_mode_string": true,
+    "fm24:playing_time_codes": true,
+    "fm24:funding_multiplier": true,
+    "fm24:funding_ledger_offsets": true,
+    "fm27:pe_header": true,
+    "fm27:range_hashes": true,
+    "fm27:site:playing_time_dispatch": true,
+    "fm27:site:playing_time_compare": true,
+    "fm27:site:playing_time_result": true,
+    "fm27:site:playing_time_validity": true,
+    "fm27:site:playing_time_increment": true,
+    "fm27:site:loan_duration_threshold": true,
+    "fm27:site:loan_duration_call": true,
+    "fm27:site:loan_duration_result": true,
+    "fm27:site:offer_constructor_table": true,
+    "fm27:site:offer_constructor_defaults": true,
+    "fm27:site:commercial_flags1": true,
+    "fm27:site:commercial_flags2": true,
+    "fm27:site:academy_flags": true,
+    "fm27:site:academy_mask": true,
+    "fm27:site:academy_result": true,
+    "fm27:site:takeover_date_multiplier": true,
+    "fm27:site:takeover_first_boundary": true,
+    "fm27:site:takeover_second_boundary": true,
+    "fm27:site:takeover_long_branch_call": true,
+    "fm27:site:takeover_dispatch_gate": true,
+    "fm27:site:takeover_dispatch": true,
+    "fm27:site:funding_candidate_call": true,
+    "fm27:site:funding_clamp": true,
+    "fm27:site:funding_convert": true,
+    "fm27:site:funding_multiplier": true,
+    "fm27:site:funding_truncate": true,
+    "fm27:site:funding_compare": true,
+    "fm27:site:funding_skip": true,
+    "fm27:site:funding_mode": true,
+    "fm27:site:funding_withdraw_news": true,
+    "fm27:site:funding_dispatch": true,
+    "fm27:site:funding_mode_name": true,
+    "fm27:rtti:LOAN_OFFER": true,
+    "fm27:rtti:LOAN_OFFER_WITH_ALL_DATA": true,
+    "fm27:rtti:PLAYER_LOAN_CONTRACT_HAS_ORIGINAL_AGREED_PLAYING_TIME": true,
+    "fm27:rtti:OWN_PLAYER_HAS_OVER_THREE_MONTHS_ON_LOAN_CONTRACT": true,
+    "fm27:rtti:PLAYER_LOAN_OFFER_BY_TEAM_HAS_POSITION_TO_USE_RULE": true,
+    "fm27:rtti:PLAYER_WANTS_LOAN_TO_FEEDER_CLUB_DUE_TO_NO_WORK_PERMIT": true,
+    "fm27:rtti:CLUB_CAN_ADD_LOANS_TO_CLUB_LINK": true,
+    "fm27:rtti:CLUB_CAN_ADD_COMMERCIAL_LINK_TO_CLUB_LINK": true,
+    "fm27:rtti:CLUB_CAN_ADD_FOREIGN_YOUTH_ACADEMY_TO_CLUB_LINK": true,
+    "fm27:rtti:CLUB_CAN_ADD_FIRST_OPTION_ON_PLAYERS_TO_CLUB_LINK": true,
+    "fm27:rtti:FEEDER_CLUB_MANAGER": true,
+    "fm27:rtti:BOARD_TAKEOVER_MANAGER": true,
+    "fm27:rtti:SUGAR_DADDY_WITHDRAWS_FUNDING_NEWS": true,
+    "fm27:rtti:TRANSFER_EMBARGO_NEWS": true,
+    "fm27:offer_constructor_rtti_edge": true,
+    "fm27:funding_news_rtti_edge": true,
+    "fm27:funding_mode_string": true,
+    "fm27:playing_time_codes": true,
+    "fm27:funding_multiplier": true,
+    "fm27:funding_ledger_offsets": true,
+    "replay:playing_time": true,
+    "replay:loan_duration_result": true,
+    "replay:commercial_rule": true,
+    "replay:academy_rule": true,
+    "replay:missing_link": true,
+    "replay:funding_threshold": true,
+    "replay:funding_branch": true,
+    "replay:takeover_date_branch": true
+  },
+  "scope": {
+    "address_convention": "PE RVA in both images",
+    "python": "3.14.10",
+    "truth_table": "docs/TRUTH_TABLE.md",
+    "truth_table_sha256": "d975e623d4c8acd3c6887b2f383ab3a210027d7a0b5d9714fd50fa2e68068972",
+    "excluded_pe_sections": [
+      ".arch"
+    ],
+    "full_binary_sha256_recomputed": false,
+    "report_sha256": "e682d79ff0bf110535c03a29f8cebcb39dee9303f63fc296936aecaf8b500aa6",
+    "pending": {
+      "loan_ai_acceptance_monthly_fees_wage_shares_recall_buyouts": "[待进一步动态验证]",
+      "loan_playing_time_position_breach_recall_relationship_thresholds": "[待进一步动态验证]",
+      "affiliate_commercial_revenue_formula": "[待进一步动态验证]",
+      "affiliate_work_permit_decision_and_eligibility_table": "[待进一步动态验证]",
+      "affiliate_newgen_nationality_and_facilities": "[待进一步动态验证]",
+      "affiliate_free_loan_priority": "[待进一步动态验证]",
+      "takeover_owner_status_business_enums_and_buyer_probabilities": "[待进一步动态验证]",
+      "takeover_embargo_write_lift_and_transfer_enforcement": "[待进一步动态验证]",
+      "three_owner_funding_modes_and_amount_caps": "[待进一步动态验证]",
+      "live_business_samples_fm24_fm27": "[待进一步动态验证]"
+    }
+  },
+  "binary": {
+    "fm24": {
+      "path": "bin/fm24/fm.exe",
+      "size": 491339776,
+      "image_base": "0x140000000",
+      "timestamp": "0x67ff9a80",
+      "image_size": "0x1d807000",
+      "read_ranges": {
+        ".sdata": {
+          "rva": "0x1000",
+          "offset": "0x600",
+          "size": 89644544,
+          "sha256": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03"
+        },
+        ".idata": {
+          "rva": "0x557f000",
+          "offset": "0x557e400",
+          "size": 13518848,
+          "sha256": "71c2fe7aa85f71aa28fc6aaae14f29bb92e0fc0d0df0dc213f3e4fc255b44e01"
+        },
+        ".xtls": {
+          "rva": "0x6264000",
+          "offset": "0x6262c00",
+          "size": 1040896,
+          "sha256": "a17ca08808190047ef225a08b531851dbdf0d3055eaaa80e0f17c93bb3ab5161"
+        },
+        ".xcode": {
+          "rva": "0x1d61b000",
+          "offset": "0x1d2a8200",
+          "size": 2014392,
+          "sha256": "3c54bde55a769ce3fbb0b0cbd0b744dad4cb858a73f371c6d57494c817c399fd"
+        }
+      }
+    },
+    "fm27": {
+      "path": "bin/game_plugin.dll",
+      "size": 406938072,
+      "image_base": "0x180000000",
+      "timestamp": "0x6aff57a2",
+      "image_size": "0x1849a000",
+      "read_ranges": {
+        ".xtext": {
+          "rva": "0x1000",
+          "offset": "0x400",
+          "size": 79908864,
+          "sha256": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b"
+        },
+        ".text": {
+          "rva": "0x4c36000",
+          "offset": "0x4c35400",
+          "size": 12263424,
+          "sha256": "01190e5789242a60135c5109b50afabde9a202b2407912a9b3a1e53a7f21fad6"
+        },
+        ".xdata": {
+          "rva": "0x57e8000",
+          "offset": "0x57e7400",
+          "size": 536064,
+          "sha256": "4bdc2e8c8b3e2e96c9fdb89bb5099d8ec7cce6caedcf8f0e116e8c70c8739ad1"
+        },
+        ".xcode": {
+          "rva": "0x18176000",
+          "offset": "0x180efe00",
+          "size": 1738512,
+          "sha256": "cb16169a149dec08311892638264c5bc3201ea5f716b5fc2a453fbdb68c7a78a"
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fm24": {
+      "sites": {
+        "playing_time_value": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5106746",
+          "function": "0x51066a0",
+          "bytes": "0fb6474e",
+          "asm": "movzx eax, byte ptr [rdi + 0x4e]"
+        },
+        "playing_time_dispatch": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5106754",
+          "function": "0x51066a0",
+          "bytes": "488d1562cdbf00",
+          "asm": "lea rdx, [rip + 0xbfcd62]",
+          "rip_target": "0x5d034bd"
+        },
+        "playing_time_invalid_zero": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x510676c",
+          "function": "0x51066a0",
+          "bytes": "31c9",
+          "asm": "xor ecx, ecx"
+        },
+        "playing_time_compare": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x510676e",
+          "function": "0x51066a0",
+          "bytes": "38c8",
+          "asm": "cmp al, cl"
+        },
+        "playing_time_result": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5106770",
+          "function": "0x51066a0",
+          "bytes": "400f94c7",
+          "asm": "sete dil"
+        },
+        "playing_time_increment": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5106774",
+          "function": "0x51066a0",
+          "bytes": "40fec7",
+          "asm": "inc dil"
+        },
+        "loan_duration_threshold": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5116aa1",
+          "function": "0x5116a10",
+          "bytes": "66ba5a00",
+          "asm": "mov dx, 0x5a"
+        },
+        "loan_duration_call": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5116aab",
+          "function": "0x5116a10",
+          "bytes": "e8701c23fd",
+          "asm": "call 0x2348720",
+          "branch_target": "0x2348720"
+        },
+        "loan_duration_result": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x5116ab2",
+          "function": "0x5116a10",
+          "bytes": "fec3",
+          "asm": "inc bl"
+        },
+        "offer_constructor_table": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x2a0b519",
+          "function": "0x2a0b460",
+          "bytes": "488d0568b40703",
+          "asm": "lea rax, [rip + 0x307b468]",
+          "rip_target": "0x5a86988"
+        },
+        "offer_constructor_defaults": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x2a0b5f5",
+          "function": "0x2a0b460",
+          "bytes": "66c786f8000000ff03",
+          "asm": "mov word ptr [rsi + 0xf8], 0x3ff"
+        },
+        "commercial_flags1": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x50eee86",
+          "function": "0x50eed50",
+          "bytes": "f6421d10",
+          "asm": "test byte ptr [rdx + 0x1d], 0x10"
+        },
+        "commercial_flags2": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x50eee8e",
+          "function": "0x50eed50",
+          "bytes": "f6421502",
+          "asm": "test byte ptr [rdx + 0x15], 2"
+        },
+        "academy_flags": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x50ef216",
+          "function": "0x50ef0e0",
+          "bytes": "0fb6421c",
+          "asm": "movzx eax, byte ptr [rdx + 0x1c]"
+        },
+        "academy_mask": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x50ef21a",
+          "function": "0x50ef0e0",
+          "bytes": "2420",
+          "asm": "and al, 0x20"
+        },
+        "academy_result": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x50ef220",
+          "function": "0x50ef0e0",
+          "bytes": "80d301",
+          "asm": "adc bl, 1"
+        },
+        "takeover_date_multiplier": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4bdcc05",
+          "function": "0x4bdc6c0",
+          "bytes": "ba93feffff",
+          "asm": "mov edx, 0xfffffe93"
+        },
+        "takeover_first_boundary": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4bdcc1b",
+          "function": "0x4bdc6c0",
+          "bytes": "83f83c",
+          "asm": "cmp eax, 0x3c"
+        },
+        "takeover_second_boundary": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4bdcc30",
+          "function": "0x4bdc6c0",
+          "bytes": "3db5050000",
+          "asm": "cmp eax, 0x5b5"
+        },
+        "takeover_long_branch_call": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4bdcc42",
+          "function": "0x4bdc6c0",
+          "bytes": "e8c9cf0000",
+          "asm": "call 0x4be9c10",
+          "branch_target": "0x4be9c10"
+        },
+        "takeover_random_range": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4bdccc1",
+          "function": "0x4bdc6c0",
+          "bytes": "486bcb77",
+          "asm": "imul rcx, rbx, 0x77"
+        },
+        "takeover_dispatch_gate": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4bdcd8f",
+          "function": "0x4bdc6c0",
+          "bytes": "80f902",
+          "asm": "cmp cl, 2"
+        },
+        "funding_candidate_call": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc00bf",
+          "function": "0x4fbfed0",
+          "bytes": "e89c4d30fd",
+          "asm": "call 0x22c4e60",
+          "branch_target": "0x22c4e60"
+        },
+        "funding_clamp": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01b2",
+          "function": "0x4fbfed0",
+          "bytes": "4881faffffff7f",
+          "asm": "cmp rdx, 0x7fffffff"
+        },
+        "funding_convert": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01cf",
+          "function": "0x4fbfed0",
+          "bytes": "f20f2ac0",
+          "asm": "cvtsi2sd xmm0, eax"
+        },
+        "funding_multiplier": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01d3",
+          "function": "0x4fbfed0",
+          "bytes": "f20f59051d4f7e00",
+          "asm": "mulsd xmm0, qword ptr [rip + 0x7e4f1d]",
+          "rip_target": "0x57a50f8"
+        },
+        "funding_truncate": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01db",
+          "function": "0x4fbfed0",
+          "bytes": "f20f2cc0",
+          "asm": "cvttsd2si eax, xmm0"
+        },
+        "funding_compare": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01df",
+          "function": "0x4fbfed0",
+          "bytes": "39c3",
+          "asm": "cmp ebx, eax"
+        },
+        "funding_skip": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01e1",
+          "function": "0x4fbfed0",
+          "bytes": "0f8eb8020000",
+          "asm": "jle 0x4fc049f",
+          "branch_target": "0x4fc049f"
+        },
+        "funding_mode": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc01e7",
+          "function": "0x4fbfed0",
+          "bytes": "410fb6473c",
+          "asm": "movzx eax, byte ptr [r15 + 0x3c]"
+        },
+        "funding_withdraw_news": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc0277",
+          "function": "0x4fbfed0",
+          "bytes": "488d05fa56c700",
+          "asm": "lea rax, [rip + 0xc756fa]",
+          "rip_target": "0x5c35978"
+        },
+        "funding_dispatch": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x4fc0391",
+          "function": "0x4fbfed0",
+          "bytes": "e84af831fe",
+          "asm": "call 0x32dfbe0",
+          "branch_target": "0x32dfbe0"
+        },
+        "funding_mode_name": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x22970d1",
+          "function": "0x2296e70",
+          "bytes": "488d1515d47b03",
+          "asm": "lea rdx, [rip + 0x37bd415]",
+          "rip_target": "0x5a544ed"
+        }
+      },
+      "rtti": {
+        "LOAN_OFFER": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6324c50",
+            "col": "0x5a86d30",
+            "vtable": "0x5a86988",
+            "this_offset": 0,
+            "slots": [
+              "0x2a133f0",
+              "0x2a37e40",
+              "0x2a0ce70",
+              "0x2a0c4e0",
+              "0x2a0c7d0",
+              "0x2a0ba80",
+              "0x2a3cfe0",
+              "0x2a0a5c0",
+              "0x2a0a5d0",
+              "0x2a0a5e0",
+              "0x2a0a5f0",
+              "0x2a0a600",
+              "0x2a0a610",
+              "0x2a0ece0",
+              "0x2a13650",
+              "0x2a0fd30",
+              "0x2a3c150",
+              "0x2a0fa40",
+              "0x2a0faf0",
+              "0x2a0fb40",
+              "0x2a0fb80",
+              "0x2a0fcb0",
+              "0x2a0fcd0",
+              "0x2a0fd00",
+              "0x2a0fc70",
+              "0x2a0c400",
+              "0x2a0a6e0",
+              "0x2a0a6f0",
+              "0x2a0a700",
+              "0x2a0a710",
+              "0x2a0a720",
+              "0x2a0a730",
+              "0x2a0a740",
+              "0x2a0a750",
+              "0x2a0a760",
+              "0x2a0db50",
+              "0x2a0dac0",
+              "0x2a0d9a0",
+              "0x2a0e0e0",
+              "0x2a0e100",
+              "0x2a0e120",
+              "0x2a0e140",
+              "0x2a0e160",
+              "0x2a0e170",
+              "0x2a0e3a0",
+              "0x2a0e2e0",
+              "0x2a0e310",
+              "0x2a0e340"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x2a133f0"
+        },
+        "LOAN_OFFER_WITH_ALL_DATA": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6349420",
+            "col": "0x5c0c6f0",
+            "vtable": "0x5c0c698",
+            "this_offset": 0,
+            "slots": [
+              "0x4155650",
+              "0x4155760",
+              "0x40b9e40",
+              "0x40ba3b0",
+              "0x40ba9f0",
+              "0x40bab30",
+              "0x40bb150",
+              "0x40bb340",
+              "0x40bb680",
+              "0x40bb7e0"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x4155650"
+        },
+        "PLAYER_LOAN_CONTRACT_HAS_ORIGINAL_AGREED_PLAYING_TIME": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x633b4e0",
+            "col": "0x5ae70d0",
+            "vtable": "0x5ae70b8",
+            "this_offset": 0,
+            "slots": [
+              "0x33ecfe0",
+              "0x51066a0"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x51066a0"
+        },
+        "OWN_PLAYER_HAS_OVER_THREE_MONTHS_ON_LOAN_CONTRACT": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6339f80",
+            "col": "0x5ae4940",
+            "vtable": "0x5ae4928",
+            "this_offset": 0,
+            "slots": [
+              "0x33ec620",
+              "0x5116a10"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x5116a10"
+        },
+        "PLAYER_LOAN_OFFER_BY_TEAM_HAS_POSITION_TO_USE_RULE": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x633c880",
+            "col": "0x5ae93d0",
+            "vtable": "0x5ae93b8",
+            "this_offset": 0,
+            "slots": [
+              "0x33ed840",
+              "0x510ec20"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x510ec20"
+        },
+        "PLAYER_WANTS_LOAN_TO_FEEDER_CLUB_DUE_TO_NO_WORK_PERMIT": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x633c210",
+            "col": "0x5ae88d0",
+            "vtable": "0x5ae88b8",
+            "this_offset": 0,
+            "slots": [
+              "0x33ed580",
+              "0x510c8e0"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x510c8e0"
+        },
+        "CLUB_CAN_ADD_LOANS_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6336510",
+            "col": "0x5add3a0",
+            "vtable": "0x5add388",
+            "this_offset": 0,
+            "slots": [
+              "0x33eaaa0",
+              "0x50ee9a0"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x50ee9a0"
+        },
+        "CLUB_CAN_ADD_COMMERCIAL_LINK_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6336590",
+            "col": "0x5add4a0",
+            "vtable": "0x5add488",
+            "this_offset": 0,
+            "slots": [
+              "0x33eaae0",
+              "0x50eed50"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x50eed50"
+        },
+        "CLUB_CAN_ADD_FOREIGN_YOUTH_ACADEMY_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6336620",
+            "col": "0x5add5a0",
+            "vtable": "0x5add588",
+            "this_offset": 0,
+            "slots": [
+              "0x33eab20",
+              "0x50ef0e0"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x50ef0e0"
+        },
+        "CLUB_CAN_ADD_FIRST_OPTION_ON_PLAYERS_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x63365d0",
+            "col": "0x5add520",
+            "vtable": "0x5add508",
+            "this_offset": 0,
+            "slots": [
+              "0x33eab00",
+              "0x50eef10"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x50eef10"
+        },
+        "FEEDER_CLUB_MANAGER": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6334170",
+            "col": "0x5ad1d50",
+            "vtable": "0x5ad1cc8",
+            "this_offset": 8,
+            "slots": [
+              "0x32cc050",
+              "0x32b6010",
+              "0x32cc060",
+              "0x32cc070"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x32b6010"
+        },
+        "BOARD_TAKEOVER_MANAGER": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6356720",
+            "col": "0x5c87a90",
+            "vtable": "0x5c879c8",
+            "this_offset": 8,
+            "slots": [
+              "0x4bf0740",
+              "0x4bdc6c0",
+              "0x4bf0770",
+              "0x4bf0780"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x4bdc6c0"
+        },
+        "SUGAR_DADDY_WITHDRAWS_FUNDING_NEWS": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x634bab0",
+            "col": "0x5c35b00",
+            "vtable": "0x5c35978",
+            "this_offset": 0,
+            "slots": [
+              "0x41fe560",
+              "0x2649d80",
+              "0x2649d90",
+              "0x2649da0",
+              "0x2649db0",
+              "0x2649dc0",
+              "0x26408c0",
+              "0x41fe590",
+              "0x2649dd0",
+              "0x2649de0",
+              "0x2649df0",
+              "0x2649e00",
+              "0x2649e10",
+              "0x2649e20",
+              "0x2649e30",
+              "0x2649e40",
+              "0x2649e50",
+              "0x2649e60",
+              "0x2649e70",
+              "0x2649e80",
+              "0x2649e90",
+              "0x2649ea0",
+              "0x2647090",
+              "0x3c1a250",
+              "0x2649ec0",
+              "0x2649ed0",
+              "0x2649ee0",
+              "0x2649ef0",
+              "0x2649f00",
+              "0x2649f10",
+              "0x2649f20",
+              "0x41fe5a0",
+              "0x2644290",
+              "0x2649f30",
+              "0x263f930",
+              "0x263fba0",
+              "0x263fbd0",
+              "0x263fd90",
+              "0x2649f40",
+              "0x263d930",
+              "0x2649f50",
+              "0x3c1a5b0",
+              "0x2649f60",
+              "0x2649f70",
+              "0x2649380",
+              "0x3c1a1f0",
+              "0x3c1a880",
+              "0x3c1a940"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x41fe560"
+        },
+        "TRANSFER_EMBARGO_NEWS": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x6334750",
+            "col": "0x5ad3680",
+            "vtable": "0x5ad34f8",
+            "this_offset": 0,
+            "slots": [
+              "0x32eb930",
+              "0x2649d80",
+              "0x2649d90",
+              "0x2649da0",
+              "0x2649db0",
+              "0x2649dc0",
+              "0x26408c0",
+              "0x32eb960",
+              "0x2649dd0",
+              "0x2649de0",
+              "0x2649df0",
+              "0x2649e00",
+              "0x2649e10",
+              "0x2649e20",
+              "0x2649e30",
+              "0x2649e40",
+              "0x2649e50",
+              "0x2649e60",
+              "0x2649e70",
+              "0x2649e80",
+              "0x2649e90",
+              "0x2649ea0",
+              "0x2647090",
+              "0x2649eb0",
+              "0x2649ec0",
+              "0x2649ed0",
+              "0x2649ee0",
+              "0x2649ef0",
+              "0x2649f00",
+              "0x2649f10",
+              "0x2649f20",
+              "0x32eb970",
+              "0x2644290",
+              "0x2649f30",
+              "0x263f930",
+              "0x263fba0",
+              "0x263fbd0",
+              "0x263fd90",
+              "0x2649f40",
+              "0x3c168d0",
+              "0x2649f50",
+              "0x3c16a70",
+              "0x2649f60",
+              "0x2649f70",
+              "0x2649380",
+              "0x3c16870",
+              "0x3c17c70",
+              "0x3c17ec0"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x32eb930"
+        }
+      },
+      "playing_time": {
+        "grade": "[L3-静态反汇编确认]",
+        "table_rva": "0x5d034bd",
+        "raw": "0102030405060708090a0b0c0d0e160f101112131415",
+        "switch_targets": [],
+        "codes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      "funding": {
+        "grade": "[L3-静态反汇编确认]",
+        "constant_rva": "0x57a50f8",
+        "constant_raw": "9a9999999999a93f",
+        "multiplier": 0.05,
+        "ledger_offsets": [
+          "0x54c",
+          "0x550",
+          "0x554",
+          "0x578",
+          "0x570",
+          "0x558",
+          "0x560",
+          "0x568",
+          "0x56c",
+          "0x57c",
+          "0x58c",
+          "0x580",
+          "0x584",
+          "0x588",
+          "0x590"
+        ],
+        "ledger_loads": [
+          {
+            "rva": "0x4fc011f",
+            "bytes": "4963874c050000",
+            "asm": "rax, dword ptr [r15 + 0x54c]"
+          },
+          {
+            "rva": "0x4fc0126",
+            "bytes": "49638f50050000",
+            "asm": "rcx, dword ptr [r15 + 0x550]"
+          },
+          {
+            "rva": "0x4fc0130",
+            "bytes": "49638754050000",
+            "asm": "rax, dword ptr [r15 + 0x554]"
+          },
+          {
+            "rva": "0x4fc013a",
+            "bytes": "49638f78050000",
+            "asm": "rcx, dword ptr [r15 + 0x578]"
+          },
+          {
+            "rva": "0x4fc0144",
+            "bytes": "49638770050000",
+            "asm": "rax, dword ptr [r15 + 0x570]"
+          },
+          {
+            "rva": "0x4fc014e",
+            "bytes": "49638f58050000",
+            "asm": "rcx, dword ptr [r15 + 0x558]"
+          },
+          {
+            "rva": "0x4fc0158",
+            "bytes": "49638760050000",
+            "asm": "rax, dword ptr [r15 + 0x560]"
+          },
+          {
+            "rva": "0x4fc0162",
+            "bytes": "49638f68050000",
+            "asm": "rcx, dword ptr [r15 + 0x568]"
+          },
+          {
+            "rva": "0x4fc016c",
+            "bytes": "4963876c050000",
+            "asm": "rax, dword ptr [r15 + 0x56c]"
+          },
+          {
+            "rva": "0x4fc0176",
+            "bytes": "49638f7c050000",
+            "asm": "rcx, dword ptr [r15 + 0x57c]"
+          },
+          {
+            "rva": "0x4fc0180",
+            "bytes": "4963878c050000",
+            "asm": "rax, dword ptr [r15 + 0x58c]"
+          },
+          {
+            "rva": "0x4fc018a",
+            "bytes": "49638f80050000",
+            "asm": "rcx, dword ptr [r15 + 0x580]"
+          },
+          {
+            "rva": "0x4fc0194",
+            "bytes": "49638784050000",
+            "asm": "rax, dword ptr [r15 + 0x584]"
+          },
+          {
+            "rva": "0x4fc019e",
+            "bytes": "49638f88050000",
+            "asm": "rcx, dword ptr [r15 + 0x588]"
+          },
+          {
+            "rva": "0x4fc01a8",
+            "bytes": "49639790050000",
+            "asm": "rdx, dword ptr [r15 + 0x590]"
+          }
+        ]
+      }
+    },
+    "fm27": {
+      "sites": {
+        "playing_time_dispatch": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e1d5a2",
+          "function": "0x3e1d4f0",
+          "bytes": "488d0df3843001",
+          "asm": "lea rcx, [rip + 0x13084f3]",
+          "rip_target": "0x5125a9c"
+        },
+        "playing_time_compare": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e1d646",
+          "function": "0x3e1d4f0",
+          "bytes": "384e56",
+          "asm": "cmp byte ptr [rsi + 0x56], cl"
+        },
+        "playing_time_result": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e1d649",
+          "function": "0x3e1d4f0",
+          "bytes": "400f94c6",
+          "asm": "sete sil"
+        },
+        "playing_time_validity": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e1d64d",
+          "function": "0x3e1d4f0",
+          "bytes": "4020c6",
+          "asm": "and sil, al"
+        },
+        "playing_time_increment": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e1d650",
+          "function": "0x3e1d4f0",
+          "bytes": "40fec6",
+          "asm": "inc sil"
+        },
+        "loan_duration_threshold": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e2f510",
+          "function": "0x3e2f480",
+          "bytes": "66ba5a00",
+          "asm": "mov dx, 0x5a"
+        },
+        "loan_duration_call": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e2f51a",
+          "function": "0x3e2f480",
+          "bytes": "e8e1bfccfd",
+          "asm": "call 0x1afb500",
+          "branch_target": "0x1afb500"
+        },
+        "loan_duration_result": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e2f521",
+          "function": "0x3e2f480",
+          "bytes": "40fec6",
+          "asm": "inc sil"
+        },
+        "offer_constructor_table": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x26aedc9",
+          "function": "0x26aed40",
+          "bytes": "488d0538388d02",
+          "asm": "lea rax, [rip + 0x28d3838]",
+          "rip_target": "0x4f82608"
+        },
+        "offer_constructor_defaults": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x26aee94",
+          "function": "0x26aed40",
+          "bytes": "66c78624010000ff03",
+          "asm": "mov word ptr [rsi + 0x124], 0x3ff"
+        },
+        "commercial_flags1": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e06ffb",
+          "function": "0x3e06e80",
+          "bytes": "f6421d10",
+          "asm": "test byte ptr [rdx + 0x1d], 0x10"
+        },
+        "commercial_flags2": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e07003",
+          "function": "0x3e06e80",
+          "bytes": "f6421502",
+          "asm": "test byte ptr [rdx + 0x15], 2"
+        },
+        "academy_flags": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e0741b",
+          "function": "0x3e072a0",
+          "bytes": "0fb6421c",
+          "asm": "movzx eax, byte ptr [rdx + 0x1c]"
+        },
+        "academy_mask": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e0741f",
+          "function": "0x3e072a0",
+          "bytes": "2420",
+          "asm": "and al, 0x20"
+        },
+        "academy_result": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3e07425",
+          "function": "0x3e072a0",
+          "bytes": "80d301",
+          "asm": "adc bl, 1"
+        },
+        "takeover_date_multiplier": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x36fe911",
+          "function": "0x36fe290",
+          "bytes": "ba93feffff",
+          "asm": "mov edx, 0xfffffe93"
+        },
+        "takeover_first_boundary": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x36fe92d",
+          "function": "0x36fe290",
+          "bytes": "83f83c",
+          "asm": "cmp eax, 0x3c"
+        },
+        "takeover_second_boundary": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x36fe93b",
+          "function": "0x36fe290",
+          "bytes": "3db5050000",
+          "asm": "cmp eax, 0x5b5"
+        },
+        "takeover_long_branch_call": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x36fe945",
+          "function": "0x36fe290",
+          "bytes": "e806ed0000",
+          "asm": "call 0x370d650",
+          "branch_target": "0x370d650"
+        },
+        "takeover_dispatch_gate": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x36fe955",
+          "function": "0x36fe290",
+          "bytes": "80f902",
+          "asm": "cmp cl, 2"
+        },
+        "takeover_dispatch": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x36fe967",
+          "function": "0x36fe290",
+          "bytes": "e8c4040100",
+          "asm": "call 0x370ee30",
+          "branch_target": "0x370ee30"
+        },
+        "funding_candidate_call": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35aa4",
+          "function": "0x3a35880",
+          "bytes": "e82799a3fd",
+          "asm": "call 0x146f3d0",
+          "branch_target": "0x146f3d0"
+        },
+        "funding_clamp": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35b97",
+          "function": "0x3a35880",
+          "bytes": "4881f9ffffff7f",
+          "asm": "cmp rcx, 0x7fffffff"
+        },
+        "funding_convert": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35ba7",
+          "function": "0x3a35880",
+          "bytes": "f20f2ac0",
+          "asm": "cvtsi2sd xmm0, eax"
+        },
+        "funding_multiplier": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35bab",
+          "function": "0x3a35880",
+          "bytes": "f20f59050d953c01",
+          "asm": "mulsd xmm0, qword ptr [rip + 0x13c950d]",
+          "rip_target": "0x4dff0c0"
+        },
+        "funding_truncate": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35bb3",
+          "function": "0x3a35880",
+          "bytes": "f20f2cc0",
+          "asm": "cvttsd2si eax, xmm0"
+        },
+        "funding_compare": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35bb7",
+          "function": "0x3a35880",
+          "bytes": "39c3",
+          "asm": "cmp ebx, eax"
+        },
+        "funding_skip": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35bb9",
+          "function": "0x3a35880",
+          "bytes": "0f8ece020000",
+          "asm": "jle 0x3a35e8d",
+          "branch_target": "0x3a35e8d"
+        },
+        "funding_mode": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35bbf",
+          "function": "0x3a35880",
+          "bytes": "0fb64634",
+          "asm": "movzx eax, byte ptr [rsi + 0x34]"
+        },
+        "funding_withdraw_news": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35c4c",
+          "function": "0x3a35880",
+          "bytes": "488d05c5c64a01",
+          "asm": "lea rax, [rip + 0x14ac6c5]",
+          "rip_target": "0x4ee2318"
+        },
+        "funding_dispatch": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x3a35d6c",
+          "function": "0x3a35880",
+          "bytes": "e89f8ff3fd",
+          "asm": "call 0x196ed10",
+          "branch_target": "0x196ed10"
+        },
+        "funding_mode_name": {
+          "grade": "[L3-静态反汇编确认]",
+          "rva": "0x143bfcf",
+          "function": "0x143bcb0",
+          "bytes": "488d152f71a103",
+          "asm": "lea rdx, [rip + 0x3a1712f]",
+          "rip_target": "0x4e53105"
+        }
+      },
+      "rtti": {
+        "LOAN_OFFER": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x58184e0",
+            "col": "0x4f829f0",
+            "vtable": "0x4f82608",
+            "this_offset": 0,
+            "slots": [
+              "0x26b7900",
+              "0x1d57c20",
+              "0x26b02f0",
+              "0x26af820",
+              "0x26afbe0",
+              "0x26af110",
+              "0x1d5d810",
+              "0xde5920",
+              "0xde5930",
+              "0xde5940",
+              "0xde5950",
+              "0xde5960",
+              "0xde5970",
+              "0x26b2230",
+              "0x26b7bd0",
+              "0x26b3410",
+              "0x1d5c310",
+              "0x26af7c0",
+              "0x26b2e50",
+              "0x26b2f20",
+              "0x26b2f70",
+              "0x26b2fb0",
+              "0x26b30d0",
+              "0x26b30f0",
+              "0x26b3120",
+              "0x26b3090",
+              "0x26b3160",
+              "0x26b3230",
+              "0x26b32e0",
+              "0x26b3380",
+              "0x26b33a0",
+              "0x26b33d0",
+              "0x26b3340",
+              "0xde5aa0",
+              "0xde5ab0",
+              "0xde5ac0",
+              "0xde5ad0",
+              "0xde5ae0",
+              "0xde5af0",
+              "0xde5b00",
+              "0xde5b10",
+              "0xde5b20",
+              "0x26b0f90",
+              "0x26b0f00",
+              "0x26b0de0",
+              "0x26b1520",
+              "0x26b1540",
+              "0x26b1560"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x26b7900"
+        },
+        "LOAN_OFFER_WITH_ALL_DATA": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x583d9a0",
+            "col": "0x4f0db20",
+            "vtable": "0x4f0dad8",
+            "this_offset": 0,
+            "slots": [
+              "0x1a956d0",
+              "0x1a95870",
+              "0x19d4480",
+              "0x19d47d0",
+              "0x19d4f00",
+              "0x19d50f0",
+              "0x19d5430",
+              "0x19d55a0"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x1a956d0"
+        },
+        "PLAYER_LOAN_CONTRACT_HAS_ORIGINAL_AGREED_PLAYING_TIME": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x582cb50",
+            "col": "0x4e79e10",
+            "vtable": "0x4e79df8",
+            "this_offset": 0,
+            "slots": [
+              "0x15f6260",
+              "0x3e1d4f0"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e1d4f0"
+        },
+        "OWN_PLAYER_HAS_OVER_THREE_MONTHS_ON_LOAN_CONTRACT": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x582b640",
+            "col": "0x4e77700",
+            "vtable": "0x4e776e8",
+            "this_offset": 0,
+            "slots": [
+              "0x15f53f0",
+              "0x3e2f480"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e2f480"
+        },
+        "PLAYER_LOAN_OFFER_BY_TEAM_HAS_POSITION_TO_USE_RULE": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x582df30",
+            "col": "0x4e7c190",
+            "vtable": "0x4e7c178",
+            "this_offset": 0,
+            "slots": [
+              "0x15f6f20",
+              "0x3e26550"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e26550"
+        },
+        "PLAYER_WANTS_LOAN_TO_FEEDER_CLUB_DUE_TO_NO_WORK_PERMIT": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x582d840",
+            "col": "0x4e7b590",
+            "vtable": "0x4e7b578",
+            "this_offset": 0,
+            "slots": [
+              "0x15f6aa0",
+              "0x3e23d60"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e23d60"
+        },
+        "CLUB_CAN_ADD_LOANS_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x58277c0",
+            "col": "0x4e6f8e0",
+            "vtable": "0x4e6f8c8",
+            "this_offset": 0,
+            "slots": [
+              "0x15f28a0",
+              "0x3e06a50"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e06a50"
+        },
+        "CLUB_CAN_ADD_COMMERCIAL_LINK_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x5827840",
+            "col": "0x4e6f9e0",
+            "vtable": "0x4e6f9c8",
+            "this_offset": 0,
+            "slots": [
+              "0x15f2900",
+              "0x3e06e80"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e06e80"
+        },
+        "CLUB_CAN_ADD_FOREIGN_YOUTH_ACADEMY_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x58278d0",
+            "col": "0x4e6fae0",
+            "vtable": "0x4e6fac8",
+            "this_offset": 0,
+            "slots": [
+              "0x15f2960",
+              "0x3e072a0"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e072a0"
+        },
+        "CLUB_CAN_ADD_FIRST_OPTION_ON_PLAYERS_TO_CLUB_LINK": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x5827880",
+            "col": "0x4e6fa60",
+            "vtable": "0x4e6fa48",
+            "this_offset": 0,
+            "slots": [
+              "0x15f2930",
+              "0x3e07080"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x3e07080"
+        },
+        "FEEDER_CLUB_MANAGER": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x583e8f0",
+            "col": "0x4f1b210",
+            "vtable": "0x4f1b188",
+            "this_offset": 8,
+            "slots": [
+              "0x1bff670",
+              "0x1be6bf0",
+              "0x7aef00",
+              "0x7aef10"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x1be6bf0"
+        },
+        "BOARD_TAKEOVER_MANAGER": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x58566b0",
+            "col": "0x5091e60",
+            "vtable": "0x5091d78",
+            "this_offset": 8,
+            "slots": [
+              "0x3715770",
+              "0x36fe290",
+              "0x7aef00",
+              "0x7aef10"
+            ]
+          },
+          "slot_index": 1,
+          "target": "0x36fe290"
+        },
+        "SUGAR_DADDY_WITHDRAWS_FUNDING_NEWS": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x5839ac0",
+            "col": "0x4ee2510",
+            "vtable": "0x4ee2318",
+            "this_offset": 0,
+            "slots": [
+              "0x181ce30",
+              "0x267550",
+              "0x267560",
+              "0x267570",
+              "0x267580",
+              "0x2e0f440",
+              "0x2675a0",
+              "0x2675b0",
+              "0x2675c0",
+              "0x2675d0",
+              "0x2675e0",
+              "0x2675f0",
+              "0x267600",
+              "0x267610",
+              "0x267620",
+              "0x267630",
+              "0x267640",
+              "0x267650",
+              "0x267660",
+              "0x267670",
+              "0x267680",
+              "0x267690",
+              "0x2676a0",
+              "0x2676b0",
+              "0x181fbd0",
+              "0x182c850",
+              "0x2e0f4b0",
+              "0x2676d0",
+              "0x2676e0",
+              "0x2676f0",
+              "0x267700",
+              "0x267710",
+              "0x267720",
+              "0x267730",
+              "0x267740",
+              "0x267750",
+              "0x181ce60",
+              "0x1828aa0",
+              "0x267770",
+              "0x1824ca0",
+              "0x1824cb0",
+              "0x1824ce0",
+              "0x1824ea0",
+              "0x267780",
+              "0x267790",
+              "0x2677a0",
+              "0x2e0f7b0",
+              "0x18243b0"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x181ce30"
+        },
+        "TRANSFER_EMBARGO_NEWS": {
+          "grade": "[L3-静态反汇编确认]",
+          "table": {
+            "td": "0x583a0f0",
+            "col": "0x4ee6ab0",
+            "vtable": "0x4ee68b8",
+            "this_offset": 0,
+            "slots": [
+              "0x181ea90",
+              "0x267550",
+              "0x267560",
+              "0x267570",
+              "0x267580",
+              "0x2e0b630",
+              "0x2675a0",
+              "0x2675b0",
+              "0x2675c0",
+              "0x2675d0",
+              "0x2675e0",
+              "0x2675f0",
+              "0x267600",
+              "0x267610",
+              "0x267620",
+              "0x267630",
+              "0x267640",
+              "0x267650",
+              "0x267660",
+              "0x267670",
+              "0x267680",
+              "0x267690",
+              "0x2676a0",
+              "0x2676b0",
+              "0x181fbd0",
+              "0x182c850",
+              "0x2676c0",
+              "0x2676d0",
+              "0x2676e0",
+              "0x2676f0",
+              "0x267700",
+              "0x267710",
+              "0x267720",
+              "0x267730",
+              "0x267740",
+              "0x267750",
+              "0x181eac0",
+              "0x1828aa0",
+              "0x267770",
+              "0x1824ca0",
+              "0x1824cb0",
+              "0x1824ce0",
+              "0x1824ea0",
+              "0x181ead0",
+              "0x267790",
+              "0x2677a0",
+              "0x2e0b670",
+              "0x18243b0"
+            ]
+          },
+          "slot_index": 0,
+          "target": "0x181ea90"
+        }
+      },
+      "playing_time": {
+        "grade": "[L3-静态反汇编确认]",
+        "table_rva": "0x5125a9c",
+        "raw": "167bcffe667bcffe4e7bcffe5a7bcffe3c7bcffe787bcffe8a7bcffe607bcffe9c7bcffe487bcffe967bcffe367bcffe427bcffe847bcffe307bcffe547bcffe2a7bcffe6c7bcffe907bcffea67bcffe727bcffe7e7bcffe",
+        "switch_targets": [
+          "0x3e1d5b2",
+          "0x3e1d602",
+          "0x3e1d5ea",
+          "0x3e1d5f6",
+          "0x3e1d5d8",
+          "0x3e1d614",
+          "0x3e1d626",
+          "0x3e1d5fc",
+          "0x3e1d638",
+          "0x3e1d5e4",
+          "0x3e1d632",
+          "0x3e1d5d2",
+          "0x3e1d5de",
+          "0x3e1d620",
+          "0x3e1d5cc",
+          "0x3e1d5f0",
+          "0x3e1d5c6",
+          "0x3e1d608",
+          "0x3e1d62c",
+          "0x3e1d642",
+          "0x3e1d60e",
+          "0x3e1d61a"
+        ],
+        "codes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      "funding": {
+        "grade": "[L3-静态反汇编确认]",
+        "constant_rva": "0x4dff0c0",
+        "constant_raw": "9a9999999999a93f",
+        "multiplier": 0.05,
+        "ledger_offsets": [
+          "0x544",
+          "0x548",
+          "0x54c",
+          "0x570",
+          "0x568",
+          "0x550",
+          "0x558",
+          "0x560",
+          "0x564",
+          "0x574",
+          "0x584",
+          "0x578",
+          "0x57c",
+          "0x580",
+          "0x588"
+        ],
+        "ledger_loads": [
+          {
+            "rva": "0x3a35b04",
+            "bytes": "48638644050000",
+            "asm": "rax, dword ptr [rsi + 0x544]"
+          },
+          {
+            "rva": "0x3a35b0b",
+            "bytes": "48638e48050000",
+            "asm": "rcx, dword ptr [rsi + 0x548]"
+          },
+          {
+            "rva": "0x3a35b15",
+            "bytes": "4863864c050000",
+            "asm": "rax, dword ptr [rsi + 0x54c]"
+          },
+          {
+            "rva": "0x3a35b1c",
+            "bytes": "48639670050000",
+            "asm": "rdx, dword ptr [rsi + 0x570]"
+          },
+          {
+            "rva": "0x3a35b29",
+            "bytes": "48638668050000",
+            "asm": "rax, dword ptr [rsi + 0x568]"
+          },
+          {
+            "rva": "0x3a35b30",
+            "bytes": "48638e50050000",
+            "asm": "rcx, dword ptr [rsi + 0x550]"
+          },
+          {
+            "rva": "0x3a35b3a",
+            "bytes": "48638658050000",
+            "asm": "rax, dword ptr [rsi + 0x558]"
+          },
+          {
+            "rva": "0x3a35b47",
+            "bytes": "48638e60050000",
+            "asm": "rcx, dword ptr [rsi + 0x560]"
+          },
+          {
+            "rva": "0x3a35b4e",
+            "bytes": "48639664050000",
+            "asm": "rdx, dword ptr [rsi + 0x564]"
+          },
+          {
+            "rva": "0x3a35b58",
+            "bytes": "48638e74050000",
+            "asm": "rcx, dword ptr [rsi + 0x574]"
+          },
+          {
+            "rva": "0x3a35b62",
+            "bytes": "48639684050000",
+            "asm": "rdx, dword ptr [rsi + 0x584]"
+          },
+          {
+            "rva": "0x3a35b6f",
+            "bytes": "48638678050000",
+            "asm": "rax, dword ptr [rsi + 0x578]"
+          },
+          {
+            "rva": "0x3a35b76",
+            "bytes": "48638e7c050000",
+            "asm": "rcx, dword ptr [rsi + 0x57c]"
+          },
+          {
+            "rva": "0x3a35b80",
+            "bytes": "48638680050000",
+            "asm": "rax, dword ptr [rsi + 0x580]"
+          },
+          {
+            "rva": "0x3a35b8a",
+            "bytes": "48638e88050000",
+            "asm": "rcx, dword ptr [rsi + 0x588]"
+          }
+        ]
+      }
+    }
+  },
+  "errors": []
+}

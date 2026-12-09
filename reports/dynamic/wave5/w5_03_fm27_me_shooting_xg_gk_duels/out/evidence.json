@@ -1,0 +1,1936 @@
+{
+  "sites": {
+    "球门几何候选": {
+      "anchor": 76268528,
+      "span": [
+        76268528,
+        76289613
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 76268528,
+          "raw": "4157",
+          "asm": "push r15"
+        },
+        {
+          "rva": 76268530,
+          "raw": "4156",
+          "asm": "push r14"
+        },
+        {
+          "rva": 76268532,
+          "raw": "4155",
+          "asm": "push r13"
+        },
+        {
+          "rva": 76268534,
+          "raw": "4154",
+          "asm": "push r12"
+        },
+        {
+          "rva": 76268536,
+          "raw": "56",
+          "asm": "push rsi"
+        },
+        {
+          "rva": 76268537,
+          "raw": "57",
+          "asm": "push rdi"
+        },
+        {
+          "rva": 76268538,
+          "raw": "55",
+          "asm": "push rbp"
+        },
+        {
+          "rva": 76268539,
+          "raw": "53",
+          "asm": "push rbx"
+        },
+        {
+          "rva": 76268540,
+          "raw": "4881eca8010000",
+          "asm": "sub rsp, 0x1a8"
+        },
+        {
+          "rva": 76268547,
+          "raw": "440f29bc2490010000",
+          "asm": "movaps xmmword ptr [rsp + 0x190], xmm15"
+        },
+        {
+          "rva": 76268556,
+          "raw": "440f29b42480010000",
+          "asm": "movaps xmmword ptr [rsp + 0x180], xmm14"
+        },
+        {
+          "rva": 76268565,
+          "raw": "440f29ac2470010000",
+          "asm": "movaps xmmword ptr [rsp + 0x170], xmm13"
+        },
+        {
+          "rva": 76268574,
+          "raw": "440f29a42460010000",
+          "asm": "movaps xmmword ptr [rsp + 0x160], xmm12"
+        },
+        {
+          "rva": 76268583,
+          "raw": "440f299c2450010000",
+          "asm": "movaps xmmword ptr [rsp + 0x150], xmm11"
+        },
+        {
+          "rva": 76268592,
+          "raw": "440f29942440010000",
+          "asm": "movaps xmmword ptr [rsp + 0x140], xmm10"
+        }
+      ]
+    },
+    "坐标扰动 A": {
+      "anchor": 74950846,
+      "span": [
+        74946528,
+        74974985
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 74950833,
+          "raw": "4401c9",
+          "asm": "add ecx, r9d"
+        },
+        {
+          "rva": 74950836,
+          "raw": "0f57c9",
+          "asm": "xorps xmm1, xmm1"
+        },
+        {
+          "rva": 74950839,
+          "raw": "f30f2ac9",
+          "asm": "cvtsi2ss xmm1, ecx"
+        },
+        {
+          "rva": 74950843,
+          "raw": "4d01d7",
+          "asm": "add r15, r10"
+        },
+        {
+          "rva": 74950846,
+          "raw": "f30f5e0db2e14d00",
+          "asm": "divss xmm1, dword ptr [rip + 0x4de1b2]",
+          "target": 80054904,
+          "target_bytes": "0000c84200000000",
+          "divisor": 100.0
+        },
+        {
+          "rva": 74950854,
+          "raw": "488b8c2480000000",
+          "asm": "mov rcx, qword ptr [rsp + 0x80]"
+        },
+        {
+          "rva": 74950862,
+          "raw": "4c8939",
+          "asm": "mov qword ptr [rcx], r15"
+        },
+        {
+          "rva": 74950865,
+          "raw": "f30f5e0d2fe34d00",
+          "asm": "divss xmm1, dword ptr [rip + 0x4de32f]",
+          "target": 80055304,
+          "target_bytes": "0000204164537741",
+          "divisor": 10.0
+        },
+        {
+          "rva": 74950873,
+          "raw": "4d39c6",
+          "asm": "cmp r14, r8"
+        },
+        {
+          "rva": 74950876,
+          "raw": "7507",
+          "asm": "jne 0x477a8e5"
+        },
+        {
+          "rva": 74950878,
+          "raw": "4c8b8288530100",
+          "asm": "mov r8, qword ptr [rdx + 0x15388]"
+        },
+        {
+          "rva": 74950885,
+          "raw": "0f57d2",
+          "asm": "xorps xmm2, xmm2"
+        },
+        {
+          "rva": 74950888,
+          "raw": "f30f58ca",
+          "asm": "addss xmm1, xmm2"
+        },
+        {
+          "rva": 74950892,
+          "raw": "498b8858060000",
+          "asm": "mov rcx, qword ptr [r8 + 0x658]"
+        },
+        {
+          "rva": 74950899,
+          "raw": "4c8bbc24c8110000",
+          "asm": "mov r15, qword ptr [rsp + 0x11c8]"
+        },
+        {
+          "rva": 74950907,
+          "raw": "4839cf",
+          "asm": "cmp rdi, rcx"
+        },
+        {
+          "rva": 74950910,
+          "raw": "0f84af000000",
+          "asm": "je 0x477a9b3"
+        }
+      ]
+    },
+    "坐标扰动 B": {
+      "anchor": 74950865,
+      "span": [
+        74946528,
+        74974985
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 74950854,
+          "raw": "488b8c2480000000",
+          "asm": "mov rcx, qword ptr [rsp + 0x80]"
+        },
+        {
+          "rva": 74950862,
+          "raw": "4c8939",
+          "asm": "mov qword ptr [rcx], r15"
+        },
+        {
+          "rva": 74950865,
+          "raw": "f30f5e0d2fe34d00",
+          "asm": "divss xmm1, dword ptr [rip + 0x4de32f]",
+          "target": 80055304,
+          "target_bytes": "0000204164537741",
+          "divisor": 10.0
+        },
+        {
+          "rva": 74950873,
+          "raw": "4d39c6",
+          "asm": "cmp r14, r8"
+        },
+        {
+          "rva": 74950876,
+          "raw": "7507",
+          "asm": "jne 0x477a8e5"
+        },
+        {
+          "rva": 74950878,
+          "raw": "4c8b8288530100",
+          "asm": "mov r8, qword ptr [rdx + 0x15388]"
+        },
+        {
+          "rva": 74950885,
+          "raw": "0f57d2",
+          "asm": "xorps xmm2, xmm2"
+        },
+        {
+          "rva": 74950888,
+          "raw": "f30f58ca",
+          "asm": "addss xmm1, xmm2"
+        },
+        {
+          "rva": 74950892,
+          "raw": "498b8858060000",
+          "asm": "mov rcx, qword ptr [r8 + 0x658]"
+        },
+        {
+          "rva": 74950899,
+          "raw": "4c8bbc24c8110000",
+          "asm": "mov r15, qword ptr [rsp + 0x11c8]"
+        },
+        {
+          "rva": 74950907,
+          "raw": "4839cf",
+          "asm": "cmp rdi, rcx"
+        },
+        {
+          "rva": 74950910,
+          "raw": "0f84af000000",
+          "asm": "je 0x477a9b3"
+        },
+        {
+          "rva": 74950916,
+          "raw": "0f289140010000",
+          "asm": "movaps xmm2, xmmword ptr [rcx + 0x140]"
+        },
+        {
+          "rva": 74950923,
+          "raw": "0f5c9740010000",
+          "asm": "subps xmm2, xmmword ptr [rdi + 0x140]"
+        }
+      ]
+    },
+    "坐标写回": {
+      "anchor": 74951115,
+      "span": [
+        74946528,
+        74974985
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 74951099,
+          "raw": "f30f5d0d8d235200",
+          "asm": "minss xmm1, dword ptr [rip + 0x52238d]",
+          "target": 80334160,
+          "target_bytes": "000000406666a63f"
+        },
+        {
+          "rva": 74951107,
+          "raw": "f30f5cf8",
+          "asm": "subss xmm7, xmm0"
+        },
+        {
+          "rva": 74951111,
+          "raw": "f30f58f9",
+          "asm": "addss xmm7, xmm1"
+        },
+        {
+          "rva": 74951115,
+          "raw": "f3410f117f44",
+          "asm": "movss dword ptr [r15 + 0x44], xmm7"
+        },
+        {
+          "rva": 74951121,
+          "raw": "488b8780020000",
+          "asm": "mov rax, qword ptr [rdi + 0x280]"
+        },
+        {
+          "rva": 74951128,
+          "raw": "488b88f8530100",
+          "asm": "mov rcx, qword ptr [rax + 0x153f8]"
+        },
+        {
+          "rva": 74951135,
+          "raw": "8b817c020000",
+          "asm": "mov eax, dword ptr [rcx + 0x27c]"
+        },
+        {
+          "rva": 74951141,
+          "raw": "f30f10b974020000",
+          "asm": "movss xmm7, dword ptr [rcx + 0x274]"
+        },
+        {
+          "rva": 74951149,
+          "raw": "f30f10b178020000",
+          "asm": "movss xmm6, dword ptr [rcx + 0x278]"
+        },
+        {
+          "rva": 74951157,
+          "raw": "480fbe97cd020000",
+          "asm": "movsx rdx, byte ptr [rdi + 0x2cd]"
+        },
+        {
+          "rva": 74951165,
+          "raw": "488d1452",
+          "asm": "lea rdx, [rdx + rdx*2]"
+        },
+        {
+          "rva": 74951169,
+          "raw": "48c1e205",
+          "asm": "shl rdx, 5"
+        },
+        {
+          "rva": 74951173,
+          "raw": "0f2806",
+          "asm": "movaps xmm0, xmmword ptr [rsi]"
+        },
+        {
+          "rva": 74951176,
+          "raw": "0f5c8411a0010000",
+          "asm": "subps xmm0, xmmword ptr [rcx + rdx + 0x1a0]"
+        }
+      ]
+    },
+    "门将属性和比较": {
+      "anchor": 31109121,
+      "span": [
+        31107088,
+        31136627
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 31109105,
+          "raw": "410f4df2",
+          "asm": "cmovge esi, r10d"
+        },
+        {
+          "rva": 31109109,
+          "raw": "4584e4",
+          "asm": "test r12b, r12b"
+        },
+        {
+          "rva": 31109112,
+          "raw": "7528",
+          "asm": "jne 0x1dab022"
+        },
+        {
+          "rva": 31109114,
+          "raw": "440fbece",
+          "asm": "movsx r9d, sil"
+        },
+        {
+          "rva": 31109118,
+          "raw": "4501cb",
+          "asm": "add r11d, r9d"
+        },
+        {
+          "rva": 31109121,
+          "raw": "664183fb76",
+          "asm": "cmp r11w, 0x76"
+        },
+        {
+          "rva": 31109126,
+          "raw": "7c1a",
+          "asm": "jl 0x1dab022"
+        },
+        {
+          "rva": 31109128,
+          "raw": "6681bf62020000511c",
+          "asm": "cmp word ptr [rdi + 0x262], 0x1c51"
+        },
+        {
+          "rva": 31109137,
+          "raw": "7e0f",
+          "asm": "jle 0x1dab022"
+        },
+        {
+          "rva": 31109139,
+          "raw": "48b90000000010000000",
+          "asm": "movabs rcx, 0x1000000000"
+        },
+        {
+          "rva": 31109149,
+          "raw": "e949660000",
+          "asm": "jmp 0x1db166b"
+        },
+        {
+          "rva": 31109154,
+          "raw": "450fbec0",
+          "asm": "movsx r8d, r8b"
+        },
+        {
+          "rva": 31109158,
+          "raw": "84c9",
+          "asm": "test cl, cl"
+        },
+        {
+          "rva": 31109160,
+          "raw": "786c",
+          "asm": "js 0x1dab096"
+        },
+        {
+          "rva": 31109162,
+          "raw": "4539c7",
+          "asm": "cmp r15d, r8d"
+        },
+        {
+          "rva": 31109165,
+          "raw": "4489f6",
+          "asm": "mov esi, r14d"
+        },
+        {
+          "rva": 31109168,
+          "raw": "7f18",
+          "asm": "jg 0x1dab04a"
+        },
+        {
+          "rva": 31109170,
+          "raw": "0fbeca",
+          "asm": "movsx ecx, dl"
+        },
+        {
+          "rva": 31109173,
+          "raw": "4139cf",
+          "asm": "cmp r15d, ecx"
+        },
+        {
+          "rva": 31109176,
+          "raw": "7f10",
+          "asm": "jg 0x1dab04a"
+        },
+        {
+          "rva": 31109178,
+          "raw": "0fbe8f6d010000",
+          "asm": "movsx ecx, byte ptr [rdi + 0x16d]"
+        },
+        {
+          "rva": 31109185,
+          "raw": "4139cf",
+          "asm": "cmp r15d, ecx"
+        }
+      ]
+    },
+    "接球描述": {
+      "anchor": 8233963,
+      "span": [
+        8233120,
+        8234319
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 8233948,
+          "raw": "c644242801",
+          "asm": "mov byte ptr [rsp + 0x28], 1"
+        },
+        {
+          "rva": 8233953,
+          "raw": "804c242903",
+          "asm": "or byte ptr [rsp + 0x29], 3"
+        },
+        {
+          "rva": 8233958,
+          "raw": "804c242a10",
+          "asm": "or byte ptr [rsp + 0x2a], 0x10"
+        },
+        {
+          "rva": 8233963,
+          "raw": "4c8d0de7b54c04",
+          "asm": "lea r9, [rip + 0x44cb5e7]",
+          "target": 80370137,
+          "target_bytes": "474b5f534156455f",
+          "label": "GK_SAVE_CATCH"
+        },
+        {
+          "rva": 8233970,
+          "raw": "e909fdffff",
+          "asm": "jmp 0x7da100"
+        },
+        {
+          "rva": 8233975,
+          "raw": "c644242801",
+          "asm": "mov byte ptr [rsp + 0x28], 1"
+        },
+        {
+          "rva": 8233980,
+          "raw": "804c242931",
+          "asm": "or byte ptr [rsp + 0x29], 0x31"
+        },
+        {
+          "rva": 8233985,
+          "raw": "4c8d0d31b64c04",
+          "asm": "lea r9, [rip + 0x44cb631]",
+          "target": 80370233,
+          "target_bytes": "474b5f534156455f",
+          "label": "GK_SAVE_BEATEN"
+        },
+        {
+          "rva": 8233992,
+          "raw": "e9f3fcffff",
+          "asm": "jmp 0x7da100"
+        },
+        {
+          "rva": 8233997,
+          "raw": "4c8d0dc4b64c04",
+          "asm": "lea r9, [rip + 0x44cb6c4]",
+          "target": 80370392,
+          "target_bytes": "4745545f5441434b",
+          "label": "GET_TACKLED_SHIRT_PULL"
+        },
+        {
+          "rva": 8234004,
+          "raw": "e9e7fcffff",
+          "asm": "jmp 0x7da100"
+        },
+        {
+          "rva": 8234009,
+          "raw": "4c8d0dcfb64c04",
+          "asm": "lea r9, [rip + 0x44cb6cf]",
+          "target": 80370415,
+          "target_bytes": "4745545f5441434b",
+          "label": "GET_TACKLED_JUMP"
+        },
+        {
+          "rva": 8234016,
+          "raw": "e9dbfcffff",
+          "asm": "jmp 0x7da100"
+        },
+        {
+          "rva": 8234021,
+          "raw": "4c8d0d22b64c04",
+          "asm": "lea r9, [rip + 0x44cb622]",
+          "target": 80370254,
+          "target_bytes": "4745545f4f425354",
+          "label": "GET_OBSTRUCTED"
+        }
+      ]
+    },
+    "扑挡描述": {
+      "anchor": 8233381,
+      "span": [
+        8233120,
+        8234319
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 8233366,
+          "raw": "4080ff15",
+          "asm": "cmp dil, 0x15"
+        },
+        {
+          "rva": 8233370,
+          "raw": "0f858b000000",
+          "asm": "jne 0x7da22b"
+        },
+        {
+          "rva": 8233376,
+          "raw": "c644242b2d",
+          "asm": "mov byte ptr [rsp + 0x2b], 0x2d"
+        },
+        {
+          "rva": 8233381,
+          "raw": "4c8d0d4eb84c04",
+          "asm": "lea r9, [rip + 0x44cb84e]",
+          "target": 80370170,
+          "target_bytes": "474b5f534156455f",
+          "label": "GK_SAVE_PARRY"
+        },
+        {
+          "rva": 8233388,
+          "raw": "e94fffffff",
+          "asm": "jmp 0x7da100"
+        },
+        {
+          "rva": 8233393,
+          "raw": "c644242800",
+          "asm": "mov byte ptr [rsp + 0x28], 0"
+        },
+        {
+          "rva": 8233398,
+          "raw": "804c242903",
+          "asm": "or byte ptr [rsp + 0x29], 3"
+        },
+        {
+          "rva": 8233403,
+          "raw": "804c242a11",
+          "asm": "or byte ptr [rsp + 0x2a], 0x11"
+        },
+        {
+          "rva": 8233408,
+          "raw": "4080ff06",
+          "asm": "cmp dil, 6"
+        },
+        {
+          "rva": 8233412,
+          "raw": "754a",
+          "asm": "jne 0x7da210"
+        },
+        {
+          "rva": 8233414,
+          "raw": "e995000000",
+          "asm": "jmp 0x7da260"
+        },
+        {
+          "rva": 8233419,
+          "raw": "c644242801",
+          "asm": "mov byte ptr [rsp + 0x28], 1"
+        },
+        {
+          "rva": 8233424,
+          "raw": "804c242907",
+          "asm": "or byte ptr [rsp + 0x29], 7"
+        },
+        {
+          "rva": 8233429,
+          "raw": "4080ff06",
+          "asm": "cmp dil, 6"
+        },
+        {
+          "rva": 8233433,
+          "raw": "7535",
+          "asm": "jne 0x7da210"
+        },
+        {
+          "rva": 8233435,
+          "raw": "e980000000",
+          "asm": "jmp 0x7da260"
+        },
+        {
+          "rva": 8233440,
+          "raw": "c644242801",
+          "asm": "mov byte ptr [rsp + 0x28], 1"
+        },
+        {
+          "rva": 8233445,
+          "raw": "804c24290f",
+          "asm": "or byte ptr [rsp + 0x29], 0xf"
+        }
+      ]
+    },
+    "盘抢夹取候选": {
+      "anchor": 75917258,
+      "span": [
+        75913472,
+        75968845
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 75917244,
+          "raw": "0fb6b9e5340000",
+          "asm": "movzx edi, byte ptr [rcx + 0x34e5]"
+        },
+        {
+          "rva": 75917251,
+          "raw": "8d4f02",
+          "asm": "lea ecx, [rdi + 2]"
+        },
+        {
+          "rva": 75917254,
+          "raw": "ffcf",
+          "asm": "dec edi"
+        },
+        {
+          "rva": 75917256,
+          "raw": "39fb",
+          "asm": "cmp ebx, edi"
+        },
+        {
+          "rva": 75917258,
+          "raw": "0f4ffb",
+          "asm": "cmovg edi, ebx"
+        },
+        {
+          "rva": 75917261,
+          "raw": "39cf",
+          "asm": "cmp edi, ecx"
+        },
+        {
+          "rva": 75917263,
+          "raw": "0f4df9",
+          "asm": "cmovge edi, ecx"
+        },
+        {
+          "rva": 75917266,
+          "raw": "0fb68822070000",
+          "asm": "movzx ecx, byte ptr [rax + 0x722]"
+        },
+        {
+          "rva": 75917273,
+          "raw": "39cf",
+          "asm": "cmp edi, ecx"
+        },
+        {
+          "rva": 75917275,
+          "raw": "0f8d5c190000",
+          "asm": "jge 0x486813d"
+        },
+        {
+          "rva": 75917281,
+          "raw": "31c9",
+          "asm": "xor ecx, ecx"
+        },
+        {
+          "rva": 75917283,
+          "raw": "8b9424d0000000",
+          "asm": "mov edx, dword ptr [rsp + 0xd0]"
+        },
+        {
+          "rva": 75917290,
+          "raw": "83e2fd",
+          "asm": "and edx, 0xfffffffd"
+        },
+        {
+          "rva": 75917293,
+          "raw": "09ca",
+          "asm": "or edx, ecx"
+        },
+        {
+          "rva": 75917295,
+          "raw": "899424d0000000",
+          "asm": "mov dword ptr [rsp + 0xd0], edx"
+        },
+        {
+          "rva": 75917302,
+          "raw": "0fb68ed6230000",
+          "asm": "movzx ecx, byte ptr [rsi + 0x23d6]"
+        },
+        {
+          "rva": 75917309,
+          "raw": "f3410f1087ec020000",
+          "asm": "movss xmm0, dword ptr [r15 + 0x2ec]"
+        },
+        {
+          "rva": 75917318,
+          "raw": "80f901",
+          "asm": "cmp cl, 1"
+        },
+        {
+          "rva": 75917321,
+          "raw": "751d",
+          "asm": "jne 0x4866828"
+        }
+      ]
+    },
+    "铲球 OI": {
+      "anchor": 76145703,
+      "span": [
+        76144288,
+        76181024
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 76145689,
+          "raw": "0f84ec6f0000",
+          "asm": "je 0x48a540b"
+        },
+        {
+          "rva": 76145695,
+          "raw": "498d840c00170000",
+          "asm": "lea rax, [r12 + rcx + 0x1700]"
+        },
+        {
+          "rva": 76145703,
+          "raw": "0fb64001",
+          "asm": "movzx eax, byte ptr [rax + 1]"
+        },
+        {
+          "rva": 76145707,
+          "raw": "2407",
+          "asm": "and al, 7"
+        },
+        {
+          "rva": 76145709,
+          "raw": "3c03",
+          "asm": "cmp al, 3"
+        },
+        {
+          "rva": 76145711,
+          "raw": "0f843c080000",
+          "asm": "je 0x489ec71"
+        },
+        {
+          "rva": 76145717,
+          "raw": "488b8ee0160000",
+          "asm": "mov rcx, qword ptr [rsi + 0x16e0]"
+        },
+        {
+          "rva": 76145724,
+          "raw": "f7c100000020",
+          "asm": "test ecx, 0x20000000"
+        },
+        {
+          "rva": 76145730,
+          "raw": "0f8529080000",
+          "asm": "jne 0x489ec71"
+        },
+        {
+          "rva": 76145736,
+          "raw": "b8f4ffffff",
+          "asm": "mov eax, 0xfffffff4"
+        },
+        {
+          "rva": 76145741,
+          "raw": "f7c100000010",
+          "asm": "test ecx, 0x10000000"
+        },
+        {
+          "rva": 76145747,
+          "raw": "0f841d080000",
+          "asm": "je 0x489ec76"
+        },
+        {
+          "rva": 76145753,
+          "raw": "8b8e9c1e0000",
+          "asm": "mov ecx, dword ptr [rsi + 0x1e9c]"
+        },
+        {
+          "rva": 76145759,
+          "raw": "85c9",
+          "asm": "test ecx, ecx"
+        },
+        {
+          "rva": 76145761,
+          "raw": "0f840f080000",
+          "asm": "je 0x489ec76"
+        },
+        {
+          "rva": 76145767,
+          "raw": "488b9330010000",
+          "asm": "mov rdx, qword ptr [rbx + 0x130]"
+        }
+      ]
+    },
+    "逼向弱脚": {
+      "anchor": 77005849,
+      "span": [
+        77002816,
+        77055779
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 77005835,
+          "raw": "0f848d520000",
+          "asm": "je 0x497569e"
+        },
+        {
+          "rva": 77005841,
+          "raw": "488d840f00170000",
+          "asm": "lea rax, [rdi + rcx + 0x1700]"
+        },
+        {
+          "rva": 77005849,
+          "raw": "0fb64001",
+          "asm": "movzx eax, byte ptr [rax + 1]"
+        },
+        {
+          "rva": 77005853,
+          "raw": "c0e002",
+          "asm": "shl al, 2"
+        },
+        {
+          "rva": 77005856,
+          "raw": "c0f805",
+          "asm": "sar al, 5"
+        },
+        {
+          "rva": 77005859,
+          "raw": "3c03",
+          "asm": "cmp al, 3"
+        },
+        {
+          "rva": 77005861,
+          "raw": "0f844b240000",
+          "asm": "je 0x4972876"
+        },
+        {
+          "rva": 77005867,
+          "raw": "0fb6c0",
+          "asm": "movzx eax, al"
+        },
+        {
+          "rva": 77005870,
+          "raw": "83f802",
+          "asm": "cmp eax, 2"
+        },
+        {
+          "rva": 77005873,
+          "raw": "0f8451240000",
+          "asm": "je 0x4972888"
+        },
+        {
+          "rva": 77005879,
+          "raw": "418b85301e0000",
+          "asm": "mov eax, dword ptr [r13 + 0x1e30]"
+        },
+        {
+          "rva": 77005886,
+          "raw": "410385401e0000",
+          "asm": "add eax, dword ptr [r13 + 0x1e40]"
+        },
+        {
+          "rva": 77005893,
+          "raw": "83f805",
+          "asm": "cmp eax, 5"
+        },
+        {
+          "rva": 77005896,
+          "raw": "0f8c83000000",
+          "asm": "jl 0x49704d1"
+        },
+        {
+          "rva": 77005902,
+          "raw": "498bb538210000",
+          "asm": "mov rsi, qword ptr [r13 + 0x2138]"
+        },
+        {
+          "rva": 77005909,
+          "raw": "488b8e88020000",
+          "asm": "mov rcx, qword ptr [rsi + 0x288]"
+        }
+      ]
+    },
+    "射门结果名称": {
+      "anchor": 70245626,
+      "span": [
+        70245584,
+        70245650
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 70245614,
+          "raw": "e85d7b28ff",
+          "asm": "call 0x3585850"
+        },
+        {
+          "rva": 70245619,
+          "raw": "4889051e1e5e01",
+          "asm": "mov qword ptr [rip + 0x15e1e1e], rax",
+          "target": 93190936
+        },
+        {
+          "rva": 70245626,
+          "raw": "488d0d572ef100",
+          "asm": "lea rcx, [rip + 0xf12e57]",
+          "target": 86051672,
+          "target_bytes": "7761735f73686f74",
+          "label": "was_shot_a_goal"
+        },
+        {
+          "rva": 70245633,
+          "raw": "e84a7b28ff",
+          "asm": "call 0x3585850"
+        },
+        {
+          "rva": 70245638,
+          "raw": "488905131e5e01",
+          "asm": "mov qword ptr [rip + 0x15e1e13], rax",
+          "target": 93190944
+        },
+        {
+          "rva": 70245645,
+          "raw": "4883c428",
+          "asm": "add rsp, 0x28"
+        },
+        {
+          "rva": 70245649,
+          "raw": "c3",
+          "asm": "ret "
+        }
+      ]
+    },
+    "拦截统计": {
+      "anchor": 79674989,
+      "span": [
+        79672688,
+        79675377
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 79674973,
+          "raw": "488b4c2460",
+          "asm": "mov rcx, qword ptr [rsp + 0x60]"
+        },
+        {
+          "rva": 79674978,
+          "raw": "41b8ffffffff",
+          "asm": "mov r8d, 0xffffffff"
+        },
+        {
+          "rva": 79674984,
+          "raw": "e8e3b652fb",
+          "asm": "call 0x127550"
+        },
+        {
+          "rva": 79674989,
+          "raw": "488d15cc514e00",
+          "asm": "lea rdx, [rip + 0x4e51cc]",
+          "target": 84807744,
+          "target_bytes": "696e746572636570",
+          "label": "interceptions"
+        },
+        {
+          "rva": 79674996,
+          "raw": "488b4c2470",
+          "asm": "mov rcx, qword ptr [rsp + 0x70]"
+        },
+        {
+          "rva": 79675001,
+          "raw": "41b8ffffffff",
+          "asm": "mov r8d, 0xffffffff"
+        },
+        {
+          "rva": 79675007,
+          "raw": "e8ccb652fb",
+          "asm": "call 0x127550"
+        },
+        {
+          "rva": 79675012,
+          "raw": "488d15c3514e00",
+          "asm": "lea rdx, [rip + 0x4e51c3]",
+          "target": 84807758,
+          "target_bytes": "626c6f636b730063",
+          "label": "blocks"
+        },
+        {
+          "rva": 79675019,
+          "raw": "488b8c2480000000",
+          "asm": "mov rcx, qword ptr [rsp + 0x80]"
+        },
+        {
+          "rva": 79675027,
+          "raw": "41b8ffffffff",
+          "asm": "mov r8d, 0xffffffff"
+        },
+        {
+          "rva": 79675033,
+          "raw": "e8b2b652fb",
+          "asm": "call 0x127550"
+        },
+        {
+          "rva": 79675038,
+          "raw": "488d15b0514e00",
+          "asm": "lea rdx, [rip + 0x4e51b0]",
+          "target": 84807765,
+          "target_bytes": "636c656172616e63",
+          "label": "clearances"
+        },
+        {
+          "rva": 79675045,
+          "raw": "488b8c2490000000",
+          "asm": "mov rcx, qword ptr [rsp + 0x90]"
+        },
+        {
+          "rva": 79675053,
+          "raw": "41b8ffffffff",
+          "asm": "mov r8d, 0xffffffff"
+        }
+      ]
+    },
+    "旧 xG 候选键读取": {
+      "anchor": 3443505,
+      "span": [
+        3443456,
+        3446805
+      ],
+      "aligned": true,
+      "rows": [
+        {
+          "rva": 3443494,
+          "raw": "4831e0",
+          "asm": "xor rax, rsp"
+        },
+        {
+          "rva": 3443497,
+          "raw": "4889842400010000",
+          "asm": "mov qword ptr [rsp + 0x100], rax"
+        },
+        {
+          "rva": 3443505,
+          "raw": "448b7a44",
+          "asm": "mov r15d, dword ptr [rdx + 0x44]"
+        },
+        {
+          "rva": 3443509,
+          "raw": "4c8d7118",
+          "asm": "lea r14, [rcx + 0x18]"
+        },
+        {
+          "rva": 3443513,
+          "raw": "4c89f1",
+          "asm": "mov rcx, r14"
+        },
+        {
+          "rva": 3443516,
+          "raw": "ba64696e75",
+          "asm": "mov edx, 0x756e6964"
+        },
+        {
+          "rva": 3443521,
+          "raw": "e8da624300",
+          "asm": "call 0x77ee20"
+        },
+        {
+          "rva": 3443526,
+          "raw": "89c5",
+          "asm": "mov ebp, eax"
+        },
+        {
+          "rva": 3443528,
+          "raw": "e8e3d2edff",
+          "asm": "call 0x225e30"
+        },
+        {
+          "rva": 3443533,
+          "raw": "4889c1",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": 3443536,
+          "raw": "89ea",
+          "asm": "mov edx, ebp"
+        },
+        {
+          "rva": 3443538,
+          "raw": "e829db1701",
+          "asm": "call 0x14c6680"
+        },
+        {
+          "rva": 3443543,
+          "raw": "4885c0",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": 3443546,
+          "raw": "745f",
+          "asm": "je 0x348bbb"
+        },
+        {
+          "rva": 3443548,
+          "raw": "4181ff636e6567",
+          "asm": "cmp r15d, 0x67656e63"
+        },
+        {
+          "rva": 3443555,
+          "raw": "0f8fba000000",
+          "asm": "jg 0x348c23"
+        },
+        {
+          "rva": 3443561,
+          "raw": "4181ff4b766944",
+          "asm": "cmp r15d, 0x4469764b"
+        },
+        {
+          "rva": 3443568,
+          "raw": "0f8e24010000",
+          "asm": "jle 0x348c9a"
+        }
+      ]
+    }
+  },
+  "captures": {
+    "breakpoint_traces_live": {
+      "sha256": "953d280a751f9f36c2f96b33c415b9b4e9b061671e3dd1d46d8572d23643ff79",
+      "data": {
+        "total_debug_events": 0,
+        "hit_counts": {
+          "valuation_0x1605D50": 1,
+          "injury_daily_0x2F1F1A0": 1,
+          "consistency_0x2550CE0": 1,
+          "match_xg_0x348B00": 1,
+          "training_0x1450290": 1,
+          "ca_entry_0x1762EE0": 1,
+          "role_lookup_0xF38470": 1,
+          "_debug_loop_err": 1
+        },
+        "hits": {
+          "valuation_0x1605D50": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8b8d5d50, 1) failed, GetLastError=299"
+            }
+          ],
+          "injury_daily_0x2F1F1A0": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8d1ef1a0, 1) failed, GetLastError=299"
+            }
+          ],
+          "consistency_0x2550CE0": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8c820ce0, 1) failed, GetLastError=299"
+            }
+          ],
+          "match_xg_0x348B00": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8a618b00, 1) failed, GetLastError=299"
+            }
+          ],
+          "training_0x1450290": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8b720290, 1) failed, GetLastError=299"
+            }
+          ],
+          "ca_entry_0x1762EE0": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8ba32ee0, 1) failed, GetLastError=299"
+            }
+          ],
+          "role_lookup_0xF38470": [
+            {
+              "bp_err": "ReadProcessMemory(0x7ffb8b208470, 1) failed, GetLastError=299"
+            }
+          ],
+          "_debug_loop_err": [
+            "DebugActiveProcess failed, GetLastError=5"
+          ]
+        }
+      }
+    },
+    "live_breakpoints_passb": {
+      "sha256": "45878cdf9c77dd6023fea2e31c57d0a54a2f1219a3b1698a4e92bee30127418b",
+      "data": {
+        "valuation_0x1605D50": [],
+        "injury_daily_0x2F1F1A0": [],
+        "consistency_0x2550CE0": [],
+        "match_xg_0x348B00": [],
+        "training_0x1450290": [],
+        "ca_entry_0x1762EE0": [],
+        "role_lookup_0xF38470": []
+      }
+    },
+    "rip_active_vs_idle_diff": {
+      "sha256": "35f8f073c10babb4397d190f1f5e4e4402828bd12dc610f9f37eed929c3fe76e",
+      "data": {
+        "idle": {
+          "seconds": 6.0,
+          "sweeps": 86,
+          "in_gp_hits": 1,
+          "unique_rvas": 1,
+          "top": [
+            {
+              "rva": "0x9eed80",
+              "hits": 1
+            }
+          ]
+        },
+        "active": {
+          "seconds": 22.0,
+          "sweeps": 247,
+          "in_gp_hits": 1512,
+          "unique_rvas": 60,
+          "top": [
+            {
+              "rva": "0x48bcba0",
+              "hits": 67
+            },
+            {
+              "rva": "0x479bc2f",
+              "hits": 67
+            },
+            {
+              "rva": "0x480fdb3",
+              "hits": 67
+            },
+            {
+              "rva": "0x9805ba5",
+              "hits": 67
+            },
+            {
+              "rva": "0x47476dc",
+              "hits": 67
+            },
+            {
+              "rva": "0x48af547",
+              "hits": 67
+            },
+            {
+              "rva": "0x4709802",
+              "hits": 67
+            },
+            {
+              "rva": "0x477a89c",
+              "hits": 67
+            },
+            {
+              "rva": "0x48afe45",
+              "hits": 67
+            },
+            {
+              "rva": "0x488568f",
+              "hits": 67
+            },
+            {
+              "rva": "0x470d6c5",
+              "hits": 67
+            },
+            {
+              "rva": "0x2e2a3",
+              "hits": 67
+            },
+            {
+              "rva": "0x49796d7",
+              "hits": 67
+            },
+            {
+              "rva": "0x481b110",
+              "hits": 67
+            },
+            {
+              "rva": "0x47faa95",
+              "hits": 67
+            },
+            {
+              "rva": "0x499c4f5",
+              "hits": 67
+            },
+            {
+              "rva": "0x48667ca",
+              "hits": 67
+            },
+            {
+              "rva": "0x4742023",
+              "hits": 67
+            },
+            {
+              "rva": "0x47e342a",
+              "hits": 67
+            },
+            {
+              "rva": "0x48bd6fe",
+              "hits": 67
+            },
+            {
+              "rva": "0x4817980",
+              "hits": 67
+            },
+            {
+              "rva": "0x47c29f2",
+              "hits": 67
+            },
+            {
+              "rva": "0xfd70af",
+              "hits": 1
+            },
+            {
+              "rva": "0x1215aca",
+              "hits": 1
+            },
+            {
+              "rva": "0x125f4ca",
+              "hits": 1
+            },
+            {
+              "rva": "0x38313ec",
+              "hits": 1
+            },
+            {
+              "rva": "0x22eb5be",
+              "hits": 1
+            },
+            {
+              "rva": "0x47043f3",
+              "hits": 1
+            },
+            {
+              "rva": "0x10265f9",
+              "hits": 1
+            },
+            {
+              "rva": "0x47475e0",
+              "hits": 1
+            },
+            {
+              "rva": "0x470daf3",
+              "hits": 1
+            },
+            {
+              "rva": "0x47fd65c",
+              "hits": 1
+            },
+            {
+              "rva": "0x4740c53",
+              "hits": 1
+            },
+            {
+              "rva": "0x4824e97",
+              "hits": 1
+            },
+            {
+              "rva": "0x476ba3f",
+              "hits": 1
+            },
+            {
+              "rva": "0x47f67ab",
+              "hits": 1
+            },
+            {
+              "rva": "0x48265d4",
+              "hits": 1
+            },
+            {
+              "rva": "0x494b33b",
+              "hits": 1
+            },
+            {
+              "rva": "0x4747454",
+              "hits": 1
+            },
+            {
+              "rva": "0x473ffa8",
+              "hits": 1
+            },
+            {
+              "rva": "0x48b1598",
+              "hits": 1
+            },
+            {
+              "rva": "0x47477da",
+              "hits": 1
+            },
+            {
+              "rva": "0x48d439d",
+              "hits": 1
+            },
+            {
+              "rva": "0x47bd08e",
+              "hits": 1
+            },
+            {
+              "rva": "0x4782ca2",
+              "hits": 1
+            },
+            {
+              "rva": "0x4829e6a",
+              "hits": 1
+            },
+            {
+              "rva": "0x4934704",
+              "hits": 1
+            },
+            {
+              "rva": "0x4747502",
+              "hits": 1
+            },
+            {
+              "rva": "0x488558e",
+              "hits": 1
+            },
+            {
+              "rva": "0x481a9fe",
+              "hits": 1
+            },
+            {
+              "rva": "0x4895c96",
+              "hits": 1
+            },
+            {
+              "rva": "0x470e547",
+              "hits": 1
+            },
+            {
+              "rva": "0x47622cb",
+              "hits": 1
+            },
+            {
+              "rva": "0x474736d",
+              "hits": 1
+            },
+            {
+              "rva": "0x23e33",
+              "hits": 1
+            },
+            {
+              "rva": "0x470dac6",
+              "hits": 1
+            },
+            {
+              "rva": "0x47bcbc7",
+              "hits": 1
+            },
+            {
+              "rva": "0x481b1dd",
+              "hits": 1
+            },
+            {
+              "rva": "0x4806b89",
+              "hits": 1
+            },
+            {
+              "rva": "0x47cd9e3",
+              "hits": 1
+            }
+          ]
+        },
+        "active_only_hot_rvas": [
+          {
+            "rva": "0x48bcba0",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x479bc2f",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x480fdb3",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x9805ba5",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x47476dc",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x48af547",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x4709802",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x477a89c",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x48afe45",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x488568f",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x470d6c5",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x2e2a3",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x49796d7",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x481b110",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x47faa95",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x499c4f5",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x48667ca",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x4742023",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x47e342a",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x48bd6fe",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x4817980",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          },
+          {
+            "rva": "0x47c29f2",
+            "active_hits": 67,
+            "idle_hits": 0,
+            "excess_hits": 67.0
+          }
+        ]
+      }
+    },
+    "rip_gentle_active": {
+      "sha256": "d3ed31b9baa40b178a376694ea5d58dd80976b0f6ee909171b1d352bdaf42dba",
+      "data": {
+        "seconds": 15.0,
+        "interval": 0.05,
+        "sweeps": 132,
+        "in_gp_hits": 39,
+        "unique_rvas": 39,
+        "top": [
+          {
+            "rva": "0x1d913e0",
+            "hits": 1
+          },
+          {
+            "rva": "0x167248e",
+            "hits": 1
+          },
+          {
+            "rva": "0x16b4cfe",
+            "hits": 1
+          },
+          {
+            "rva": "0x280586a",
+            "hits": 1
+          },
+          {
+            "rva": "0xdae969",
+            "hits": 1
+          },
+          {
+            "rva": "0x22eb37a",
+            "hits": 1
+          },
+          {
+            "rva": "0x31ac566",
+            "hits": 1
+          },
+          {
+            "rva": "0x33de348",
+            "hits": 1
+          },
+          {
+            "rva": "0x16542d7",
+            "hits": 1
+          },
+          {
+            "rva": "0x75414",
+            "hits": 1
+          },
+          {
+            "rva": "0x1d78740",
+            "hits": 1
+          },
+          {
+            "rva": "0x22e8861",
+            "hits": 1
+          },
+          {
+            "rva": "0x31770d1",
+            "hits": 1
+          },
+          {
+            "rva": "0x4558ead",
+            "hits": 1
+          },
+          {
+            "rva": "0x22eb786",
+            "hits": 1
+          },
+          {
+            "rva": "0xd14dfe",
+            "hits": 1
+          },
+          {
+            "rva": "0x241c604",
+            "hits": 1
+          },
+          {
+            "rva": "0x8361eba",
+            "hits": 1
+          },
+          {
+            "rva": "0x1647f5e",
+            "hits": 1
+          },
+          {
+            "rva": "0x363eba1",
+            "hits": 1
+          },
+          {
+            "rva": "0x4558f77",
+            "hits": 1
+          },
+          {
+            "rva": "0x1e4e876",
+            "hits": 1
+          },
+          {
+            "rva": "0x175899e",
+            "hits": 1
+          },
+          {
+            "rva": "0x2208b31",
+            "hits": 1
+          },
+          {
+            "rva": "0x114c33f",
+            "hits": 1
+          },
+          {
+            "rva": "0xfdbab4",
+            "hits": 1
+          },
+          {
+            "rva": "0x168a631",
+            "hits": 1
+          },
+          {
+            "rva": "0x2519e01",
+            "hits": 1
+          },
+          {
+            "rva": "0x16609b3",
+            "hits": 1
+          },
+          {
+            "rva": "0x2121280",
+            "hits": 1
+          },
+          {
+            "rva": "0x38313ec",
+            "hits": 1
+          },
+          {
+            "rva": "0x134bb2d",
+            "hits": 1
+          },
+          {
+            "rva": "0x1e4d60d",
+            "hits": 1
+          },
+          {
+            "rva": "0x113770b",
+            "hits": 1
+          },
+          {
+            "rva": "0x19a5f4c",
+            "hits": 1
+          },
+          {
+            "rva": "0x3671672",
+            "hits": 1
+          },
+          {
+            "rva": "0x1134773",
+            "hits": 1
+          },
+          {
+            "rva": "0x11073a",
+            "hits": 1
+          },
+          {
+            "rva": "0xc62ed",
+            "hits": 1
+          }
+        ]
+      }
+    }
+  },
+  "catalog_sha256": "387955674a27d3bd1f9d6026b6f59b738bdcf80d84b8844ea9e7c62109550979",
+  "latest_models": {
+    "free_kicks": {
+      "normalised_distance_to_closest_occluding_player": -37666890,
+      "normalised_distance_to_goal": 76996577,
+      "normalised_players_between_shot_and_goal": 22262684,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 8368247,
+      "transformed_angle_from_shot_location_to_centre_of_goal": -3454602,
+      "intercept": -69056495
+    },
+    "headers": {
+      "fraction_of_goal_visible": -8936140,
+      "normalised_distance_to_closest_occluding_player": -3223995,
+      "normalised_distance_to_goal": 291841793,
+      "normalised_height_of_ball": -6854795,
+      "normalised_players_between_shot_and_goal": -58595869,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 8062364,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 8312408,
+      "intercept": -264044616
+    },
+    "obscured_headers": {
+      "fraction_of_goal_visible": -632365,
+      "normalised_distance_to_closest_occluding_player": -596036,
+      "normalised_distance_to_goal": 334659606,
+      "normalised_height_of_ball": 1711734,
+      "normalised_players_between_shot_and_goal": -55328110,
+      "transformed_angle_from_player_facing_to_centre_of_goal": -2803370,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 5819848,
+      "intercept": -303205710
+    },
+    "obscured_regular": {
+      "fraction_of_goal_visible": 25385600,
+      "normalised_distance_to_closest_occluding_player": -7108688,
+      "normalised_distance_to_goal": 159430729,
+      "normalised_players_between_shot_and_goal": -111967772,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 6030848,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 29309125,
+      "intercept": -154009164
+    },
+    "obscured_volleys": {
+      "fraction_of_goal_visible": 3421148,
+      "normalised_distance_to_closest_occluding_player": -9304639,
+      "normalised_distance_to_goal": 121223794,
+      "normalised_height_of_ball": -12452292,
+      "normalised_players_between_shot_and_goal": -86388225,
+      "transformed_angle_from_player_facing_to_centre_of_goal": -1493701,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 18663537,
+      "intercept": -111500129
+    },
+    "open_goal_headers": {
+      "fraction_of_goal_visible": 13056896,
+      "normalised_distance_to_closest_occluding_player": -10327077,
+      "normalised_distance_to_goal": 165210993,
+      "normalised_height_of_ball": -6119393,
+      "normalised_players_between_shot_and_goal": -64754025,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 10763534,
+      "transformed_angle_from_shot_location_to_centre_of_goal": -4818014,
+      "intercept": -155413731
+    },
+    "open_goal_regular": {
+      "fraction_of_goal_visible": 42525753,
+      "normalised_distance_to_closest_occluding_player": -21001547,
+      "normalised_distance_to_goal": 74039353,
+      "normalised_players_between_shot_and_goal": -125348046,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 8659402,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 7237382,
+      "intercept": -103052917
+    },
+    "open_goal_volleys": {
+      "fraction_of_goal_visible": 29186797,
+      "normalised_distance_to_closest_occluding_player": -24555146,
+      "normalised_distance_to_goal": 94583381,
+      "normalised_height_of_ball": -2745772,
+      "normalised_players_between_shot_and_goal": -51671922,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 3763193,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 4058544,
+      "intercept": -105342100
+    },
+    "penalties": {
+      "normalised_distance_to_closest_occluding_player": 38,
+      "intercept": 16065569
+    },
+    "regular": {
+      "fraction_of_goal_visible": -36464929,
+      "normalised_distance_to_closest_occluding_player": -20959962,
+      "normalised_distance_to_goal": 126558917,
+      "normalised_players_between_shot_and_goal": -66650562,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 11499789,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 28396604,
+      "intercept": -114156049
+    },
+    "volleys": {
+      "fraction_of_goal_visible": -29296697,
+      "normalised_distance_to_closest_occluding_player": -19804926,
+      "normalised_distance_to_goal": 121438054,
+      "normalised_height_of_ball": -15077038,
+      "normalised_players_between_shot_and_goal": -63079420,
+      "transformed_angle_from_player_facing_to_centre_of_goal": 6102783,
+      "transformed_angle_from_shot_location_to_centre_of_goal": 21991133,
+      "intercept": -104203338
+    }
+  }
+}

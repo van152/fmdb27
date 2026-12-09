@@ -1,0 +1,149 @@
+{
+ "task": "w4_07_fm27_halfseason_lifecycle_growth_decline",
+ "all_pass": true,
+ "passed": 20,
+ "total": 20,
+ "checks": [
+  {
+   "name": "actual_wave4_snapshots_and_dates",
+   "pass": true,
+   "detail": "present=['snap_t0', 'snap_t_d243', 'snap_t_hook10']; taskbook jan/feb/apr absent=['snap_t_jan', 'snap_t_feb', 'snap_t_apr']; W4 dates=['2026-d210', '2026-d226', '2026-d243'] (33d); W2 dates=['2026-d210', '2026-d218', '2026-d256'] (46d)",
+   "evidence": "[L4-真机动态实锤] meta decode; [证伪旧结论] task-book milestone names do not exist on disk"
+  },
+  {
+   "name": "w4_pool_zero_exits_shift352_artifact",
+   "pass": true,
+   "detail": "W4 uid@0x294 sets identical all snaps (n=13324); list counts [13362, 13361, 13360] drop only via shift352 records [38, 37, 36]",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "w2_lost2_gained6_consecutive_newgens",
+   "pass": true,
+   "detail": "lost=[45035558, 67046417] gained=[2002071876, 2002071877, 2002071878, 2002071879, 2002071880, 2002071881] (consecutive)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "age_range_15_32_age31_spike_no_33_40",
+   "pass": true,
+   "detail": "W4 t0 ages 15..32; n31=3133; n33-40=0 (task 15-40 curve truncated by corpus)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "PA_static_and_CA_le_PA_clean",
+   "pass": true,
+   "detail": "PA changed W4full=0 W2clean46d=0; CA>PA violations W4=[0, 0, 0] W2clean=[0, 0, 0] (W2 t1 violations exist only in the 8 perturbed players, excluded here)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "gap0_players_never_grow",
+   "pass": true,
+   "detail": "PA-CA==0 n=2364, CA-up among them=0 (hard PA clamp)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "height_legs_disjoint_plus1_age_le18",
+   "pass": true,
+   "detail": "W4 legs 114/110 overlap=0 full=224 all +1cm max grower age=18; W2clean legs 45/268 overlap=0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "height_cross_session_nested_deterministic",
+   "pass": true,
+   "detail": "W4 growers 224 all subset of W2 growers 313; W2leg1 45 subset of W4leg1; W4leg2 subset of W2leg2 (110/110). Grower identity is per-player deterministic, timing jittered by session path.",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "pos_slot0_1_frozen_start16_never_up",
+   "pass": true,
+   "detail": "slot0/1 changers W4=0 W2=0; start16 up W4=0 W2=0; start>=18 changed instances W4=0 (<=16 convergence)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "cats_clamp_no_reset_at_50_sentinel_retained",
+   "pass": true,
+   "detail": "cats range [-100,50]; start-100 stays -100 frac=0.9909; start=50 mean leg1 delta=-1.37 (no periodic reset-to-baseline at cap)",
+   "evidence": "[L4-真机动态实锤]; [证伪旧结论] accumulator periodic-clear/overflow-settlement hypothesis"
+  },
+  {
+   "name": "uniform_cat_drops_are_inactivity_not_transfers",
+   "pass": true,
+   "detail": "W4 leg1 uniform-drop players=98 magnitudes=[(-21, 35), (-28, 33), (-35, 24), (-17, 4), (-16, 1)] team-changed among them=0; sharpness delta mean=-840 vs all=294",
+   "evidence": "[L4-真机动态实锤] player-level -7k drops with sharpness collapse; mechanism [待进一步动态验证]"
+  },
+  {
+   "name": "CAminus3_is_age24_27_RCA_erosion_not_birthday",
+   "pass": true,
+   "detail": "CA-3 n=615 birthday-in-window frac=0.083 vs base=0.083; age24-27 frac=0.798; attr-sum mean delta=-20.3",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "age_curve_growth_peak_decline_and_differential_decay",
+   "pass": true,
+   "detail": "W4 CA mean age15-16=+0.93 age24-26=-0.50; W2clean age15-16=+1.35 age24-26=-0.73; age32 pace delta/attr=-0.50 vs jumping_reach=-0.10 (speed decays, jumping resistant)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "byte_0x28_monotonic_counter_capped50",
+   "pass": true,
+   "detail": "u8@+0x28 full-window delta min W4=0 W2=0 (never decreases); max value=50<=50; semantics [待进一步动态验证] (involvement counter candidate)",
+   "evidence": "[L4-真机动态实锤] monotonicity/range; name [待进一步动态验证]"
+  },
+  {
+   "name": "cross_session_t0_identical_beyond_0x3C8_is_pointer_overread",
+   "pass": true,
+   "detail": "semantic offsets ['0x28', '0x150', '0x1f4', '0x22e', '0x234', '0x264'] byte-identical cross-session for all 13324 uids; qword@+0x3C8 minus module base equal across sessions (RVA 0x4e893d8) -> pointer at start of neighbouring allocation; producer 1216B chunk over-reads past the 0x3C8 player struct",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "retirement_singleton_no_counter_association_training_week_ok",
+   "pass": true,
+   "detail": "retirement dump byte+56 changes 192->176 over W4 while pool exits=0 (pointer drift, not a retirement counter); training_manager u32@+24 W4=[27, 30, 32] W2t0=27 (week counter, cross-session equal at t0)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "static_training_entry_0x1450290_prologue",
+   "pass": true,
+   "detail": "RVA 0x1450290 fileoff=0x144f690 bytes=415741564155415456575553 expect=415741564155415456575553 | disasm: push r15; push r14; push r13; push r12",
+   "evidence": "[L3-静态反汇编确认] legacy T27 training-growth entry reproduced from shipped DLL"
+  },
+  {
+   "name": "analyze_output_consistent",
+   "pass": true,
+   "detail": "lifecycle_wave4.json growers=224 age31=3133 lost=[45035558, 67046417]",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "ca_delta_cross_session_corr_gt_0p8",
+   "pass": true,
+   "detail": "CA-delta correlation across the two independent sessions from identical t0 state: r=0.843 (n=13314)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "feet_static_injury_proneness_near_static",
+   "pass": true,
+   "detail": "W4 full: left_foot changed=0 right=0 injury_proneness changed=11 (vs natural_fitness changed=2366)",
+   "evidence": "[L4-真机动态实锤]"
+  }
+ ],
+ "key_findings": {
+  "wave4_actual_snapshots": "snap_t0 d210 -> snap_t_hook10 d226 -> snap_t_d243 d243 (33d); snap_t_jan/feb/apr do not exist",
+  "wave4_pool_exits": 0,
+  "wave2_pool_exits": [
+   45035558,
+   67046417
+  ],
+  "wave2_pool_entries": [
+   2002071876,
+   2002071877,
+   2002071878,
+   2002071879,
+   2002071880,
+   2002071881
+  ],
+  "age_range_corpus": "15-32 (33-40 empty; age31 spike n=3133, gap0_frac=0.618)",
+  "height": "W4 114+110 disjoint all +1 age<=18; W4 growers subset of W2 growers (224/224)",
+  "cats": "no reset at +50 cap; -100 sentinel retained >98%/leg; uniform -21/-28/-35 inactivity drops with sharpness collapse, 0 team changes",
+  "retirement_singleton": "no byte associable with retirements (pointer drift while exits=0)",
+  "beyond_0x3C8": "1216B producer chunk over-reads neighbouring allocation (qword@+0x3C8 pointer RVA session-invariant)"
+ }
+}

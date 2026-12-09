@@ -1,0 +1,1110 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size": 406938072,
+    "image_base": "0x180000000",
+    "image_size": "0x1849a000",
+    "timestamp": "0x6aff57a2"
+  },
+  "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "scope": {
+    "method": "offline PE disassembly, archived capture and bounded branch replay",
+    "open": [
+      "sex-tagged RCA invocation and all physics coefficients",
+      "female anthropometry and attribute distributions",
+      "transfer market pool isolation and general wage/value multiplier",
+      "card and rating cutoffs, forced injury choice",
+      "all scoring weights and first AI-only dispatch",
+      "red-card formation, named mentality, home/away and team-strength triggers"
+    ]
+  },
+  "samples": {
+    "wmn_types": {
+      "0x5864e00": ".?AVWMN_EUR_SEEDINGS_HELPER@sicomps@@",
+      "0x5864e40": ".?AVWMN_EUR_CHAMPIONS_LEAGUE_COMP_HELPER@sicomps@@",
+      "0x5864e90": ".?AVWMN_EUR_HELPER@sicomps@@",
+      "0x5864ec0": ".?AVWMN_NWSL_HELPER@sicomps@@",
+      "0x5864ef0": ".?AVWMN_INTER_UEFA_NATIONS_LEAGUE_COMP_HELPER@sicomps@@",
+      "0x5864f80": ".?AVWMN_INTER_OLYMPICS_COMP_HELPER@sicomps@@",
+      "0x5864fc0": ".?AVWMN_INTER_EURO_WORLD_CUP_QUALIFIERS_COMP_HELPER@sicomps@@",
+      "0x5865010": ".?AVWMN_INTER_CONFEDERATION_PLAYOFF_COMP_HELPER@sicomps@@",
+      "0x5865060": ".?AVWMN_INTER_ASIAN_CUP_COMP_HELPER@sicomps@@",
+      "0x58650a0": ".?AVWMN_INTER_EURO_CHAMPIONSHIP_QUALIFIERS_COMP_HELPER@sicomps@@",
+      "0x5865100": ".?AVWMN_INTER_OFC_NATIONS_CUP_COMP_HELPER@sicomps@@",
+      "0x5865150": ".?AVWMN_INTER_COPA_AMERICA_COMP_HELPER@sicomps@@",
+      "0x58651a0": ".?AVWMN_INTER_AFRICA_CUP_OF_NATIONS_COMP_HELPER@sicomps@@",
+      "0x58651f0": ".?AVWMN_INTER_GOLD_CUP_COMP_HELPER@sicomps@@",
+      "0x5865230": ".?AVWMN_INTER_OLYMPIC_ASIAN_QUALIFYING_COMP_HELPER@sicomps@@",
+      "0x5865280": ".?AVWMN_INTER_CONCACAF_CHAMPIONSHIP_COMP_HELPER@sicomps@@",
+      "0x58652d0": ".?AVWMN_INTER_WORLD_CUP_COMP_HELPER@sicomps@@",
+      "0x5865310": ".?AVWMN_NAM_SEEDINGS_HELPER@sicomps@@",
+      "0x5865350": ".?AVWMN_NAM_CHAMPIONS_CUP_COMP_HELPER@sicomps@@",
+      "0x58653d0": ".?AVWMN_ASI_SEEDINGS_HELPER@sicomps@@",
+      "0x5865410": ".?AVWMN_ASI_CHAMPIONS_LEAGUE_COMP_HELPER@sicomps@@",
+      "0x5865460": ".?AVWMN_NAM_SUMMER_CUP_COMP_HELPER@sicomps@@",
+      "0x5865520": ".?AVWMN_SAM_SEEDINGS_HELPER@sicomps@@",
+      "0x5865560": ".?AVWMN_COPA_LIBERTADORES_COMP_HELPER@sicomps@@",
+      "0x58656f0": ".?AVWMN_OCE_WORLD_CUP_QUALIFYING_COMP_HELPER@sicomps@@",
+      "0x58658b0": ".?AVWMN_EUR_EUROPA_CUP_COMP_HELPER@sicomps@@"
+    },
+    "ca_rel32_sites": [
+      {
+        "caller": "0x168dd10",
+        "instruction": "0x1693f35"
+      },
+      {
+        "caller": "0x168dd10",
+        "instruction": "0x1693f6f"
+      },
+      {
+        "caller": "0x171b440",
+        "instruction": "0x171bfed"
+      },
+      {
+        "caller": "0x175c950",
+        "instruction": "0x175ca1e"
+      },
+      {
+        "caller": "0x175c950",
+        "instruction": "0x175ca3e"
+      },
+      {
+        "caller": "0x175cc50",
+        "instruction": "0x175cd84"
+      },
+      {
+        "caller": "0x1762ee0",
+        "instruction": "0x176315d"
+      },
+      {
+        "caller": "0x2f1f1a0",
+        "instruction": "0x2f21790"
+      },
+      {
+        "caller": "0x2f1f1a0",
+        "instruction": "0x2f217e9"
+      },
+      {
+        "caller": "0x2f1f1a0",
+        "instruction": "0x2f230d0"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152a9b"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152aaf"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152ac6"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152ae1"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152afc"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152b17"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152b32"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152b4d"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152b68"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152b83"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152b9e"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152bb9"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152bd4"
+      },
+      {
+        "caller": "0x3152860",
+        "instruction": "0x3152bef"
+      },
+      {
+        "caller": "0x3775d70",
+        "instruction": "0x37760d2"
+      },
+      {
+        "caller": "0x3775d70",
+        "instruction": "0x3781af7"
+      },
+      {
+        "caller": "0x3775d70",
+        "instruction": "0x3781b31"
+      },
+      {
+        "caller": "0x3e59f40",
+        "instruction": "0x3e5a448"
+      },
+      {
+        "caller": "0x3e59f40",
+        "instruction": "0x3e5a49c"
+      }
+    ],
+    "snapshot": {
+      "path": "captures/wave4_fm27/snap_t0",
+      "date": "2026-d210",
+      "rows": 13362,
+      "eligible": 13324,
+      "excluded": 38,
+      "set_bit": 0,
+      "clear_bit_height_median_cm": 180.0,
+      "sha256": "5729ffd14d9a449d1ef8ecf94918404b0edba64bc22da066f62e7a23c90699c0"
+    },
+    "model_vectors": 32,
+    "clock_inputs": 29040,
+    "live_matches": 0
+  },
+  "checks": [
+    {
+      "name": "binary identity",
+      "actual": [
+        "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+        406938072,
+        6442450944,
+        407478272,
+        1795119010
+      ],
+      "expected": [
+        "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+        406938072,
+        6442450944,
+        407478272,
+        1795119010
+      ],
+      "passed": true
+    },
+    {
+      "name": "interpreter",
+      "actual": [
+        3,
+        14
+      ],
+      "expected": [
+        3,
+        14
+      ],
+      "passed": true
+    },
+    {
+      "name": "truth table baseline",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "0x3170135 0fb68ab9000000",
+      "actual": "movzx ecx, byte ptr [rdx + 0xb9]",
+      "expected": "movzx ecx, byte ptr [rdx + 0xb9]",
+      "passed": true
+    },
+    {
+      "name": "0x317013c 888e08010000",
+      "actual": "mov byte ptr [rsi + 0x108], cl",
+      "expected": "mov byte ptr [rsi + 0x108], cl",
+      "passed": true
+    },
+    {
+      "name": "0x317400d 80be0801000001",
+      "actual": "cmp byte ptr [rsi + 0x108], 1",
+      "expected": "cmp byte ptr [rsi + 0x108], 1",
+      "passed": true
+    },
+    {
+      "name": "0x31741b4 83790c72",
+      "actual": "cmp dword ptr [rcx + 0xc], 0x72",
+      "expected": "cmp dword ptr [rcx + 0xc], 0x72",
+      "passed": true
+    },
+    {
+      "name": "0x31741c6 83780c72",
+      "actual": "cmp dword ptr [rax + 0xc], 0x72",
+      "expected": "cmp dword ptr [rax + 0xc], 0x72",
+      "passed": true
+    },
+    {
+      "name": "0x31741d1 88860b010000",
+      "actual": "mov byte ptr [rsi + 0x10b], al",
+      "expected": "mov byte ptr [rsi + 0x10b], al",
+      "passed": true
+    },
+    {
+      "name": "0x3174774 e8a7285200",
+      "actual": "call 0x3697020",
+      "expected": "call 0x3697020",
+      "passed": true
+    },
+    {
+      "name": "0x3699383 450fb68308010000",
+      "actual": "movzx r8d, byte ptr [r11 + 0x108]",
+      "expected": "movzx r8d, byte ptr [r11 + 0x108]",
+      "passed": true
+    },
+    {
+      "name": "0x369938b 4a8b94c208010000",
+      "actual": "mov rdx, qword ptr [rdx + r8*8 + 0x108]",
+      "expected": "mov rdx, qword ptr [rdx + r8*8 + 0x108]",
+      "passed": true
+    },
+    {
+      "name": "0x317479a 668986fe000000",
+      "actual": "mov word ptr [rsi + 0xfe], ax",
+      "expected": "mov word ptr [rsi + 0xfe], ax",
+      "passed": true
+    },
+    {
+      "name": "0x316b80f 48634008",
+      "actual": "movsxd rax, dword ptr [rax + 8]",
+      "expected": "movsxd rax, dword ptr [rax + 8]",
+      "passed": true
+    },
+    {
+      "name": "0x316b813 488d540608",
+      "actual": "lea rdx, [rsi + rax + 8]",
+      "expected": "lea rdx, [rsi + rax + 8]",
+      "passed": true
+    },
+    {
+      "name": "0x316b821 e86a585200",
+      "actual": "call 0x3691090",
+      "expected": "call 0x3691090",
+      "passed": true
+    },
+    {
+      "name": "0x36911eb 48634004",
+      "actual": "movsxd rax, dword ptr [rax + 4]",
+      "expected": "movsxd rax, dword ptr [rax + 4]",
+      "passed": true
+    },
+    {
+      "name": "0x36911f8 80bf0801000001",
+      "actual": "cmp byte ptr [rdi + 0x108], 1",
+      "expected": "cmp byte ptr [rdi + 0x108], 1",
+      "passed": true
+    },
+    {
+      "name": "0x3691218 7534",
+      "actual": "jne 0x369124e",
+      "expected": "jne 0x369124e",
+      "passed": true
+    },
+    {
+      "name": "0x369122d 41804c242110",
+      "actual": "or byte ptr [r12 + 0x21], 0x10",
+      "expected": "or byte ptr [r12 + 0x21], 0x10",
+      "passed": true
+    },
+    {
+      "name": "0x3691248 4180642421ef",
+      "actual": "and byte ptr [r12 + 0x21], 0xef",
+      "expected": "and byte ptr [r12 + 0x21], 0xef",
+      "passed": true
+    },
+    {
+      "name": "0x166f5c7 f644072110",
+      "actual": "test byte ptr [rdi + rax + 0x21], 0x10",
+      "expected": "test byte ptr [rdi + rax + 0x21], 0x10",
+      "passed": true
+    },
+    {
+      "name": "0x166f5cc 0f85bd030000",
+      "actual": "jne 0x166f98f",
+      "expected": "jne 0x166f98f",
+      "passed": true
+    },
+    {
+      "name": "0x166f98f c78424b400000000000000",
+      "actual": "mov dword ptr [rsp + 0xb4], 0",
+      "expected": "mov dword ptr [rsp + 0xb4], 0",
+      "passed": true
+    },
+    {
+      "name": "0x1671186 e8758b0100",
+      "actual": "call 0x1689d00",
+      "expected": "call 0x1689d00",
+      "passed": true
+    },
+    {
+      "name": "0x2be9dbe 453a81b9000000",
+      "actual": "cmp r8b, byte ptr [r9 + 0xb9]",
+      "expected": "cmp r8b, byte ptr [r9 + 0xb9]",
+      "passed": true
+    },
+    {
+      "name": "0x175916e 4d8d7e08",
+      "actual": "lea r15, [r14 + 8]",
+      "expected": "lea r15, [r14 + 8]",
+      "passed": true
+    },
+    {
+      "name": "0x17592db e8502d0000",
+      "actual": "call 0x175c030",
+      "expected": "call 0x175c030",
+      "passed": true
+    },
+    {
+      "name": "0x2f21790 e83b7983fe",
+      "actual": "call 0x17590d0",
+      "expected": "call 0x17590d0",
+      "passed": true
+    },
+    {
+      "name": "0x2f217e9 e8e27883fe",
+      "actual": "call 0x17590d0",
+      "expected": "call 0x17590d0",
+      "passed": true
+    },
+    {
+      "name": "0x3c50cd2 803f05",
+      "actual": "cmp byte ptr [rdi], 5",
+      "expected": "cmp byte ptr [rdi], 5",
+      "passed": true
+    },
+    {
+      "name": "0x3c50d04 418078240b",
+      "actual": "cmp byte ptr [r8 + 0x24], 0xb",
+      "expected": "cmp byte ptr [r8 + 0x24], 0xb",
+      "passed": true
+    },
+    {
+      "name": "0x3c50d20 0f8e8d020000",
+      "actual": "jle 0x3c50fb3",
+      "expected": "jle 0x3c50fb3",
+      "passed": true
+    },
+    {
+      "name": "0x3c50d5d 0f8e1a010000",
+      "actual": "jle 0x3c50e7d",
+      "expected": "jle 0x3c50e7d",
+      "passed": true
+    },
+    {
+      "name": "0x3c50e8f 41ff9170010000",
+      "actual": "call qword ptr [r9 + 0x170]",
+      "expected": "call qword ptr [r9 + 0x170]",
+      "passed": true
+    },
+    {
+      "name": "0x3c50e96 01f0",
+      "actual": "add eax, esi",
+      "expected": "add eax, esi",
+      "passed": true
+    },
+    {
+      "name": "0x3c50e9b 0f8e12010000",
+      "actual": "jle 0x3c50fb3",
+      "expected": "jle 0x3c50fb3",
+      "passed": true
+    },
+    {
+      "name": "0x3c50eb0 f30f59c1",
+      "actual": "mulss xmm0, xmm1",
+      "expected": "mulss xmm0, xmm1",
+      "passed": true
+    },
+    {
+      "name": "0x2bea524 4084f6",
+      "actual": "test sil, sil",
+      "expected": "test sil, sil",
+      "passed": true
+    },
+    {
+      "name": "0x2bea545 0f570df4070702",
+      "actual": "xorps xmm1, xmmword ptr [rip + 0x20707f4]",
+      "expected": "xorps xmm1, xmmword ptr [rip + 0x20707f4]",
+      "passed": true
+    },
+    {
+      "name": "0x2bea559 e8d2ae0402",
+      "actual": "call 0x4c35430",
+      "expected": "call 0x4c35430",
+      "passed": true
+    },
+    {
+      "name": "0x2bea570 f3440f5ee0",
+      "actual": "divss xmm12, xmm0",
+      "expected": "divss xmm12, xmm0",
+      "passed": true
+    },
+    {
+      "name": "0x69ef1 e8ba8c0200",
+      "actual": "call 0x92bb0",
+      "expected": "call 0x92bb0",
+      "passed": true
+    },
+    {
+      "name": "0x6a03c e88f729104",
+      "actual": "call 0x49812d0",
+      "expected": "call 0x49812d0",
+      "passed": true
+    },
+    {
+      "name": "0x4981ea9 e8d23e78fb",
+      "actual": "call 0x105d80",
+      "expected": "call 0x105d80",
+      "passed": true
+    },
+    {
+      "name": "0x1065b7 e8348f8504",
+      "actual": "call 0x495f4f0",
+      "expected": "call 0x495f4f0",
+      "passed": true
+    },
+    {
+      "name": "0x1065eb 42891cb9",
+      "actual": "mov dword ptr [rcx + r15*4], ebx",
+      "expected": "mov dword ptr [rcx + r15*4], ebx",
+      "passed": true
+    },
+    {
+      "name": "0x10665e e88d8e8504",
+      "actual": "call 0x495f4f0",
+      "expected": "call 0x495f4f0",
+      "passed": true
+    },
+    {
+      "name": "0x1066b3 e808d78204",
+      "actual": "call 0x4933dc0",
+      "expected": "call 0x4933dc0",
+      "passed": true
+    },
+    {
+      "name": "0x495fb4c 48638714220000",
+      "actual": "movsxd rax, dword ptr [rdi + 0x2214]",
+      "expected": "movsxd rax, dword ptr [rdi + 0x2214]",
+      "passed": true
+    },
+    {
+      "name": "0x495fc8e 81fd571b0000",
+      "actual": "cmp ebp, 0x1b57",
+      "expected": "cmp ebp, 0x1b57",
+      "passed": true
+    },
+    {
+      "name": "0x495fcc8 41f7fe",
+      "actual": "idiv r14d",
+      "expected": "idiv r14d",
+      "passed": true
+    },
+    {
+      "name": "0x495fd7b 410faf6a14",
+      "actual": "imul ebp, dword ptr [r10 + 0x14]",
+      "expected": "imul ebp, dword ptr [r10 + 0x14]",
+      "passed": true
+    },
+    {
+      "name": "0x4960efd b8806967ff",
+      "actual": "mov eax, 0xff676980",
+      "expected": "mov eax, 0xff676980",
+      "passed": true
+    },
+    {
+      "name": "0x4981c7a 468d541237",
+      "actual": "lea r10d, [rdx + r10 + 0x37]",
+      "expected": "lea r10d, [rdx + r10 + 0x37]",
+      "passed": true
+    },
+    {
+      "name": "0x4981c84 80f93b",
+      "actual": "cmp cl, 0x3b",
+      "expected": "cmp cl, 0x3b",
+      "passed": true
+    },
+    {
+      "name": "0x4981c8d 80f959",
+      "actual": "cmp cl, 0x59",
+      "expected": "cmp cl, 0x59",
+      "passed": true
+    },
+    {
+      "name": "0x4981ca4 80f955",
+      "actual": "cmp cl, 0x55",
+      "expected": "cmp cl, 0x55",
+      "passed": true
+    },
+    {
+      "name": "0x4983143 69caf0000000",
+      "actual": "imul ecx, edx, 0xf0",
+      "expected": "imul ecx, edx, 0xf0",
+      "passed": true
+    },
+    {
+      "name": "0x498315d 0f8f4aebffff",
+      "actual": "jg 0x4981cad",
+      "expected": "jg 0x4981cad",
+      "passed": true
+    },
+    {
+      "name": "0x4983579 0f8d2ee7ffff",
+      "actual": "jge 0x4981cad",
+      "expected": "jge 0x4981cad",
+      "passed": true
+    },
+    {
+      "name": "0x92d2f 4c69c089888888",
+      "actual": "imul r8, rax, -0x77777777",
+      "expected": "imul r8, rax, -0x77777777",
+      "passed": true
+    },
+    {
+      "name": "0x92d4d 4180f850",
+      "actual": "cmp r8b, 0x50",
+      "expected": "cmp r8b, 0x50",
+      "passed": true
+    },
+    {
+      "name": "0x934dd 4180f83c",
+      "actual": "cmp r8b, 0x3c",
+      "expected": "cmp r8b, 0x3c",
+      "passed": true
+    },
+    {
+      "name": "0x92e6f 4088be25190000",
+      "actual": "mov byte ptr [rsi + 0x1925], dil",
+      "expected": "mov byte ptr [rsi + 0x1925], dil",
+      "passed": true
+    },
+    {
+      "name": "0x9385d 4088be25190000",
+      "actual": "mov byte ptr [rsi + 0x1925], dil",
+      "expected": "mov byte ptr [rsi + 0x1925], dil",
+      "passed": true
+    },
+    {
+      "name": "0x495e2fb 410fb69825190000",
+      "actual": "movzx ebx, byte ptr [r8 + 0x1925]",
+      "expected": "movzx ebx, byte ptr [r8 + 0x1925]",
+      "passed": true
+    },
+    {
+      "name": "0x2af2057 e8b4a40100",
+      "actual": "call 0x2b0c510",
+      "expected": "call 0x2b0c510",
+      "passed": true
+    },
+    {
+      "name": "0x2af206d 0f8470010000",
+      "actual": "je 0x2af21e3",
+      "expected": "je 0x2af21e3",
+      "passed": true
+    },
+    {
+      "name": "0x2af21e3 c6400d04",
+      "actual": "mov byte ptr [rax + 0xd], 4",
+      "expected": "mov byte ptr [rax + 0xd], 4",
+      "passed": true
+    },
+    {
+      "name": "0x2af2201 40887010",
+      "actual": "mov byte ptr [rax + 0x10], sil",
+      "expected": "mov byte ptr [rax + 0x10], sil",
+      "passed": true
+    },
+    {
+      "name": "0x2af2205 40886811",
+      "actual": "mov byte ptr [rax + 0x11], bpl",
+      "expected": "mov byte ptr [rax + 0x11], bpl",
+      "passed": true
+    },
+    {
+      "name": "0x42f74a5 ba92000000",
+      "actual": "mov edx, 0x92",
+      "expected": "mov edx, 0x92",
+      "passed": true
+    },
+    {
+      "name": "0x42f74aa 0fa3c2",
+      "actual": "bt edx, eax",
+      "expected": "bt edx, eax",
+      "passed": true
+    },
+    {
+      "name": "0x42f74b3 80bf3512000002",
+      "actual": "cmp byte ptr [rdi + 0x1235], 2",
+      "expected": "cmp byte ptr [rdi + 0x1235], 2",
+      "passed": true
+    },
+    {
+      "name": "0x42f763a c687c623000001",
+      "actual": "mov byte ptr [rdi + 0x23c6], 1",
+      "expected": "mov byte ptr [rdi + 0x23c6], 1",
+      "passed": true
+    },
+    {
+      "name": "0x42f797e fe8875330000",
+      "actual": "dec byte ptr [rax + 0x3375]",
+      "expected": "dec byte ptr [rax + 0x3375]",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x3c50f22",
+      "actual": "virtual sicomps::WMN_NWSL_HELPER::get_weekly_salary_cap_reduction",
+      "expected": "virtual sicomps::WMN_NWSL_HELPER::get_weekly_salary_cap_reduction",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x4984106",
+      "actual": "simatch::MATCH_MANAGER::select_eleven_players_ip",
+      "expected": "simatch::MATCH_MANAGER::select_eleven_players_ip",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x42f793c",
+      "actual": "virtual simatch::SUBSTITUTION_TACTIC_CHANGE::process",
+      "expected": "virtual simatch::SUBSTITUTION_TACTIC_CHANGE::process",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x1c8901",
+      "actual": "o(GenderIndex)=",
+      "expected": "o(GenderIndex)=",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x1c89b2",
+      "actual": "o(HeightMeters)=",
+      "expected": "o(HeightMeters)=",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x1c89ed",
+      "actual": "o(WeightKilograms)=",
+      "expected": "o(WeightKilograms)=",
+      "passed": true
+    },
+    {
+      "name": "diagnostic 0x1cd497",
+      "actual": "o(matchGender)=",
+      "expected": "o(matchGender)=",
+      "passed": true
+    },
+    {
+      "name": "outgoing diagnostic",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x3c50eb4",
+      "actual": 100.0,
+      "expected": 100,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x3c50ebc",
+      "actual": 52.0,
+      "expected": 52,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x2bea529",
+      "actual": 600.0,
+      "expected": 600,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x2bea534",
+      "actual": 400.0,
+      "expected": 400,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x2bea551",
+      "actual": 10.0,
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x2bea55e",
+      "actual": 1.0,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x47473c4",
+      "actual": 0.0416666679084301,
+      "expected": 0.0416666679084301,
+      "passed": true
+    },
+    {
+      "name": "RIP float 0x47473cf",
+      "actual": -0.02083333395421505,
+      "expected": -0.02083333395421505,
+      "passed": true
+    },
+    {
+      "name": "pitch +8 metres",
+      "actual": 16.458999633789062,
+      "expected": 16.458999633789062,
+      "passed": true
+    },
+    {
+      "name": "negation sign mask",
+      "actual": "00000080000000800000008000000080",
+      "expected": "00000080000000800000008000000080",
+      "passed": true
+    },
+    {
+      "name": "CRT target through thunk and IAT",
+      "actual": "powf",
+      "expected": "powf",
+      "passed": true
+    },
+    {
+      "name": "WMN helper count",
+      "actual": 26,
+      "expected": 26,
+      "passed": true
+    },
+    {
+      "name": "WMN_NWSL_HELPER@sicomps dispatch",
+      "actual": 63245392,
+      "expected": 63245392,
+      "passed": true
+    },
+    {
+      "name": "SUBSTITUTION_TACTIC_CHANGE@simatch dispatch",
+      "actual": 70218400,
+      "expected": 70218400,
+      "passed": true
+    },
+    {
+      "name": "finance differing slots among first 40",
+      "actual": [
+        0,
+        30,
+        31,
+        37,
+        38,
+        39
+      ],
+      "expected": [
+        0,
+        30,
+        31,
+        37,
+        38,
+        39
+      ],
+      "passed": true
+    },
+    {
+      "name": "finance immediate returns",
+      "actual": [
+        [
+          5000,
+          2500,
+          500
+        ],
+        [
+          25000,
+          12500,
+          2000
+        ]
+      ],
+      "expected": [
+        [
+          5000,
+          2500,
+          500
+        ],
+        [
+          25000,
+          12500,
+          2000
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "bounded RCA direct sites",
+      "actual": 29,
+      "expected": 29,
+      "passed": true
+    },
+    {
+      "name": "snapshot gender bit counts, excluded",
+      "actual": [
+        13324,
+        0,
+        38
+      ],
+      "expected": [
+        13324,
+        0,
+        38
+      ],
+      "passed": true
+    },
+    {
+      "name": "gender_byte_after_init(5, 1, 0, 0)",
+      "actual": 21,
+      "expected": 21,
+      "passed": true
+    },
+    {
+      "name": "gender_byte_after_init(5, 1, 1, 0)",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "gender_byte_after_init(21, 0, 0, 0)",
+      "actual": 5,
+      "expected": 5,
+      "passed": true
+    },
+    {
+      "name": "gender_byte_after_init(0, 1, 1, 1)",
+      "actual": 16,
+      "expected": 16,
+      "passed": true
+    },
+    {
+      "name": "youth_flag_10b(1, None, 114)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "youth_flag_10b(0, 114, 114)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "youth_flag_10b(1, None, None)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "nwsl_weekly_reduction(-200, 5400, 25)",
+      "actual": 25.0,
+      "expected": 25.0,
+      "passed": true
+    },
+    {
+      "name": "nwsl_weekly_reduction(-500, 500, 100)",
+      "actual": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "nwsl_weekly_reduction(1, 10000, 25)",
+      "actual": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "nwsl_weekly_reduction(0, 5200, -1)",
+      "actual": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "name": "ranking_expectation(1400, 1000, 1)",
+      "actual": 0.9090908765792847,
+      "expected": 0.9090908765792847,
+      "passed": true
+    },
+    {
+      "name": "ranking_expectation(1000, 1400, 1)",
+      "actual": 0.09090909361839294,
+      "expected": 0.09090909361839294,
+      "passed": true
+    },
+    {
+      "name": "ranking_expectation(1000, 1000, 0)",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "tactical_code_at_60(59,)",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "tactical_code_at_60(60,)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "fitness_penalty_core(7000, 250)",
+      "actual": -20,
+      "expected": -20,
+      "passed": true
+    },
+    {
+      "name": "fitness_penalty_core(10000, 250)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "capped_score_term(-300, 5)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "capped_score_term(-20, 5)",
+      "actual": 1175,
+      "expected": 1175,
+      "passed": true
+    },
+    {
+      "name": "capped_score_term(1, 5)",
+      "actual": 1275,
+      "expected": 1275,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(54, 0, 3, 0, 0, 2000)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(55, 0, 3, 0, 0, 1200)",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(59, 6, 3, 0, 0, 2000)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(60, 0, 3, 0, 0, 1199)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(60, 0, 3, 0, 0, 1200)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(70, 5, 3, 0, 0, 2399)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(70, 5, 3, 0, 0, 2400)",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(80, 0, 3, 1, 0, 3000)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(85, 0, 3, 1, 0, 1200)",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(85, 0, 3, 1, 0, 1201)",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "lineup_window(90, 0, 3, 1, 0, 1)",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "status mask all bytes",
+      "actual": [
+        1,
+        4,
+        7
+      ],
+      "expected": [
+        1,
+        4,
+        7
+      ],
+      "passed": true
+    },
+    {
+      "name": "incoming gate",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "name": "minute code vs multiply/shift",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "all text deliverables nonempty and below 200 KB",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    }
+  ],
+  "artifacts": {
+    "inspect_w5_17.py": {
+      "bytes": 5368,
+      "sha256": "c885d531509c148046ac0458637b936ce8aa9988f4e6add296f7dd10df435ced"
+    },
+    "reimpl_wmn_and_ai_subs.py": {
+      "bytes": 3565,
+      "sha256": "76de4114edf8ec578a9c78bc8c6f0a6f0674a1f9d32a8d978bf5c4363b635792"
+    },
+    "verify_w5_17.py": {
+      "bytes": 11716,
+      "sha256": "044dc66192d5c8eafe4be743c2b4ce6fb987810c4cf393af741d8f84238b1e74"
+    },
+    "REPORT.md": {
+      "bytes": 7482,
+      "sha256": "e309e01dd5203ac44f5f3fd3972869147226a9032ee6e427056701000665325f"
+    }
+  }
+}

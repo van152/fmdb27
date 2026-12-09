@@ -2,7 +2,7 @@
 
 A pure-Python interoperability toolkit for Football Manager 27 database formats: DAT readers and writers, FMF/XML league tooling, field dictionaries, rule-group metadata, and league-warehouse queries.
 
-This repository contains original tooling and sanitized interoperability metadata only. It contains no game assets, executable code, proprietary databases, localization dumps, or decompiler output. See [DISCLAIMER.md](DISCLAIMER.md).
+This repository contains original tooling, sanitized interoperability metadata, and small measurement tables derived from the author's own captures. It contains no game assets, executable code, proprietary databases, localization text, container dumps, or decompiler output. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Features
 
@@ -19,6 +19,7 @@ This repository contains original tooling and sanitized interoperability metadat
 - Offline synthetic-byte tests and a fail-closed release cleanliness audit.
 - A sanitized game-engine research toolkit: JSB/FMF/TAC/PKM/BTA/LTF-LTC/UnityFS codecs, IL2CPP v39 metadata and USYM indexing, plus 21 offline track reports.
 - W7–W11 database research tools, IDA-assisted helpers, and an indexed archive of completion reports.
+- A 67-track FM27/FM24 black-box runtime reverse-engineering ledger with evidence grades, runnable re-implementations, verification scripts, and a unified truth registry.
 
 ## Requirements
 
@@ -92,6 +93,30 @@ Start with the [project guide](docs/PROJECT_GUIDE.md). The [`docs/`](docs) direc
 
 No game assets, installation paths, process dumps, IDA databases, Hex-Rays decompilation output, or large generated databases are distributed. All such inputs stay with the user and are configured through environment variables.
 
+## Dynamic black-box research
+
+[`reports/dynamic/`](reports/dynamic) holds the FM27 (`game_plugin.dll`) and FM24 (`fm.exe`) runtime
+reverse-engineering ledger: 67 tracks over five waves (10 + 4 + 6 + 14 + 33), each carrying its
+Chinese report, runnable re-implementation, and the `verification.json` emitted by its own script.
+Start with the [workstream overview](reports/dynamic/OVERVIEW.md), then
+[`docs/dynamic/TRUTH_TABLE.md`](docs/dynamic/TRUTH_TABLE.md) for confirmed addresses, offsets and
+formulas — it is the only table to trust. Evidence grades, navigation and the capture procedure live
+in [`docs/dynamic/`](docs/dynamic); dispatch prompts are preserved in
+[`prompts/dynamic/`](prompts/dynamic) and the collectors in [`scripts/dynamic/`](scripts/dynamic).
+
+Two delivery gaps are recorded rather than hidden: `wave3/w3_a1` ships a script without a report, and
+`wave2/w2_d2` ships a report without `verification.json`.
+
+Model capability scoring and dispatch rules are in
+[`docs/dynamic/MODEL_SCORECARD.md`](docs/dynamic/MODEL_SCORECARD.md). Model identifiers are published;
+the access channel or host behind each run is replaced by a `CH-*` alias and that mapping is not
+released with the repository.
+
+Raw memory snapshots, game binaries, disassembly listings, agent logs, session transcripts and bulk
+per-day player exports are excluded; regenerate them against your own installation with the collectors
+in `scripts/dynamic/`. The only committed data tables are the small measured exports registered in
+[`reports/dynamic/RAW_DATA_MANIFEST.json`](reports/dynamic/RAW_DATA_MANIFEST.json).
+
 ## Validation
 
 ```bash
@@ -101,7 +126,12 @@ python -m compileall -q scripts tools
 python tools/game_engine/lib/jsb_codec.py --help
 ```
 
-The cleanliness audit fails on private paths, internal orchestration terms, credentials, prohibited game/binary extensions, non-UTF-8 text, files over 25 MiB, and a payload of 80 MiB or more. Research reports retain explicit unknowns and historical evidence limits.
+The cleanliness audit fails on private paths, access-channel and orchestration terms, credentials,
+prohibited game/binary extensions, non-UTF-8 text, files over 25 MiB, a payload of 128 MiB or more, and
+any `.json`/`.csv`/`.tsv` table under `reports/dynamic/` that is not registered in
+`RAW_DATA_MANIFEST.json` with a matching size and SHA-256 (256 KiB per file, 4 MiB for the batch).
+Model names are publishable; the channel or host used to reach a model is not. Research reports retain
+explicit unknowns and historical evidence limits.
 
 ## Runtime safety
 

@@ -1,0 +1,252 @@
+{
+ "all_pass": true,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": false,
+ "exact_engine_note": "fail-closed: Crep(team+0xA8)直读覆盖0/5000(目标对象不在捕获);余额/预算/设施/上座等标量不在368B俱乐部对象内(位于未捕获子对象);u16@+0x168仅声望样候选未证等于Crep;职员岗位/年龄/声望与未命名属性命名不可由本文件确定;职员CA公式未闭合",
+ "samples": {
+  "clubs_w2_matched": 2000,
+  "clubs_w4_matched": 5000,
+  "clubs_w1_cross_section": 5000,
+  "clubs_cross_run_overlap_idx": 625,
+  "staff_sampled": 3000,
+  "staff_save_total": 6416,
+  "teams_ge5_players_w4": 663,
+  "players_w4_shift0": 13324
+ },
+ "checks": [
+  {
+   "name": "w2_clubs_order_identical",
+   "pass": true,
+   "detail": "idx-order=True ptr-order=True n=2000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "w4_clubs_order_identical",
+   "pass": true,
+   "detail": "idx-order=True ptr-order=True n=5000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "matched_counts",
+   "pass": true,
+   "detail": "W2=2000 W4=5000 W1=5000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "club_objsize_368_next_vt",
+   "pass": true,
+   "detail": "gcd=368 mode=1104 next_vt@368 frac=1.0000 (4999/4999) dominant=4999/5000 capture_read=1536",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "arch_objsize_match",
+   "pass": true,
+   "detail": "archaeology.json size/vt == fresh recompute",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "heatmap_changed_bytes",
+   "pass": true,
+   "detail": "W2 8d=25B 46d=36B; W4 16d=25B 33d=43B (of 368); clubs-any W2=64/2000 W4=145/5000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "heatmap_no_universal_byte",
+   "pass": true,
+   "detail": "max byte change frac W4-33d=0.0156 (no date/step byte at frac=1.0)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/heatmap_w2_46d_clubs.csv",
+   "pass": true,
+   "detail": "size=20122 rows=368",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/heatmap_w4_33d_clubs.csv",
+   "pass": true,
+   "detail": "size=20087 rows=368",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "vec18_wellformed_5000",
+   "pass": true,
+   "detail": "ok t0=5000/5000 tlast=5000/5000 size_hist={8: 1128, 16: 1284, 24: 2433, 32: 155}",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "vec18_teams_added_leg12_only",
+   "pass": true,
+   "detail": "+8B (one team) 0->33d: 4 clubs, all in leg12; leg01 changes=0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "crep_readable_0_of_5000",
+   "pass": true,
+   "detail": "vec18 buffer inside=0/5000; team_ptr inside=0/1692; club+0x100 inside=0/5000 -> Crep(direct)=0 [fail-closed]",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "corpus_rep0xa8_is_ptr_low16",
+   "pass": true,
+   "detail": "match=5000/5000 zeros=4768 qword_nz=232 aligned16=1.0 -> old direct-read falsified",
+   "evidence": "[已证伪旧结论]"
+  },
+  {
+   "name": "u16_168_properties",
+   "pass": true,
+   "detail": "range 0..9400 all%50=True zeros=2394 uniq=161 nonzero_mean=3337.0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "u16_168_zero_temporal_changes",
+   "pass": true,
+   "detail": "W4-33d changed=0/5000; W2-46d changed=0/2000 (no rep step observed)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "u16_166_sparse_elite",
+   "pass": true,
+   "detail": "nz=136/5000 frac168>6000=0.868 tier1=134; leg01 changes=0/5000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "cross_run_scalars_equal_625",
+   "pass": true,
+   "detail": "overlap=625 @C==@10dup frac=1.000; cross-run @C/@168/@B8 equal=1.0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "vec48_append_only",
+   "pass": true,
+   "detail": "min_delta=0 +16x72 +32x4 (monotonic, never shrinks)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "lazy158_and_churn108",
+   "pass": true,
+   "detail": "+0x158 0->nz leg01=43; +0x108 ptr changed leg12=44/52",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "no_inline_money_or_facility_slot",
+   "pass": true,
+   "detail": "slot-classified scan: non-pointer non-zero u32 offsets=['0x010', '0x014', '0x0B8', '0x0BC', '0x160', '0x164'] unexplained=[] -> balance/budget/facilities NOT inline [fail-closed]",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "team_ptr_slot_130",
+   "pass": true,
+   "detail": "same-team consistency=1.000 nteams>=884 hit_clubs=0.000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "slot390_not_club",
+   "pass": true,
+   "detail": "same-team consistency=0.115 (<0.2 -> rejected as club-membership link); hit_sampled=0.241",
+   "evidence": "[已证伪旧结论]"
+  },
+  {
+   "name": "team_proxy_strata",
+   "pass": true,
+   "detail": "teams>=5=663 corr(meanRepCur,meanCA)=0.993 bill Q4/Q1=53.0x (PROXY by player rep_cur, not Crep)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "arch_teamproxy_match",
+   "pass": true,
+   "detail": "archaeology.json team-proxy == fresh recompute",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "staff_named_fields_match_raw",
+   "pass": true,
+   "detail": "5 named u8 == raw bytes 3000/3000 each; raw=64B (+0x20..+0x5F)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "staff_ca_pa_spectrum",
+   "pass": true,
+   "detail": "CA 8..190 mean=107.4; PA 32..200 mean=123.3; CA>PA=0 CA==PA=124",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "staff_no_sentinel_no_dup",
+   "pass": true,
+   "detail": "dup_ptrs=0 CA<=0:0 PA<=0:0; odd-vt n=18 (subclass, CA mean 65.1 vs main 107.7)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "staff_physio_long_tail",
+   "pass": true,
+   "detail": "physio median=15 ==5:0.122 >=50:116 >=80:46",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "staff_arch_match",
+   "pass": true,
+   "detail": "archaeology.json staff section == fresh recompute",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_archaeology.json",
+   "pass": true,
+   "detail": "size=28050",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_REPORT.md",
+   "pass": true,
+   "detail": "size=12831",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/club_slots.csv",
+   "pass": true,
+   "detail": "size=2819",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/staff_byte_profile.csv",
+   "pass": true,
+   "detail": "size=1749",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/team_proxy_strata.csv",
+   "pass": true,
+   "detail": "size=250",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "binary_fm27_baseline",
+   "pass": true,
+   "detail": "size=406938072 sha256=4781439443abfb4b...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "binary_fm24_baseline",
+   "pass": true,
+   "detail": "size=491339776 sha256=e1059eee82fa7832...",
+   "evidence": "[L3-静态反汇编确认]"
+  }
+ ],
+ "scope": "W5-15 FM27俱乐部368B全字节热力图(8d/16d/33d/46d)+Crep路径覆盖审计+球队代理分档+3000职员全谱; 已知偏移以TRUTH_TABLE为准; 无法确认项fail-closed",
+ "binary": {
+  "fm27": {
+   "path": "bin/game_plugin.dll",
+   "size": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "imagebase": "0x180000000"
+  },
+  "fm24": {
+   "path": "bin/fm24/fm.exe",
+   "size": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "imagebase": "0x140000000"
+  }
+ },
+ "track": "W5-15",
+ "passed": 36,
+ "checks_total": 36
+}

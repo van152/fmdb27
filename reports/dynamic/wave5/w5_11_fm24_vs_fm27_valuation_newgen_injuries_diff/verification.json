@@ -1,0 +1,77 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "24": {
+      "n": 3000,
+      "minus_one": 0,
+      "zero": 643,
+      "cap": 668
+    },
+    "27": {
+      "n": 13360,
+      "minus_one": 66,
+      "zero": 2462,
+      "cap": 1029
+    },
+    "calendar": {
+      "tp": 4800,
+      "tn": 141297,
+      "fp": 0,
+      "fn": 0
+    },
+    "fatigue": {
+      "n": 65536,
+      "abs_p50": 0.0,
+      "abs_p95": 2.3841858043383013e-08,
+      "abs_max": 5.817413317732445e-08
+    },
+    "native_paired": {
+      "n": 0,
+      "error_distribution": null
+    }
+  },
+  "checks": {
+    "python_314": true,
+    "build_size_base": true,
+    "training_ordered_union": true,
+    "training_consumer": true,
+    "training_width": true,
+    "reputation_table": true,
+    "quote_factor_24": true,
+    "quote_caps_24": true,
+    "fatigue_scalars_24": true,
+    "quote_factor_27": true,
+    "quote_caps_27": true,
+    "fatigue_scalars_27": true,
+    "board_ids": true,
+    "calendar_400y": true,
+    "annual_table": true,
+    "annual_consumer": true,
+    "snapshot24": true,
+    "snapshot27": true,
+    "fatigue_i16_domain": true,
+    "artifacts_nonempty": true
+  },
+  "scope": "Paired static sites and archived player fields; no matched native end-to-end events",
+  "binary": {
+    "24": {
+      "imagebase": "0x140000000",
+      "bytes": 491339776,
+      "section_sha256": {
+        ".sdata": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03",
+        ".idata": "71c2fe7aa85f71aa28fc6aaae14f29bb92e0fc0d0df0dc213f3e4fc255b44e01"
+      }
+    },
+    "27": {
+      "imagebase": "0x180000000",
+      "bytes": 406938072,
+      "section_sha256": {
+        ".xtext": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b",
+        ".text": "01190e5789242a60135c5109b50afabde9a202b2407912a9b3a1e53a7f21fad6"
+      }
+    }
+  },
+  "report_sha256": "6592a283807841038c564cb8f3f5fd18154178cc46418104c2d872ff9fb034ce"
+}

@@ -1,0 +1,146 @@
+{
+  "status": "PASS_DATA_INTEGRITY_FORMULA_NOT_CLOSED",
+  "provenance": "[L4-动态实机闭环] re-computed from local 2026-12-09 corpus and snapshot bytes; not an estimate-quality pass",
+  "sample_count": 12815,
+  "snapshot_metadata_count": 12815,
+  "snapshot_binary_bytes": 17560840,
+  "binary_field_crosscheck": {
+    "offsets": {
+      "ca": "0x264",
+      "pa": "0x266",
+      "rep_cur": "0x25e",
+      "rep_home": "0x260",
+      "rep_world": "0x262",
+      "valuation": "0x1f4"
+    },
+    "compared": {
+      "ca": 12815,
+      "pa": 12815,
+      "rep_cur": 12815,
+      "rep_home": 12815,
+      "rep_world": 12815,
+      "valuation": 12815
+    },
+    "mismatches": {
+      "ca": 0,
+      "pa": 0,
+      "rep_cur": 0,
+      "rep_home": 0,
+      "rep_world": 0,
+      "valuation": 0
+    }
+  },
+  "valuation_observed": {
+    "positive_non_sentinel_n": 6368,
+    "sentinel_300m_n": 0,
+    "zero_n": 0,
+    "median_gbp": 337026070,
+    "p90_gbp": 740989985,
+    "max_gbp": 842177586
+  },
+  "ca_strata_observed": {
+    "0-99": {
+      "n": 2510,
+      "median_gbp": 336894977,
+      "p90_gbp": 740989984
+    },
+    "100-149": {
+      "n": 3591,
+      "median_gbp": 336894995,
+      "p90_gbp": 741121036
+    },
+    "150-179": {
+      "n": 257,
+      "median_gbp": 421108752,
+      "p90_gbp": 724147216
+    },
+    "180+": {
+      "n": 10,
+      "median_gbp": 454859801,
+      "p90_gbp": 707435554
+    }
+  },
+  "ca_ge_180_examples_n": 10,
+  "ca_ge_180_examples": [
+    {
+      "uid": 2400555964,
+      "ca": 187,
+      "valuation": 539008027,
+      "rep_cur": 9400
+    },
+    {
+      "uid": 2400555964,
+      "ca": 182,
+      "valuation": 842177568,
+      "rep_cur": 9100
+    },
+    {
+      "uid": 2400555964,
+      "ca": 181,
+      "valuation": 269523992,
+      "rep_cur": 8750
+    },
+    {
+      "uid": 2400555964,
+      "ca": 190,
+      "valuation": 657628209,
+      "rep_cur": 9500
+    },
+    {
+      "uid": 2400555964,
+      "ca": 185,
+      "valuation": 269589524,
+      "rep_cur": 8750
+    },
+    {
+      "uid": 2400555964,
+      "ca": 183,
+      "valuation": 505322512,
+      "rep_cur": 9000
+    },
+    {
+      "uid": 2400555964,
+      "ca": 180,
+      "valuation": 707435554,
+      "rep_cur": 9000
+    },
+    {
+      "uid": 2400555964,
+      "ca": 192,
+      "valuation": 370777118,
+      "rep_cur": 9400
+    },
+    {
+      "uid": 2400555964,
+      "ca": 186,
+      "valuation": 404266021,
+      "rep_cur": 9300
+    },
+    {
+      "uid": 2400555964,
+      "ca": 180,
+      "valuation": 454859801,
+      "rep_cur": 9000
+    }
+  ],
+  "prediction_metrics": {
+    "r2": null,
+    "mae_gbp": null,
+    "median_relative_error": null,
+    "hit_lt_1pct": null,
+    "hit_lt_5pct": null,
+    "hit_lt_10pct": null,
+    "reason": "No independent prediction exists; report metrics would be fabricated."
+  },
+  "confirmed_primitive_tests": {
+    "hysteresis_cases": 3,
+    "status": "PASS"
+  },
+  "contract_decode": {
+    "attempted": false,
+    "reason": "No verified byte schema; record length alone does not establish offsets, signedness or units."
+  },
+  "all_crosschecks_match": true,
+  "full_formula_closed": false,
+  "all_pass": false
+}

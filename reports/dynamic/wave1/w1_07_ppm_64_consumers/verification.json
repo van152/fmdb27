@@ -1,0 +1,58 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "name": "player_record_count_matches_manifest",
+      "pass": true,
+      "observed": 12815,
+      "manifest": 12815
+    },
+    {
+      "name": "all_masks_are_u64",
+      "pass": true
+    },
+    {
+      "name": "all_64_marginals_and_64x64_matrix",
+      "pass": true
+    },
+    {
+      "name": "40_static_pair_records",
+      "pass": true,
+      "observed": 40
+    },
+    {
+      "name": "cross_reference_all_40_historical_pair_counts",
+      "pass": true,
+      "old_snapshot_pair_count": 40,
+      "fresh_sample_pair_count": 40
+    },
+    {
+      "name": "historical_bit12_13_counterexample_reconciled",
+      "pass": true,
+      "old_bit_counts_12_13": [
+        87,
+        276
+      ],
+      "fresh_pair_count": 7
+    },
+    {
+      "name": "no_behavior_error_claim_without_ground_truth",
+      "pass": true,
+      "MAE": null,
+      "max_error": null,
+      "hit_rate": null
+    }
+  ],
+  "records": 12815,
+  "active_bits": 62,
+  "matrix_dimensions": [
+    64,
+    64
+  ],
+  "table_pairs": 40,
+  "bit12_13": 7,
+  "bit14_15": 0,
+  "MAE": null,
+  "max_error": null,
+  "hit_rate": null
+}

@@ -1,0 +1,405 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "wave4": {
+      "snapshots": {
+        "t0": {
+          "date": "2026-07-29",
+          "pid": 28848,
+          "module": "0x7ffb8ad00000",
+          "raw_date": 132776146,
+          "players": {
+            "full_contracts": 11204,
+            "loan_ptr_nonzero": 856,
+            "loan_vtable_confirmed": 0,
+            "contract_ptr_nonzero": 11227,
+            "resolved_club": 0,
+            "team_nonzero": 11227,
+            "ask_set": 0,
+            "coach": 38,
+            "coach_contract_candidate": 23,
+            "uid_mirror_equal": 13344,
+            "nonempty_vectors": 10008,
+            "nonempty_payload_readable": 0,
+            "players": 13362,
+            "clubs": 5000,
+            "manifest_uid_values": 2
+          },
+          "finance": {
+            "nonnull": 4999,
+            "target_first_byte_captured": 0
+          },
+          "sponsorship": {
+            "nonnull": 1373,
+            "target_first_byte_captured": 0
+          }
+        },
+        "hook10": {
+          "date": "2026-08-14",
+          "pid": 28848,
+          "module": "0x7ffb8ad00000",
+          "raw_date": 132780770,
+          "players": {
+            "full_contracts": 11233,
+            "loan_ptr_nonzero": 863,
+            "loan_vtable_confirmed": 0,
+            "contract_ptr_nonzero": 11256,
+            "resolved_club": 0,
+            "team_nonzero": 11256,
+            "ask_set": 0,
+            "coach": 37,
+            "coach_contract_candidate": 23,
+            "uid_mirror_equal": 13343,
+            "nonempty_vectors": 10047,
+            "nonempty_payload_readable": 0,
+            "players": 13361,
+            "clubs": 5000,
+            "manifest_uid_values": 2
+          },
+          "finance": {
+            "nonnull": 4999,
+            "target_first_byte_captured": 0
+          },
+          "sponsorship": {
+            "nonnull": 1373,
+            "target_first_byte_captured": 0
+          }
+        },
+        "d243": {
+          "date": "2026-08-31",
+          "pid": 28848,
+          "module": "0x7ffb8ad00000",
+          "raw_date": 132782835,
+          "players": {
+            "full_contracts": 11238,
+            "loan_ptr_nonzero": 869,
+            "loan_vtable_confirmed": 0,
+            "contract_ptr_nonzero": 11261,
+            "resolved_club": 0,
+            "team_nonzero": 11261,
+            "ask_set": 0,
+            "coach": 36,
+            "coach_contract_candidate": 23,
+            "uid_mirror_equal": 13342,
+            "nonempty_vectors": 10080,
+            "nonempty_payload_readable": 0,
+            "players": 13360,
+            "clubs": 5000,
+            "manifest_uid_values": 2
+          },
+          "finance": {
+            "nonnull": 4999,
+            "target_first_byte_captured": 0
+          },
+          "sponsorship": {
+            "nonnull": 1373,
+            "target_first_byte_captured": 0
+          }
+        }
+      },
+      "intervals": {
+        "t0_hook10": {
+          "days": 16,
+          "matched": 13361,
+          "clubs": 4999,
+          "clubs_changed": 102,
+          "club_rows_changed": 293,
+          "candidates": {
+            "same_team_extension_candidate": 124,
+            "permanent_transfer_candidate": 23
+          }
+        },
+        "t0_d243": {
+          "days": 33,
+          "matched": 13360,
+          "clubs": 4999,
+          "clubs_changed": 145,
+          "club_rows_changed": 406,
+          "candidates": {
+            "permanent_transfer_candidate": 37,
+            "same_team_extension_candidate": 160
+          }
+        },
+        "hook10_d243": {
+          "days": 17,
+          "matched": 13360,
+          "clubs": 4999,
+          "clubs_changed": 127,
+          "club_rows_changed": 348,
+          "candidates": {
+            "permanent_transfer_candidate": 14,
+            "same_team_extension_candidate": 36
+          }
+        }
+      }
+    },
+    "wave2": {
+      "snapshots": {
+        "t0": {
+          "date": "2026-07-29",
+          "pid": 26388,
+          "module": "0x7ffb888d0000",
+          "raw_date": 132776146,
+          "players": {
+            "full_contracts": 11204,
+            "loan_ptr_nonzero": 856,
+            "loan_vtable_confirmed": 0,
+            "contract_ptr_nonzero": 11227,
+            "resolved_club": 0,
+            "team_nonzero": 11227,
+            "ask_set": 0,
+            "coach": 38,
+            "coach_contract_candidate": 23,
+            "uid_mirror_equal": 13344,
+            "nonempty_vectors": 10008,
+            "nonempty_payload_readable": 0,
+            "players": 13362,
+            "clubs": 2000,
+            "manifest_uid_values": 2
+          },
+          "finance": {
+            "nonnull": 2000,
+            "target_first_byte_captured": 0
+          },
+          "sponsorship": {
+            "nonnull": 516,
+            "target_first_byte_captured": 0
+          }
+        },
+        "t1": {
+          "date": "2026-08-06",
+          "pid": 26388,
+          "module": "0x7ffb888d0000",
+          "raw_date": 132788954,
+          "players": {
+            "full_contracts": 11231,
+            "loan_ptr_nonzero": 860,
+            "loan_vtable_confirmed": 0,
+            "contract_ptr_nonzero": 11254,
+            "resolved_club": 0,
+            "team_nonzero": 11254,
+            "ask_set": 0,
+            "coach": 37,
+            "coach_contract_candidate": 23,
+            "uid_mirror_equal": 13343,
+            "nonempty_vectors": 10041,
+            "nonempty_payload_readable": 0,
+            "players": 13361,
+            "clubs": 2000,
+            "manifest_uid_values": 2
+          },
+          "finance": {
+            "nonnull": 2000,
+            "target_first_byte_captured": 0
+          },
+          "sponsorship": {
+            "nonnull": 516,
+            "target_first_byte_captured": 0
+          }
+        },
+        "t30": {
+          "date": "2026-09-13",
+          "pid": 26388,
+          "module": "0x7ffb888d0000",
+          "raw_date": 132779776,
+          "players": {
+            "full_contracts": 11242,
+            "loan_ptr_nonzero": 883,
+            "loan_vtable_confirmed": 0,
+            "contract_ptr_nonzero": 11265,
+            "resolved_club": 0,
+            "team_nonzero": 11265,
+            "ask_set": 0,
+            "coach": 35,
+            "coach_contract_candidate": 23,
+            "uid_mirror_equal": 13339,
+            "nonempty_vectors": 10088,
+            "nonempty_payload_readable": 0,
+            "players": 13363,
+            "clubs": 2000,
+            "manifest_uid_values": 2
+          },
+          "finance": {
+            "nonnull": 2000,
+            "target_first_byte_captured": 0
+          },
+          "sponsorship": {
+            "nonnull": 516,
+            "target_first_byte_captured": 0
+          }
+        }
+      },
+      "intervals": {
+        "t0_t1": {
+          "days": 8,
+          "matched": 13361,
+          "clubs": 2000,
+          "clubs_changed": 34,
+          "club_rows_changed": 106,
+          "candidates": {
+            "same_team_extension_candidate": 106,
+            "permanent_transfer_candidate": 13
+          }
+        },
+        "t0_t30": {
+          "days": 46,
+          "matched": 13357,
+          "clubs": 2000,
+          "clubs_changed": 64,
+          "club_rows_changed": 186,
+          "candidates": {
+            "permanent_transfer_candidate": 65,
+            "same_team_extension_candidate": 210
+          }
+        },
+        "t1_t30": {
+          "days": 38,
+          "matched": 13357,
+          "clubs": 2000,
+          "clubs_changed": 53,
+          "club_rows_changed": 160,
+          "candidates": {
+            "permanent_transfer_candidate": 52,
+            "same_team_extension_candidate": 104
+          }
+        }
+      }
+    },
+    "w4_extensions": {
+      "wage_change_percent": {
+        "n": 160,
+        "minimum": -53.69349503858876,
+        "p10": -30.000087881184637,
+        "median": 39.916744054068,
+        "p90": 190.49358331706793,
+        "maximum": 669.0857142857143,
+        "mean": 69.37940165042842
+      },
+      "old_days_left": {
+        "n": 160,
+        "minimum": 155,
+        "p10": 186.0,
+        "median": 336.0,
+        "p90": 1067.0,
+        "maximum": 1067,
+        "mean": 445.34375
+      },
+      "fixed_raise_absolute_error": {
+        "n": 160,
+        "minimum": 2,
+        "p10": 157.0,
+        "median": 1624.0,
+        "p90": 19218.999999999996,
+        "maximum": 144444,
+        "mean": 6979.675
+      },
+      "down": 29,
+      "flat": 13,
+      "up": 118
+    },
+    "labelled_bid_rounds": 0,
+    "labelled_sanctions": 0,
+    "bid_prediction_error": null,
+    "sanction_prediction_error": null
+  },
+  "checks": {
+    "python_3_14": true,
+    "binary_baseline": true,
+    "unique_primary_tables": true,
+    "instruction_0x15f7950": true,
+    "instruction_0x3e092d6": true,
+    "instruction_0x3e092e3": true,
+    "instruction_0x3e2a42d": true,
+    "instruction_0x3e2a446": true,
+    "instruction_0x3e2a467": true,
+    "instruction_0x3e0eb01": true,
+    "instruction_0x3e0eb12": true,
+    "instruction_0x3e0eb1d": true,
+    "instruction_0x3e10edf": true,
+    "instruction_0x2542143": true,
+    "instruction_0x25721ec": true,
+    "instruction_0x143d057": true,
+    "offer_257_cases": true,
+    "walk_flags_256": true,
+    "walk_reverse_and_identity": true,
+    "ffp_gates": true,
+    "budget_tail_256": true,
+    "clause_minimum_and_gate": true,
+    "squad_demand": true,
+    "budget_sponsor_boundaries": true,
+    "wave4_fm27_same_process": true,
+    "wave4_fm27t0hook10_identities": true,
+    "wave4_fm27t0d243_identities": true,
+    "wave4_fm27hook10d243_identities": true,
+    "wave2_dynamic_same_process": true,
+    "wave2_dynamict0t1_identities": true,
+    "wave2_dynamict0t30_identities": true,
+    "wave2_dynamict1t30_identities": true,
+    "W4_reference_UID_class_wages": true,
+    "W4_endpoint_counts": true,
+    "W4_false_uniform_raise": true,
+    "W2_club_reference": true,
+    "duration": true,
+    "raw_finance_coverage": true,
+    "asking_coverage": true,
+    "report_nonempty": true
+  },
+  "scope": "Offline FM27 rule consumers, arithmetic and endpoint candidates. No observed offer rounds, ledger entries or sanctions.",
+  "binary": {
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size": 406938072,
+    "image_base": "0x180000000"
+  },
+  "capture_sha256": {
+    "captures/wave4_fm27/snap_t0/clubs_sample.bin": "e44d542f595f7e6e83bbd9141833b8022bb62259e46e5f4f1f7466da1f4b304c",
+    "captures/wave4_fm27/snap_t0/clubs_sample.json": "b3492d1f09f2f435672a192d193d22433dc795c52964be7803d17058de977322",
+    "captures/wave4_fm27/snap_t0/players_sample.bin": "5729ffd14d9a449d1ef8ecf94918404b0edba64bc22da066f62e7a23c90699c0",
+    "captures/wave4_fm27/snap_t0/players_sample.json": "2ad96917ba0d3f730310d5e07423e45f87704d1465cc5adb837bed97ed4786f7",
+    "captures/wave4_fm27/snap_t0/singleton_game_ui.bin": "92cab289bae3f0848beee7ea5cf95747b1ffb9ae1de2430ff2a0f3c47d9459b5",
+    "captures/wave4_fm27/snap_t0/singleton_tactics_manager.bin": "429c4d7d37de61e21164d6dea8ad1a5e0f9f7546976e667773fc48630080c6cf",
+    "captures/wave4_fm27/snap_t0/singleton_training_manager.bin": "23f17aaedeed3ecb370b55d1d78d336ad5d75b3dbe938819c2adcfa593a556cc",
+    "captures/wave4_fm27/snap_t0/singleton_retirement_manager.bin": "3fc8578918df27cbc49072c8fbeef935d0aaf2110bc9accdc782e9f947807825",
+    "captures/wave4_fm27/snap_t_hook10/clubs_sample.bin": "2591978e7f5ce0307a67aaac2ed01dd1b9330349d5c40ee97868d2c377bb21b5",
+    "captures/wave4_fm27/snap_t_hook10/clubs_sample.json": "b3492d1f09f2f435672a192d193d22433dc795c52964be7803d17058de977322",
+    "captures/wave4_fm27/snap_t_hook10/players_sample.bin": "598c15c6968243a168f2f899d7002c6ad49e64d7e31747fe3e0bd3277bfa4688",
+    "captures/wave4_fm27/snap_t_hook10/players_sample.json": "eef5c42034fb0f77cd9a75bf9b343d63dec852606ffb1411e1015e202f6becc4",
+    "captures/wave4_fm27/snap_t_hook10/singleton_game_ui.bin": "7908d1f02bf24a3ce558d7bd140ea13167445c30b1e638cc226fa53b87c3e8a6",
+    "captures/wave4_fm27/snap_t_hook10/singleton_tactics_manager.bin": "3bb60fc4218358ab6a1a42198fb6e131a8f43d18dd103966c17b2dd1ff71b66e",
+    "captures/wave4_fm27/snap_t_hook10/singleton_training_manager.bin": "8526215754d19d9867d02bdde66adf0f48502aa44344883f623ede35dba57d03",
+    "captures/wave4_fm27/snap_t_hook10/singleton_retirement_manager.bin": "fa51c359f7cea5e449f32bd8f83e389831473e5976077b2cd03c2c860325cbe0",
+    "captures/wave4_fm27/snap_t_d243/clubs_sample.bin": "44e39a0e58ca557b78bca9c8207a24e3a3c63d94137ff3273e084ad4519cae63",
+    "captures/wave4_fm27/snap_t_d243/clubs_sample.json": "b3492d1f09f2f435672a192d193d22433dc795c52964be7803d17058de977322",
+    "captures/wave4_fm27/snap_t_d243/players_sample.bin": "cee88acb1c2a5d801e053f630221dc7fd98f1eb7f20ae8fa1d3ad1b7d7da0825",
+    "captures/wave4_fm27/snap_t_d243/players_sample.json": "38ac7201530d09d01c364ebf36555a592fed93b0e3396b8bbdec9ed8af5ec7d6",
+    "captures/wave4_fm27/snap_t_d243/singleton_game_ui.bin": "526c1911a69ab35d5b75506b86fc834dea1ad3aa99310d2cd5e2a1225f2a4c45",
+    "captures/wave4_fm27/snap_t_d243/singleton_tactics_manager.bin": "2a011ce69e442135986a7f369ebf9b4bef0d32d0b8abd0e8da999ece51922f43",
+    "captures/wave4_fm27/snap_t_d243/singleton_training_manager.bin": "d537bf55695da9db8277f7e1edfc41265aa3e5eb504738501f8f7194843bb5df",
+    "captures/wave4_fm27/snap_t_d243/singleton_retirement_manager.bin": "2084c1684db4cbaa21b836c1c27337367da341c5a14beda0b367b454c4852c38",
+    "captures/wave2_dynamic/clean_snap_t0/clubs_sample.bin": "38c046bb03f27ede092e4394f6fe9df3197f4e8e8538513f0687ca4133f5f673",
+    "captures/wave2_dynamic/clean_snap_t0/clubs_sample.json": "8f0fc3dd897560cab412a0a478a1fb0f5f5439c43b0e6ee834c56e67cf82a918",
+    "captures/wave2_dynamic/clean_snap_t0/players_sample.bin": "ad502d445aa0157aeed557f7a04aa5620e8d4bcde60acd64ba7ab2b5398f0a57",
+    "captures/wave2_dynamic/clean_snap_t0/players_sample.json": "f8f97ed3a9886a411f8c7953efa2a43cc4c3e65374b986db872a21f77a2d26c3",
+    "captures/wave2_dynamic/clean_snap_t0/singleton_game_ui.bin": "ea555097add01321730d0c3d5a0de58ba08a37d56121dfdbad6c096a10724aec",
+    "captures/wave2_dynamic/clean_snap_t0/singleton_tactics_manager.bin": "3938cea55185014c01455e49a2e6458e8e4b5a06d0731b6cc8025f2f62ec0da4",
+    "captures/wave2_dynamic/clean_snap_t0/singleton_training_manager.bin": "020e48919f426113fb3eb452f6d73d44afc4648914037c4fc5dda32c83fdc9e3",
+    "captures/wave2_dynamic/clean_snap_t0/singleton_retirement_manager.bin": "a7a731921c3d0f637015f42f0a06ea656290cdc06b7c9edca0ff5670cc62617f",
+    "captures/wave2_dynamic/clean_snap_t1/clubs_sample.bin": "08b2bc8b7c88dac83b7e729d0bda7c7290943f71d7e994423634a4faed2ed981",
+    "captures/wave2_dynamic/clean_snap_t1/clubs_sample.json": "8f0fc3dd897560cab412a0a478a1fb0f5f5439c43b0e6ee834c56e67cf82a918",
+    "captures/wave2_dynamic/clean_snap_t1/players_sample.bin": "17328287b8ecd2800e9e42b70b5264e59b0a8c2e4206844d062f22adbf05fc6d",
+    "captures/wave2_dynamic/clean_snap_t1/players_sample.json": "7b503342de69c724be9fb2d260c15d11b4f879cc684f0c708f9b087544a8ca1f",
+    "captures/wave2_dynamic/clean_snap_t1/singleton_game_ui.bin": "28a6e4e60680c76fc003a5592c7729e063b068f854096c0fc772104a377e9f6f",
+    "captures/wave2_dynamic/clean_snap_t1/singleton_tactics_manager.bin": "f8be66174e5bdd00eef612d285611fe0332e94a209a34dce86e5d17624c3bcd8",
+    "captures/wave2_dynamic/clean_snap_t1/singleton_training_manager.bin": "dedba79a71381488822af212a878d04d5c4e7cdb5a0463c8a4ca709e640e1eb6",
+    "captures/wave2_dynamic/clean_snap_t1/singleton_retirement_manager.bin": "2d30697ae8ccbd3c5917cb9b1ddadcc9ca8eabcc272ea549f343579a60f48be7",
+    "captures/wave2_dynamic/clean_snap_t30/clubs_sample.bin": "9e7baf8deccdd90295148be71db290ab385ff7be601282c8feb0d30371e9e4f8",
+    "captures/wave2_dynamic/clean_snap_t30/clubs_sample.json": "8f0fc3dd897560cab412a0a478a1fb0f5f5439c43b0e6ee834c56e67cf82a918",
+    "captures/wave2_dynamic/clean_snap_t30/players_sample.bin": "4d2ce584ddabe421bee6648404ec94c855a49753d8030b5788511b09f83c30fb",
+    "captures/wave2_dynamic/clean_snap_t30/players_sample.json": "f0124e4227b4700a1293a33f05e1671d85a15d8695971509ddf259e2adb3a84b",
+    "captures/wave2_dynamic/clean_snap_t30/singleton_game_ui.bin": "ae81e74bae1c18b0de2f8e7495d5ef71ce34b76f50ef036ddbff17f4f122a462",
+    "captures/wave2_dynamic/clean_snap_t30/singleton_tactics_manager.bin": "00ac9fdf09fe50133d895a02f682e4bdc5cb30c5e5460a4f69b13a5729f58514",
+    "captures/wave2_dynamic/clean_snap_t30/singleton_training_manager.bin": "709cfd78df113a2150bee6304627b5658f9b666ebb3678322e2c8d651aaf0404",
+    "captures/wave2_dynamic/clean_snap_t30/singleton_retirement_manager.bin": "e8d9f434cb3facd83777021ce082148eb13bcb370f50bf48ad530a4f18de3017"
+  }
+}

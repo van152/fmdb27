@@ -1,0 +1,369 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "native_paired_match_events": 0,
+    "pcg_integer_coordinate_vectors": 512,
+    "candidate_score_vectors": 10,
+    "candidate_instruction_replays": 4096,
+    "candidate_f32_mismatches": 0,
+    "official_mask_vectors": 8
+  },
+  "checks": {
+    "python_3_14": true,
+    "truth_table_build": true,
+    "bytes_4874650": true,
+    "bytes_3195a20": true,
+    "bytes_477a818": true,
+    "bytes_48c0fc6": true,
+    "bytes_486813d": true,
+    "bytes_7da0a0": true,
+    "boundaries_4874650": true,
+    "boundaries_3195a20": true,
+    "boundaries_477a818": true,
+    "boundaries_48c0fc6": true,
+    "boundaries_486813d": true,
+    "boundaries_7da0a0": true,
+    "boundaries_1daadac": true,
+    "boundaries_1daaffa": true,
+    "boundaries_477a8ec": true,
+    "boundaries_477a9f5": true,
+    "boundaries_4866756": true,
+    "boundaries_4868c69": true,
+    "boundaries_486c9e0": true,
+    "boundaries_486fb2d": true,
+    "boundaries_4866990": true,
+    "boundaries_489e41f": true,
+    "boundaries_489ec71": true,
+    "boundaries_1873444": true,
+    "boundaries_47e32ee": true,
+    "boundaries_47e3a5e": true,
+    "action_13": true,
+    "action_14": true,
+    "action_15": true,
+    "action_16": true,
+    "action_17": true,
+    "action_18": true,
+    "action_19": true,
+    "action_2d": true,
+    "action_1c": true,
+    "action_1d": true,
+    "action_1e": true,
+    "action_1f": true,
+    "action_20": true,
+    "action_2a": true,
+    "action_2b": true,
+    "call_48681c9": true,
+    "call_4868c7a": true,
+    "call_486699e": true,
+    "call_4874927": true,
+    "call_4766c81": true,
+    "call_4767356": true,
+    "call_476ed9d": true,
+    "call_4770b8e": true,
+    "call_48b6ac4": true,
+    "call_48d74bf": true,
+    "call_4908aad": true,
+    "call_490a3cb": true,
+    "call_187344c": true,
+    "rip_4874731": true,
+    "rip_48747b7": true,
+    "rip_4874853": true,
+    "rip_48748c0": true,
+    "rip_48748f7": true,
+    "rip_4874941": true,
+    "rip_477a82f": true,
+    "rip_477a843": true,
+    "rip_477a854": true,
+    "rip_477a8be": true,
+    "rip_477a8d1": true,
+    "rip_477a9b3": true,
+    "rip_477a9bb": true,
+    "rip_48c0fcf": true,
+    "rip_48c0fdf": true,
+    "literal_height_operands": true,
+    "pcg_reference": true,
+    "gk_equal_118": true,
+    "gk_117": true,
+    "projection": true,
+    "component_saturation": true,
+    "xy_only": true,
+    "score_vector_0": true,
+    "score_vector_1": true,
+    "score_vector_2": true,
+    "score_vector_3": true,
+    "score_vector_4": true,
+    "score_vector_5": true,
+    "score_vector_6": true,
+    "score_vector_7": true,
+    "score_vector_8": true,
+    "score_vector_9": true,
+    "score_against_decoded_instructions": true,
+    "rank_ties_unordered": true,
+    "rank_cutoff": true,
+    "official_threshold_vectors": true,
+    "report_present": true
+  },
+  "scope": {
+    "region": [
+      "0x4700000",
+      "0x49b0000"
+    ],
+    "end_exclusive": true,
+    "build": 26797085,
+    "action_outcomes": {
+      "gk_save_rush": false,
+      "pass_selection_and_error": false,
+      "dribble_tackle_intercept": false,
+      "foul_card": false
+    },
+    "evidence": "static code and synthetic branch vectors",
+    "disassembly": "instructions.txt",
+    "instruction_sha256": "a266fddad143d4927e8e64a9d0f8ef7c94949d058a327c4485c47bdd9fdbde06",
+    "report_sha256": "266decf715ff7fe76d6031e65e7270e38b7aa140830f615e515c296565d0bc58"
+  },
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size": 406938072,
+    "image_base": "0x180000000",
+    "timestamp": "0x6aff57a2",
+    "size_of_image": "0x1849a000"
+  },
+  "action_table": {
+    "0x13": {
+      "lea": "0x7da3eb",
+      "literal": "0x4ca59d9",
+      "name": "GK_SAVE_CATCH"
+    },
+    "0x14": {
+      "lea": "0x7da389",
+      "literal": "0x4ca59e7",
+      "name": "GK_SAVE_CATCH_DIVE"
+    },
+    "0x15": {
+      "lea": "0x7da1a5",
+      "literal": "0x4ca59fa",
+      "name": "GK_SAVE_PARRY"
+    },
+    "0x16": {
+      "lea": "0x7da3d0",
+      "literal": "0x4ca5a08",
+      "name": "GK_SAVE_PARRY_DIVE"
+    },
+    "0x17": {
+      "lea": "0x7da4e5",
+      "literal": "0x4ca5a1b",
+      "name": "GK_SAVE_SPREAD"
+    },
+    "0x18": {
+      "lea": "0x7da46d",
+      "literal": "0x4ca5a2a",
+      "name": "GK_SAVE_KBLOCK"
+    },
+    "0x19": {
+      "lea": "0x7da401",
+      "literal": "0x4ca5a39",
+      "name": "GK_SAVE_BEATEN"
+    },
+    "0x2d": {
+      "lea": "0x7da4c1",
+      "literal": "0x4ca5b8a",
+      "name": "GK_SAVE_STRETCH"
+    },
+    "0x1c": {
+      "lea": "0x7da4f1",
+      "literal": "0x4ca5a5d",
+      "name": "TACKLE_STANDING"
+    },
+    "0x1d": {
+      "lea": "0x7da338",
+      "literal": "0x4ca5a6d",
+      "name": "TACKLE_SLIDING"
+    },
+    "0x1e": {
+      "lea": "0x7da36e",
+      "literal": "0x4ca5a7c",
+      "name": "TACKLE_TWO_FOOTED_LUNGE"
+    },
+    "0x1f": {
+      "lea": "0x7da485",
+      "literal": "0x4ca5a94",
+      "name": "TACKLE_SHIRT_PULL"
+    },
+    "0x20": {
+      "lea": "0x7da4b5",
+      "literal": "0x4ca5aa6",
+      "name": "TACKLE_PUSH_OPPONENT"
+    },
+    "0x2a": {
+      "lea": "0x7da4d9",
+      "literal": "0x4ca5b45",
+      "name": "REFEREE_GIVE_CARD"
+    },
+    "0x2b": {
+      "lea": "0x7da0f3",
+      "literal": "0x4ca5b57",
+      "name": "REFEREE_GIVE_CARD_QUICK"
+    }
+  },
+  "height_search": [
+    {
+      "operand_at": "0x4707260",
+      "instruction": null
+    },
+    {
+      "operand_at": "0x474018e",
+      "instruction": [
+        "0x474018c",
+        "jne",
+        "0x47403c0"
+      ]
+    },
+    {
+      "operand_at": "0x475bc14",
+      "instruction": [
+        "0x475bc12",
+        "jne",
+        "0x475be46"
+      ]
+    },
+    {
+      "operand_at": "0x476e286",
+      "instruction": [
+        "0x476e284",
+        "jg",
+        "0x476e4b8"
+      ]
+    },
+    {
+      "operand_at": "0x47bb0f0",
+      "instruction": [
+        "0x47bb0ee",
+        "je",
+        "0x47bb322"
+      ]
+    },
+    {
+      "operand_at": "0x47c26f2",
+      "instruction": [
+        "0x47c26f0",
+        "jne",
+        "0x47c2924"
+      ]
+    },
+    {
+      "operand_at": "0x47e32f2",
+      "instruction": [
+        "0x47e32ee",
+        "mov",
+        "word ptr [rsp + 0x22e], 0"
+      ]
+    },
+    {
+      "operand_at": "0x47e3a62",
+      "instruction": [
+        "0x47e3a5e",
+        "movups",
+        "xmm0, xmmword ptr [rsp + 0x22e]"
+      ]
+    },
+    {
+      "operand_at": "0x47fac5c",
+      "instruction": [
+        "0x47fac5a",
+        "je",
+        "0x47fae8e"
+      ]
+    },
+    {
+      "operand_at": "0x47fe272",
+      "instruction": [
+        "0x47fe270",
+        "je",
+        "0x47fe4a4"
+      ]
+    },
+    {
+      "operand_at": "0x481996f",
+      "instruction": [
+        "0x481996d",
+        "jae",
+        "0x4819ba1"
+      ]
+    },
+    {
+      "operand_at": "0x48296a9",
+      "instruction": [
+        "0x48296a7",
+        "jne",
+        "0x48298db"
+      ]
+    },
+    {
+      "operand_at": "0x484f98c",
+      "instruction": [
+        "0x484f98a",
+        "jne",
+        "0x484fbbe"
+      ]
+    },
+    {
+      "operand_at": "0x485a352",
+      "instruction": [
+        "0x485a350",
+        "je",
+        "0x485a584"
+      ]
+    },
+    {
+      "operand_at": "0x485e668",
+      "instruction": [
+        "0x485e666",
+        "jg",
+        "0x485e89a"
+      ]
+    },
+    {
+      "operand_at": "0x4898045",
+      "instruction": [
+        "0x4898043",
+        "jne",
+        "0x4898277"
+      ]
+    },
+    {
+      "operand_at": "0x48b1f35",
+      "instruction": [
+        "0x48b1f33",
+        "je",
+        "0x48b2167"
+      ]
+    },
+    {
+      "operand_at": "0x48d23d9",
+      "instruction": [
+        "0x48d23d7",
+        "je",
+        "0x48d260b"
+      ]
+    },
+    {
+      "operand_at": "0x4965897",
+      "instruction": [
+        "0x4965895",
+        "jne",
+        "0x4965ac9"
+      ]
+    },
+    {
+      "operand_at": "0x4993b53",
+      "instruction": [
+        "0x4993b51",
+        "jb",
+        "0x4993d85"
+      ]
+    }
+  ]
+}

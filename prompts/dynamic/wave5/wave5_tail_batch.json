@@ -1,0 +1,14 @@
+[
+  {
+    "track": "w5_11_fm24_vs_fm27_valuation_newgen_injuries_diff",
+    "model": "gpt-6.2-astra:xhigh@CH-A",
+    "tag": "astra_xhigh",
+    "runner": "pi"
+  },
+  {
+    "track": "w5_21_fm27_fm24_db_enums_and_constants_catalog",
+    "model": "gpt-6.2-sol:xhigh@CH-A",
+    "tag": "sol_xhigh",
+    "runner": "pi"
+  }
+]

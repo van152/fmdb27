@@ -1,0 +1,203 @@
+{
+ "all_pass": true,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": false,
+ "exact_engine_note": "fail-closed: 0x166E970 remainder stages need live context objects absent from snapshots: league ladder [league+0x1A8], subobjA vt+0x130 lookup (0xFDEC60->0x245D3B0), singleton globals, team/league virtuals (+0x88/+0x120/+0x348-contexts), contract clause vectors, helpers 0x1687620/0x1688520/0x16881D0/0x16880C0/0x16A4460/0x1686290/0x1686560 internals, and 0x16AA690 league-id gates (0x1FBC1/0x59B). Player-side recovered branches are exact; full native replay is not closed.",
+ "samples": {
+  "players_clean_snap_t0": 13362,
+  "players_clean_snap_t1": 13361,
+  "players_clean_snap_t30": 13363,
+  "players_snap_t0": 13362,
+  "players_snap_t_hook10": 13361,
+  "players_snap_t_d243": 13360,
+  "ordinary_w4d243": 9803,
+  "sentinel300_w4d243": 1029,
+  "sentinel_neg1_w4d243": 66,
+  "zero_w4d243": 2462,
+  "callers_166e970": 114
+ },
+ "checks": [
+  {
+   "name": "function_bounds",
+   "pass": true,
+   "detail": "110720=0x110720..0x110b0b; 166E970=0x166e970..0x16721ed; 16721F0=0x16721f0..0x1672f4e; 1685FB0=0x1685fb0..0x168628f; 1686290=0x1686290..0x168655f; 1686560=0x1686560..0x1686a4d; 1687620=0x1687620..0x16880b9; 16881D0=0x16881d0..0x1688511; 1688520=0x1688520..0x16889fa; 16A4460=0x16a4460..0x16a51a6; 16AA690=0x16aa690..0x16aa8c4",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "artifact_static_dumps",
+   "pass": true,
+   "detail": "static/*.asm files=12",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "rep_table_bytes",
+   "pass": true,
+   "detail": "@0x4E8A06C first=10 last=100000000 n=21",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "float_stages_match",
+   "pass": true,
+   "detail": "rederived=142 reimpl=142 unique_values=50",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "diag_events_match",
+   "pass": true,
+   "detail": "events=37 codes=[1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 25, 27, 28, 29, 30, 31, 32, 34, 37, 38, 39, 40, 41, 42, 43, 44, 45]",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "player_reads_match",
+   "pass": true,
+   "detail": "anchors=20",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "sentinel_300m_imm_census",
+   "pass": true,
+   "detail": "refs=20 addrs=['0x166f03b', '0x166f049', '0x16704f0', '0x16704ff', '0x167068a', '0x167068f']...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "sentinel_minus1_absent_in_engine",
+   "pass": true,
+   "detail": "reg=-1 movs=0 (all -1 imms are [rsp] diag out-params)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "sentinel_minus1_writer_bytes",
+   "pass": true,
+   "detail": "{'0xee72e6': 'c78534020000ffffffff', '0x18d9733': '41c78634020000ffffffff', '0x316b7da': 'c78634020000ffffffff'}",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "caller_census_114",
+   "pass": true,
+   "detail": "total=114 r8d=-1-in-window=101",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "descriptor_offsets",
+   "pass": true,
+   "detail": "normal=(640, 680) hybrid=(888, 928)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "vtable_pos0_getter",
+   "pass": true,
+   "detail": "vt+0x348 -> 0x16b2330: movzx eax, byte ptr [rcx + 0x150]",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "subobjA_lookup_slot",
+   "pass": true,
+   "detail": "subobjA vt 0x4E89908 +0x130 -> 0xfdec60",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "lookup_descriptor",
+   "pass": true,
+   "detail": "@0x4C58BBC dword=0x76c0001",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "reimpl_anchor_values",
+   "pass": true,
+   "detail": "quote/mask/cap/expiry/sentinel300 edge cases",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "snapshots_count",
+   "pass": true,
+   "detail": "d243 n=13360 300M=1029 -1=66 zero=2462 ordinary=9803",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "intervals_recomputed",
+   "pass": true,
+   "detail": "W2_8d_t0_t1 changed=5601 up=882 down=4719; W2_46d_t0_t30 changed=7362 up=2135 down=5227; W4_16d_t0_hook10 changed=6138 up=1319 down=4819; W4_33d_t0_d243 changed=6933 up=1911 down=5022",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "static_quote_metrics",
+   "pass": true,
+   "detail": "1685FB0 DL0 mask0 ordinary test R2=0.4630 MAE=4666068 MdAPE=0.7974 exact=0.000102",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "empirical_gbm_metrics",
+   "pass": true,
+   "detail": "logGBM(train W2t30->test W4d243) R2=0.8823 MAE=2117200 MdAPE=0.2966",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "persistence_baseline",
+   "pass": true,
+   "detail": "hold t0->d243 all R2=0.8612 MAE=3260444; ordinary R2=0.4427",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "ratio_age_expiry_gradient",
+   "pass": true,
+   "detail": "age med ratio [2.109, 1.634, 1.408, 0.754, 0.652, 0.366]; expiry [0.102, 0.507, 0.861, 1.932]",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "sentinel_minus1_rule",
+   "pass": true,
+   "detail": "train(W2t30) P=0.9851 R=1.0000 tp/fp/fn=66/1/0; test(W4d243) P=0.9851 R=1.0000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "sentinel_300m_classifier",
+   "pass": true,
+   "detail": "OOF-tuned th=0.12 (trainF1=0.885); test P=0.9692 R=0.9786 tp/fp/fn=1007/32/22",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "wave1_corpus_counts",
+   "pass": true,
+   "detail": "corpus n=12815 300M=0 -1=0 zero=0 (different save, pre-writers)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "binary_fm27_baseline",
+   "pass": true,
+   "detail": "size=406938072 sha256=4781439443abfb4b...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "binary_fm24_baseline",
+   "pass": true,
+   "detail": "size=491339776 sha256=e1059eee82fa7832...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "artifact_REPORT.md",
+   "pass": true,
+   "detail": "size=22986",
+   "evidence": "[L3-静态反汇编确认]"
+  }
+ ],
+ "scope": "W5-18 FM27 0x166E970+0x1685FB0 static branch decomposition + 13360-player multi-snapshot (8d/16d/33d/46d) empirical closure; evidence tags per claim; unobserved factors fail-closed",
+ "binary": {
+  "fm27": {
+   "path": "bin/game_plugin.dll",
+   "size": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "imagebase": "0x180000000"
+  },
+  "fm24": {
+   "path": "bin/fm24/fm.exe",
+   "size": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "imagebase": "0x140000000"
+  }
+ },
+ "track": "W5-18",
+ "passed": 27,
+ "checks_total": 27,
+ "fit_metrics_ref": "fit_metrics.json",
+ "static_dumps_ref": "static/"
+}

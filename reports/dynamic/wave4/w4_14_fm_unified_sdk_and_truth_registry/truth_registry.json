@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "scope_note": "Evidence index for conclusions actually reviewed in this workspace. Not an exhaustive T01-T37 ledger: uninspected legacy claims are omitted, not guessed.",
+  "evidence_levels": ["L4-真机动态实锤", "L3-静态反汇编确认", "已证伪旧结论", "待进一步动态验证"],
+  "confirmed": [
+    {"id":"FM27_CA_14x54", "level":"L4-真机动态实锤", "claim":"FM27 CA/RCA reimplementation matches 1540 native matrix rows and 2000 independent player oracles; MAE 0 in source verification.", "source":"wave2/w2_d4_native_14x54_ca_matrix_closure/verification.json", "implementation":"fm_truth_sdk/ca_engine.py"},
+    {"id":"FULL_CONTRACT_LAYOUT", "level":"L4-真机动态实锤", "claim":"9889 sampled 200-byte contract objects; source parser reports common vtable and contract fields. Clause vectors are pointer vectors, not established inline 8-byte clause records.", "source":"wave1/w1_05_contract_agent_closure/reimpl_contract_negotiation_v2.py"},
+    {"id":"SCOUTING_BRANCHES", "level":"L3-静态反汇编确认", "claim":"Star rating conversion, PA aging branch, knowledge thresholds, JPA/JPP stages are instruction-limited implementations; UI presentation mapping remains unresolved.", "source":"wave1/w1_06_star_rating_scouting_closure/reimpl_star_rating_v2.py"},
+    {"id":"MOMENTUM_FORMULA", "level":"L3-静态反汇编确认", "claim":"Momentum output is zero for zero total, otherwise 2A/(A+B)-1.", "source":"wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md"},
+    {"id":"PCG_STATE_UPDATE", "level":"L3-静态反汇编确认", "claim":"Observed PCG-type state update S'=(S*0x5851F42D4C957F2D+inc) mod 2^64; not a complete model of all random call sites.", "source":"wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md"},
+    {"id":"PLAYER_MARKET_OFFSET", "level":"L4-真机动态实锤", "claim":"Player-record +0x1F4..+0x1FC are nine signed training accumulator bytes; +0x234 is the distinct market-value field.", "source":"W4-14 task input; field boundary encoded without claiming market-value semantic width beyond raw u32."},
+    {"id":"MEDICAL_LIMIT", "level":"L3-静态反汇编确认", "claim":"Medical helpers copied only for instruction-limited score/duration fragments; full injury probability and daily state machine are unresolved.", "source":"wave1/w1_08_medical_roi_closure/reimpl_medical_v2.py"}
+  ],
+  "falsified": [
+    {"id":"WAGE_CAP_DECIMAL", "level":"已证伪旧结论", "old":"0x1DCD6500 was interpreted as 30,000,000", "correction":"0x1DCD6500 = 500,000,000 decimal", "evidence":"wave1/w1_05_contract_agent_closure/reimpl_contract_negotiation_v2.py: cap comment and disassembly RVA 0x24136A0"},
+    {"id":"MOMENTUM_ENTRY_0x34B0E0", "level":"已证伪旧结论", "old":"0x34B0E0 was treated as momentum accumulation loop", "correction":"RTTI identifies DB_SUMMARY_NATION_UI_HANDLER; no direct E8/E9 caller in audited main-code scan", "evidence":"wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md"},
+    {"id":"CONTRACT_T29_INLINE_CLAUSES", "level":"已证伪旧结论", "old":"T29 clause layout assumed inline", "correction":"observed contract object has vector headers at +0x68/+0x80; clause element semantics not fully established", "evidence":"wave1/w1_05_contract_agent_closure/reimpl_contract_negotiation_v2.py"},
+    {"id":"PCG_ZERO_HIT", "level":"已证伪旧结论", "old":"zero or inaccurate multiplier search hits treated as evidence of no generator", "correction":"byte-pattern counts and instruction-boundary-validated sites are distinct; audited W3 report locates PCG-type sites", "evidence":"wave3/w3_a5_momentum_prng_referee_qme_truth/momentum_prng_qme_audit.json"}
+  ],
+  "unresolved": [
+    {"id":"OI_CONSTANT_TABLES", "level":"待进一步动态验证", "claim":"No normalized four-OI constants table was independently located for this SDK delivery."},
+    {"id":"FM24_CA_ENGINE_PARITY", "level":"待进一步动态验证", "claim":"FM24 capture is present, but provided JSON is not demonstrated to be directly comparable as per-player raw CA oracle input; no parity claim made."},
+    {"id":"CLUB_TEAM_CHAIN", "level":"待进一步动态验证", "claim":"Task identifies club+0x18 to team+0xA8; current helper reads only the first raw pointer and does not dereference another process object."},
+    {"id":"T01_T37_COMPLETE_LEDGER", "level":"待进一步动态验证", "claim":"A complete individually evidenced ledger of all T01-T37 rulings was not assembled; omitted items remain unclassified."}
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "evidence": "[L4-动态实机闭环] descriptive statistics from captured real staff/player corpus; [L3-静态反汇编确认] helper formula provenance inherited from T37 static report, not a complete native model",
+  "samples": {
+    "staff": 3000,
+    "players": 12815,
+    "player_objects_with_status_ptr": 1388,
+    "player_objects_with_fam_ptr": 1393
+  },
+  "staff_score": {
+    "n": 3000,
+    "min": 2,
+    "p25": 9.0,
+    "median": 12.0,
+    "p75": 15.0,
+    "max": 70,
+    "mean": 13.033666666666667
+  },
+  "local_100_minus_score": {
+    "n": 3000,
+    "min": 30,
+    "p25": 85.0,
+    "median": 88.0,
+    "p75": 91.0,
+    "max": 98,
+    "mean": 86.96633333333334
+  },
+  "sports_science_selector_score": {
+    "n": 3000,
+    "min": 0,
+    "p25": 18.0,
+    "median": 27.0,
+    "p75": 37.0,
+    "max": 85,
+    "mean": 27.405333333333335
+  },
+  "cohort_comparisons": {
+    "physio_raw_ge_80": {
+      "n": 46,
+      "mean_score": 49.130434782608695
+    },
+    "physio_raw_le_40": {
+      "n": 2872,
+      "mean_score": 11.98433147632312
+    },
+    "ca_ge_150_physio_ge_60": {
+      "n": 6,
+      "mean_score": 67.5
+    },
+    "ca_le_80_physio_ge_60": {
+      "n": 5,
+      "mean_score": 22.4
+    }
+  },
+  "injury_pools": [
+    {
+      "pool_name": "PLAYER_AND_MATCH_INJURY",
+      "rva": "0x588b1c8",
+      "used": 129,
+      "capacity": null,
+      "slot_size": 3786565568,
+      "hdr_hex": "9d02008000000000a067b2e181000000c067b2e181000000e067b2e181000000a067b2e181000000c067b2e181000000e067b2e18100000068f42d8ffb7f00006672616370736572"
+    },
+    {
+      "pool_name": "PLAYER_INJURY",
+      "rva": "0x5882198",
+      "used": 130,
+      "capacity": null,
+      "slot_size": 4210030544,
+      "hdr_hex": "4702008000000000a02588fa820000000010000000000000c0f7effa82000000d0f7effa82000000d0f7effa8200000010e088fa8200000000010000390100007800000039010000"
+    }
+  ],
+  "verification": {
+    "formula_domain_cases": 20557,
+    "fail_closed_checks": true,
+    "player_injury_rate": null,
+    "mae": null,
+    "reason": "snapshot rows contain no documented injury pointer field; live injury pool headers report used counts, not per-player linked records or outcomes",
+    "helper_tests_passed": true
+  },
+  "roi_20_vs_10": {
+    "value": null,
+    "reason": "no observed 20/10 staff club rosters or outcome pairs; arithmetic headcount scaling is not evidence of injury reduction"
+  }
+}

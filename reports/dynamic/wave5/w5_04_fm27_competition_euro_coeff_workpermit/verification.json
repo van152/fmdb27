@@ -1,0 +1,57 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "code_sites": 19,
+    "scenario_seasons": 7,
+    "season_abs_errors": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "scenario_permit_cases": 7,
+    "permit_mismatches": 0,
+    "paired_engine_samples": 0,
+    "engine_error_distribution": null
+  },
+  "checks": {
+    "python_314": true,
+    "binary_identity": true,
+    "coefficient_points_for_win": true,
+    "coefficient_points_for_draw": true,
+    "coefficient_points_for_stage_achievement": true,
+    "number_of_years_for_coefficients": true,
+    "prize_money": true,
+    "match_tv_money": true,
+    "gate_receipts": true,
+    "parachute_money": true,
+    "parachute_money_list": true,
+    "work_permit_appeal_flags": true,
+    "five_year_coefficient": true,
+    "five_year_coefficient_then_recent_coefficients": true,
+    "seven_year_coefficient": true,
+    "multi_year_coefficient": true,
+    "multi_year_coefficient_then_recent_coefficients": true,
+    "NATION_COMPETITION_REPUTATION_OVERRIDE": true,
+    "sicomps::ACTUAL_COMP::add_prize_money": true,
+    "work_permit_points.csv": true,
+    "work_permit_renewal.csv": true,
+    "seven_synthetic_seasons": true,
+    "permit_boundaries": true,
+    "homegrown_players_15_21_from_club": true,
+    "homegrown_players_15_21_from_nation": true,
+    "nonempty_artifacts": true
+  },
+  "scope": "Static registrations, mode comparisons, named references and synthetic fixtures. Full engine formulas unresolved.",
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "size": 406938072,
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "image_base": "0x180000000"
+  }
+}

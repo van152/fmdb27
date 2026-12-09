@@ -1,0 +1,122 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "air_density": {
+      "n": 1269,
+      "zero": 0,
+      "mean": 5.260871986132645e-08,
+      "p50": 4.8169138011644463e-08,
+      "p95": 1.3860427383605156e-07,
+      "max": 2.3415287975225851e-07
+    },
+    "quadratic": {
+      "n": 2564,
+      "zero": 2431,
+      "mean": 3.998439510152778e-09,
+      "p50": 0.0,
+      "p95": 2.220446049250313e-16,
+      "max": 3.178914393942023e-07
+    },
+    "planar_distance": {
+      "n": 625,
+      "zero": 85,
+      "mean": 1.0163479309085232e-06,
+      "p50": 7.043767595860118e-07,
+      "p95": 3.027870832283952e-06,
+      "max": 7.591450014388101e-06
+    },
+    "goalkeeper_words": 131072,
+    "goalkeeper_disagreements": {
+      "7249": 0,
+      "7250": 32768
+    },
+    "paired_native_actions": 0,
+    "native_error_distribution": null,
+    "aligned_sites": 58
+  },
+  "checks": {
+    "bounded_pe_identity": true,
+    "selected_instruction_bytes": true,
+    "aligned_anchors": true,
+    "rip_targets": true,
+    "fm24_exact_coefficients_absent": true,
+    "pitch_values": true,
+    "paired_windows": true,
+    "numeric_replay": true,
+    "signed_gate": true,
+    "report_nonempty": true
+  },
+  "missing_anchors": {
+    "24": [],
+    "27": []
+  },
+  "scope": {
+    "addresses": "PE RVA",
+    "native_error_distribution": null,
+    "open": [
+      "FM24 air density and fixed cadence",
+      "native shot accuracy and xG",
+      "save outcome",
+      "paired rules decisions",
+      "paired team tactics effects"
+    ]
+  },
+  "binary": {
+    "24": {
+      "path": "bin/fm24/fm.exe",
+      "size": 491339776,
+      "image_base": "0x140000000",
+      "full_sha256_truth_table": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+      "full_sha256_recomputed": null,
+      "code_sha256": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03",
+      "code_sha256_expected": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03",
+      "comparative_data_sha256": "71c2fe7aa85f71aa28fc6aaae14f29bb92e0fc0d0df0dc213f3e4fc255b44e01",
+      "exception_directory_sha256": "3c54bde55a769ce3fbb0b0cbd0b744dad4cb858a73f371c6d57494c817c399fd",
+      "exception_directory": [
+        "0x1d61b000",
+        2014392
+      ],
+      "functions": 151244,
+      "sections": {
+        ".sdata": [
+          "0x1000",
+          89644544
+        ],
+        ".idata": [
+          "0x557f000",
+          13518848
+        ]
+      }
+    },
+    "27": {
+      "path": "bin/game_plugin.dll",
+      "size": 406938072,
+      "image_base": "0x180000000",
+      "full_sha256_truth_table": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "full_sha256_recomputed": null,
+      "code_sha256": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b",
+      "code_sha256_expected": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b",
+      "comparative_data_sha256": "01190e5789242a60135c5109b50afabde9a202b2407912a9b3a1e53a7f21fad6",
+      "exception_directory_sha256": "cb16169a149dec08311892638264c5bc3201ea5f716b5fc2a453fbdb68c7a78a",
+      "exception_directory": [
+        "0x18176000",
+        1738512
+      ],
+      "functions": 138988,
+      "sections": {
+        ".xtext": [
+          "0x1000",
+          79908864
+        ],
+        ".text": [
+          "0x4c36000",
+          12263424
+        ]
+      }
+    }
+  },
+  "report_sha256": "00c5fafbd13daf579a10886f2b0c6b38ccbfd2f7f08f2ae6ca1452bd83e0cec9",
+  "evidence_sha256": "225e496449fa40d87245cdf3186e0d00093b024409d554281693e3a768d6a8a0"
+}

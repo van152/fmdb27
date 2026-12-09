@@ -1,0 +1,308 @@
+{
+  "task": "W2-D1 multiday dynamic anatomy",
+  "all_pass": true,
+  "checks_passed": 28,
+  "checks_total": 28,
+  "checks": [
+    {
+      "name": "snap_counts_and_matching",
+      "pass": true,
+      "detail": "t0/t1/t30 lists=13362/13361/13363; shift0=13324/13324/13328; leg1 clean=13316; common3 clean=13314; perturbed in all snaps=8",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "elapsed_days_are_8_and_46_not_7_and_30",
+      "pass": true,
+      "detail": "decoded 2026-d210 -> 2026-d218 -> 2026-d256; elapsed leg1=8d full=46d (filenames say 7day/30day; meta strings match decode)",
+      "evidence": "[L4-真机动态实锤] meta decode; [证伪旧结论] '7天/30天' nominal labels"
+    },
+    {
+      "name": "broker_uid_is_constant_true_uid_at_0x294",
+      "pass": true,
+      "detail": "players_sample.json uid unique(shift0)=1 value=[(2373292988, 13324)]; u32@0x294 unique in clean common3=13314/13314",
+      "evidence": "[证伪旧结论] diff JSONs' uid field (constant) cannot identify players; ptr used"
+    },
+    {
+      "name": "leg1_mutated_and_top50_sorted",
+      "pass": true,
+      "detail": "leg1 mutated recomputed=12372 producer=12372; full46 mutated=13314/13314",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "producer_top_offsets_match_recompute_leg1",
+      "pass": true,
+      "detail": "all Top-50 leg1 per-offset changed-player counts equal clean_7day_players_diff.json values",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "cats_1f4_are_9xi8_clamped_-100_50",
+      "pass": true,
+      "detail": "9字节i8范围/唯一值: {'0x1f4': {'min': -100, 'max': 50, 'unique': 151, 'n_at_minus100': 2055, 'n_at_plus50': 455}, '0x1f5': {'min': -100, 'max': 50, 'unique': 133, 'n_at_minus100': 12119, 'n_at_plus50': 130}, '0x1f6': {'min': -100, 'max': 50, 'unique': 151, 'n_at_minus100': 3177, 'n_at_plus50': 453}, '0x1f7': {'min': -100, 'max': 50, 'unique': 151, 'n_at_minus100': 3198, 'n_at_plus50': 456}, '0x1f8': {'min': -100, 'max': 50, 'unique': 151, 'n_at_minus100': 3148, 'n_at_plus50': 809}, '0x1f9': {'min': -100, 'max': 50, 'unique': 151, 'n_at_minus100': 3152, 'n_at_plus50': 772}, '0x1fa': {'min': -100, 'max': 50, 'unique': 150, 'n_at_minus100': 3165, 'n_at_plus50': 582}, '0x1fb': {'min': -100, 'max': 50, 'unique': 151, 'n_at_minus100': 3208, 'n_at_plus50': 353}, '0x1fc': {'min': -100, 'max': 50, 'unique': 149, 'n_at_minus100': 3270, 'n_at_plus50': 2}}",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "cat1_is_goalkeeping_category",
+      "pass": true,
+      "detail": "pos0<14 n=11994 cat1!=-100例外=0; cat1>-100 n=1195 其中pos0!=20例外=0; 反之pos0==20共1320人中125人cat1仍-100(未训练GK)",
+      "evidence": "[L4-真机动态实锤] GK类别字节: 非GK恒-100且仅GK可激活 (与T25 cat_names对照)"
+    },
+    {
+      "name": "int32_at_1f4_is_nonsense_money",
+      "pass": true,
+      "detail": "i32@+0x1F4 负值占比=0.6194 (8247/13314), 落入生产脚本5000..80M过滤窗仅458人 (选择偏倚来源)",
+      "evidence": "[证伪旧结论] +0x1F4=int32身价/工作值"
+    },
+    {
+      "name": "cats_joint_delta_modal_6_0_6_6",
+      "pass": true,
+      "detail": "4字节联动增量Top3=[((0, 0, 0, 0), 8762), ((6, 0, 6, 6), 399), ((6, 0, 5, 5), 202)]; 9字节Top2=[((0, 0, 0, 0, 0, 0, 0, 0, 0), 8696), ((6, 0, 5, 5, 6, 6, 6, 6, 5), 128)]",
+      "evidence": "[L4-真机动态实锤] 周训练tick同批累加非GK类别, cat1恒0"
+    },
+    {
+      "name": "valuation_is_at_234_not_1f4",
+      "pass": true,
+      "detail": "CA分档中位i32@+0x234: [1172, 5500, 187223, 11697437, 87222668]; t0哨兵300M=945人, -1=66人, 0=2456人",
+      "evidence": "[L4-真机动态实锤] + [L3-静态反汇编确认] 0x1605D50/迟滞@0x1407F89"
+    },
+    {
+      "name": "bytes_238_23b_all_255_at_t0",
+      "pass": true,
+      "detail": "t0时238..23B全员0xFF; 三时点i32@0x238恒-1={'clean_snap_t0': True, 'clean_snap_t1': True, 'clean_snap_t30': True} (所谓asking_price在此语料为常量哨兵)",
+      "evidence": "[L4-真机动态实锤] (t0逐字节); [待后续定向断点] 语义"
+    },
+    {
+      "name": "height_growers_8d_all_plus1_age15_18",
+      "pass": true,
+      "detail": "8d增长=45人全+1cm; 年龄@210分布=[(15, 16), (16, 21), (17, 4), (18, 4)]; CA@t0中位=42",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "height_growers_46d_all_plus1_age_le18_both_ends",
+      "pass": true,
+      "detail": "46d增长=313人全+1cm(从未+2/缩短); 年龄分档={'<=14': {'n': 0, 'grow8': 0, 'grow46': 0, 'rate8_pct': 0, 'rate46_pct': 0}, '15-16': {'n': 1084, 'grow8': 37, 'grow46': 274, 'rate8_pct': 3.413, 'rate46_pct': 25.277}, '17': {'n': 147, 'grow8': 4, 'grow46': 21, 'rate8_pct': 2.721, 'rate46_pct': 14.286}, '18': {'n': 230, 'grow8': 4, 'grow46': 18, 'rate8_pct': 1.739, 'rate46_pct': 7.826}, '19-20': {'n': 660, 'grow8': 0, 'grow46': 0, 'rate8_pct': 0.0, 'rate46_pct': 0.0}, '21-25': {'n': 3587, 'grow8': 0, 'grow46': 0, 'rate8_pct': 0.0, 'rate46_pct': 0.0}, '26+': {'n': 7606, 'grow8': 0, 'grow46': 0, 'rate8_pct': 0.0, 'rate46_pct': 0.0}}",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "height_legs_disjoint_no_repeat_in_window",
+      "pass": true,
+      "detail": "|g8|=45 |gleg2|=268 交集=0 并集=313 == |g46|",
+      "evidence": "[L4-真机动态实锤] 46天内每人至多+1cm (与独立重复抽样预期形成对比, 机制[待后续])"
+    },
+    {
+      "name": "pos15_changers_8d_137_46d_342",
+      "pass": true,
+      "detail": "8d球员=137 实例=143 增量直方图=[(-1, 16), (1, 102), (2, 20), (3, 5)]; 46d球员=342 实例=377 直方图=[(-2, 6), (-1, 54), (1, 209), (2, 61), (3, 19), (4, 10), (5, 8), (6, 7), (7, 3)]",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "pos15_start15_up_start16_down_crosstab",
+      "pass": true,
+      "detail": "46d start=15增量=[(-1, 2), (1, 55)]; start=16实例16例增量全-1; start=2含-1衰减16例 (小样本勿过度编码化)",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "pos15_age_concentration_8d",
+      "pass": true,
+      "detail": "8d任意位置变化率(denom,changers,%): {'15-16': (1084, 94, 8.67), '17-20': (1037, 11, 1.06), '21-25': (3587, 18, 0.5), '26+': (7606, 14, 0.18)}",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "pos15_vers80_no_decay_instances46",
+      "pass": true,
+      "detail": "versatility>=80者在46d无负增量实例; 分档率={'0-39': {'n': 1272, 'changers46': 85, 'rate46_pct': 6.68}, '40-59': {'n': 5252, 'changers46': 151, 'rate46_pct': 2.88}, '60-79': {'n': 5881, 'changers46': 92, 'rate46_pct': 1.56}, '80-100': {'n': 909, 'changers46': 14, 'rate46_pct': 1.54}}; 变化者vers均值低于全员(悖论: 高vers不等于更易变化, 见报告)",
+      "evidence": "[L4-真机动态实锤] 统计规律; 因果公式[待后续定向断点]"
+    },
+    {
+      "name": "pa_never_changes_ca_changers_uncapped",
+      "pass": true,
+      "detail": "PA变化=0人/46d; CA变化8d=870人(生产JSON仅存样本前300, 已截断[证伪旧计数口径]) 46d=4763人; 46d增量直方图=[(-8, 11), (-7, 23), (-6, 198), (-5, 110), (-4, 77), (-3, 374), (-2, 720), (-1, 1505), (1, 783), (2, 482), (3, 223), (4, 137), (5, 54), (6, 27), (7, 14), (8, 12), (9, 3), (10, 3), (11, 2), (12, 1), (13, 1), (15, 2), (17, 1)]",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "attrs44_49_net_positive_outliers",
+      "pass": true,
+      "detail": "8d变化Top8(idx,name,changed,net)=[(49, 837, 894), (44, 836, 903), (46, 780, -220), (37, 765, -182), (36, 741, -25), (42, 723, -75), (38, 705, -237), (18, 675, 37)]; consistency(44)/versatility(49)净正漂移为仅有大幅正净值属性",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "sharp_jaded_cond_ranges_and_peak_invariant",
+      "pass": true,
+      "detail": "258块t0范围={'0x258': {'min': 3500, 'max': 10000}, '0x25a': {'min': -500, 'max': 577}, '0x25c': {'min': 1, 'max': 10000}, '0x25e': {'min': 96, 'max': 9500}, '0x260': {'min': 96, 'max': 9600}, '0x262': {'min': 31, 'max': 9600}}; peakCA@0x26A>=CA恒成立(全员三时点)=True",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "counters_1c8_and_byte28_monotonic",
+      "pass": true,
+      "detail": "u32@0x1C8负增量=0; u8@0x28负增量8d=0 46d=0 (单调计数样, 语义待后续)",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "ptr118_lazy_init_then_stable",
+      "pass": true,
+      "detail": "非零计数 t0/t1/t30={'clean_snap_t0': 0, 'clean_snap_t1': 11146, 'clean_snap_t30': 11217}; leg2换值=0 丢失=0 仅新增=71",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "pert_ca_rep_clamped_to_pa_by_t30",
+      "pass": true,
+      "detail": "CA_REP两例 CA序列=[([114, 149, 115], [115, 115, 115]), ([115, 150, 115], [115, 115, 115])]; rep_world写入后不变, rep_cur 46d衰减=[((6783, 4880), (6669, 4880)), ((6668, 4793), (6583, 4793))]",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "pert_foot_attr_funding_below_population_min_leg1_only",
+      "pass": true,
+      "detail": "FOOT两例leg1属性总和(除写入外)=[-89, -120] < 全员最小-55; leg2=[-1, 0]; CA恒定=[[125, 125, 125], [121, 121, 121]]; cats leg1增量=[[6, 0, 6, 6, 6, 6, 6, 6, 5], [6, 0, 6, 6, 6, 6, 5, 5, 5]] (i32@1F4增量0x06060006即前4字节[6,0,6,6]的算术伪影)",
+      "evidence": "[L4-真机动态实锤] n=2 双脚成本由其余属性均匀下调(-3/-4)出资, CA不变"
+    },
+    {
+      "name": "pert_persistence_and_no_pos_change",
+      "pass": true,
+      "detail": "PA_VERS: PA=200持久, CA不变, vers=100持久, pos15零变化(oop/ind指针t0均为False: [(False, False), (False, False)]); CONS1 cats leg1增量=[5, 0, 5, 5, 6, 6, 6, 6, 5] (i32增量0x05050005伪影); CONS CA序列=[[109, 109, 109], [97, 97, 98]]",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "producer_field_samples_are_capped_not_totals",
+      "pass": true,
+      "detail": "7d JSON计数(样本上限300/200, 身高45/位置137未触上限故为全量): {'ca_changed': 300, 'valuation_changed': 300, 'attrs_changed': 300, 'pos15_changed': 137, 'height_changed': 45, 'rep_changed': 200}; 30d JSON计数height=300已截断(全量重算313): {'ca': 600, 'val': 600, 'pos15': 342, 'height': 300, 'attrs': 600}",
+      "evidence": "[证伪旧结论] 把样本条数当全库变化人数"
+    },
+    {
+      "name": "producer_30d_counts_vs_recompute",
+      "pass": true,
+      "detail": "30d JSON pos15=342 与common3重算342一致; ca/val/attrs命中600上限(截断), 全量CA=4763 (46d口径)",
+      "evidence": "[L4-真机动态实锤]"
+    }
+  ],
+  "metrics": {
+    "dates": {
+      "clean_snap_t0": {
+        "year": 2026,
+        "doy": 210,
+        "str": "2026-d210",
+        "meta_str": "2026-d210"
+      },
+      "clean_snap_t1": {
+        "year": 2026,
+        "doy": 218,
+        "str": "2026-d218",
+        "meta_str": "2026-d218"
+      },
+      "clean_snap_t30": {
+        "year": 2026,
+        "doy": 256,
+        "str": "2026-d256",
+        "meta_str": "2026-d256"
+      }
+    },
+    "elapsed": {
+      "leg1": 8,
+      "full": 46
+    },
+    "matched": {
+      "leg1_clean": 13316,
+      "common3_clean": 13314,
+      "mutated_leg1": 12372,
+      "mutated_full46": 13314
+    },
+    "height": {
+      "grow8": 45,
+      "grow46": 313,
+      "buckets": {
+        "<=14": {
+          "n": 0,
+          "grow8": 0,
+          "grow46": 0,
+          "rate8_pct": 0,
+          "rate46_pct": 0
+        },
+        "15-16": {
+          "n": 1084,
+          "grow8": 37,
+          "grow46": 274,
+          "rate8_pct": 3.413,
+          "rate46_pct": 25.277
+        },
+        "17": {
+          "n": 147,
+          "grow8": 4,
+          "grow46": 21,
+          "rate8_pct": 2.721,
+          "rate46_pct": 14.286
+        },
+        "18": {
+          "n": 230,
+          "grow8": 4,
+          "grow46": 18,
+          "rate8_pct": 1.739,
+          "rate46_pct": 7.826
+        },
+        "19-20": {
+          "n": 660,
+          "grow8": 0,
+          "grow46": 0,
+          "rate8_pct": 0.0,
+          "rate46_pct": 0.0
+        },
+        "21-25": {
+          "n": 3587,
+          "grow8": 0,
+          "grow46": 0,
+          "rate8_pct": 0.0,
+          "rate46_pct": 0.0
+        },
+        "26+": {
+          "n": 7606,
+          "grow8": 0,
+          "grow46": 0,
+          "rate8_pct": 0.0,
+          "rate46_pct": 0.0
+        }
+      }
+    },
+    "pos": {
+      "players8": 137,
+      "players46": 342,
+      "age_rates8": {
+        "15-16": 8.67,
+        "17-20": 1.06,
+        "21-25": 0.5,
+        "26+": 0.18
+      }
+    },
+    "ca": {
+      "changers8": 870,
+      "changers46": 4763,
+      "pa_changed46": 0
+    },
+    "valuation234_medians_by_ca": [
+      1172,
+      5500,
+      187223,
+      11697437,
+      87222668
+    ],
+    "cats_neg100_counts": {
+      "0x1f4": 2055,
+      "0x1f5": 12119,
+      "0x1f6": 3177,
+      "0x1f7": 3198,
+      "0x1f8": 3148,
+      "0x1f9": 3152,
+      "0x1fa": 3165,
+      "0x1fb": 3208,
+      "0x1fc": 3270
+    }
+  },
+  "inputs": {
+    "t0": "captures/wave2_dynamic/clean_snap_t0 (2026-d210)",
+    "t1": "captures/wave2_dynamic/clean_snap_t1 (2026-d218, +8d)",
+    "t30": "captures/wave2_dynamic/clean_snap_t30 (2026-d256, +46d from t0)",
+    "method": "ptr匹配shift0, 排除8名扰动球员后0..0x3C7全968字节逐偏移重算; 生产JSON仅交叉核对"
+  },
+  "outputs": [
+    "multiday_dynamic_anatomy.json",
+    "verification.json",
+    "REPORT.md",
+    "verify_w2_d1.py"
+  ]
+}

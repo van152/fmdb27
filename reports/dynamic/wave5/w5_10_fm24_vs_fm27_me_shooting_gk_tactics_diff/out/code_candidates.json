@@ -1,0 +1,5797 @@
+{
+  "air_density": [
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0x46e0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0x5070"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0x77c0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0x9bd0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0x9d30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0xa5a0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0xa6f0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0xa890"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xaa70",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0xaa70"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xb1b0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47d3650",
+          "0xb1b0"
+        ]
+      ]
+    }
+  ],
+  "quadratic": [
+    {
+      "fm24_owner": "0x43f2ef0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x43f2ef0"
+        ],
+        [
+          "0x4747359",
+          "0x43f3cf0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x453cde0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x453cde0"
+        ],
+        [
+          "0x4747359",
+          "0x453d920"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4540c90",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x4540c90"
+        ],
+        [
+          "0x4747359",
+          "0x4540d85"
+        ],
+        [
+          "0x4747359",
+          "0x454260d"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x46e0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x5070"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x77c0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x9bd0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0x9d30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0xa5a0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x4746e70",
+          "0xa6f0"
+        ]
+      ]
+    }
+  ],
+  "pitch_area": [
+    {
+      "fm24_owner": "0x1396290",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1396290"
+        ],
+        [
+          "0x48853fa",
+          "0x139629a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1703540",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1703540"
+        ],
+        [
+          "0x48853fa",
+          "0x170354a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1d8dc00",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1d8dc00"
+        ],
+        [
+          "0x48857f8",
+          "0x1d8dedf"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1dee020",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1dee020"
+        ],
+        [
+          "0x48853fa",
+          "0x1dee02a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1f87800",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1f87800"
+        ],
+        [
+          "0x48857f8",
+          "0x1f87b44"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1fa2a60",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1fa2a61"
+        ],
+        [
+          "0x48857f8",
+          "0x1fa2fe6"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ff4cb0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x1ff4cb0"
+        ],
+        [
+          "0x48857f8",
+          "0x1ff5090"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x207c950",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x207c950"
+        ],
+        [
+          "0x48857f8",
+          "0x207ca8c"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2223940",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x2223940"
+        ],
+        [
+          "0x48857f8",
+          "0x2223a13"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x22c4e60",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48853f0",
+          "0x22c4e61"
+        ],
+        [
+          "0x48857f8",
+          "0x22c6218"
+        ]
+      ]
+    }
+  ],
+  "goal_geometry": [
+    {
+      "fm24_owner": "0x35c34f0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0x35c34f1"
+        ],
+        [
+          "0x48c105e",
+          "0x35c66b7"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0x46e0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0x5070"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0x77c0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0x9bd0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0x9d30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0xa5a0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0xa6f0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0xa890"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xaa70",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x48bc3f0",
+          "0xaa70"
+        ]
+      ]
+    }
+  ],
+  "coordinate_noise": [
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0x46e0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0x5070"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0x77c0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0x9bd0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0x9d30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0xa5a0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0xa6f0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0xa890"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xaa70",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0xaa70"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xb1b0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47797e0",
+          "0xb1b0"
+        ]
+      ]
+    }
+  ],
+  "gk_attribute_gate": [
+    {
+      "fm24_owner": "0x212d850",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x212d850"
+        ],
+        [
+          "0x1daac8c",
+          "0x212dee4"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x217ef50",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x217ef50"
+        ],
+        [
+          "0x1daac8c",
+          "0x217f1ae"
+        ],
+        [
+          "0x1daac8c",
+          "0x217f1dd"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2244b30",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x2244b31"
+        ],
+        [
+          "0x1daac8c",
+          "0x2244e67"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2d59f40",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x2d59f40"
+        ],
+        [
+          "0x1daac8c",
+          "0x2d5a3ec"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2dd3870",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x2dd3871"
+        ],
+        [
+          "0x1daac8c",
+          "0x2dd3c9f"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x33778d0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x33778d0"
+        ],
+        [
+          "0x1daafc5",
+          "0x33779c1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3676050",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x3676051"
+        ],
+        [
+          "0x1daac8c",
+          "0x3676162"
+        ],
+        [
+          "0x1daac8c",
+          "0x3676172"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3716990",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x3716991"
+        ],
+        [
+          "0x1daac8c",
+          "0x37184d8"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x377e520",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x377e521"
+        ],
+        [
+          "0x1daac8c",
+          "0x377e73e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x38f1890",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x1daa810",
+          "0x38f1891"
+        ],
+        [
+          "0x1daafc5",
+          "0x38f20fe"
+        ]
+      ]
+    }
+  ],
+  "gk_action_labels": [
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0x46e0"
+        ],
+        [
+          "0x7da540",
+          "0x4ea7"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0x5070"
+        ],
+        [
+          "0x7da540",
+          "0x765e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0x77c0"
+        ],
+        [
+          "0x7da540",
+          "0x9b30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0x9bd0"
+        ],
+        [
+          "0x7da540",
+          "0x9d21"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0x9d30"
+        ],
+        [
+          "0x7da540",
+          "0xa518"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0xa5a0"
+        ],
+        [
+          "0x7da540",
+          "0xa6de"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0xa6f0"
+        ],
+        [
+          "0x7da540",
+          "0xa87b"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0xa890"
+        ],
+        [
+          "0x7da540",
+          "0xa978"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xaa70",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0xaa70"
+        ],
+        [
+          "0x7da540",
+          "0xabc1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xb1b0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x7da0a0",
+          "0xb1b0"
+        ],
+        [
+          "0x7da540",
+          "0xb301"
+        ]
+      ]
+    }
+  ],
+  "xg_key": [
+    {
+      "fm24_owner": "0xa8690",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x348b00",
+          "0xa8690"
+        ],
+        [
+          "0x34953b",
+          "0xa88e9"
+        ],
+        [
+          "0x34953b",
+          "0xa9097"
+        ],
+        [
+          "0x349652",
+          "0xa8751"
+        ],
+        [
+          "0x3497f8",
+          "0xa88ab"
+        ],
+        [
+          "0x3497f8",
+          "0xa8cd8"
+        ],
+        [
+          "0x3497f8",
+          "0xa8f9e"
+        ],
+        [
+          "0x3497f8",
+          "0xa9076"
+        ],
+        [
+          "0x3497f8",
+          "0xa93f6"
+        ],
+        [
+          "0x3497f8",
+          "0xa94ba"
+        ],
+        [
+          "0x3497f8",
+          "0xa9649"
+        ],
+        [
+          "0x3497f8",
+          "0xa984a"
+        ],
+        [
+          "0x3497f8",
+          "0xa99e5"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa8e450",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x348b00",
+          "0xa8e450"
+        ],
+        [
+          "0x34953b",
+          "0xa8ef32"
+        ],
+        [
+          "0x34953b",
+          "0xa8f449"
+        ],
+        [
+          "0x34953b",
+          "0xa8f5aa"
+        ],
+        [
+          "0x34953b",
+          "0xa8f821"
+        ],
+        [
+          "0x34953b",
+          "0xa8f86f"
+        ],
+        [
+          "0x34953b",
+          "0xa8f896"
+        ],
+        [
+          "0x349652",
+          "0xa8f257"
+        ],
+        [
+          "0x3497f8",
+          "0xa8e53b"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x12e2000",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x348b00",
+          "0x12e2000"
+        ],
+        [
+          "0x34953b",
+          "0x12e25d4"
+        ],
+        [
+          "0x34953b",
+          "0x12e2731"
+        ],
+        [
+          "0x34953b",
+          "0x12e2a4e"
+        ],
+        [
+          "0x34953b",
+          "0x12e2bc3"
+        ],
+        [
+          "0x34953b",
+          "0x12e2f4e"
+        ],
+        [
+          "0x34953b",
+          "0x12e3052"
+        ],
+        [
+          "0x34953b",
+          "0x12e3306"
+        ],
+        [
+          "0x34953b",
+          "0x12e389d"
+        ],
+        [
+          "0x34953b",
+          "0x12e3ad7"
+        ],
+        [
+          "0x34953b",
+          "0x12e3dab"
+        ],
+        [
+          "0x34953b",
+          "0x12e3f52"
+        ],
+        [
+          "0x34953b",
+          "0x12e42f5"
+        ],
+        [
+          "0x34953b",
+          "0x12e46a0"
+        ],
+        [
+          "0x34953b",
+          "0x12e476d"
+        ],
+        [
+          "0x34953b",
+          "0x12e48ed"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3b8b340",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x348b00",
+          "0x3b8b341"
+        ],
+        [
+          "0x34953b",
+          "0x3b8ea7c"
+        ],
+        [
+          "0x34953b",
+          "0x3b8eb1c"
+        ],
+        [
+          "0x34953b",
+          "0x3b909c6"
+        ],
+        [
+          "0x349652",
+          "0x3b93118"
+        ],
+        [
+          "0x3497f8",
+          "0x3b8d4c1"
+        ],
+        [
+          "0x3497f8",
+          "0x3b8d502"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x26b30",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x348b00",
+          "0x26b30"
+        ],
+        [
+          "0x34953b",
+          "0x26e0e"
+        ],
+        [
+          "0x34953b",
+          "0x27034"
+        ],
+        [
+          "0x3497f8",
+          "0x26cde"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x35420",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x348b00",
+          "0x35420"
+        ],
+        [
+          "0x34953b",
+          "0x357f3"
+        ],
+        [
+          "0x349652",
+          "0x35855"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x50bf0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x348b00",
+          "0x50bf0"
+        ],
+        [
+          "0x34953b",
+          "0x50cb1"
+        ],
+        [
+          "0x349652",
+          "0x50ceb"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x576e0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x348b00",
+          "0x576e0"
+        ],
+        [
+          "0x34953b",
+          "0x57af3"
+        ],
+        [
+          "0x349652",
+          "0x579df"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x59d30",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x348b00",
+          "0x59d30"
+        ],
+        [
+          "0x349652",
+          "0x5a779"
+        ],
+        [
+          "0x3497f8",
+          "0x59fa9"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xacc40",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x348b00",
+          "0xacc40"
+        ],
+        [
+          "0x34953b",
+          "0xacffa"
+        ],
+        [
+          "0x34953b",
+          "0xad18d"
+        ],
+        [
+          "0x349652",
+          "0xad10d"
+        ]
+      ]
+    }
+  ],
+  "shot_result_label": [
+    {
+      "fm24_owner": "0xf6fbf0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42fdcf3",
+          "0xf6fca3"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1321a90",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42fdcd0",
+          "0x1321a90"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x135b090",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42fdcf3",
+          "0x135b0d9"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x136fa40",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42fdcf3",
+          "0x136fbe6"
+        ]
+      ]
+    }
+  ],
+  "var_rules": [
+    {
+      "fm24_owner": "0x207e5b0",
+      "distinct_source_windows": 11,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x207e5b1"
+        ],
+        [
+          "0x12fb766",
+          "0x207e7d2"
+        ],
+        [
+          "0x12fb766",
+          "0x207eaf6"
+        ],
+        [
+          "0x12fb766",
+          "0x207ed36"
+        ],
+        [
+          "0x12fb766",
+          "0x207eff6"
+        ],
+        [
+          "0x12fb766",
+          "0x207f7c6"
+        ],
+        [
+          "0x12fb766",
+          "0x207f846"
+        ],
+        [
+          "0x12fb766",
+          "0x2080526"
+        ],
+        [
+          "0x12fb766",
+          "0x20805a6"
+        ],
+        [
+          "0x12fb766",
+          "0x20807d6"
+        ],
+        [
+          "0x12fb766",
+          "0x2080856"
+        ],
+        [
+          "0x12fb766",
+          "0x2080a86"
+        ],
+        [
+          "0x12fb766",
+          "0x2080b26"
+        ],
+        [
+          "0x12fb766",
+          "0x2080df6"
+        ],
+        [
+          "0x12fb766",
+          "0x20820b6"
+        ],
+        [
+          "0x12fb766",
+          "0x2082276"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2bf32b0",
+      "distinct_source_windows": 11,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x2bf32b0"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf33e6"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf34d6"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf39c6"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf3ac6"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf3c26"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf3d26"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4326"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4426"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4586"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4686"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4816"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4916"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4a76"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4b46"
+        ],
+        [
+          "0x12fb766",
+          "0x2bf4cd6"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4907810",
+      "distinct_source_windows": 11,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x4907811"
+        ],
+        [
+          "0x12fb766",
+          "0x4907856"
+        ],
+        [
+          "0x12fb766",
+          "0x49078a6"
+        ],
+        [
+          "0x12fb766",
+          "0x4907986"
+        ],
+        [
+          "0x12fb766",
+          "0x4907a62"
+        ],
+        [
+          "0x12fb766",
+          "0x4907b26"
+        ],
+        [
+          "0x12fb766",
+          "0x4907bb6"
+        ],
+        [
+          "0x12fb766",
+          "0x4907c86"
+        ],
+        [
+          "0x12fb766",
+          "0x4907d36"
+        ],
+        [
+          "0x12fb766",
+          "0x4907e96"
+        ],
+        [
+          "0x12fb766",
+          "0x4907f06"
+        ],
+        [
+          "0x12fb766",
+          "0x4907fb6"
+        ],
+        [
+          "0x12fb766",
+          "0x4908b46"
+        ],
+        [
+          "0x12fb766",
+          "0x4908bb6"
+        ],
+        [
+          "0x12fb766",
+          "0x4908c52"
+        ],
+        [
+          "0x12fb766",
+          "0x4908cd2"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1d705e0",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x1d705e0"
+        ],
+        [
+          "0x12fb716",
+          "0x1d70628"
+        ],
+        [
+          "0x12fb71c",
+          "0x1d7062e"
+        ],
+        [
+          "0x12fb741",
+          "0x1d70652"
+        ],
+        [
+          "0x12fb766",
+          "0x1d70676"
+        ],
+        [
+          "0x12fb766",
+          "0x1d707b6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d70836"
+        ],
+        [
+          "0x12fb766",
+          "0x1d708c6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d709e6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d70b36"
+        ],
+        [
+          "0x12fb766",
+          "0x1d70d86"
+        ],
+        [
+          "0x12fb766",
+          "0x1d70de6"
+        ],
+        [
+          "0x12fb76f",
+          "0x1d7067f"
+        ],
+        [
+          "0x12fb76f",
+          "0x1d707bf"
+        ],
+        [
+          "0x12fb76f",
+          "0x1d7083f"
+        ],
+        [
+          "0x12fb76f",
+          "0x1d709ef"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4942360",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x4942361"
+        ],
+        [
+          "0x12fb766",
+          "0x49423a3"
+        ],
+        [
+          "0x12fb766",
+          "0x4942506"
+        ],
+        [
+          "0x12fb766",
+          "0x4942566"
+        ],
+        [
+          "0x12fb766",
+          "0x49425d6"
+        ],
+        [
+          "0x12fb766",
+          "0x4942676"
+        ],
+        [
+          "0x12fb766",
+          "0x4942826"
+        ],
+        [
+          "0x12fb766",
+          "0x4942886"
+        ],
+        [
+          "0x12fb766",
+          "0x4942b66"
+        ],
+        [
+          "0x12fb766",
+          "0x4942d56"
+        ],
+        [
+          "0x12fb766",
+          "0x4942e16"
+        ],
+        [
+          "0x12fb766",
+          "0x4942ee6"
+        ],
+        [
+          "0x12fb766",
+          "0x4942f66"
+        ],
+        [
+          "0x12fb766",
+          "0x4943136"
+        ],
+        [
+          "0x12fb766",
+          "0x49431f6"
+        ],
+        [
+          "0x12fb766",
+          "0x49432d6"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x49fbd70",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x49fbd71"
+        ],
+        [
+          "0x12fb766",
+          "0x49fbdc6"
+        ],
+        [
+          "0x12fb766",
+          "0x49fbeb6"
+        ],
+        [
+          "0x12fb766",
+          "0x49fc086"
+        ],
+        [
+          "0x12fb76f",
+          "0x49fbdcf"
+        ],
+        [
+          "0x12fb76f",
+          "0x49fc08f"
+        ],
+        [
+          "0x12fb776",
+          "0x49fbdd6"
+        ],
+        [
+          "0x12fb895",
+          "0x49fbed5"
+        ],
+        [
+          "0x12fb8ef",
+          "0x49fbebf"
+        ],
+        [
+          "0x12fb94c",
+          "0x49fbebc"
+        ],
+        [
+          "0x12fbb85",
+          "0x49fbed5"
+        ],
+        [
+          "0x12fbc33",
+          "0x49fbec3"
+        ],
+        [
+          "0x12fbc9a",
+          "0x49fbf1b"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1d48e60",
+      "distinct_source_windows": 9,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x1d48e61"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49136"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49206"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49286"
+        ],
+        [
+          "0x12fb766",
+          "0x1d493d6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49726"
+        ],
+        [
+          "0x12fb766",
+          "0x1d497a6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d497f6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49846"
+        ],
+        [
+          "0x12fb766",
+          "0x1d498a6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d499e6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49a46"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49aa6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d49c06"
+        ],
+        [
+          "0x12fb766",
+          "0x1d4abb6"
+        ],
+        [
+          "0x12fb766",
+          "0x1d4ac26"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1dfdb40",
+      "distinct_source_windows": 9,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x1dfdb41"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfdc26"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfdc86"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfde76"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfdf16"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfdfa6"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfe166"
+        ],
+        [
+          "0x12fb766",
+          "0x1dfe326"
+        ],
+        [
+          "0x12fb76f",
+          "0x1dfdc8f"
+        ],
+        [
+          "0x12fb895",
+          "0x1dfdf35"
+        ],
+        [
+          "0x12fb8ef",
+          "0x1dfde7f"
+        ],
+        [
+          "0x12fb8ef",
+          "0x1dfdf1f"
+        ],
+        [
+          "0x12fb8ef",
+          "0x1dfe16f"
+        ],
+        [
+          "0x12fb94c",
+          "0x1dfde7c"
+        ],
+        [
+          "0x12fb94c",
+          "0x1dfdf1c"
+        ],
+        [
+          "0x12fb94c",
+          "0x1dfdfac"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1e38510",
+      "distinct_source_windows": 9,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x1e38510"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38546"
+        ],
+        [
+          "0x12fb766",
+          "0x1e385a6"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38666"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38706"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38766"
+        ],
+        [
+          "0x12fb766",
+          "0x1e387c6"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38826"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38886"
+        ],
+        [
+          "0x12fb766",
+          "0x1e388e6"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38946"
+        ],
+        [
+          "0x12fb766",
+          "0x1e389a6"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38a06"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38a66"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38bc6"
+        ],
+        [
+          "0x12fb766",
+          "0x1e38c36"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x23e1160",
+      "distinct_source_windows": 9,
+      "matches": [
+        [
+          "0x12fb6c0",
+          "0x23e1161"
+        ],
+        [
+          "0x12fb766",
+          "0x23e11f6"
+        ],
+        [
+          "0x12fb766",
+          "0x23e12a6"
+        ],
+        [
+          "0x12fb766",
+          "0x23e12f6"
+        ],
+        [
+          "0x12fb766",
+          "0x23e1346"
+        ],
+        [
+          "0x12fb766",
+          "0x23e1396"
+        ],
+        [
+          "0x12fb766",
+          "0x23e15d6"
+        ],
+        [
+          "0x12fb766",
+          "0x23e1686"
+        ],
+        [
+          "0x12fb766",
+          "0x23e1b76"
+        ],
+        [
+          "0x12fb766",
+          "0x23e1c86"
+        ],
+        [
+          "0x12fb766",
+          "0x23e1d26"
+        ],
+        [
+          "0x12fb76f",
+          "0x23e12af"
+        ],
+        [
+          "0x12fb76f",
+          "0x23e12ff"
+        ],
+        [
+          "0x12fb76f",
+          "0x23e134f"
+        ],
+        [
+          "0x12fb76f",
+          "0x23e139f"
+        ],
+        [
+          "0x12fb776",
+          "0x23e12b6"
+        ]
+      ]
+    }
+  ],
+  "rules_setup": [
+    {
+      "fm24_owner": "0x5182e50",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x5182e50"
+        ],
+        [
+          "0x452bca9",
+          "0x5182f7f"
+        ],
+        [
+          "0x452bca9",
+          "0x5182f98"
+        ],
+        [
+          "0x452bdc5",
+          "0x518309a"
+        ],
+        [
+          "0x452c4a9",
+          "0x51834ec"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1cf3ed0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x1cf3ed0"
+        ],
+        [
+          "0x452bca9",
+          "0x1cf4163"
+        ],
+        [
+          "0x452bca9",
+          "0x1cf42c6"
+        ],
+        [
+          "0x452bca9",
+          "0x1cf438c"
+        ],
+        [
+          "0x452bca9",
+          "0x1cf4492"
+        ],
+        [
+          "0x452c4b8",
+          "0x1cf40aa"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1da3890",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x1da3890"
+        ],
+        [
+          "0x452bca9",
+          "0x1da3b6a"
+        ],
+        [
+          "0x452bca9",
+          "0x1da3ba3"
+        ],
+        [
+          "0x452bca9",
+          "0x1da3c04"
+        ],
+        [
+          "0x452bca9",
+          "0x1da3c41"
+        ],
+        [
+          "0x452bca9",
+          "0x1da3d00"
+        ],
+        [
+          "0x452c4b8",
+          "0x1da3a42"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1e50f80",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x1e50f81"
+        ],
+        [
+          "0x452c4a9",
+          "0x1e51d23"
+        ],
+        [
+          "0x452c4a9",
+          "0x1e520b9"
+        ],
+        [
+          "0x452c4a9",
+          "0x1e52c62"
+        ],
+        [
+          "0x452c4a9",
+          "0x1e5601d"
+        ],
+        [
+          "0x452c4a9",
+          "0x1e57438"
+        ],
+        [
+          "0x452c4b8",
+          "0x1e529ab"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ff97d0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x1ff97d0"
+        ],
+        [
+          "0x452bca9",
+          "0x1ff9f32"
+        ],
+        [
+          "0x452bca9",
+          "0x1ffa0c8"
+        ],
+        [
+          "0x452c4a9",
+          "0x1ff9bb9"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2054130",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x2054130"
+        ],
+        [
+          "0x452bca9",
+          "0x2054254"
+        ],
+        [
+          "0x452bca9",
+          "0x2054b50"
+        ],
+        [
+          "0x452bca9",
+          "0x2055209"
+        ],
+        [
+          "0x452bca9",
+          "0x20552a7"
+        ],
+        [
+          "0x452bca9",
+          "0x2055347"
+        ],
+        [
+          "0x452bca9",
+          "0x20557b1"
+        ],
+        [
+          "0x452bca9",
+          "0x20557f0"
+        ],
+        [
+          "0x452bca9",
+          "0x2055886"
+        ],
+        [
+          "0x452bca9",
+          "0x2055e14"
+        ],
+        [
+          "0x452bca9",
+          "0x2055e53"
+        ],
+        [
+          "0x452bca9",
+          "0x2055f1a"
+        ],
+        [
+          "0x452bca9",
+          "0x2055f9d"
+        ],
+        [
+          "0x452bca9",
+          "0x205606a"
+        ],
+        [
+          "0x452bca9",
+          "0x20560a9"
+        ],
+        [
+          "0x452bca9",
+          "0x205617d"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x29544a0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x29544a0"
+        ],
+        [
+          "0x452bc1e",
+          "0x2954933"
+        ],
+        [
+          "0x452bca9",
+          "0x2954b9c"
+        ],
+        [
+          "0x452bca9",
+          "0x2954bb5"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2ac7630",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x2ac7630"
+        ],
+        [
+          "0x452c4a9",
+          "0x2ac7793"
+        ],
+        [
+          "0x452c4b8",
+          "0x2ac77a2"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3175490",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x3175490"
+        ],
+        [
+          "0x452bca9",
+          "0x3175782"
+        ],
+        [
+          "0x452c4a9",
+          "0x317557e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3517ed0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x452bba0",
+          "0x3517ed1"
+        ],
+        [
+          "0x452c4a9",
+          "0x351ab13"
+        ],
+        [
+          "0x452c4b8",
+          "0x351c93e"
+        ]
+      ]
+    }
+  ],
+  "var_window": [
+    {
+      "fm24_owner": "0x59e640",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x59e640"
+        ],
+        [
+          "0x47db27c",
+          "0x59eb62"
+        ],
+        [
+          "0x47dba26",
+          "0x59ea29"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5aa4a0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x5aa4a0"
+        ],
+        [
+          "0x47db27c",
+          "0x5ab3b1"
+        ],
+        [
+          "0x47dba26",
+          "0x5aab5e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x627890",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x627890"
+        ],
+        [
+          "0x47db27c",
+          "0x628c56"
+        ],
+        [
+          "0x47dba26",
+          "0x628c60"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xe872e0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0xe872e0"
+        ],
+        [
+          "0x47db27c",
+          "0xe874f5"
+        ],
+        [
+          "0x47dba26",
+          "0xe872fd"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x15bbcb0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x15bbcb0"
+        ],
+        [
+          "0x47db27c",
+          "0x15bc514"
+        ],
+        [
+          "0x47dba26",
+          "0x15bc4a8"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2e65970",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x2e65970"
+        ],
+        [
+          "0x47db27c",
+          "0x2e65d6b"
+        ],
+        [
+          "0x47dba26",
+          "0x2e65c4e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3247420",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x3247420"
+        ],
+        [
+          "0x47db27c",
+          "0x32475ce"
+        ],
+        [
+          "0x47dba26",
+          "0x32475ae"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3259c40",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x3259c41"
+        ],
+        [
+          "0x47db27c",
+          "0x3261403"
+        ],
+        [
+          "0x47dba26",
+          "0x325dc36"
+        ],
+        [
+          "0x47dba26",
+          "0x325e737"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x327dff0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x327dff0"
+        ],
+        [
+          "0x47db27c",
+          "0x327e3d9"
+        ],
+        [
+          "0x47dba26",
+          "0x327e3be"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x33218c0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x47db200",
+          "0x33218c1"
+        ],
+        [
+          "0x47db27c",
+          "0x3321d68"
+        ],
+        [
+          "0x47dba26",
+          "0x3321c53"
+        ]
+      ]
+    }
+  ],
+  "offside_reference": [
+    {
+      "fm24_owner": "0x19fff30",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x19fff31"
+        ],
+        [
+          "0x47d94f5",
+          "0x19fff6e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a8bb90",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1a8bb91"
+        ],
+        [
+          "0x47d94f5",
+          "0x1a8c08f"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b26460",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1b26461"
+        ],
+        [
+          "0x47d94f5",
+          "0x1b271cf"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b27cc0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1b27cc1"
+        ],
+        [
+          "0x47d94f5",
+          "0x1b2817e"
+        ],
+        [
+          "0x47d94f5",
+          "0x1b282d8"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b7bdb0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1b7bdb6"
+        ],
+        [
+          "0x47d9036",
+          "0x1b7be16"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1c1b660",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1c1b660"
+        ],
+        [
+          "0x47d94f5",
+          "0x1c1c767"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1c33810",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1c33810"
+        ],
+        [
+          "0x47d94f5",
+          "0x1c33987"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1c34200",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1c34200"
+        ],
+        [
+          "0x47d94f5",
+          "0x1c343df"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ca6c80",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1ca6c80"
+        ],
+        [
+          "0x47d94f5",
+          "0x1ca6df7"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ce7b90",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47d8880",
+          "0x1ce7b91"
+        ],
+        [
+          "0x47d94f5",
+          "0x1ce98f1"
+        ]
+      ]
+    }
+  ],
+  "offside_sort": [
+    {
+      "fm24_owner": "0x3a2a940",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x47daa80",
+          "0x3a2a940"
+        ],
+        [
+          "0x47daa8a",
+          "0x3a2a94a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0x46e0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0x5070"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0x77c0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0x9bd0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0x9d30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0xa5a0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0xa6f0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0xa890"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xaa70",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x47daa80",
+          "0xaa70"
+        ]
+      ]
+    }
+  ],
+  "penalty_area": [
+    {
+      "fm24_owner": "0x8fdf0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x9027c"
+        ],
+        [
+          "0x483e6b4",
+          "0x905ad"
+        ],
+        [
+          "0x483e6b4",
+          "0x9063e"
+        ],
+        [
+          "0x483e6b4",
+          "0x906de"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x123550",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x1235d1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1250c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x125141"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x125190",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x125211"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x126b90",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x126c11"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ff000",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x1ff239"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2194f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x219588"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x27d040",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0x27d161"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xd6acb0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0xd6b631"
+        ],
+        [
+          "0x483e6b4",
+          "0xd6b6c3"
+        ],
+        [
+          "0x483e6b4",
+          "0xd6b7b8"
+        ],
+        [
+          "0x483e6b4",
+          "0xd6b84a"
+        ],
+        [
+          "0x483e6b4",
+          "0xd6bb6a"
+        ],
+        [
+          "0x483e6b4",
+          "0xd6bbd4"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xd6d590",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x483e6b4",
+          "0xd6d9e7"
+        ]
+      ]
+    }
+  ],
+  "penalty_event": [
+    {
+      "fm24_owner": "0xc2b8f0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0xc2b8f0"
+        ],
+        [
+          "0x56d5c",
+          "0xc2bb4f"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xd6c3d0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0xd6c3d0"
+        ],
+        [
+          "0x5998a",
+          "0xd6c508"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2ae2560",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x2ae2560"
+        ],
+        [
+          "0x56d5c",
+          "0x2ae2583"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x353e310",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x353e311"
+        ],
+        [
+          "0x56d5c",
+          "0x354cae2"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x39db1a0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x39db1a0"
+        ],
+        [
+          "0x5998a",
+          "0x39db500"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x45f9340",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x45f9340"
+        ],
+        [
+          "0x56d5c",
+          "0x45f9558"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4a5b4a0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x4a5b4a0"
+        ],
+        [
+          "0x5998a",
+          "0x4a5d61e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4b3dc60",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x4b3dc60"
+        ],
+        [
+          "0x56d5c",
+          "0x4b3e1b2"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4ec6420",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x4ec6421"
+        ],
+        [
+          "0x56d5c",
+          "0x4eca054"
+        ],
+        [
+          "0x56d5c",
+          "0x4eca170"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5189d60",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x568e0",
+          "0x5189d61"
+        ],
+        [
+          "0x56d5c",
+          "0x518a3b7"
+        ]
+      ]
+    }
+  ],
+  "stoppage_minutes": [
+    {
+      "fm24_owner": "0x1a9a950",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x1a9a950"
+        ],
+        [
+          "0x1a3a05",
+          "0x1a9ad3f"
+        ],
+        [
+          "0x1a3a0c",
+          "0x1a9ad46"
+        ],
+        [
+          "0x1a3a9d",
+          "0x1a9aeca"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b388e0",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x1b388e0"
+        ],
+        [
+          "0x1a39cd",
+          "0x1b38cbd"
+        ],
+        [
+          "0x1a39f8",
+          "0x1b3a5e2"
+        ],
+        [
+          "0x1a3a9d",
+          "0x1b3acc0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x44290e0",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x44290e0"
+        ],
+        [
+          "0x1a39cd",
+          "0x442b9a9"
+        ],
+        [
+          "0x1a39cd",
+          "0x442c9ab"
+        ],
+        [
+          "0x1a39cd",
+          "0x442f247"
+        ],
+        [
+          "0x1a39cd",
+          "0x442f2c0"
+        ],
+        [
+          "0x1a39f8",
+          "0x442f963"
+        ],
+        [
+          "0x1a3a9d",
+          "0x442e041"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5497e20",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x5497e20"
+        ],
+        [
+          "0x1a39cd",
+          "0x5498e71"
+        ],
+        [
+          "0x1a39cd",
+          "0x5499158"
+        ],
+        [
+          "0x1a39cd",
+          "0x54991bf"
+        ],
+        [
+          "0x1a39f8",
+          "0x549848a"
+        ],
+        [
+          "0x1a39f8",
+          "0x5498cee"
+        ],
+        [
+          "0x1a39f8",
+          "0x5498d2c"
+        ],
+        [
+          "0x1a39f8",
+          "0x5498e43"
+        ],
+        [
+          "0x1a39f8",
+          "0x5498f04"
+        ],
+        [
+          "0x1a39f8",
+          "0x5498f42"
+        ],
+        [
+          "0x1a39f8",
+          "0x5499054"
+        ],
+        [
+          "0x1a39f8",
+          "0x5499092"
+        ],
+        [
+          "0x1a3a9d",
+          "0x549992f"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x14d940",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x14d940"
+        ],
+        [
+          "0x1a39cd",
+          "0x14da5c"
+        ],
+        [
+          "0x1a3a9d",
+          "0x14dc1e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xf19fd0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x1a3800",
+          "0xf19fd0"
+        ],
+        [
+          "0x1a39f8",
+          "0xf1aee8"
+        ],
+        [
+          "0x1a3a9d",
+          "0xf1b00d"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1726010",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x1726010"
+        ],
+        [
+          "0x1a39cd",
+          "0x172652d"
+        ],
+        [
+          "0x1a3a9d",
+          "0x1726156"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a98ea0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x1a98ea0"
+        ],
+        [
+          "0x1a39f8",
+          "0x1a994a7"
+        ],
+        [
+          "0x1a3a9d",
+          "0x1a9a0f7"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ab9390",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x1ab9390"
+        ],
+        [
+          "0x1a39cd",
+          "0x1aba9b9"
+        ],
+        [
+          "0x1a3a9d",
+          "0x1ababa8"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1adf6c0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x1a3800",
+          "0x1adf6c0"
+        ],
+        [
+          "0x1a39cd",
+          "0x1adfc68"
+        ],
+        [
+          "0x1a39cd",
+          "0x1adfc86"
+        ],
+        [
+          "0x1a39cd",
+          "0x1adfca7"
+        ],
+        [
+          "0x1a39cd",
+          "0x1adfcc5"
+        ],
+        [
+          "0x1a3a9d",
+          "0x1adfe6e"
+        ]
+      ]
+    }
+  ],
+  "dead_ball_stats": [
+    {
+      "fm24_owner": "0x33b92c0",
+      "distinct_source_windows": 14,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x33b92c0"
+        ],
+        [
+          "0x381af6a",
+          "0x33b9494"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b93bb"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b946e"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b952d"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b95e6"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b96a7"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b9754"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b981b"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b98d6"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b99a5"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b9a63"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b9b2e"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b9be8"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b9c9f"
+        ],
+        [
+          "0x381b1d5",
+          "0x33b9d60"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2ad8a00",
+      "distinct_source_windows": 11,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x2ad8a00"
+        ],
+        [
+          "0x381af6a",
+          "0x2ad964a"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad8bc8"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad8c8e"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad8d4b"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad8df7"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad8eb0"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad90ad"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad915b"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad9209"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad92be"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad9367"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad9622"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad96e3"
+        ],
+        [
+          "0x381b1d5",
+          "0x2ad979d"
+        ],
+        [
+          "0x381b3cb",
+          "0x2ad8bb0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3a7bd30",
+      "distinct_source_windows": 11,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x3a7bd30"
+        ],
+        [
+          "0x381af6a",
+          "0x3a7c061"
+        ],
+        [
+          "0x381b1d5",
+          "0x3a7c0fa"
+        ],
+        [
+          "0x381b1d5",
+          "0x3a7c1c7"
+        ],
+        [
+          "0x381b1d5",
+          "0x3a7c2b1"
+        ],
+        [
+          "0x381b3cb",
+          "0x3a7c0e2"
+        ],
+        [
+          "0x381b3cb",
+          "0x3a7c1af"
+        ],
+        [
+          "0x381b3cb",
+          "0x3a7c299"
+        ],
+        [
+          "0x381b3d8",
+          "0x3a7c0ef"
+        ],
+        [
+          "0x381b3d8",
+          "0x3a7c1bc"
+        ],
+        [
+          "0x381b3d8",
+          "0x3a7c2a6"
+        ],
+        [
+          "0x381b3e1",
+          "0x3a7c0f8"
+        ],
+        [
+          "0x381b3e1",
+          "0x3a7c1c5"
+        ],
+        [
+          "0x381b3e1",
+          "0x3a7c2af"
+        ],
+        [
+          "0x381b4ac",
+          "0x3a7c0f2"
+        ],
+        [
+          "0x381b4ac",
+          "0x3a7c1bf"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x50aeb80",
+      "distinct_source_windows": 11,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x50aeb80"
+        ],
+        [
+          "0x381b1d5",
+          "0x50aec9d"
+        ],
+        [
+          "0x381b1d5",
+          "0x50aed62"
+        ],
+        [
+          "0x381b1d5",
+          "0x50aee23"
+        ],
+        [
+          "0x381b1d5",
+          "0x50aeee0"
+        ],
+        [
+          "0x381b1d5",
+          "0x50aefbb"
+        ],
+        [
+          "0x381b1d5",
+          "0x50af09e"
+        ],
+        [
+          "0x381b1d5",
+          "0x50af181"
+        ],
+        [
+          "0x381b1d5",
+          "0x50af481"
+        ],
+        [
+          "0x381b1d5",
+          "0x50af55c"
+        ],
+        [
+          "0x381b1d5",
+          "0x50afa25"
+        ],
+        [
+          "0x381b1d5",
+          "0x50afac6"
+        ],
+        [
+          "0x381b1d5",
+          "0x50afb86"
+        ],
+        [
+          "0x381b1d5",
+          "0x50afc30"
+        ],
+        [
+          "0x381b1d5",
+          "0x50afcfe"
+        ],
+        [
+          "0x381b1d5",
+          "0x50afdcd"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2d05fa0",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x2d05fa0"
+        ],
+        [
+          "0x381af6a",
+          "0x2d070a0"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d069c5"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d06c8c"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d06d87"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d06e86"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d06f6b"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d0705a"
+        ],
+        [
+          "0x381b1d5",
+          "0x2d07139"
+        ],
+        [
+          "0x381b3cb",
+          "0x2d069ad"
+        ],
+        [
+          "0x381b3cb",
+          "0x2d06c74"
+        ],
+        [
+          "0x381b3cb",
+          "0x2d06d6f"
+        ],
+        [
+          "0x381b3cb",
+          "0x2d06e6e"
+        ],
+        [
+          "0x381b3cb",
+          "0x2d07042"
+        ],
+        [
+          "0x381b3cb",
+          "0x2d07121"
+        ],
+        [
+          "0x381b3d8",
+          "0x2d069ba"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3241430",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x3241430"
+        ],
+        [
+          "0x381b1d5",
+          "0x3241637"
+        ],
+        [
+          "0x381b1d5",
+          "0x3241706"
+        ],
+        [
+          "0x381b1d5",
+          "0x32417fe"
+        ],
+        [
+          "0x381b3cb",
+          "0x324161f"
+        ],
+        [
+          "0x381b3cb",
+          "0x32416ee"
+        ],
+        [
+          "0x381b3cb",
+          "0x32417e6"
+        ],
+        [
+          "0x381b3d8",
+          "0x324162c"
+        ],
+        [
+          "0x381b3d8",
+          "0x32416fb"
+        ],
+        [
+          "0x381b3d8",
+          "0x32417f3"
+        ],
+        [
+          "0x381b3d8",
+          "0x3241cd8"
+        ],
+        [
+          "0x381b3d8",
+          "0x3241eac"
+        ],
+        [
+          "0x381b3d8",
+          "0x3241f4b"
+        ],
+        [
+          "0x381b3e1",
+          "0x3241635"
+        ],
+        [
+          "0x381b3e1",
+          "0x3241704"
+        ],
+        [
+          "0x381b3e1",
+          "0x32417fc"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3474db0",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x3474db0"
+        ],
+        [
+          "0x381b1d5",
+          "0x347564f"
+        ],
+        [
+          "0x381b1d5",
+          "0x347579c"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475876"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475990"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475a65"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475b19"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475bd7"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475d02"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475dcb"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475e8c"
+        ],
+        [
+          "0x381b1d5",
+          "0x3475f53"
+        ],
+        [
+          "0x381b1d5",
+          "0x347611d"
+        ],
+        [
+          "0x381b1d5",
+          "0x3476231"
+        ],
+        [
+          "0x381b1d5",
+          "0x3476345"
+        ],
+        [
+          "0x381b1d5",
+          "0x3476436"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3508220",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x3508220"
+        ],
+        [
+          "0x381b1d5",
+          "0x350838f"
+        ],
+        [
+          "0x381b1d5",
+          "0x350845d"
+        ],
+        [
+          "0x381b1d5",
+          "0x350851c"
+        ],
+        [
+          "0x381b1d5",
+          "0x35085d7"
+        ],
+        [
+          "0x381b1d5",
+          "0x3508688"
+        ],
+        [
+          "0x381b1d5",
+          "0x35087bb"
+        ],
+        [
+          "0x381b1d5",
+          "0x35088f4"
+        ],
+        [
+          "0x381b1d5",
+          "0x3508a5f"
+        ],
+        [
+          "0x381b1d5",
+          "0x3508b54"
+        ],
+        [
+          "0x381b362",
+          "0x350894e"
+        ],
+        [
+          "0x381b3cb",
+          "0x3508377"
+        ],
+        [
+          "0x381b3cb",
+          "0x3508445"
+        ],
+        [
+          "0x381b3cb",
+          "0x3508504"
+        ],
+        [
+          "0x381b3cb",
+          "0x35085bf"
+        ],
+        [
+          "0x381b3cb",
+          "0x3508670"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x350b510",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x381aa70",
+          "0x350b510"
+        ],
+        [
+          "0x381af6a",
+          "0x350b7cb"
+        ],
+        [
+          "0x381b1d5",
+          "0x350b61a"
+        ],
+        [
+          "0x381b1d5",
+          "0x350b70f"
+        ],
+        [
+          "0x381b1d5",
+          "0x350b864"
+        ],
+        [
+          "0x381b1d5",
+          "0x350b98c"
+        ],
+        [
+          "0x381b1d5",
+          "0x350bae0"
+        ],
+        [
+          "0x381b3cb",
+          "0x350b602"
+        ],
+        [
+          "0x381b3cb",
+          "0x350b6f7"
+        ],
+        [
+          "0x381b3cb",
+          "0x350b84c"
+        ],
+        [
+          "0x381b3cb",
+          "0x350b974"
+        ],
+        [
+          "0x381b3cb",
+          "0x350bac8"
+        ],
+        [
+          "0x381b3d8",
+          "0x350b60f"
+        ],
+        [
+          "0x381b3d8",
+          "0x350b635"
+        ],
+        [
+          "0x381b3d8",
+          "0x350b704"
+        ],
+        [
+          "0x381b3d8",
+          "0x350b72a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4fcfb80",
+      "distinct_source_windows": 10,
+      "matches": [
+        [
+          "0x381b1d5",
+          "0x4fcfd37"
+        ],
+        [
+          "0x381b1d5",
+          "0x4fcfd5d"
+        ],
+        [
+          "0x381b1d5",
+          "0x4fcfe08"
+        ],
+        [
+          "0x381b1d5",
+          "0x4fcfee5"
+        ],
+        [
+          "0x381b1d5",
+          "0x4fcffb9"
+        ],
+        [
+          "0x381b3cb",
+          "0x4fcfdf0"
+        ],
+        [
+          "0x381b3cb",
+          "0x4fcfecd"
+        ],
+        [
+          "0x381b3cb",
+          "0x4fcffa1"
+        ],
+        [
+          "0x381b3d8",
+          "0x4fcfd2c"
+        ],
+        [
+          "0x381b3d8",
+          "0x4fcfd52"
+        ],
+        [
+          "0x381b3d8",
+          "0x4fcfdfd"
+        ],
+        [
+          "0x381b3d8",
+          "0x4fcfeda"
+        ],
+        [
+          "0x381b3d8",
+          "0x4fcff00"
+        ],
+        [
+          "0x381b3d8",
+          "0x4fcffae"
+        ],
+        [
+          "0x381b3e1",
+          "0x4fcfd35"
+        ],
+        [
+          "0x381b3e1",
+          "0x4fcfd5b"
+        ]
+      ]
+    }
+  ],
+  "tactics_apply": [],
+  "tactics_copy": [
+    {
+      "fm24_owner": "0x4961130",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x4961130"
+        ],
+        [
+          "0x270bacd",
+          "0x4961534"
+        ],
+        [
+          "0x270bb92",
+          "0x4961459"
+        ],
+        [
+          "0x270bb92",
+          "0x496164f"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa990",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0xa990"
+        ],
+        [
+          "0x270bb92",
+          "0xaa66"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x23770",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x23770"
+        ],
+        [
+          "0x270bb92",
+          "0x23869"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x70d70",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x70d70"
+        ],
+        [
+          "0x270bb92",
+          "0x70e09"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x7a6d0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x7a6d0"
+        ],
+        [
+          "0x270bb92",
+          "0x7a822"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x7f9e0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x7f9e0"
+        ],
+        [
+          "0x270bb92",
+          "0x7fa51"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x81420",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x81420"
+        ],
+        [
+          "0x270bb92",
+          "0x8148e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9e070",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0x9e070"
+        ],
+        [
+          "0x270bb92",
+          "0x9e111"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xae2c0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0xae2c0"
+        ],
+        [
+          "0x270bb92",
+          "0xae31b"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xb2430",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x270ba80",
+          "0xb2430"
+        ],
+        [
+          "0x270bb92",
+          "0xb26b6"
+        ]
+      ]
+    }
+  ],
+  "tactics_overlap": [
+    {
+      "fm24_owner": "0x15cfe10",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x15cfe10"
+        ],
+        [
+          "0x2707d8a",
+          "0x15cfe1a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x190db00",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x190db00"
+        ],
+        [
+          "0x2707d8a",
+          "0x190db0a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1958e60",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1958e60"
+        ],
+        [
+          "0x2707d8a",
+          "0x1958e6a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a18840",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1a18840"
+        ],
+        [
+          "0x2707d8a",
+          "0x1a1884a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a44b80",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1a44b80"
+        ],
+        [
+          "0x2707d8a",
+          "0x1a44b8a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a4c920",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1a4c920"
+        ],
+        [
+          "0x2707f4c",
+          "0x1a4ce5d"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a61a00",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1a61a00"
+        ],
+        [
+          "0x2707d8a",
+          "0x1a61a0a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1aca830",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1aca830"
+        ],
+        [
+          "0x2707d8a",
+          "0x1aca83a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b6eae0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1b6eae0"
+        ],
+        [
+          "0x27081d8",
+          "0x1b6f071"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1cb1260",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x2707d80",
+          "0x1cb1260"
+        ],
+        [
+          "0x2707d8a",
+          "0x1cb126a"
+        ]
+      ]
+    }
+  ],
+  "tactics_producer": [
+    {
+      "fm24_owner": "0x2915c0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x2915c0"
+        ],
+        [
+          "0x2af1a35",
+          "0x292319"
+        ],
+        [
+          "0x2af1f0d",
+          "0x2917ae"
+        ],
+        [
+          "0x2af1f0d",
+          "0x2920fc"
+        ],
+        [
+          "0x2af1f0d",
+          "0x292267"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3b5290",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x3b5290"
+        ],
+        [
+          "0x2af1a35",
+          "0x3b5627"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b55a4"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b55bb"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b57b5"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b57c9"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b596b"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b5c4d"
+        ],
+        [
+          "0x2af1f0d",
+          "0x3b5c64"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5f0ac0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x5f0ac0"
+        ],
+        [
+          "0x2af1a35",
+          "0x5f0d6e"
+        ],
+        [
+          "0x2af1f0d",
+          "0x5f17f0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xff83b0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0xff83b0"
+        ],
+        [
+          "0x2af1a35",
+          "0xff85d3"
+        ],
+        [
+          "0x2af1f0d",
+          "0xff871e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1035510",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x1035510"
+        ],
+        [
+          "0x2af1a35",
+          "0x1035634"
+        ],
+        [
+          "0x2af1f0d",
+          "0x103568c"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x10dcd20",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x10dcd20"
+        ],
+        [
+          "0x2af1a35",
+          "0x10dcf73"
+        ],
+        [
+          "0x2af1f0d",
+          "0x10dd12e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x12c9680",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x12c9680"
+        ],
+        [
+          "0x2af1a35",
+          "0x12c990a"
+        ],
+        [
+          "0x2af1f0d",
+          "0x12c976c"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x154ce90",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x154ce90"
+        ],
+        [
+          "0x2af1ca0",
+          "0x154dc82"
+        ],
+        [
+          "0x2af1f0d",
+          "0x154de95"
+        ],
+        [
+          "0x2af1f0d",
+          "0x154deac"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x16820c0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x16820c0"
+        ],
+        [
+          "0x2af1a35",
+          "0x1682625"
+        ],
+        [
+          "0x2af1f0d",
+          "0x16822ec"
+        ],
+        [
+          "0x2af1f0d",
+          "0x16824d6"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1682850",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x2af18c0",
+          "0x1682850"
+        ],
+        [
+          "0x2af1a35",
+          "0x1682bd5"
+        ],
+        [
+          "0x2af1f0d",
+          "0x1682a4c"
+        ],
+        [
+          "0x2af1f0d",
+          "0x1682b76"
+        ]
+      ]
+    }
+  ],
+  "tactics_roles": [
+    {
+      "fm24_owner": "0x16cadf0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x16cadf0"
+        ],
+        [
+          "0x42f8b01",
+          "0x16cb281"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b86750",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x1b86750"
+        ],
+        [
+          "0x42f8c1c",
+          "0x1b8684c"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2326b90",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x2326b91"
+        ],
+        [
+          "0x42f8b01",
+          "0x2326e81"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x302e380",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x302e381"
+        ],
+        [
+          "0x42f8b01",
+          "0x302e6b1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3447540",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x3447541"
+        ],
+        [
+          "0x42f8b01",
+          "0x3448051"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x38ad2e0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x38ad2e1"
+        ],
+        [
+          "0x42f8b01",
+          "0x38adc01"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x43aa3a0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x43aa3a0"
+        ],
+        [
+          "0x42f8b01",
+          "0x43aa501"
+        ],
+        [
+          "0x42f8b01",
+          "0x43aa7a1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x463e1b0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x463e1b1"
+        ],
+        [
+          "0x42f8b01",
+          "0x463e3c1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x465de90",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x465de91"
+        ],
+        [
+          "0x42f8b01",
+          "0x465ede1"
+        ],
+        [
+          "0x42f8b01",
+          "0x465f671"
+        ],
+        [
+          "0x42f8b01",
+          "0x465fd81"
+        ],
+        [
+          "0x42f8b01",
+          "0x4663d61"
+        ],
+        [
+          "0x42f8b01",
+          "0x4663f21"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4907810",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f8a40",
+          "0x4907811"
+        ],
+        [
+          "0x42f8b01",
+          "0x4908df1"
+        ]
+      ]
+    }
+  ],
+  "tactics_position": [
+    {
+      "fm24_owner": "0x3922cd0",
+      "distinct_source_windows": 3,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0x3922cd0"
+        ],
+        [
+          "0x42f501b",
+          "0x3922dc9"
+        ],
+        [
+          "0x42f501b",
+          "0x3922dd8"
+        ],
+        [
+          "0x42f50db",
+          "0x392396b"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0x46e0"
+        ],
+        [
+          "0x42f50db",
+          "0x4ea7"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0x5070"
+        ],
+        [
+          "0x42f50db",
+          "0x765e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0x77c0"
+        ],
+        [
+          "0x42f50db",
+          "0x9b30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0x9bd0"
+        ],
+        [
+          "0x42f50db",
+          "0x9d21"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0x9d30"
+        ],
+        [
+          "0x42f50db",
+          "0xa518"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0xa5a0"
+        ],
+        [
+          "0x42f50db",
+          "0xa6de"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0xa6f0"
+        ],
+        [
+          "0x42f50db",
+          "0xa87b"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0xa890"
+        ],
+        [
+          "0x42f50db",
+          "0xa978"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xaa70",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42f4f90",
+          "0xaa70"
+        ],
+        [
+          "0x42f50db",
+          "0xabc1"
+        ]
+      ]
+    }
+  ],
+  "tactics_export": [
+    {
+      "fm24_owner": "0x318b930",
+      "distinct_source_windows": 9,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x318b930"
+        ],
+        [
+          "0x380e48f",
+          "0x318c6e5"
+        ],
+        [
+          "0x380e48f",
+          "0x318ce06"
+        ],
+        [
+          "0x380ecfb",
+          "0x318b9bb"
+        ],
+        [
+          "0x380ecfb",
+          "0x318bc2b"
+        ],
+        [
+          "0x380ecfb",
+          "0x318bd5c"
+        ],
+        [
+          "0x380ecfb",
+          "0x318be6e"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c01f"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c13f"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c249"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c46f"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c575"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c701"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c826"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c8e6"
+        ],
+        [
+          "0x380ecfb",
+          "0x318c9bc"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x36c00b0",
+      "distinct_source_windows": 9,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x36c00b0"
+        ],
+        [
+          "0x380e48f",
+          "0x36c0804"
+        ],
+        [
+          "0x380ecfb",
+          "0x36c0734"
+        ],
+        [
+          "0x380ecfb",
+          "0x36c0820"
+        ],
+        [
+          "0x380ecfb",
+          "0x36c0912"
+        ],
+        [
+          "0x380ecfb",
+          "0x36c09e2"
+        ],
+        [
+          "0x380ecfb",
+          "0x36c0ab6"
+        ],
+        [
+          "0x380ecfb",
+          "0x36c0b90"
+        ],
+        [
+          "0x380f11f",
+          "0x36c0685"
+        ],
+        [
+          "0x380f269",
+          "0x36c0715"
+        ],
+        [
+          "0x380f269",
+          "0x36c08f3"
+        ],
+        [
+          "0x380f269",
+          "0x36c09c3"
+        ],
+        [
+          "0x380f269",
+          "0x36c0a97"
+        ],
+        [
+          "0x380f269",
+          "0x36c0b71"
+        ],
+        [
+          "0x380f279",
+          "0x36c0725"
+        ],
+        [
+          "0x380f279",
+          "0x36c0811"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x3417a60",
+      "distinct_source_windows": 8,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x3417a60"
+        ],
+        [
+          "0x380ecfb",
+          "0x341bd55"
+        ],
+        [
+          "0x380ecfb",
+          "0x341be20"
+        ],
+        [
+          "0x380ecfb",
+          "0x341bef0"
+        ],
+        [
+          "0x380ecfb",
+          "0x341bfb9"
+        ],
+        [
+          "0x380ecfb",
+          "0x341c340"
+        ],
+        [
+          "0x380ecfb",
+          "0x341c407"
+        ],
+        [
+          "0x380ecfb",
+          "0x341c7c8"
+        ],
+        [
+          "0x380ecfb",
+          "0x341c8a0"
+        ],
+        [
+          "0x380f11f",
+          "0x341bd78"
+        ],
+        [
+          "0x380f11f",
+          "0x341be52"
+        ],
+        [
+          "0x380f11f",
+          "0x341bf1b"
+        ],
+        [
+          "0x380f269",
+          "0x341bd36"
+        ],
+        [
+          "0x380f269",
+          "0x341be01"
+        ],
+        [
+          "0x380f269",
+          "0x341bed1"
+        ],
+        [
+          "0x380f269",
+          "0x341bf9a"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x33b92c0",
+      "distinct_source_windows": 7,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x33b92c0"
+        ],
+        [
+          "0x380e48f",
+          "0x33b93a3"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9456"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9515"
+        ],
+        [
+          "0x380e48f",
+          "0x33b95ce"
+        ],
+        [
+          "0x380e48f",
+          "0x33b968f"
+        ],
+        [
+          "0x380e48f",
+          "0x33b973c"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9803"
+        ],
+        [
+          "0x380e48f",
+          "0x33b98be"
+        ],
+        [
+          "0x380e48f",
+          "0x33b998d"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9a4b"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9b16"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9bd0"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9c87"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9d48"
+        ],
+        [
+          "0x380e48f",
+          "0x33b9df9"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x27e3740",
+      "distinct_source_windows": 6,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x27e3740"
+        ],
+        [
+          "0x380e48f",
+          "0x27e431c"
+        ],
+        [
+          "0x380e48f",
+          "0x27e440d"
+        ],
+        [
+          "0x380e48f",
+          "0x27e44ce"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4586"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4689"
+        ],
+        [
+          "0x380e48f",
+          "0x27e472d"
+        ],
+        [
+          "0x380e48f",
+          "0x27e47f2"
+        ],
+        [
+          "0x380e48f",
+          "0x27e48a1"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4946"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4a01"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4ab2"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4b78"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4c25"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4cfc"
+        ],
+        [
+          "0x380e48f",
+          "0x27e4df2"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2ad8a00",
+      "distinct_source_windows": 6,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x2ad8a00"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad8bb0"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad8c76"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad8ddf"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad9095"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad9143"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad91f1"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad934f"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad960a"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad96cb"
+        ],
+        [
+          "0x380e48f",
+          "0x2ad9785"
+        ],
+        [
+          "0x380ecfb",
+          "0x2ad8bcc"
+        ],
+        [
+          "0x380ecfb",
+          "0x2ad8c92"
+        ],
+        [
+          "0x380ecfb",
+          "0x2ad8d4f"
+        ],
+        [
+          "0x380ecfb",
+          "0x2ad8dfb"
+        ],
+        [
+          "0x380ecfb",
+          "0x2ad8eb4"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2addbf0",
+      "distinct_source_windows": 6,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x2addbf0"
+        ],
+        [
+          "0x380e48f",
+          "0x2addd01"
+        ],
+        [
+          "0x380ecfb",
+          "0x2addd1d"
+        ],
+        [
+          "0x380ecfb",
+          "0x2adde7e"
+        ],
+        [
+          "0x380f279",
+          "0x2addd0e"
+        ],
+        [
+          "0x380f279",
+          "0x2adde6f"
+        ],
+        [
+          "0x380f282",
+          "0x2addd17"
+        ],
+        [
+          "0x380f282",
+          "0x2adde78"
+        ],
+        [
+          "0x3810b16",
+          "0x2addd11"
+        ],
+        [
+          "0x3810b16",
+          "0x2adde72"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2b035d0",
+      "distinct_source_windows": 6,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x2b035d0"
+        ],
+        [
+          "0x380e48f",
+          "0x2b036c2"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03779"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03846"
+        ],
+        [
+          "0x380e48f",
+          "0x2b038f2"
+        ],
+        [
+          "0x380e48f",
+          "0x2b039b5"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03a75"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03b28"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b036de"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03795"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03862"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b0390e"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b039d1"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03a91"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03b44"
+        ],
+        [
+          "0x380f279",
+          "0x2b036cf"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2b03ca0",
+      "distinct_source_windows": 6,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x2b03ca0"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03d62"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03e24"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03ed1"
+        ],
+        [
+          "0x380e48f",
+          "0x2b03f72"
+        ],
+        [
+          "0x380e48f",
+          "0x2b04018"
+        ],
+        [
+          "0x380e48f",
+          "0x2b040d7"
+        ],
+        [
+          "0x380e48f",
+          "0x2b04195"
+        ],
+        [
+          "0x380e48f",
+          "0x2b0424a"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03d7e"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03e40"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03eed"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b03f8e"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b04034"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b040f3"
+        ],
+        [
+          "0x380ecfb",
+          "0x2b041b1"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x2d05fa0",
+      "distinct_source_windows": 6,
+      "matches": [
+        [
+          "0x380dea0",
+          "0x2d05fa0"
+        ],
+        [
+          "0x380e48f",
+          "0x2d069ad"
+        ],
+        [
+          "0x380e48f",
+          "0x2d06c74"
+        ],
+        [
+          "0x380e48f",
+          "0x2d06d6f"
+        ],
+        [
+          "0x380e48f",
+          "0x2d06e6e"
+        ],
+        [
+          "0x380e48f",
+          "0x2d07042"
+        ],
+        [
+          "0x380e48f",
+          "0x2d07121"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d069c9"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d06c90"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d06d8b"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d06e8a"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d06f6f"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d0705e"
+        ],
+        [
+          "0x380ecfb",
+          "0x2d0713d"
+        ],
+        [
+          "0x380f279",
+          "0x2d069ba"
+        ],
+        [
+          "0x380f279",
+          "0x2d06c81"
+        ]
+      ]
+    }
+  ],
+  "tactics_factory": [
+    {
+      "fm24_owner": "0x451ee20",
+      "distinct_source_windows": 7,
+      "matches": [
+        [
+          "0x42dff70",
+          "0x451ee20"
+        ],
+        [
+          "0x42dfff8",
+          "0x451ee84"
+        ],
+        [
+          "0x42e00f2",
+          "0x451ef07"
+        ],
+        [
+          "0x42e0124",
+          "0x451ef39"
+        ],
+        [
+          "0x42e017a",
+          "0x451ee81"
+        ],
+        [
+          "0x42e0230",
+          "0x451f147"
+        ],
+        [
+          "0x42e0341",
+          "0x451f198"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x253eef0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x42dffeb",
+          "0x2540099"
+        ],
+        [
+          "0x42e007a",
+          "0x253ff6f"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x6bde0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42e007a",
+          "0x6bdea"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x7b460",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dff70",
+          "0x7b460"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x7d9d0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dffeb",
+          "0x7d9ea"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x7e060",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dff70",
+          "0x7e060"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x86080",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dff70",
+          "0x86080"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa2490",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dff70",
+          "0xa2490"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xae560",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dff70",
+          "0xae560"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xc0a20",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x42dff70",
+          "0xc0a20"
+        ]
+      ]
+    }
+  ],
+  "oi_marking": [
+    {
+      "fm24_owner": "0x43c1640",
+      "distinct_source_windows": 4,
+      "matches": [
+        [
+          "0x4886850",
+          "0x43c1640"
+        ],
+        [
+          "0x488818e",
+          "0x43c3148"
+        ],
+        [
+          "0x488baad",
+          "0x43c31b1"
+        ],
+        [
+          "0x488bbd8",
+          "0x43c4c64"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1a9c400",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x1a9c400"
+        ],
+        [
+          "0x488bbd8",
+          "0x1aa2626"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1aaffb0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x1aaffb0"
+        ],
+        [
+          "0x488bbd8",
+          "0x1ab1d27"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1ab2680",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x1ab2681"
+        ],
+        [
+          "0x488bbd8",
+          "0x1ab3e18"
+        ],
+        [
+          "0x488bbd8",
+          "0x1ab3edd"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x1b77990",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x1b77990"
+        ],
+        [
+          "0x488bbd8",
+          "0x1b78522"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4412490",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x4412490"
+        ],
+        [
+          "0x488bbd8",
+          "0x44130ce"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4417950",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x4417950"
+        ],
+        [
+          "0x488818e",
+          "0x44188e7"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4421bb0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x4421bb0"
+        ],
+        [
+          "0x488818e",
+          "0x44231df"
+        ],
+        [
+          "0x488818e",
+          "0x442378e"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4450b80",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x4450b80"
+        ],
+        [
+          "0x488bbd8",
+          "0x44531c2"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x4470c20",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x4886850",
+          "0x4470c20"
+        ],
+        [
+          "0x488bbd8",
+          "0x4471bef"
+        ]
+      ]
+    }
+  ],
+  "oi_weak_foot": [
+    {
+      "fm24_owner": "0x27809d0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x496f840",
+          "0x27809d1"
+        ],
+        [
+          "0x4970423",
+          "0x2780ae0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5216ca0",
+      "distinct_source_windows": 2,
+      "matches": [
+        [
+          "0x496f840",
+          "0x5216ca1"
+        ],
+        [
+          "0x4970423",
+          "0x5218c20"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x46e0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0x46e0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x5070",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0x5070"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x77c0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0x77c0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9bd0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0x9bd0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0x9d30",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0x9d30"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa5a0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0xa5a0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa6f0",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0xa6f0"
+        ]
+      ]
+    },
+    {
+      "fm24_owner": "0xa890",
+      "distinct_source_windows": 1,
+      "matches": [
+        [
+          "0x496f840",
+          "0xa890"
+        ]
+      ]
+    }
+  ]
+}

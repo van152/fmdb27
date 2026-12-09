@@ -1,0 +1,35 @@
+{
+  "task": "w4_13_fm27_competition_rules_reputation_coefficients",
+  "all_pass": true,
+  "checks": {
+    "club_corpus_count_5000": true,
+    "competition_schema_is_fm24_db_not_fm27_formula": true,
+    "finance_verification_prior_task_pass": true,
+    "fm27_dll_present_expected_size": true,
+    "rolling_window": true,
+    "weighted_reputation": true,
+    "explicit_pool_allocation": true,
+    "registration_fails_closed": true,
+    "clamped_adjustment": true
+  },
+  "sample_counts": {
+    "wave1_clubs": 5000,
+    "fm24_competition_schema_business_fields": 18
+  },
+  "errors": {
+    "model_tests": 0,
+    "engine_error_rate": null
+  },
+  "evidence_scope": "Offline artifact and configurable-model tests only; no FM27 competition-engine behavior was dynamically verified.",
+  "source_sha256": {
+    "bin/game_plugin.dll": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "captures/wave1/clubs_corpus_5000.json": "6d6464e1678bfc13bdd964a62cfeeb7be994784952d4bef5edfb7e43df020198",
+    "captures/wave2_dynamic/CLEAN_7DAY_DONE.json": "ff4bf24eb355584abde49eb9adcbb85baf4a0221491cbdf0ae65ea9342bcb5b5",
+    "wave3/w3_a6_finance_ffp_dynamic_rep_46day/verification.json": "406ea36e8e697194a832e7cf0850f4a8c0f15972136e593109105b4eb3fe6c96",
+    "legacy_mirror/fm24db/reports/t01f_comp_row_offsets.json": "ddb26beb24045edd29dd9ddbe769c7ca523bb63cb74cf19fa9afa7541c35c1c0"
+  },
+  "findings": [
+    "No confirmed FM27 rule formulas, thresholds, constants, or competition-function RVA in inspected evidence.",
+    "The legacy t01f artifact describes FM24 database row/schema offsets; it is not evidence of FM27 runtime rules."
+  ]
+}

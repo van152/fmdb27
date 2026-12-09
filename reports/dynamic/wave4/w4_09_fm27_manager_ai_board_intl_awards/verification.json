@@ -1,0 +1,819 @@
+{
+  "track": "w4_09_fm27_manager_ai_board_intl_awards",
+  "all_pass": true,
+  "binary": {
+    "level": "[L3-静态反汇编确认]",
+    "code_windows": {
+      "0x21cbf3f": {
+        "bytes": 70,
+        "sha256": "7d0bb32f60356e1e41e310ba214e2c282ab1603f811b4ed0c1eed44ca5731c49",
+        "match": true
+      },
+      "0x21cbfbe": {
+        "bytes": 47,
+        "sha256": "dabb8e157c04fbbaabd9c2ba244ae4f98f88b4c9a378c3a1bb904a6b98e19f24",
+        "match": true
+      },
+      "0x21cc1ed": {
+        "bytes": 199,
+        "sha256": "89c1916528b64ece32937afe250cdec5bdb316b3cab93c23f2b0f5a8e9356868",
+        "match": true
+      },
+      "0x21cc2dd": {
+        "bytes": 143,
+        "sha256": "fc32dc3d58c303210fbc971a23b392eea9c2323606c1bbbab9fe56fe4c669ed6",
+        "match": true
+      },
+      "0x21cc590": {
+        "bytes": 149,
+        "sha256": "31a1b9af227907ac7622545e5d90658ce4caac31b89dc0a2df783aee8cd2d60b",
+        "match": true
+      },
+      "0x39a03cb": {
+        "bytes": 69,
+        "sha256": "dc62bceef4fce840631bf21ca2981787d6a7d2e8ef7b9484a09c3e40c2ffdf6e",
+        "match": true
+      },
+      "0x39a061c": {
+        "bytes": 108,
+        "sha256": "a96dae51f1958bc3592d8f52b374e196e893ecbbdbfb487ffd4039650e4693fa",
+        "match": true
+      },
+      "0x3e32389": {
+        "bytes": 43,
+        "sha256": "0403d3c024e5d6cabadec823cc8d386ecc51bf6484e9b047ae641002afa4872d",
+        "match": true
+      },
+      "0x22a3810": {
+        "bytes": 167,
+        "sha256": "b20f2e7061b257d400e0712c174a20476905f3ff942211aec1d479691689cbbb",
+        "match": true
+      },
+      "0x156d810": {
+        "bytes": 82,
+        "sha256": "ec11cf69c10a656fff2e4343dcb464df83123442ab6c521c96ab3206807f899b",
+        "match": true
+      },
+      "0x15869e0": {
+        "bytes": 805,
+        "sha256": "3e1100be95360d8ccff32fdb95817f67be8d05a1005230afdbbe3a433083df46",
+        "match": true
+      },
+      "0x3dbdde0": {
+        "bytes": 517,
+        "sha256": "dc3f8a9f7bb46cdccde3c49734511476265b1bdfc21824af17c6473fa244ced6",
+        "match": true
+      },
+      "0x3dbe374": {
+        "bytes": 53,
+        "sha256": "aa4c1c2f27c9558e62c209b76a9fd75c2149e7db245a3c55174a8043d2c9070b",
+        "match": true
+      },
+      "0x3e140b0": {
+        "bytes": 171,
+        "sha256": "17a4cfc8ee44e50803fa7ec975d1266c6ce77620f7c0902faa844fd78e9c8b21",
+        "match": true
+      },
+      "0x3e14170": {
+        "bytes": 31,
+        "sha256": "2d27c36dda4afcf0cf2334db420869dff696440f278fe99b0ba4709f3117b527",
+        "match": true
+      }
+    },
+    "categories": [
+      0,
+      1,
+      3,
+      4,
+      7,
+      11,
+      14
+    ],
+    "jump_table": [
+      "0x21cbfed",
+      "0x21cc0a2",
+      "0x21cbfbe",
+      "0x21cc1ed",
+      "0x21cc2b4",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cc2dd",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cc023",
+      "0x21cbfbe",
+      "0x21cbfbe",
+      "0x21cc13d"
+    ],
+    "class_slots": [
+      {
+        "name": "AWARD_MANAGER",
+        "vtable": "0x4f4c7f8",
+        "this_offset": 8,
+        "slot": "0x8",
+        "target": "0x22a3660",
+        "ok": true
+      },
+      {
+        "name": "YEAR_AWARD_DATA",
+        "vtable": "0x4e59ea8",
+        "this_offset": 0,
+        "slot": "0x28",
+        "target": "0x157f290",
+        "ok": true
+      },
+      {
+        "name": "YEAR_AWARD_DATA",
+        "vtable": "0x4e59ea8",
+        "this_offset": 0,
+        "slot": "0x88",
+        "target": "0x15869e0",
+        "ok": true
+      },
+      {
+        "name": "YEAR_AWARD_DATA",
+        "vtable": "0x4e59ea8",
+        "this_offset": 0,
+        "slot": "0x90",
+        "target": "0x1586d10",
+        "ok": true
+      },
+      {
+        "name": "MONTH_AWARD_DATA",
+        "vtable": "0x4f4cb28",
+        "this_offset": 0,
+        "slot": "0x28",
+        "target": "0x156c1a0",
+        "ok": true
+      },
+      {
+        "name": "MONTH_AWARD_DATA",
+        "vtable": "0x4f4cb28",
+        "this_offset": 0,
+        "slot": "0x88",
+        "target": "0x156d810",
+        "ok": true
+      },
+      {
+        "name": "MONTH_AWARD_DATA",
+        "vtable": "0x4f4cb28",
+        "this_offset": 0,
+        "slot": "0x90",
+        "target": "0x156d850",
+        "ok": true
+      },
+      {
+        "name": "JOB_INTERVIEW_MANAGER_APPLIED_FOR_JOB",
+        "vtable": "0x4e74ae8",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x3e140b0",
+        "ok": true
+      },
+      {
+        "name": "JOB_INTERVIEW_CAN_NEGOTIATE_CLUB_VISION",
+        "vtable": "0x4e74b78",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x3e14170",
+        "ok": true
+      },
+      {
+        "name": "JOB_INTERVIEW_MANAGER_CAN_CLAIM_MANAGED_CLUB_THIS_SMALL",
+        "vtable": "0x4e746f8",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x3e133a0",
+        "ok": true
+      },
+      {
+        "name": "JOB_INTERVIEW_MANAGER_CAN_CLAIM_MANAGED_CLUB_THIS_LARGE",
+        "vtable": "0x4e74788",
+        "this_offset": 0,
+        "slot": "0x8",
+        "target": "0x3e13710",
+        "ok": true
+      },
+      {
+        "name": "PLAYER_WILLING_TO_CONSIDER_REPRESENTING_NATION_FILTER_RULE",
+        "vtable": "0x5204098",
+        "this_offset": 0,
+        "slot": "0x98",
+        "target": "0x30f3810",
+        "ok": true
+      },
+      {
+        "name": "COMMIT_TO_NATION_ACTION",
+        "vtable": "0x4e2bb98",
+        "this_offset": 0,
+        "slot": "0x28",
+        "target": "0x3ba97e0",
+        "ok": true
+      }
+    ],
+    "references": {
+      "0x23f0bcf": {
+        "bytes": "0f1005798ab602",
+        "asm": "movups xmm0, xmmword ptr [rip + 0x2b68a79]",
+        "target": "0x4f5964f",
+        "ok": true
+      },
+      "0x39a4563": {
+        "bytes": "4c8d0db4dd7201",
+        "asm": "lea r9, [rip + 0x172ddb4]",
+        "target": "0x50d231e",
+        "ok": true
+      },
+      "0x39a63a6": {
+        "bytes": "4c8d0dd8c07201",
+        "asm": "lea r9, [rip + 0x172c0d8]",
+        "target": "0x50d2485",
+        "ok": true
+      },
+      "0x21cc68e": {
+        "bytes": "0f1005ea79d702",
+        "asm": "movups xmm0, xmmword ptr [rip + 0x2d779ea]",
+        "target": "0x4f4407f",
+        "ok": true
+      },
+      "0x1d2ce55": {
+        "bytes": "0f100518731f03",
+        "asm": "movups xmm0, xmmword ptr [rip + 0x31f7318]",
+        "target": "0x4f24174",
+        "ok": true
+      },
+      "0x1d2c74c": {
+        "bytes": "0f1005f0791f03",
+        "asm": "movups xmm0, xmmword ptr [rip + 0x31f79f0]",
+        "target": "0x4f24143",
+        "ok": true
+      },
+      "0x156c2b7": {
+        "bytes": "4c8d0d221b8502",
+        "asm": "lea r9, [rip + 0x2851b22]",
+        "target": "0x3dbdde0",
+        "ok": true
+      },
+      "0x158000a": {
+        "bytes": "4c8d0dcfdd8302",
+        "asm": "lea r9, [rip + 0x283ddcf]",
+        "target": "0x3dbdde0",
+        "ok": true
+      },
+      "0x1586c99": {
+        "bytes": "488d05cc3d8d03",
+        "asm": "lea rax, [rip + 0x38d3dcc]",
+        "target": "0x4e5aa6c",
+        "ok": true
+      },
+      "0x30f3a42": {
+        "bytes": "f30f5905069eb901",
+        "asm": "mulss xmm0, dword ptr [rip + 0x1b99e06]",
+        "target": "0x4c8d850",
+        "ok": true
+      },
+      "0x23f0426": {
+        "bytes": "e805aaefff",
+        "asm": "call 0x22eae30",
+        "target": "0x22eae30",
+        "ok": true
+      },
+      "0x39a3218": {
+        "bytes": "e893260000",
+        "asm": "call 0x39a58b0",
+        "target": "0x39a58b0",
+        "ok": true
+      },
+      "0x39a40ce": {
+        "bytes": "e8dd170000",
+        "asm": "call 0x39a58b0",
+        "target": "0x39a58b0",
+        "ok": true
+      },
+      "0x39a4776": {
+        "bytes": "e835110000",
+        "asm": "call 0x39a58b0",
+        "target": "0x39a58b0",
+        "ok": true
+      },
+      "0x156c2a0": {
+        "bytes": "e85b1d8502",
+        "asm": "call 0x3dbe000",
+        "target": "0x3dbe000",
+        "ok": true
+      },
+      "0x3dbe0d1": {
+        "bytes": "e82a020000",
+        "asm": "call 0x3dbe300",
+        "target": "0x3dbe300",
+        "ok": true
+      },
+      "0x158610d": {
+        "bytes": "e8ee818302",
+        "asm": "call 0x3dbe300",
+        "target": "0x3dbe300",
+        "ok": true
+      },
+      "0x157fff3": {
+        "bytes": "e8685e0000",
+        "asm": "call 0x1585e60",
+        "target": "0x1585e60",
+        "ok": true
+      },
+      "0x156c2be": {
+        "bytes": "e8fd160000",
+        "asm": "call 0x156d9c0",
+        "target": "0x156d9c0",
+        "ok": true
+      },
+      "0x1580011": {
+        "bytes": "e8aad9feff",
+        "asm": "call 0x156d9c0",
+        "target": "0x156d9c0",
+        "ok": true
+      },
+      "0x30f3958": {
+        "bytes": "e88311b7fe",
+        "asm": "call 0x1c64ae0",
+        "target": "0x1c64ae0",
+        "ok": true
+      },
+      "0x30f396b": {
+        "bytes": "e8304358fe",
+        "asm": "call 0x1677ca0",
+        "target": "0x1677ca0",
+        "ok": true
+      },
+      "0x30f3a2a": {
+        "bytes": "e8c17123ff",
+        "asm": "call 0x232abf0",
+        "target": "0x232abf0",
+        "ok": true
+      }
+    }
+  },
+  "capture": {
+    "level": "[L4-真机动态实锤]",
+    "wave1": {
+      "date": "2026-d099",
+      "pid": 4368,
+      "base": "0x7ffb8a2d0000",
+      "staff_array_n": 6416,
+      "player_rows": 12815,
+      "hybrid_rows": 46,
+      "club_rows": 5000,
+      "player_uid_distinct": 2,
+      "pool_header_used": {
+        "AWARD": 130,
+        "NATIONAL_TEAM": 130,
+        "INTERNATIONAL_PLAYER_DATA": 130
+      }
+    },
+    "staff_array_total": 6416,
+    "staff_n": 3000,
+    "staff_vtables": {
+      "0x4eecf08": 2982,
+      "0x50eaae0": 18
+    },
+    "staff_fields": {
+      "jpa_2c": {
+        "n": 3000,
+        "min": 1,
+        "median": 55.0,
+        "max": 100
+      },
+      "jpp_2d": {
+        "n": 3000,
+        "min": 1,
+        "median": 55.0,
+        "max": 100
+      },
+      "people_mgmt_2e": {
+        "n": 3000,
+        "min": 1,
+        "median": 57.0,
+        "max": 100
+      },
+      "physio_30": {
+        "n": 3000,
+        "min": 5,
+        "median": 15.0,
+        "max": 100
+      },
+      "sports_sci_31": {
+        "n": 3000,
+        "min": 1,
+        "median": 50.0,
+        "max": 100
+      },
+      "ca_da": {
+        "n": 3000,
+        "min": 8,
+        "median": 111.0,
+        "max": 190
+      },
+      "pa_dc": {
+        "n": 3000,
+        "min": 32,
+        "median": 125.0,
+        "max": 200
+      }
+    },
+    "joined_rep": {
+      "home": {
+        "n": 18,
+        "min": 1,
+        "median": 2375.0,
+        "max": 5812
+      },
+      "current": {
+        "n": 18,
+        "min": 1,
+        "median": 2325.0,
+        "max": 6325
+      },
+      "world": {
+        "n": 18,
+        "min": 1,
+        "median": 1112.0,
+        "max": 5037
+      }
+    },
+    "clubs": {
+      "n": 5000,
+      "missing_uid": 5000,
+      "zero_qword": 4768,
+      "nonzero_aligned_qwords": 232,
+      "above_10000_low16": 212,
+      "u32_matches": 4768,
+      "example_nonzero": "0x824e3df910",
+      "vtables": {
+        "0x4e3c1c8": 4999,
+        "0x5085808": 1
+      }
+    },
+    "wave2": {
+      "snapshots": [
+        {
+          "date": "2026-d210",
+          "pid": 26388,
+          "base": "0x7ffb888d0000",
+          "staff_array_n": 7273,
+          "player_rows": 13362,
+          "hybrid_rows": 38,
+          "club_rows": 2000,
+          "player_uid_distinct": 2,
+          "pool_header_used": {
+            "AWARD": 129,
+            "NATIONAL_TEAM": 130,
+            "INTERNATIONAL_PLAYER_DATA": 130
+          },
+          "folder": "clean_snap_t0"
+        },
+        {
+          "date": "2026-d218",
+          "pid": 26388,
+          "base": "0x7ffb888d0000",
+          "staff_array_n": 7274,
+          "player_rows": 13361,
+          "hybrid_rows": 37,
+          "club_rows": 2000,
+          "player_uid_distinct": 2,
+          "pool_header_used": {
+            "AWARD": 129,
+            "NATIONAL_TEAM": 130,
+            "INTERNATIONAL_PLAYER_DATA": 130
+          },
+          "folder": "clean_snap_t1"
+        },
+        {
+          "date": "2026-d256",
+          "pid": 26388,
+          "base": "0x7ffb888d0000",
+          "staff_array_n": 7275,
+          "player_rows": 13363,
+          "hybrid_rows": 35,
+          "club_rows": 2000,
+          "player_uid_distinct": 2,
+          "pool_header_used": {
+            "AWARD": 129,
+            "NATIONAL_TEAM": 130,
+            "INTERNATIONAL_PLAYER_DATA": 130
+          },
+          "folder": "clean_snap_t30"
+        }
+      ],
+      "from_first": [
+        {
+          "to": "clean_snap_t1",
+          "hybrid_matched_address": 37,
+          "hybrid_field_changes": [
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "club_matched_address": 2000,
+          "club_changed_bytes_any": 106
+        },
+        {
+          "to": "clean_snap_t30",
+          "hybrid_matched_address": 35,
+          "hybrid_field_changes": [
+            6,
+            6,
+            6,
+            6,
+            0
+          ],
+          "club_matched_address": 2000,
+          "club_changed_bytes_any": 186
+        }
+      ]
+    },
+    "wave4": {
+      "snapshots": [
+        {
+          "date": "2026-d210",
+          "pid": 28848,
+          "base": "0x7ffb8ad00000",
+          "staff_array_n": 7273,
+          "player_rows": 13362,
+          "hybrid_rows": 38,
+          "club_rows": 5000,
+          "player_uid_distinct": 2,
+          "pool_header_used": {
+            "AWARD": 168,
+            "NATIONAL_TEAM": 169,
+            "INTERNATIONAL_PLAYER_DATA": 170
+          },
+          "folder": "snap_t0"
+        },
+        {
+          "date": "2026-d226",
+          "pid": 28848,
+          "base": "0x7ffb8ad00000",
+          "staff_array_n": 7274,
+          "player_rows": 13361,
+          "hybrid_rows": 37,
+          "club_rows": 5000,
+          "player_uid_distinct": 2,
+          "pool_header_used": {
+            "AWARD": 168,
+            "NATIONAL_TEAM": 169,
+            "INTERNATIONAL_PLAYER_DATA": 170
+          },
+          "folder": "snap_t_hook10"
+        },
+        {
+          "date": "2026-d243",
+          "pid": 28848,
+          "base": "0x7ffb8ad00000",
+          "staff_array_n": 7274,
+          "player_rows": 13360,
+          "hybrid_rows": 36,
+          "club_rows": 5000,
+          "player_uid_distinct": 2,
+          "pool_header_used": {
+            "AWARD": 168,
+            "NATIONAL_TEAM": 169,
+            "INTERNATIONAL_PLAYER_DATA": 170
+          },
+          "folder": "snap_t_d243"
+        }
+      ],
+      "from_first": [
+        {
+          "to": "snap_t_hook10",
+          "hybrid_matched_address": 37,
+          "hybrid_field_changes": [
+            5,
+            5,
+            5,
+            5,
+            0
+          ],
+          "club_matched_address": 5000,
+          "club_changed_bytes_any": 293
+        },
+        {
+          "to": "snap_t_d243",
+          "hybrid_matched_address": 36,
+          "hybrid_field_changes": [
+            6,
+            6,
+            6,
+            6,
+            0
+          ],
+          "club_matched_address": 5000,
+          "club_changed_bytes_any": 406
+        }
+      ]
+    },
+    "wave4_missing_named_milestones": [
+      "snap_t_jan",
+      "snap_t_feb",
+      "snap_t_apr"
+    ],
+    "wave4_hook_sites": {
+      "val_0x1605D50": "0x1605d50",
+      "upd_0x1407F20": "0x1407f20"
+    }
+  },
+  "arithmetic": {
+    "level": "[L3-静态反汇编确认]",
+    "test_kind": "synthetic primitive/reference comparisons, no game decision oracle",
+    "calendar_days": 146097,
+    "calendar_true": 4800,
+    "max_absolute_error_vs_reference": {
+      "board_mix_numpy": 0,
+      "board_case3_edges": 0,
+      "interview_comparisons": 0,
+      "squad_branch_numpy": 0,
+      "month_unsigned_byte_grid": 0,
+      "year_resolved_inputs_numpy": 0
+    }
+  },
+  "decision_models": {
+    "board_dismissal": {
+      "level": "[待进一步动态验证]",
+      "labeled_candidate_sets": 0,
+      "accuracy": null,
+      "mae": null
+    },
+    "appointment": {
+      "level": "[待进一步动态验证]",
+      "labeled_candidate_sets": 0,
+      "accuracy": null,
+      "mae": null
+    },
+    "national_callup": {
+      "level": "[待进一步动态验证]",
+      "labeled_candidate_sets": 0,
+      "accuracy": null,
+      "mae": null
+    },
+    "national_switch": {
+      "level": "[待进一步动态验证]",
+      "labeled_candidate_sets": 0,
+      "accuracy": null,
+      "mae": null
+    },
+    "award_winner": {
+      "level": "[待进一步动态验证]",
+      "labeled_candidate_sets": 0,
+      "accuracy": null,
+      "mae": null
+    }
+  },
+  "findings": [
+    "[L3-静态反汇编确认] 董事会分派七个类别，case 3/7/11 有条件聚合。",
+    "[L3-静态反汇编确认] 国家队日程与通用选人器分别定位，通用候选乘数接受虚调用结果。",
+    "[L3-静态反汇编确认] 月度与年度数据各有 +0x88/+0x90 方法，特定分支共享两级排序比较器。",
+    "[L4-真机动态实锤] 同址和原始字节交叉核对兼职职员的五个连续 16 位字段。",
+    "[待进一步动态验证] 缺少可对齐的候选、各阶段输入和最终决策标签。"
+  ],
+  "checks": {
+    "PE64_build": {
+      "passed": 3,
+      "tested": 3,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "business_code_digests": {
+      "passed": 15,
+      "tested": 15,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "board_dispatch": {
+      "passed": 3,
+      "tested": 3,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "RTTI_and_slots": {
+      "passed": 13,
+      "tested": 13,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "named_refs_and_call_edges": {
+      "passed": 23,
+      "tested": 23,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "float_constants": {
+      "passed": 17,
+      "tested": 17,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "staff_coverage": {
+      "passed": 4,
+      "tested": 4,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "staff_raw_fields": {
+      "passed": 15000,
+      "tested": 15000,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "staff_ca_pa_order": {
+      "passed": 3000,
+      "tested": 3000,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "hybrid_verified_join": {
+      "passed": 18,
+      "tested": 18,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "club_low16_matches_corpus": {
+      "passed": 5000,
+      "tested": 5000,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "club_coverage": {
+      "passed": 2,
+      "tested": 2,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "wave2_dates": {
+      "passed": 1,
+      "tested": 1,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "calendar_vs_datetime_1800_2199": {
+      "passed": 146097,
+      "tested": 146097,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "callup_mask_all_bytes": {
+      "passed": 256,
+      "tested": 256,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "board_mix_numpy": {
+      "passed": 2160,
+      "tested": 2160,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "representation_filter_boundary": {
+      "passed": 18,
+      "tested": 18,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "board_case3_edges": {
+      "passed": 7,
+      "tested": 7,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "interview_comparisons": {
+      "passed": 5,
+      "tested": 5,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "squad_branch_numpy": {
+      "passed": 336,
+      "tested": 336,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "month_unsigned_byte_grid": {
+      "passed": 131073,
+      "tested": 131073,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "year_resolved_inputs_numpy": {
+      "passed": 2500,
+      "tested": 2500,
+      "pass_rate": 1.0,
+      "ok": true
+    },
+    "award_sort_keys": {
+      "passed": 5,
+      "tested": 5,
+      "pass_rate": 1.0,
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "synthetic_count": 56,
+    "matched_game_events": 0,
+    "cases": [
+      {
+        "case": "FM24 draw",
+        "observed": [
+          1500,
+          1500
+        ],
+        "expected": [
+          1500,
+          1500
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 win",
+        "observed": [
+          1512,
+          1487
+        ],
+        "expected": [
+          1512,
+          1487
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 shootout",
+        "observed": [
+          1512,
+          1500
+        ],
+        "expected": [
+          1512,
+          1500
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 underdog draw",
+        "observed": [
+          1693,
+          1406
+        ],
+        "expected": [
+          1693,
+          1406
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 protected draw",
+        "observed": [
+          1700.0,
+          1406
+        ],
+        "expected": [
+          1700,
+          1406
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 zero floor",
+        "observed": [
+          0,
+          12
+        ],
+        "expected": [
+          0,
+          12
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 signed overflow",
+        "observed": [
+          0,
+          32762
+        ],
+        "expected": [
+          0,
+          32762
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM24 cup stage 16",
+        "observed": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "case": "FM24 cup stage 17",
+        "observed": 60,
+        "expected": 60,
+        "pass": true
+      },
+      {
+        "case": "FM24 cup stage 18",
+        "observed": 60,
+        "expected": 60,
+        "pass": true
+      },
+      {
+        "case": "FM24 cup stage 19",
+        "observed": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "case": "FM24 cup stage 20",
+        "observed": 60,
+        "expected": 60,
+        "pass": true
+      },
+      {
+        "case": "FM24 cup stage 21",
+        "observed": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "case": "FM24 window input 7",
+        "observed": 5,
+        "expected": 5,
+        "pass": true
+      },
+      {
+        "case": "FM24 position scoring",
+        "observed": 20,
+        "expected": 20,
+        "pass": true
+      },
+      {
+        "case": "FM27 draw",
+        "observed": [
+          1500,
+          1500
+        ],
+        "expected": [
+          1500,
+          1500
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 win",
+        "observed": [
+          1512,
+          1487
+        ],
+        "expected": [
+          1512,
+          1487
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 shootout",
+        "observed": [
+          1512,
+          1500
+        ],
+        "expected": [
+          1512,
+          1500
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 underdog draw",
+        "observed": [
+          1693,
+          1406
+        ],
+        "expected": [
+          1693,
+          1406
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 protected draw",
+        "observed": [
+          1700.0,
+          1406
+        ],
+        "expected": [
+          1700,
+          1406
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 zero floor",
+        "observed": [
+          0,
+          12
+        ],
+        "expected": [
+          0,
+          12
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 signed overflow",
+        "observed": [
+          0,
+          32762
+        ],
+        "expected": [
+          0,
+          32762
+        ],
+        "pass": true
+      },
+      {
+        "case": "FM27 cup stage 16",
+        "observed": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "case": "FM27 cup stage 17",
+        "observed": 60,
+        "expected": 60,
+        "pass": true
+      },
+      {
+        "case": "FM27 cup stage 18",
+        "observed": 60,
+        "expected": 60,
+        "pass": true
+      },
+      {
+        "case": "FM27 cup stage 19",
+        "observed": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "case": "FM27 cup stage 20",
+        "observed": 60,
+        "expected": 60,
+        "pass": true
+      },
+      {
+        "case": "FM27 cup stage 21",
+        "observed": 50,
+        "expected": 50,
+        "pass": true
+      },
+      {
+        "case": "FM27 window input 7",
+        "observed": 10,
+        "expected": 10,
+        "pass": true
+      },
+      {
+        "case": "FM27 position scoring",
+        "observed": 10,
+        "expected": 10,
+        "pass": true
+      },
+      {
+        "case": "result (10, 3)",
+        "observed": 0.75,
+        "expected": 0.75,
+        "pass": true
+      },
+      {
+        "case": "result (3, 10)",
+        "observed": 0.5,
+        "expected": 0.5,
+        "pass": true
+      },
+      {
+        "case": "result (10, 1)",
+        "observed": 1.0,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "case": "result (1, 10)",
+        "observed": 0.0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "case": "result (9, 9)",
+        "observed": 0.5,
+        "expected": 0.5,
+        "pass": true
+      },
+      {
+        "case": "women home adjustment",
+        "observed": [
+          1508,
+          1491
+        ],
+        "expected": [
+          1508,
+          1491
+        ],
+        "pass": true
+      },
+      {
+        "case": "women win 2:0",
+        "observed": 0.9200000166893005,
+        "expected": 0.9200000166893005,
+        "pass": true
+      },
+      {
+        "case": "women lose 0:2",
+        "observed": 0.07999999821186066,
+        "expected": 0.07999999821186066,
+        "pass": true
+      },
+      {
+        "case": "women top ten",
+        "observed": 30,
+        "expected": 30,
+        "pass": true
+      },
+      {
+        "case": "women outside top ten",
+        "observed": 15,
+        "expected": 15,
+        "pass": true
+      },
+      {
+        "case": "mask without stage",
+        "observed": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "case": "type and stage",
+        "observed": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "type without stage",
+        "observed": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "case": "willing at equality",
+        "observed": true,
+        "expected": true,
+        "pass": true
+      },
+      {
+        "case": "willing one below",
+        "observed": false,
+        "expected": false,
+        "pass": true
+      },
+      {
+        "case": "same nation blocked codes",
+        "observed": [
+          82,
+          86,
+          88,
+          90,
+          91
+        ],
+        "expected": [
+          82,
+          86,
+          88,
+          90,
+          91
+        ],
+        "pass": true
+      },
+      {
+        "case": "different nation blockers",
+        "observed": [
+          83,
+          89
+        ],
+        "expected": [
+          83,
+          89
+        ],
+        "pass": true
+      },
+      {
+        "case": "physical (9000, 7000, 200)",
+        "observed": 206,
+        "expected": 206,
+        "pass": true
+      },
+      {
+        "case": "physical (10000, 10000, 0)",
+        "observed": 255,
+        "expected": 255,
+        "pass": true
+      },
+      {
+        "case": "physical (0, 0, 0)",
+        "observed": 1,
+        "expected": 1,
+        "pass": true
+      },
+      {
+        "case": "position at threshold",
+        "observed": 9,
+        "expected": 9,
+        "pass": true
+      },
+      {
+        "case": "position below",
+        "observed": 0,
+        "expected": 0,
+        "pass": true
+      },
+      {
+        "case": "default size",
+        "observed": 23,
+        "expected": 23,
+        "pass": true
+      },
+      {
+        "case": "configured size",
+        "observed": 26,
+        "expected": 26,
+        "pass": true
+      },
+      {
+        "case": "unknown rank",
+        "observed": 32767,
+        "expected": 32767,
+        "pass": true
+      },
+      {
+        "case": "positive rank",
+        "observed": 9,
+        "expected": 9,
+        "pass": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "FM24 ranking instructions",
+      "pass": true,
+      "detail": {
+        "0x53f583a": "cmp dword ptr [rax + 0xc], 0x13db89",
+        "0x53f57a7": "cmp al, 6",
+        "0x53f5d59": "mulss xmm8, dword ptr [rip + 0x1a64ea]",
+        "0x53f5c48": "test eax, 0x4152",
+        "0x53f5c71": "call 0x557ea80",
+        "0x53f5d65": "divss xmm0, xmm6",
+        "0x53f5dab": "subss xmm3, xmm0",
+        "0x53f5daf": "mulss xmm3, xmm8",
+        "0x53f5db4": "addss xmm3, xmm2",
+        "0x53f5db8": "cvttss2si ecx, xmm3",
+        "0x53f5dbf": "cmovbe eax, ecx",
+        "0x53f5dde": "mov word ptr [r12 + 0x232], ax",
+        "0x53f5f38": "mov word ptr [rdx + 0x232], cx"
+      }
+    },
+    {
+      "name": "FM24 allegiance instructions",
+      "pass": true,
+      "detail": {
+        "0x29c8a73": "mov rax, qword ptr [rax + 0x80]",
+        "0x487105f": "call 0x26f5bc0",
+        "0x4871072": "call 0x219c8f0",
+        "0x4871132": "movsx ecx, word ptr [r14 + 0xd6]",
+        "0x487113a": "mov edx, 0xfa",
+        "0x4871155": "setge sil",
+        "0x26f5c68": "call qword ptr [rax + 0x2d0]",
+        "0x219f820": "movzx eax, byte ptr [rcx + 0x25b]",
+        "0x219f827": "cmp al, 0x53",
+        "0x219f82c": "cmp al, 0x59",
+        "0x26f5c99": "cmp cl, 0x52",
+        "0x26f5ca4": "cmp dl, 0x58",
+        "0x26f5cac": "cmp al, 0x5b",
+        "0x21a51a7": "cmp byte ptr [r8], 0xa"
+      }
+    },
+    {
+      "name": "FM24 squad instructions",
+      "pass": true,
+      "detail": {
+        "0x1d2c6c0": "cmp dword ptr [rdx], 0x6d787373",
+        "0x1d2c724": "mov byte ptr [rcx + 0xa8], al",
+        "0x4c3f692": "call qword ptr [rsi + 0x470]",
+        "0x2713b9d": "call qword ptr [rax + 0x60]",
+        "0x4dded99": "call 0x19c8f60",
+        "0x19c9029": "cmp byte ptr [rsi], 0xf",
+        "0x19c90d6": "cmp byte ptr [rsi + 0xe], 0xf",
+        "0x4de07a6": "imul eax, eax, 0x147b",
+        "0x4de07ec": "imul rax, rax, 0x51eb851f",
+        "0x4de0878": "imul esi, dword ptr [rcx + 0x44]",
+        "0x4de089c": "idiv ebp"
+      }
+    },
+    {
+      "name": "FM24 draw instructions",
+      "pass": true,
+      "detail": {
+        "0x493c71d": "movabs rcx, 0x646565735f657375",
+        "0x493c739": "movabs rcx, 0x725f616669665f65",
+        "0x493c747": "movabs rcx, 0x2c73676e696b6e61"
+      }
+    },
+    {
+      "name": "FM24 float table from 53f586e",
+      "pass": true,
+      "detail": {
+        "rva": "0x5d3638c",
+        "values": [
+          6.0,
+          6.0,
+          5.0,
+          6.0
+        ]
+      }
+    },
+    {
+      "name": "FM24 float table from 53f5904",
+      "pass": true,
+      "detail": {
+        "rva": "0x5d3639c",
+        "values": [
+          4.0,
+          4.0,
+          3.5,
+          4.0
+        ]
+      }
+    },
+    {
+      "name": "FM24 float table from 53f5d85",
+      "pass": true,
+      "detail": {
+        "rva": "0x5a534b0",
+        "values": [
+          1.0,
+          0.75
+        ]
+      }
+    },
+    {
+      "name": "FM24 float table from 53f5c61",
+      "pass": true,
+      "detail": {
+        "rva": "0x56b9180",
+        "values": [
+          600.0
+        ]
+      }
+    },
+    {
+      "name": "FM24 float table from 53f5d59",
+      "pass": true,
+      "detail": {
+        "rva": "0x559c24c",
+        "values": [
+          10.0
+        ]
+      }
+    },
+    {
+      "name": "FM24 float table from 4871145",
+      "pass": true,
+      "detail": {
+        "rva": "0x56535e8",
+        "values": [
+          8.0
+        ]
+      }
+    },
+    {
+      "name": "FM24 competition-type jump table",
+      "pass": true,
+      "detail": [
+        6,
+        10,
+        12,
+        13,
+        15,
+        17,
+        19,
+        25,
+        101,
+        102,
+        104,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "name": "FM24 power import",
+      "pass": true,
+      "detail": "0x5d570fc"
+    },
+    {
+      "name": "FM24 virtual dispatch 5a82aa8+80",
+      "pass": true,
+      "detail": "0x4870f60"
+    },
+    {
+      "name": "FM24 virtual dispatch 5a4e958+2d0",
+      "pass": true,
+      "detail": "0x219f820"
+    },
+    {
+      "name": "FM24 virtual dispatch 5a4e958+470",
+      "pass": true,
+      "detail": "0x2713ae0"
+    },
+    {
+      "name": "FM24 virtual dispatch 5ac9158+60",
+      "pass": true,
+      "detail": "0x4ddec00"
+    },
+    {
+      "name": "FM24 national-squad fixture diagnostic",
+      "pass": true,
+      "detail": "0x5c61813"
+    },
+    {
+      "name": "FM27 ranking instructions",
+      "pass": true,
+      "detail": {
+        "0x2be9dbe": "cmp r8b, byte ptr [r9 + 0xb9]",
+        "0x2bea0ac": "cmp al, 8",
+        "0x2bea20e": "cmp ecx, 0x13db89",
+        "0x2bea505": "call 0x12ec340",
+        "0x2bea517": "test eax, 0x4152",
+        "0x2bea559": "call 0x4c35430",
+        "0x2bea570": "divss xmm12, xmm0",
+        "0x2bea63d": "call 0x2beaa50",
+        "0x2bea70b": "subss xmm1, xmm12",
+        "0x2bea710": "mulss xmm1, xmm8",
+        "0x2bea715": "addss xmm1, xmm0",
+        "0x2bea719": "cvttss2si eax, xmm1",
+        "0x2bea71d": "cwde ",
+        "0x2bea72a": "cmpltss xmm7, xmm12",
+        "0x2bea746": "movss dword ptr [r12 + 0x274], xmm0",
+        "0x2bea952": "movss dword ptr [r15 + 0x274], xmm0"
+      }
+    },
+    {
+      "name": "FM27 allegiance instructions",
+      "pass": true,
+      "detail": {
+        "0x30f3958": "call 0x1c64ae0",
+        "0x30f396b": "call 0x1677ca0",
+        "0x30f3a2f": "movsx ecx, word ptr [r15 + 0xda]",
+        "0x30f3a37": "mov edx, 0xfa",
+        "0x30f3a52": "setge sil",
+        "0x1c64b76": "cmp al, byte ptr [rdi + 0xb9]",
+        "0x1c64b99": "call qword ptr [rax + 0x280]",
+        "0x1c64c4d": "call qword ptr [rax + 0x2f0]",
+        "0x167ada0": "movzx eax, byte ptr [rcx + 0x26e]",
+        "0x167ada7": "cmp al, 0x53",
+        "0x167adac": "cmp al, 0x59",
+        "0x16802b0": "cmp byte ptr [rax + 0xb], 0xa",
+        "0x1c64cf6": "cmp cl, 0x52",
+        "0x1c64d01": "cmp dl, 0x58",
+        "0x1c64d09": "cmp al, 0x5b",
+        "0x191501e": "mov byte ptr [rsi + 0x26e], 0x58"
+      }
+    },
+    {
+      "name": "FM27 squad instructions",
+      "pass": true,
+      "detail": {
+        "0x12e7010": "cmp dword ptr [rax], 0x6d787373",
+        "0x12e7021": "mov dil, 0x17",
+        "0x12e726f": "call qword ptr [rax + 0x40]",
+        "0x233ee29": "call 0x399f490",
+        "0x39a061c": "call qword ptr [r10 + 0x480]",
+        "0x39a0684": "cvttss2si ebx, xmm0",
+        "0x39a3218": "call 0x39a58b0",
+        "0x1c7e882": "call qword ptr [r14 + 0x40]",
+        "0x3140936": "call 0x472fa10",
+        "0x314094f": "imul edi, eax",
+        "0x472faac": "cmp byte ptr [rsi + 8], 0xf",
+        "0x472fb5a": "cmp byte ptr [rsi + 0x16], 0xf",
+        "0x1667814": "movzx eax, word ptr [rsi + 0x258]",
+        "0x167f1e4": "movzx eax, word ptr [rsi + 0x25c]",
+        "0x167f224": "movzx eax, word ptr [rsi + 0x25a]",
+        "0x3142983": "imul eax, eax, 0x147b",
+        "0x31429c6": "imul rax, rax, 0x51eb851f",
+        "0x3142a44": "imul r12d, dword ptr [rax + 0x44]",
+        "0x3142a61": "idiv edi"
+      }
+    },
+    {
+      "name": "FM27 draw instructions",
+      "pass": true,
+      "detail": {
+        "0x46c8133": "mov r13d, dword ptr [rcx + 0x568]",
+        "0x46c813e": "mov ecx, 0x7fff",
+        "0x46c8143": "cmovle r13d, ecx",
+        "0x46c80ed": "mov word ptr [rdi], r13w",
+        "0x46c82a2": "cmp dword ptr [r8 + r11*4], edx",
+        "0x46c82de": "movsx eax, word ptr [rax + r9*2]",
+        "0x46c85f1": "xor eax, eax"
+      }
+    },
+    {
+      "name": "FM27 float table from 2bea242",
+      "pass": true,
+      "detail": {
+        "rva": "0x4fc94a8",
+        "values": [
+          60.0,
+          60.0,
+          50.0,
+          60.0
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 2bea2b4",
+      "pass": true,
+      "detail": {
+        "rva": "0x4fc94b8",
+        "values": [
+          40.0,
+          40.0,
+          35.0,
+          40.0
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 2beab85",
+      "pass": true,
+      "detail": {
+        "rva": "0x4dff248",
+        "values": [
+          1.0,
+          0.75
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 2bea529",
+      "pass": true,
+      "detail": {
+        "rva": "0x4e2167c",
+        "values": [
+          600.0
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 2bea534",
+      "pass": true,
+      "detail": {
+        "rva": "0x4e51dc8",
+        "values": [
+          400.0
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 2bea4b6",
+      "pass": true,
+      "detail": {
+        "rva": "0x4c58a78",
+        "values": [
+          100.0
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 30f3a42",
+      "pass": true,
+      "detail": {
+        "rva": "0x4c8d850",
+        "values": [
+          8.0
+        ]
+      }
+    },
+    {
+      "name": "FM27 float table from 2beac3f",
+      "pass": true,
+      "detail": {
+        "rva": "0x4fc9400",
+        "values": [
+          0.4699999988079071,
+          0.15000000596046448,
+          0.07999999821186066,
+          0.03999999910593033,
+          0.029999999329447746,
+          0.019999999552965164,
+          0.009999999776482582,
+          0.5,
+          0.1599999964237213,
+          0.08900000154972076,
+          0.04800000041723251,
+          0.03700000047683716,
+          0.026000000536441803,
+          0.014999999664723873,
+          0.5099999904632568,
+          0.17000000178813934,
+          0.09799999743700027,
+          0.0560000017285347,
+          0.04399999976158142,
+          0.03200000151991844,
+          0.019999999552965164,
+          0.5199999809265137,
+          0.18000000715255737,
+          0.10700000077486038,
+          0.06400000303983688,
+          0.050999999046325684,
+          0.03799999877810478,
+          0.02500000037252903,
+          0.5249999761581421,
+          0.1899999976158142,
+          0.11599999666213989,
+          0.07199999690055847,
+          0.057999998331069946,
+          0.04399999976158142,
+          0.029999999329447746,
+          0.5299999713897705,
+          0.20000000298023224,
+          0.125,
+          0.07999999821186066,
+          0.06499999761581421,
+          0.05000000074505806,
+          0.03500000014901161
+        ]
+      }
+    },
+    {
+      "name": "FM27 competition-type jump table",
+      "pass": true,
+      "detail": [
+        6,
+        10,
+        12,
+        13,
+        15,
+        17,
+        19,
+        25,
+        101,
+        102,
+        104,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "name": "FM27 power import",
+      "pass": true,
+      "detail": "0x52d31e8"
+    },
+    {
+      "name": "FM27 virtual dispatch 5204098+98",
+      "pass": true,
+      "detail": "0x30f3810"
+    },
+    {
+      "name": "FM27 virtual dispatch 4e893d8+2f0",
+      "pass": true,
+      "detail": "0x167ada0"
+    },
+    {
+      "name": "FM27 virtual dispatch 4e893d8+480",
+      "pass": true,
+      "detail": "0x1c7e7c0"
+    },
+    {
+      "name": "FM27 virtual dispatch 4e12ab8+40",
+      "pass": true,
+      "detail": "0x31407a0"
+    },
+    {
+      "name": "FM27 national-squad fixture diagnostic",
+      "pass": true,
+      "detail": "0x4f5964f"
+    },
+    {
+      "name": "controlled arithmetic",
+      "pass": true,
+      "detail": 56
+    },
+    {
+      "name": "required sources, report and disassemblies present",
+      "pass": true,
+      "detail": {
+        "REPORT.md": 14447,
+        "probe.py": 5069,
+        "reimpl_intl_fifa.py": 5779,
+        "verify_w5_26.py": 9940,
+        "rank24.asm": 50664,
+        "rank27.asm": 61148,
+        "candidate24.asm": 111896,
+        "candidate27.asm": 144448
+      }
+    }
+  ],
+  "scope": {
+    "static": "decoded branches and arithmetic only",
+    "open": [
+      "nationality acquisition and binding senior appearances / age",
+      "final invitation and response",
+      "squad and XI membership and all coefficients",
+      "named competition and round mapping beyond World Cup",
+      "continental pot allocation and ties"
+    ],
+    "python": "3.14.10"
+  },
+  "binary": {
+    "24": {
+      "file": "bin\\fm24\\fm.exe",
+      "file_bytes": 491339776,
+      "code_section": ".sdata",
+      "code_rva": "0x1000",
+      "code_bytes": 89644544,
+      "code_section_sha256": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03"
+    },
+    "27": {
+      "file": "bin\\game_plugin.dll",
+      "file_bytes": 406938072,
+      "code_section": ".xtext",
+      "code_rva": "0x1000",
+      "code_bytes": 79908864,
+      "code_section_sha256": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b"
+    }
+  }
+}

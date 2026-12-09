@@ -1,0 +1,722 @@
+[
+  {
+    "version": "24_5_2_2",
+    "shot_type": "penalties",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "26_0_5_1",
+    "shot_type": "penalties",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "e2",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "26_8_0_45",
+    "shot_type": "penalties",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "a2",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "free_kicks",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "free_kicks",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "free_kicks",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "free_kicks",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "free_kicks",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "free_kicks",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "normalised_height_of_ball",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "headers",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "normalised_height_of_ball",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_headers",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_regular",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "normalised_height_of_ball",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "obscured_volleys",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "normalised_height_of_ball",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_headers",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_regular",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "normalised_height_of_ball",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "open_goal_volleys",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "penalties",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "penalties",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "regular",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "fraction_of_goal_visible",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "normalised_distance_to_closest_occluding_player",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "normalised_distance_to_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "normalised_height_of_ball",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "normalised_players_between_shot_and_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "transformed_angle_from_player_facing_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "transformed_angle_from_shot_location_to_centre_of_goal",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  },
+  {
+    "version": "configs",
+    "shot_type": "volleys",
+    "feature": "intercept",
+    "raw": {
+      "raw_marker_hex": "82",
+      "meaning": "undecoded"
+    }
+  }
+]

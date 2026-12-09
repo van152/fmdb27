@@ -1,0 +1,321 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "registry_rows": 19,
+    "unique_qwords": 209,
+    "child_lookup_abs_errors": {
+      "0": 190
+    },
+    "child_window_bytes": {
+      "64": 190
+    },
+    "child_tag_bytes": {
+      "4c4c554e": 190
+    },
+    "child_nonzero_qword_0x10": 46,
+    "mask_synthetic_errors": {
+      "0": 512
+    },
+    "engine_AB_pairs": 0,
+    "engine_effect_errors": null,
+    "change_classes_checked": 6
+  },
+  "checks": {
+    "python314": true,
+    "baseline": true,
+    "ins_0x2af2a70": true,
+    "ins_0x2af2a77": true,
+    "ins_0x2af2ab6": true,
+    "ins_0x2af2e22": true,
+    "ins_0x2af1936": true,
+    "ins_0x2af194f": true,
+    "ins_0x2af1957": true,
+    "ins_0x2af1d6b": true,
+    "ins_0x2af1e1e": true,
+    "ins_0x2af1e61": true,
+    "ins_0x2af1eb8": true,
+    "ins_0x2af1ed1": true,
+    "ins_0x42f638b": true,
+    "ins_0x270baa9": true,
+    "ins_0x270ba9f": true,
+    "ins_0x270baef": true,
+    "ins_0x270baf3": true,
+    "ins_0x270bafa": true,
+    "ins_0x270bb04": true,
+    "ins_0x42f8b49": true,
+    "ins_0x42f50a9": true,
+    "ins_0x42f5b1c": true,
+    "ins_0x72c37": true,
+    "ins_0x4c03dfb": true,
+    "ins_0x4c03e0f": true,
+    "ins_0x4c03e2a": true,
+    "ins_0x4c03e5d": true,
+    "ins_0x2707ee3": true,
+    "ins_0x2707efe": true,
+    "ins_0x4970419": true,
+    "ins_0x4970425": true,
+    "ins_0x4972891": true,
+    "ins_0x4973061": true,
+    "ins_0xf3850f": true,
+    "ins_0xf38513": true,
+    "change_type_1": true,
+    "change_type_4": true,
+    "change_type_5": true,
+    "change_type_13": true,
+    "change_type_24": true,
+    "change_type_25": true,
+    "symbol_manager": true,
+    "manager_type": true,
+    "weak_foot_owner": true,
+    "quarter_f32": true,
+    "row_0": true,
+    "row_1": true,
+    "row_2": true,
+    "row_3": true,
+    "row_4": true,
+    "row_5": true,
+    "row_6": true,
+    "row_7": true,
+    "row_8": true,
+    "row_9": true,
+    "row_10": true,
+    "row_11": true,
+    "row_12": true,
+    "row_13": true,
+    "row_14": true,
+    "row_15": true,
+    "row_16": true,
+    "row_17": true,
+    "row_18": true,
+    "registry": true,
+    "five_band": true,
+    "ins_0x380f2af": true,
+    "ip_passing_directness_id": true,
+    "ins_0x380f3a8": true,
+    "ip_team_width_id": true,
+    "ins_0x380f58f": true,
+    "oop_line_of_engagement_id": true,
+    "ins_0x380f777": true,
+    "oop_backline_depth": true,
+    "ins_0x380f96e": true,
+    "oop_pressing_intensity": true,
+    "wire_header": true,
+    "team_projection": true,
+    "mask_cases": true,
+    "slot_identity": true,
+    "REPORT.md": true,
+    "verify_w5_02.py": true,
+    "reimpl_tactics_me_bridge.py": true
+  },
+  "scope": "Static producer, stream reader, event destination and named export. Archived registry. No per-instruction gameplay effect oracle.",
+  "binary": {
+    "file": "bin/game_plugin.dll",
+    "size": 406938072,
+    "image_base": "0x180000000",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+  },
+  "instruction_evidence": {
+    "0x2af2a70": [
+      "488b05c9ced702",
+      "mov",
+      "rax, qword ptr [rip + 0x2d7cec9]"
+    ],
+    "0x2af2a77": [
+      "4883c050",
+      "add",
+      "rax, 0x50"
+    ],
+    "0x2af2ab6": [
+      "e895c97d01",
+      "call",
+      "0x42cf450"
+    ],
+    "0x2af2e22": [
+      "e899eaffff",
+      "call",
+      "0x2af18c0"
+    ],
+    "0x2af1936": [
+      "e8e53c0cff",
+      "call",
+      "0x1bb5620"
+    ],
+    "0x2af194f": [
+      "488b8cc880530100",
+      "mov",
+      "rcx, qword ptr [rax + rcx*8 + 0x15380]"
+    ],
+    "0x2af1957": [
+      "4c8b8130060000",
+      "mov",
+      "r8, qword ptr [rcx + 0x630]"
+    ],
+    "0x2af1d6b": [
+      "f3410f6f8050280000",
+      "movdqu",
+      "xmm0, xmmword ptr [r8 + 0x2850]"
+    ],
+    "0x2af1e1e": [
+      "66c7400c000d",
+      "mov",
+      "word ptr [rax + 0xc], 0xd00"
+    ],
+    "0x2af1e61": [
+      "f3410f7f4710",
+      "movdqu",
+      "xmmword ptr [r15 + 0x10], xmm0"
+    ],
+    "0x2af1eb8": [
+      "6641894734",
+      "mov",
+      "word ptr [r15 + 0x34], ax"
+    ],
+    "0x2af1ed1": [
+      "4c893a",
+      "mov",
+      "qword ptr [rdx], r15"
+    ],
+    "0x42f638b": [
+      "e8f05641fe",
+      "call",
+      "0x270ba80"
+    ],
+    "0x270baa9": [
+      "0f118150280000",
+      "movups",
+      "xmmword ptr [rcx + 0x2850], xmm0"
+    ],
+    "0x270ba9f": [
+      "48898160280000",
+      "mov",
+      "qword ptr [rcx + 0x2860], rax"
+    ],
+    "0x270baef": [
+      "f0ff43fc",
+      "lock inc",
+      "dword ptr [rbx - 4]"
+    ],
+    "0x270baf3": [
+      "48891f",
+      "mov",
+      "qword ptr [rdi], rbx"
+    ],
+    "0x270bafa": [
+      "66898674280000",
+      "mov",
+      "word ptr [rsi + 0x2874], ax"
+    ],
+    "0x270bb04": [
+      "898670280000",
+      "mov",
+      "dword ptr [rsi + 0x2870], eax"
+    ],
+    "0x42f8b49": [
+      "e8f2fed2fc",
+      "call",
+      "0x1028a40"
+    ],
+    "0x42f50a9": [
+      "e872dad7fb",
+      "call",
+      "0x72b20"
+    ],
+    "0x42f5b1c": [
+      "e8ffcfd7fb",
+      "call",
+      "0x72b20"
+    ],
+    "0x72c37": [
+      "e834c18b04",
+      "call",
+      "0x492ed70"
+    ],
+    "0x4c03dfb": [
+      "e8c0020000",
+      "call",
+      "0x4c040c0"
+    ],
+    "0x4c03e0f": [
+      "e85cc16dff",
+      "call",
+      "0x42dff70"
+    ],
+    "0x4c03e2a": [
+      "ff5010",
+      "call",
+      "qword ptr [rax + 0x10]"
+    ],
+    "0x4c03e5d": [
+      "488902",
+      "mov",
+      "qword ptr [rdx], rax"
+    ],
+    "0x2707ee3": [
+      "4883f954",
+      "cmp",
+      "rcx, 0x54"
+    ],
+    "0x2707efe": [
+      "480fa3ca",
+      "bt",
+      "rdx, rcx"
+    ],
+    "0x4970419": [
+      "0fb64001",
+      "movzx",
+      "eax, byte ptr [rax + 1]"
+    ],
+    "0x4970425": [
+      "0f844b240000",
+      "je",
+      "0x4972876"
+    ],
+    "0x4972891": [
+      "f30f590547303300",
+      "mulss",
+      "xmm0, dword ptr [rip + 0x333047]"
+    ],
+    "0x4973061": [
+      "f30f590577283300",
+      "mulss",
+      "xmm0, dword ptr [rip + 0x332877]"
+    ],
+    "0xf3850f": [
+      "4c6bca58",
+      "imul",
+      "r9, rdx, 0x58"
+    ],
+    "0xf38513": [
+      "4a390c0b",
+      "cmp",
+      "qword ptr [rbx + r9], rcx"
+    ],
+    "0x380f2af": [
+      "410fb686dc180000",
+      "movzx",
+      "eax, byte ptr [r14 + 0x18dc]"
+    ],
+    "0x380f3a8": [
+      "410fb686da180000",
+      "movzx",
+      "eax, byte ptr [r14 + 0x18da]"
+    ],
+    "0x380f58f": [
+      "410fb686d7180000",
+      "movzx",
+      "eax, byte ptr [r14 + 0x18d7]"
+    ],
+    "0x380f777": [
+      "410fb686d8180000",
+      "movzx",
+      "eax, byte ptr [r14 + 0x18d8]"
+    ],
+    "0x380f96e": [
+      "410fb686d6180000",
+      "movzx",
+      "eax, byte ptr [r14 + 0x18d6]"
+    ]
+  }
+}

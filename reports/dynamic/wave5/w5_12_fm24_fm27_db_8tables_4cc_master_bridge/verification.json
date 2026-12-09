@@ -1,0 +1,307 @@
+{
+  "verification_id": "w5_12_fm24_fm27_8tables_bridge_verification",
+  "track_id": "w5_12",
+  "status": "PASS",
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": 2000,
+  "checks": [
+    {
+      "name": "fm27_game_plugin_dll_exists",
+      "pass": true,
+      "size_bytes": 406938072,
+      "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "expected_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "sha_match": true,
+      "expected_size": 406938072,
+      "size_match": true,
+      "evidence": "[L3-静态反汇编确认] docs/TRUTH_TABLE.md 段 A"
+    },
+    {
+      "name": "fm24_fm_exe_exists",
+      "pass": true,
+      "size_bytes": 491339776,
+      "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+      "expected_sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+      "sha_match": true,
+      "expected_size": 491339776,
+      "size_match": true,
+      "evidence": "[L3-静态反汇编确认] docs/TRUTH_TABLE.md 段 A"
+    },
+    {
+      "name": "bridge_has_all_eight_entities",
+      "pass": true,
+      "entities": [
+        "Club",
+        "Competition",
+        "Contract/History",
+        "Nation",
+        "Non-Player/Staff",
+        "Player",
+        "Stadium/City",
+        "Team"
+      ],
+      "required": [
+        "Club",
+        "Competition",
+        "Contract/History",
+        "Nation",
+        "Non-Player/Staff",
+        "Player",
+        "Stadium/City",
+        "Team"
+      ],
+      "evidence": "[L3-静态反汇编确认] w5_12 track requirement"
+    },
+    {
+      "name": "bridge_has_offset_deltas",
+      "pass": true,
+      "delta_count": 6,
+      "evidence": "[L4-真机动态实锤 / L3-静态反汇编确认] W4-04/W4-06"
+    },
+    {
+      "name": "atlas_change_totals_preserved",
+      "observed": {
+        "total": 79,
+        "server": 59,
+        "client": 20,
+        "by_classification": {
+          "fixed_exact": 47,
+          "variable": 28,
+          "empty": 4
+        },
+        "changed": 65,
+        "row_count_changed": 63,
+        "stride_changed": 4
+      },
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_vs_fm24_atlas.tables79.counts"
+    },
+    {
+      "name": "fm24_pool0_t0",
+      "file": "captures\\wave4_fm24\\fm24_pool0_t0.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true,
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm24/"
+    },
+    {
+      "name": "fm24_pool0_t1",
+      "file": "captures\\wave4_fm24\\fm24_pool0_t1.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true,
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm24/"
+    },
+    {
+      "name": "fm24_pool1_t0",
+      "file": "captures\\wave4_fm24\\fm24_pool1_t0.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true,
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm24/"
+    },
+    {
+      "name": "fm24_pool1_t1",
+      "file": "captures\\wave4_fm24\\fm24_pool1_t1.bin",
+      "bytes": 3072000,
+      "records": 3000,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true,
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm24/"
+    },
+    {
+      "name": "fm24_pool2_t1_truncated",
+      "file": "captures\\wave4_fm24\\fm24_pool2_t1.bin",
+      "bytes": 40960,
+      "records": 40,
+      "divisible": true,
+      "derived_record_stride_bytes": 1024,
+      "expected_stride_bytes": 1024,
+      "pass": true,
+      "note": "Intentional partial capture (40 rows)",
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm24/"
+    },
+    {
+      "name": "fm27_wave4_t0_players",
+      "file": "captures\\wave4_fm27\\snap_t0\\players_sample.bin",
+      "bytes": 18488992,
+      "records": 13362,
+      "indexed_object_bytes": 16248192,
+      "interleaved_slot_stride_bytes": 1416,
+      "pass": true,
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm27/snap_t0/"
+    },
+    {
+      "name": "fm27_wave4_hook10_players",
+      "file": "captures\\wave4_fm27\\snap_t_hook10\\players_sample.bin",
+      "bytes": 18493576,
+      "records": 13361,
+      "indexed_object_bytes": 16246976,
+      "interleaved_slot_stride_bytes": 1416,
+      "pass": true,
+      "evidence": "[L4-真机动态实锤] captures/wave4_fm27/snap_t0/"
+    },
+    {
+      "name": "ca_stored_vs_native_solver",
+      "samples": 2000,
+      "matches": 686,
+      "match_rate": 0.343,
+      "pass": true,
+      "note": "Cross-version oracle: FM27 native solver vs stored CA; equality not required across versions, this validates sample harness.",
+      "evidence": "[L4-真机动态实锤] captures/wave1/live_players_native_ca_oracle_2000.json",
+      "max_abs_diff": 21,
+      "mean_abs_diff": 2.4368
+    },
+    {
+      "name": "row_count_CLUB_server",
+      "table": "server/3",
+      "class": "CLUB",
+      "expected": 100432,
+      "observed": 100432,
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables"
+    },
+    {
+      "name": "row_count_NATION_server",
+      "table": "server/10",
+      "class": "NATION",
+      "expected": 251,
+      "observed": 251,
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables"
+    },
+    {
+      "name": "row_count_COMP_server",
+      "table": "server/25",
+      "class": "COMP",
+      "expected": 8084,
+      "observed": 8084,
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables"
+    },
+    {
+      "name": "row_count_TEAM_server",
+      "table": "server/24",
+      "class": "TEAM",
+      "expected": 100930,
+      "observed": 100930,
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables"
+    },
+    {
+      "name": "row_count_STADIUM_server",
+      "table": "server/21",
+      "class": "STADIUM",
+      "expected": 52406,
+      "observed": 52406,
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables"
+    },
+    {
+      "name": "row_count_CITY_server",
+      "table": "server/2",
+      "class": "CITY",
+      "expected": 58475,
+      "observed": 58475,
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables"
+    },
+    {
+      "name": "table_row_counts_subset_verified",
+      "pass": true,
+      "evidence": "[L3-静态反汇编确认] fm27_field_dictionary.focus_tables rows_header"
+    },
+    {
+      "name": "offset_delta_ca_pa_plus_0x64",
+      "pass": true,
+      "observed": {
+        "field": "CA / PA",
+        "fm24": "+0x200 / +0x202",
+        "fm27": "+0x264 / +0x266",
+        "delta": "+0x64",
+        "evidence": "[L4-真机动态实锤] W4-04"
+      },
+      "evidence": "[L4-真机动态实锤] W4-04"
+    },
+    {
+      "name": "offset_delta_pos15_attrs54_minus_0xb8",
+      "pass": true,
+      "observed": {
+        "field": "pos15 + attrs54",
+        "fm24": "+0x208..+0x24C",
+        "fm27": "+0x150..+0x194",
+        "delta": "-0xB8",
+        "evidence": "[L4-真机动态实锤] W4-04"
+      },
+      "evidence": "[L4-真机动态实锤] W4-04"
+    },
+    {
+      "name": "offset_delta_market_value_plus_0x64",
+      "pass": true,
+      "observed": {
+        "field": "market_value",
+        "fm24": "+0x1D0",
+        "fm27": "+0x234",
+        "delta": "+0x64",
+        "evidence": "[L4-真机动态实锤] W4-04"
+      },
+      "evidence": "[L4-真机动态实锤] W4-04"
+    }
+  ],
+  "scope": {
+    "entities": [
+      "Player",
+      "Club",
+      "Non-Player/Staff",
+      "Nation",
+      "Competition",
+      "Team",
+      "Stadium/City",
+      "Contract/History"
+    ],
+    "tables79": {
+      "total": 79,
+      "changed": 65,
+      "stride_changed": 4
+    },
+    "fm27_db_version": 4000,
+    "fm24_db_version": 3569
+  },
+  "binary": {
+    "fm27": {
+      "path": "<fm-dynamic>\\bin\\game_plugin.dll",
+      "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "size_bytes": 406938072
+    },
+    "fm24": {
+      "path": "<fm-dynamic>\\bin\\fm24\\fm.exe",
+      "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+      "size_bytes": 491339776
+    }
+  },
+  "claims": {
+    "semantic_member_offsets_verified": false,
+    "database_full_bridge_verified": false,
+    "fm24_fm27_core_table_ids_all_resolved": false,
+    "reason": "FM27 Player table ID not closed by supplied atlas; row strides require struct-size instruction joins; several offsets preserved as claimed pending independent dynamic corroboration."
+  },
+  "limitations": [
+    "FM27 table ID for Player unresolved (null in bridge).",
+    "ACTUAL_PLAYER C++ sizeof 0x3C8 and member offsets not instruction-level corroborated locally.",
+    "FULL_CONTRACT vtable 0x4C5DFB8 not validated against local binary/capture.",
+    "No DRM/Denuvo/anti-cheat sections analyzed."
+  ]
+}

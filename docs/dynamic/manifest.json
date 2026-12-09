@@ -1,0 +1,1461 @@
+{
+  "generated_at": "2026-12-10T00:10:56+08:00",
+  "root": "<fm-dynamic>",
+  "waves": [
+    "wave1",
+    "wave2",
+    "wave3",
+    "wave4",
+    "wave5"
+  ],
+  "totals": {
+    "tracks": 67,
+    "report_bytes": 760068,
+    "py_files": 173,
+    "py_lines": 31325,
+    "incomplete_tracks": [
+      "w2_d2_match_engine_hotpaths_rip_bp",
+      "w3_a1_var_offside_penalty_stoppage"
+    ]
+  },
+  "top_level_dirs": {
+    "bin": {
+      "bytes": 898277848,
+      "files": 2
+    },
+    "captures": {
+      "bytes": 236689372,
+      "files": 113
+    },
+    "legacy_mirror": {
+      "bytes": 138496422,
+      "files": 1261
+    },
+    "logs": {
+      "bytes": 270592996,
+      "files": 201
+    },
+    "prompts": {
+      "bytes": 270533,
+      "files": 68
+    },
+    "sessions": {
+      "bytes": 20865065,
+      "files": 73
+    },
+    "scripts": {
+      "bytes": 264859,
+      "files": 22
+    },
+    "docs": {
+      "bytes": 80816,
+      "files": 10
+    },
+    "wave1": {
+      "bytes": 1471948,
+      "files": 48
+    },
+    "wave2": {
+      "bytes": 912548,
+      "files": 18
+    },
+    "wave3": {
+      "bytes": 3570758,
+      "files": 25
+    },
+    "wave4": {
+      "bytes": 18016599,
+      "files": 92
+    },
+    "wave5": {
+      "bytes": 32956691,
+      "files": 415
+    }
+  },
+  "tracks": [
+    {
+      "id": "w1_01_canonical_audit_cleanup",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 10352,
+      "py_files": 1,
+      "py_lines": 83,
+      "verify_scripts": [
+        "verify_w1_01.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1323,
+        "status": null,
+        "parse_error": null,
+        "passed": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_02_reimpl_5000_backtest",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 4585,
+      "py_files": 2,
+      "py_lines": 66,
+      "verify_scripts": [
+        "verify_w1_02.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 218735,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_03_valuation_0x1605d50_closure",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 5821,
+      "py_files": 2,
+      "py_lines": 101,
+      "verify_scripts": [
+        "verify_w1_03.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 3284,
+        "status": "PASS_DATA_INTEGRITY_FORMULA_NOT_CLOSED",
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_04_role_registry_fix",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 5058,
+      "py_files": 2,
+      "py_lines": 86,
+      "verify_scripts": [
+        "verify_w1_04.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 2450,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_05_contract_agent_closure",
+      "wave": "wave1",
+      "model": "hy4flash-free@CH-E",
+      "report_bytes": 11989,
+      "py_files": 2,
+      "py_lines": 560,
+      "verify_scripts": [
+        "verify_w1_05.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 8647,
+        "status": null,
+        "parse_error": null,
+        "passed": 42,
+        "overall_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_06_star_rating_scouting_closure",
+      "wave": "wave1",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 10989,
+      "py_files": 2,
+      "py_lines": 478,
+      "verify_scripts": [
+        "verify_w1_06.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 9848,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_07_ppm_64_consumers",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 4831,
+      "py_files": 2,
+      "py_lines": 107,
+      "verify_scripts": [
+        "verify_w1_07.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1194,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_08_medical_roi_closure",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 4415,
+      "py_files": 2,
+      "py_lines": 88,
+      "verify_scripts": [
+        "verify_w1_08.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 2472,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_09_consistency_weakfoot_closure",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 5736,
+      "py_files": 2,
+      "py_lines": 90,
+      "verify_scripts": [
+        "verify_w1_09.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 4518,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w1_10_db_live_schema_unification",
+      "wave": "wave1",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 5266,
+      "py_files": 1,
+      "py_lines": 52,
+      "verify_scripts": [
+        "verify_w1_10.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 3141,
+        "status": "PASS_WITH_GAPS",
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w2_d1_multiday_diff_growth_retraining",
+      "wave": "wave2",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 18089,
+      "py_files": 1,
+      "py_lines": 674,
+      "verify_scripts": [
+        "verify_w2_d1.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 14051,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w2_d2_match_engine_hotpaths_rip_bp",
+      "wave": "wave2",
+      "model": "nemotron-3.5-super-vl:xhigh@CH-C",
+      "report_bytes": 15460,
+      "py_files": 2,
+      "py_lines": 698,
+      "verify_scripts": [
+        "verify_w2_d2.py"
+      ],
+      "verification": {
+        "exists": false,
+        "size": 0,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": [
+        "verification.json"
+      ]
+    },
+    {
+      "id": "w2_d3_valuation_truth_and_bp_closure",
+      "wave": "wave2",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 6279,
+      "py_files": 1,
+      "py_lines": 120,
+      "verify_scripts": [
+        "verify_w2_d3.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 38279,
+        "status": "PASS_EVIDENCE_AUDIT_FORMULA_AND_LIVE_ABI_NOT_CLOSED",
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w2_d4_native_14x54_ca_matrix_closure",
+      "wave": "wave2",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 8365,
+      "py_files": 2,
+      "py_lines": 390,
+      "verify_scripts": [
+        "verify_w2_d4.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 6978,
+        "status": null,
+        "parse_error": null,
+        "passed": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w3_a1_var_offside_penalty_stoppage",
+      "wave": "wave3",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 0,
+      "py_files": 1,
+      "py_lines": 85,
+      "verify_scripts": [
+        "verify_w3_a1.py"
+      ],
+      "verification": {
+        "exists": false,
+        "size": 0,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": [
+        "REPORT.md",
+        "verification.json"
+      ]
+    },
+    {
+      "id": "w3_a2_oi_ai_counter_tactics",
+      "wave": "wave3",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 10339,
+      "py_files": 2,
+      "py_lines": 268,
+      "verify_scripts": [
+        "verify_w3_a2.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 662,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w3_a3_match_duels_gk_setpieces",
+      "wave": "wave3",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 10832,
+      "py_files": 2,
+      "py_lines": 375,
+      "verify_scripts": [
+        "verify_w3_a3.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 7332,
+        "status": null,
+        "parse_error": null
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w3_a4_teamtalk_press_dynamics_promises",
+      "wave": "wave3",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 11251,
+      "py_files": 2,
+      "py_lines": 376,
+      "verify_scripts": [
+        "verify_w3_a4.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 129314,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w3_a5_momentum_prng_referee_qme_truth",
+      "wave": "wave3",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 10411,
+      "py_files": 1,
+      "py_lines": 238,
+      "verify_scripts": [
+        "verify_w3_a5.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 2730,
+        "status": "PASS",
+        "parse_error": null,
+        "passed": 64
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w3_a6_finance_ffp_dynamic_rep_46day",
+      "wave": "wave3",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 5092,
+      "py_files": 2,
+      "py_lines": 430,
+      "verify_scripts": [
+        "verify_w3_a6.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 8787,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [
+        {
+          "name": "finance_rep_46day_diff.json",
+          "bytes": 2861129
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w4_01_fm27_valuation_0x234_halfseason_closure",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 18603,
+      "py_files": 3,
+      "py_lines": 294,
+      "verify_scripts": [
+        "verify_w4_01.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 50790,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [
+        {
+          "name": "functions.asm",
+          "bytes": 6512347
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w4_02_fm27_winter_transfer_ai_contracts",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 14945,
+      "py_files": 2,
+      "py_lines": 370,
+      "verify_scripts": [
+        "verify_w4_02.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 21322,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 91
+      },
+      "large_files": [
+        {
+          "name": "player_changes.csv",
+          "bytes": 7105431
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w4_03_fm27_newgen_youth_intake_engine",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 15982,
+      "py_files": 2,
+      "py_lines": 265,
+      "verify_scripts": [
+        "verify_w4_03.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 254612,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_04_fm24_live_ca_valuation_struct_vs_fm27",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 15132,
+      "py_files": 2,
+      "py_lines": 340,
+      "verify_scripts": [
+        "verify_w4_04.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 5012,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [
+        {
+          "name": "comparison.json",
+          "bytes": 670744
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w4_05_fm24_match_engine_oi_momentum_vs_fm27",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 15099,
+      "py_files": 1,
+      "py_lines": 226,
+      "verify_scripts": [
+        "verify_w4_05.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 237021,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_06_fm24_transfer_contract_scouting_training_vs_fm27",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A",
+      "report_bytes": 16294,
+      "py_files": 1,
+      "py_lines": 258,
+      "verify_scripts": [
+        "verify_w4_06.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 54817,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 28
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_07_fm27_halfseason_lifecycle_growth_decline",
+      "wave": "wave4",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 25344,
+      "py_files": 2,
+      "py_lines": 680,
+      "verify_scripts": [
+        "verify_w4_07.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 7016,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 20
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_08_fm27_me_kinematics_tactics_roles_deep",
+      "wave": "wave4",
+      "model": "deepseek-v4.1-flash:max@CH-E",
+      "report_bytes": 37592,
+      "py_files": 7,
+      "py_lines": 1679,
+      "verify_scripts": [
+        "verify_w4_08.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 10731,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_09_fm27_manager_ai_board_intl_awards",
+      "wave": "wave4",
+      "model": "gpt-6.2-astra:high@CH-A (rescue; first pass minimax-m3.1-flash@CH-C)",
+      "report_bytes": 21934,
+      "py_files": 2,
+      "py_lines": 453,
+      "verify_scripts": [
+        "verify_w4_09.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 20779,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_10_fm27_training_condition_sharpness_jadedness",
+      "wave": "wave4",
+      "model": "hy4flash-free:high@CH-E",
+      "report_bytes": 18643,
+      "py_files": 7,
+      "py_lines": 949,
+      "verify_scripts": [
+        "verify_w4_10.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 5756,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [
+        {
+          "name": "accumulator_scan_raw.json",
+          "bytes": 1267765
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w4_11_w3_a1_a6_closure_and_audit",
+      "wave": "wave4",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 9301,
+      "py_files": 2,
+      "py_lines": 94,
+      "verify_scripts": [
+        "verify_w4_11.py",
+        "verify_w4_11_a1.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 14164,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_12_fm24_fm27_db_live_schema_master_bridge",
+      "wave": "wave4",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 6621,
+      "py_files": 1,
+      "py_lines": 84,
+      "verify_scripts": [
+        "verify_w4_12.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 3777,
+        "status": "PASS_EVIDENCE_BOUNDED",
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_13_fm27_competition_rules_reputation_coefficients",
+      "wave": "wave4",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 4833,
+      "py_files": 2,
+      "py_lines": 114,
+      "verify_scripts": [
+        "verify_w4_13.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1681,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w4_14_fm_unified_sdk_and_truth_registry",
+      "wave": "wave4",
+      "model": "gpt-6-luna:high@CH-B",
+      "report_bytes": 5815,
+      "py_files": 8,
+      "py_lines": 766,
+      "verify_scripts": [
+        "verify_w4_14.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1549,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_01_fm27_var_offside_penalty_stoppage",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 5367,
+      "py_files": 3,
+      "py_lines": 361,
+      "verify_scripts": [
+        "verify_w5_01.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 4548,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_02_fm27_me_tactics_roles_true_bridge",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 6743,
+      "py_files": 3,
+      "py_lines": 194,
+      "verify_scripts": [
+        "verify_w5_02.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 7017,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_03_fm27_me_shooting_xg_gk_duels",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 14907,
+      "py_files": 2,
+      "py_lines": 95,
+      "verify_scripts": [
+        "verify_w5_03.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1089,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_04_fm27_competition_euro_coeff_workpermit",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 4728,
+      "py_files": 3,
+      "py_lines": 182,
+      "verify_scripts": [
+        "verify_w5_04.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1811,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_05_fm27_training_attr_mapping_coach_stars",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 5952,
+      "py_files": 2,
+      "py_lines": 385,
+      "verify_scripts": [
+        "verify_w5_05.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 145403,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_06_fm27_injuries_fatigue_stamina_recovery",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 7900,
+      "py_files": 3,
+      "py_lines": 514,
+      "verify_scripts": [
+        "verify_w5_06.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 98074,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_07_fm27_ppm_64_me_consumers",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A (rescue)",
+      "report_bytes": 8596,
+      "py_files": 1,
+      "py_lines": 176,
+      "verify_scripts": [
+        "verify_w5_07.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 1421,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_08_fm27_teamtalk_promises_morale_cohesion",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A (rescue)",
+      "report_bytes": 6750,
+      "py_files": 3,
+      "py_lines": 298,
+      "verify_scripts": [
+        "verify_w5_08.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 2695,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_09_fm27_transfer_negotiation_ai_ffp",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A (rescue)",
+      "report_bytes": 6853,
+      "py_files": 3,
+      "py_lines": 271,
+      "verify_scripts": [
+        "verify_w5_09.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 17223,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A (rescue)",
+      "report_bytes": 12770,
+      "py_files": 2,
+      "py_lines": 463,
+      "verify_scripts": [
+        "verify_w5_10.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 3737,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_11_fm24_vs_fm27_valuation_newgen_injuries_diff",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A (rescue)",
+      "report_bytes": 7699,
+      "py_files": 3,
+      "py_lines": 336,
+      "verify_scripts": [
+        "verify_w5_11.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 2053,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_12_fm24_fm27_db_8tables_4cc_master_bridge",
+      "wave": "wave5",
+      "model": "nemotron-3.5-super-vl-120b-a12b:xhigh@CH-C",
+      "report_bytes": 14943,
+      "py_files": 1,
+      "py_lines": 380,
+      "verify_scripts": [
+        "verify_w5_12.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 9680,
+        "status": "PASS",
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_13_fm27_fm24_rtti_vtable_me_hotpath_atlas",
+      "wave": "wave5",
+      "model": "nemotron-3.5-super-vl-120b-a12b:xhigh@CH-C",
+      "report_bytes": 11795,
+      "py_files": 2,
+      "py_lines": 1364,
+      "verify_scripts": [
+        "verify_w5_13.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 134845,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_14_fm27_live_snapshots_deep_anomalies_and_aging",
+      "wave": "wave5",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 33147,
+      "py_files": 5,
+      "py_lines": 1259,
+      "verify_scripts": [
+        "verify_w5_14.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 10674,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 50
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_15_fm27_clubs_staff_binary_archaeology",
+      "wave": "wave5",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 12831,
+      "py_files": 2,
+      "py_lines": 807,
+      "verify_scripts": [
+        "verify_w5_15.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 7977,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 36
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_16_fm24_fm27_prng_constants_and_strings_diff",
+      "wave": "wave5",
+      "model": "nemotron-3.5-super-vl-120b-a12b:xhigh@CH-C",
+      "report_bytes": 8714,
+      "py_files": 2,
+      "py_lines": 603,
+      "verify_scripts": [
+        "verify_w5_16.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 9244,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_17_fm27_womens_football_and_match_ai_subs",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 7482,
+      "py_files": 3,
+      "py_lines": 356,
+      "verify_scripts": [
+        "verify_w5_17.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 27536,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_18_fm27_valuation_0x166e970_static_and_3snap_closure",
+      "wave": "wave5",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 22986,
+      "py_files": 2,
+      "py_lines": 993,
+      "verify_scripts": [
+        "verify_w5_18.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 7048,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 27
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_19_fm27_match_rating_and_player_form_engine",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 8037,
+      "py_files": 3,
+      "py_lines": 484,
+      "verify_scripts": [
+        "verify_w5_19.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 19002,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_20_fm27_media_press_social_and_manager_reputation",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 10711,
+      "py_files": 3,
+      "py_lines": 630,
+      "verify_scripts": [
+        "verify_w5_20.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 13510,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [
+        {
+          "name": "staff_candidates.asm",
+          "bytes": 1172105
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w5_21_fm27_fm24_db_enums_and_constants_catalog",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A (rescue)",
+      "report_bytes": 2338,
+      "py_files": 2,
+      "py_lines": 306,
+      "verify_scripts": [
+        "verify_w5_21.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 6213,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [
+        {
+          "name": "enum_string_hits.json",
+          "bytes": 2895523
+        },
+        {
+          "name": "string_scan_raw.json",
+          "bytes": 6509943
+        }
+      ],
+      "missing": []
+    },
+    {
+      "id": "w5_22_fm27_me_gk_saves_passing_dribbling_fouls",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 8024,
+      "py_files": 4,
+      "py_lines": 490,
+      "verify_scripts": [
+        "verify_w5_22.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 8439,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_23_fm27_fm24_scouting_knowledge_and_recruitment_ai",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 6659,
+      "py_files": 3,
+      "py_lines": 326,
+      "verify_scripts": [
+        "verify_w5_23.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 6179,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_24_fm27_fm24_setpiece_routines_and_corners_freekicks_deep",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 10564,
+      "py_files": 2,
+      "py_lines": 272,
+      "verify_scripts": [
+        "verify_w5_24.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 58312,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_25_fm27_valuation_helpers_deep_closure",
+      "wave": "wave5",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 29556,
+      "py_files": 2,
+      "py_lines": 1677,
+      "verify_scripts": [
+        "verify_w5_25.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 8571,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 27
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_26_fm27_fm24_international_callups_fifa_ranking_tournaments",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 14447,
+      "py_files": 3,
+      "py_lines": 401,
+      "verify_scripts": [
+        "verify_w5_26.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 22269,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_27_fm27_fm24_qme_background_sim_and_league_table_engine",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 8220,
+      "py_files": 2,
+      "py_lines": 502,
+      "verify_scripts": [
+        "verify_w5_27.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 101422,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_28_fm27_fm24_loan_and_affiliate_club_ai_engine",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 6401,
+      "py_files": 3,
+      "py_lines": 640,
+      "verify_scripts": [
+        "verify_w5_28.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 68416,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_29_fm27_fm24_stadium_attendance_tickets_and_weather_tables",
+      "wave": "wave5",
+      "model": "nemotron-3.5-super-vl-120b-a12b:xhigh@CH-C",
+      "report_bytes": 10976,
+      "py_files": 1,
+      "py_lines": 413,
+      "verify_scripts": [
+        "verify_w5_29.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 14391,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_30_fm24_valuation_engine_static_closure_vs_fm27",
+      "wave": "wave5",
+      "model": "muse-ember-1.1-free@CH-D",
+      "report_bytes": 29503,
+      "py_files": 16,
+      "py_lines": 3224,
+      "verify_scripts": [
+        "verify_w5_30.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 9908,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true,
+        "passed": 34
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_31_fm27_fm24_mentoring_dynamics_personality_evolution",
+      "wave": "wave5",
+      "model": "gpt-6.2-astra:xhigh@CH-A",
+      "report_bytes": 9102,
+      "py_files": 3,
+      "py_lines": 296,
+      "verify_scripts": [
+        "verify_w5_31.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 7520,
+        "status": null,
+        "parse_error": null,
+        "all_pass": false
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_32_fm27_fm24_ai_squad_selection_rotation_and_playing_time",
+      "wave": "wave5",
+      "model": "gpt-6.2-sol:xhigh@CH-A",
+      "report_bytes": 5055,
+      "py_files": 3,
+      "py_lines": 408,
+      "verify_scripts": [
+        "verify_w5_32.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 5645,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    },
+    {
+      "id": "w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema",
+      "wave": "wave5",
+      "model": "nemotron-3.5-super-vl-120b-a12b:xhigh@CH-C",
+      "report_bytes": 9014,
+      "py_files": 2,
+      "py_lines": 282,
+      "verify_scripts": [
+        "verify_w5_33.py"
+      ],
+      "verification": {
+        "exists": true,
+        "size": 8399,
+        "status": null,
+        "parse_error": null,
+        "all_pass": true
+      },
+      "large_files": [],
+      "missing": []
+    }
+  ]
+}

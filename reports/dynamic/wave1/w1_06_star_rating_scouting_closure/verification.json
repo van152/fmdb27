@@ -1,0 +1,401 @@
+{
+  "evidence_checks_pass": true,
+  "formula_closed": false,
+  "live": {
+    "grade": "[L4-动态实机闭环]",
+    "profile": "FM27 Steam build 26797085",
+    "date": "2026-d099",
+    "stats": {
+      "players": {
+        "ca": {
+          "n": 12815,
+          "min": 5,
+          "max": 192,
+          "mean": 97.045,
+          "median": 95
+        },
+        "pa": {
+          "n": 12815,
+          "min": 15,
+          "max": 200,
+          "mean": 112.036,
+          "median": 110
+        },
+        "rep_cur": {
+          "n": 12815,
+          "min": 192,
+          "max": 9689,
+          "mean": 4732.079,
+          "median": 4750
+        },
+        "rep_home": {
+          "n": 12815,
+          "min": 216,
+          "max": 9600,
+          "mean": 4805.369,
+          "median": 4750
+        },
+        "rep_world": {
+          "n": 12815,
+          "min": 126,
+          "max": 9600,
+          "mean": 2964.334,
+          "median": 2370
+        }
+      },
+      "clubs": {
+        "rep_0xa8": {
+          "n": 5000,
+          "min": 0,
+          "max": 65456,
+          "mean": 1768.701,
+          "median": 0.0
+        }
+      },
+      "staff": {
+        "jpa_2c": {
+          "n": 3000,
+          "min": 1,
+          "max": 100,
+          "mean": 52.615,
+          "median": 55.0
+        },
+        "jpp_2d": {
+          "n": 3000,
+          "min": 1,
+          "max": 100,
+          "mean": 52.886,
+          "median": 55.0
+        },
+        "ca_da": {
+          "n": 3000,
+          "min": 8,
+          "max": 190,
+          "mean": 107.397,
+          "median": 111.0
+        },
+        "pa_dc": {
+          "n": 3000,
+          "min": 32,
+          "max": 200,
+          "mean": 123.252,
+          "median": 125.0
+        }
+      }
+    },
+    "checks": {
+      "players_raw": true,
+      "clubs_raw": true,
+      "staff_slice": true,
+      "oracle_join": true,
+      "module_image": true,
+      "pool_meta_agrees": true
+    },
+    "byte_matches": {
+      "players_same_index": 12815,
+      "player_5_words": 12815,
+      "clubs_same_index": 1,
+      "club_direct_word": 5000,
+      "staff_raw_pair": 3000,
+      "oracle_identity_ca_pa": 2000
+    },
+    "player_variants": {
+      "0x4e893d8": {
+        "count": 12769,
+        "person_offset": "0x288",
+        "date_method": "0xfdec60",
+        "slots": {
+          "0x0": "0x16b5f50",
+          "0x8": "0x16542d0",
+          "0x10": "0x16765c0",
+          "0x18": "0x16765d0",
+          "0x20": "0x16542e0",
+          "0x28": "0x16542c0",
+          "0x30": "0x16542b0",
+          "0x38": "0x1677330",
+          "0x40": "0x166a4c0"
+        }
+      },
+      "0x50eaaf8": {
+        "count": 46,
+        "person_offset": "0x380",
+        "date_method": "0xfdec60",
+        "slots": {
+          "0x0": "0x16b5f50",
+          "0x8": "0x16542d0",
+          "0x10": "0x16765c0",
+          "0x18": "0x16765d0",
+          "0x20": "0x16542e0",
+          "0x28": "0x16542c0",
+          "0x30": "0x16542b0",
+          "0x38": "0x1677330",
+          "0x40": "0x166a4c0"
+        }
+      }
+    },
+    "club_vector_slots_covered": 0,
+    "club_direct_zero": 4768,
+    "club_direct_above_10000": 212,
+    "pools_total": 435,
+    "pool_headers": {
+      "KNOWLEDGE": {
+        "rva": "0x586c258",
+        "used": 130,
+        "free": 3593747576,
+        "slot_size": 3982510792,
+        "chunks": -1,
+        "chunks_beg": "0x82d6341620",
+        "first_free": "0x82d6343c78"
+      },
+      "KNOWLEDGE_ARRAY": {
+        "rva": "0x586c200",
+        "used": 130,
+        "free": 3593747448,
+        "slot_size": 3981940200,
+        "chunks": -1,
+        "chunks_beg": "0x82d63417e0",
+        "first_free": "0x82d6343bf8"
+      },
+      "MATCH_REPORT_DATA": {
+        "rva": "0x58877c0",
+        "used": 129,
+        "free": 3786565536,
+        "slot_size": 3786565568,
+        "chunks": 69729668340,
+        "chunks_beg": "0x0",
+        "first_free": "0x81e1b267e0"
+      },
+      "PLAYER_REPORT_UI_HANDLER_SERVER": {
+        "rva": "0x586de68",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "SCOUTED_PERSON": {
+        "rva": "0x5887d58",
+        "used": 129,
+        "free": 3786565536,
+        "slot_size": 3786565568,
+        "chunks": 69729668340,
+        "chunks_beg": "0x0",
+        "first_free": "0x81e1b267e0"
+      },
+      "SCOUTED_PERSON_TAG": {
+        "rva": "0x586fce0",
+        "used": 129,
+        "free": 3786565536,
+        "slot_size": 3786565568,
+        "chunks": 69729668340,
+        "chunks_beg": "0x0",
+        "first_free": "0x81e1b267e0"
+      },
+      "SCOUTED_PERSON_TAG_EXTRA_DATA": {
+        "rva": "0x587ef68",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "SCOUTING_CENTRE_ACTIONS_UI_HANDLER_SERVER": {
+        "rva": "0x586e390",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "SCOUTING_INFO_UI_HANDLER_SERVER": {
+        "rva": "0x586e8b8",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "SCOUT_ASSIGNMENTS_UI_HANDLER_SERVER": {
+        "rva": "0x586e7b0",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "SCOUT_PLAYER_PRIORITIES_UI_HANDLER_SERVER": {
+        "rva": "0x586e700",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "SCOUT_TEAM_PRIORITIES_UI_HANDLER_SERVER": {
+        "rva": "0x586e758",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      },
+      "UPCOMING_COMPETITIONS_TO_SCOUT_NEWS_UI_HANDLER_SERVER": {
+        "rva": "0x586e968",
+        "used": 0,
+        "free": 0,
+        "slot_size": 0,
+        "chunks": 0,
+        "chunks_beg": "0x0",
+        "first_free": "0x0"
+      }
+    },
+    "identical_non_rva_headers": [
+      "SCOUTED_PERSON",
+      "SCOUTED_PERSON_TAG",
+      "MATCH_REPORT_DATA"
+    ],
+    "schemas": {
+      "players": [
+        "attrs54",
+        "best_pos_idx",
+        "ca",
+        "consistency_raw",
+        "height_u16",
+        "idx",
+        "imp_matches_raw",
+        "left_foot_raw",
+        "pa",
+        "pos15",
+        "ppm_mask",
+        "ptr",
+        "rep_cur",
+        "rep_home",
+        "rep_world",
+        "right_foot_raw",
+        "uid",
+        "valuation",
+        "versatility_raw"
+      ],
+      "clubs": [
+        "idx",
+        "ptr",
+        "rep_0xa8",
+        "uid",
+        "vt_rva"
+      ],
+      "staff": [
+        "ca_da",
+        "jpa_2c",
+        "jpp_2d",
+        "pa_dc",
+        "people_mgmt_2e",
+        "physio_30",
+        "ptr",
+        "raw_20_60",
+        "sports_sci_31",
+        "vt_rva"
+      ],
+      "live_oracle": [
+        "best_pos_idx",
+        "idx",
+        "native_0x017590D0_rca",
+        "native_0x0175CC50_best_rca",
+        "stored_ca",
+        "stored_pa",
+        "uid",
+        "valuation_0x1f4"
+      ]
+    },
+    "explicit_rating_columns": {
+      "players": [],
+      "clubs": [],
+      "staff": [],
+      "live_oracle": []
+    },
+    "live_oracle_rows": 2000,
+    "other_oracle_counts": {
+      "pos_slot_penalty_0x0175C030": 234,
+      "ca_solver_0x017590D0_synthetic": 205
+    }
+  },
+  "static_summary": {
+    "dll_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "dll_bytes": 406938072,
+    "rtti_names": 345,
+    "resolved_vtables": 267,
+    "knowledge_dispatch": {
+      "0x62": {
+        "target": "0x1c4edf7",
+        "partial": 21,
+        "full": 71
+      },
+      "0x63": {
+        "target": "0x1c4ee04",
+        "partial": 21,
+        "full": 100
+      }
+    },
+    "float_constants": {
+      "0x1c50c9a": {
+        "rva": "0x4c58a78",
+        "f32": 100.0
+      },
+      "0x1c6736a": {
+        "rva": "0x4c58a78",
+        "f32": 100.0
+      },
+      "0x1c672da": {
+        "rva": "0x4c609a4",
+        "f32": 0.5
+      },
+      "0x1c6730f": {
+        "rva": "0x4c594d0",
+        "f32": 0.75
+      },
+      "0x1003e13": {
+        "rva": "0x4dff148",
+        "f32": 0.3499999940395355
+      },
+      "0x1003ff3": {
+        "rva": "0x4e22854",
+        "f32": -0.3499999940395355
+      },
+      "0x1c50b75": {
+        "rva": "0x4c9cd54",
+        "f32": 1.2999999523162842
+      },
+      "0x1d16d6a": {
+        "rva": "0x4c5d400",
+        "f32": 1.100000023841858
+      }
+    }
+  },
+  "offline_tests": {
+    "source": "离线反汇编解释、常量对照及分支单元测试；区间仅做不变量检查。均非实机标签",
+    "counts": {
+      "decoded_band_comparisons": 3672,
+      "knowledge_table_cases": 202,
+      "judging_raw_cases": 100,
+      "jpa_branch_cases": 3000,
+      "jpp_blend_cases": 3600,
+      "interval_invariant_cases": 12000,
+      "pa_age_boundary_cases": 7,
+      "f32_cases": 84
+    }
+  },
+  "report_backtest": {
+    "grade": "[待Wave2/3动态Hook]",
+    "paired_labels": 0,
+    "mae": null,
+    "max_absolute_error": null,
+    "hit_rate": null
+  },
+  "reason": "Wave1 observation schemas have no paired report/UI endpoints and colours."
+}

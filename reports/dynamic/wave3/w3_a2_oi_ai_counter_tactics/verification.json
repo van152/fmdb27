@@ -1,0 +1,20 @@
+{
+  "evidence_verified": true,
+  "all_research_goals_closed": false,
+  "pending_level": "[待后续定向Hook]",
+  "build_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+  "chain_sha256": "74e36ce601e0db8fc4ca3473e976a8baa4c09fe84e7a7c7261466736a24ec6b5",
+  "instruction_records": 883,
+  "bitfield_cases": 8192,
+  "local_branch_checks": "passed",
+  "Nrot_n": 3000,
+  "Nint_n": 18,
+  "native_paired_decisions": 0,
+  "native_error": null,
+  "unresolved": [
+    "UI enum labels",
+    "event-producing AI input and timing",
+    "foul/card and passing/shooting outcome coefficients",
+    "head coach population"
+  ]
+}

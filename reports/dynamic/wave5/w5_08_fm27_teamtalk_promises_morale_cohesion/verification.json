@@ -1,0 +1,117 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "paired_labeled_events": 0,
+    "engine_error_histogram": null,
+    "reason_slots": 75,
+    "wave2_morale": {
+      "t0_t1": {
+        "n": 13316,
+        "changed": 1840
+      },
+      "t0_t30": {
+        "n": 13314,
+        "changed": 3447
+      },
+      "t1_t30": {
+        "n": 13314,
+        "changed": 3184
+      }
+    },
+    "wave4_morale": {
+      "2026-d210_2026-d226": {
+        "n": 13324,
+        "changed": 2401
+      },
+      "2026-d226_2026-d243": {
+        "n": 13324,
+        "changed": 2094
+      },
+      "2026-d210_2026-d243": {
+        "n": 13324,
+        "changed": 2870
+      }
+    }
+  },
+  "checks": {
+    "build": true,
+    "instruction_signatures": {
+      "0x2515000": "0f85fafcffff",
+      "0x25150fa": "4181f851b81e05",
+      "0x251518a": "4181f8cccccc0c",
+      "0x25151c2": "4181f899999919",
+      "0x25151a9": "88936c020000",
+      "0x25151f8": "8886ba000000",
+      "0x377279f": "01c939c10f4dc8",
+      "0x37727bc": "43884ce605",
+      "0x377293f": "4869d067666666",
+      "0x377294d": "48c1fa23",
+      "0x3e2be6a": "0fb7474e",
+      "0x2b5d144": "490faff848c1ef20",
+      "0x2b5d14c": "4100bb6d020000",
+      "0x2b5d187": "4188836d020000",
+      "0x3e1f5d4": "6641b82c00",
+      "0x3e1f6c4": "6641b82b00"
+    },
+    "blend_vtable": {
+      "name": "TEAM_BLEND_MANAGER",
+      "td": "0x5857490",
+      "col": "0x5095020",
+      "subobject_offset": 8,
+      "vtable": "0x5094f58",
+      "slot": 1,
+      "function": "0x3772130"
+    },
+    "playing_time": {
+      "jump_table": "0x5125b5c",
+      "codes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        22,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "error_hist": {
+        "0": 6144
+      }
+    },
+    "active_kind_domain": 65536,
+    "morale_threshold_cases": 1536,
+    "report_nonempty": true
+  },
+  "scope": {
+    "build": 26797085,
+    "engine_scope": "team talk, promises, morale, social groups, cohesion and match decisions",
+    "unresolved": [
+      "event inputs to outcomes",
+      "promise progress and penalties by type",
+      "social propagation",
+      "familiarity to pass and decision"
+    ]
+  },
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size": 406938072,
+    "image_base": "0x180000000"
+  }
+}

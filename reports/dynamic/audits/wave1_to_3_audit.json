@@ -1,0 +1,259 @@
+[
+  {
+    "wave": "wave1",
+    "track": "w1_01_canonical_audit_cleanup",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 4,
+    "total_kb": 325.7,
+    "rep_kb": 10.1,
+    "py_lines": 83,
+    "has_vj": true,
+    "vinfo": {
+      "passed": true
+    }
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_02_reimpl_5000_backtest",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 5,
+    "total_kb": 236.3,
+    "rep_kb": 4.5,
+    "py_lines": 66,
+    "has_vj": true,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_03_valuation_0x1605d50_closure",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 5,
+    "total_kb": 18.2,
+    "rep_kb": 5.7,
+    "py_lines": 101,
+    "has_vj": true,
+    "vinfo": {
+      "status": "PASS_DATA_INTEGRITY_FORMULA_NOT_CLOSED",
+      "all_pass": false
+    }
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_04_role_registry_fix",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 5,
+    "total_kb": 46.0,
+    "rep_kb": 4.9,
+    "py_lines": 86,
+    "has_vj": true,
+    "vinfo": {
+      "checks": "8/9"
+    }
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_05_contract_agent_closure",
+    "model": "hy4flash-free@CH-E",
+    "files": 5,
+    "total_kb": 55.3,
+    "rep_kb": 11.7,
+    "py_lines": 560,
+    "has_vj": true,
+    "vinfo": {
+      "overall_pass": true,
+      "passed": 42,
+      "checks": "42/42"
+    }
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_06_star_rating_scouting_closure",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 5,
+    "total_kb": 442.3,
+    "rep_kb": 10.7,
+    "py_lines": 478,
+    "has_vj": true,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_07_ppm_64_consumers",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 5,
+    "total_kb": 220.8,
+    "rep_kb": 4.7,
+    "py_lines": 107,
+    "has_vj": true,
+    "vinfo": {
+      "all_pass": true,
+      "checks": "7/7"
+    }
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_08_medical_roi_closure",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 5,
+    "total_kb": 14.3,
+    "rep_kb": 4.3,
+    "py_lines": 88,
+    "has_vj": true,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_09_consistency_weakfoot_closure",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 5,
+    "total_kb": 20.0,
+    "rep_kb": 5.6,
+    "py_lines": 90,
+    "has_vj": true,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave1",
+    "track": "w1_10_db_live_schema_unification",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 4,
+    "total_kb": 58.6,
+    "rep_kb": 5.1,
+    "py_lines": 52,
+    "has_vj": true,
+    "vinfo": {
+      "status": "PASS_WITH_GAPS",
+      "checks": "0/9"
+    }
+  },
+  {
+    "wave": "wave2",
+    "track": "w2_d1_multiday_diff_growth_retraining",
+    "model": "muse-ember-1.1-free@CH-D",
+    "files": 4,
+    "total_kb": 155.1,
+    "rep_kb": 17.7,
+    "py_lines": 674,
+    "has_vj": true,
+    "vinfo": {
+      "all_pass": true,
+      "checks_passed": 28,
+      "checks": "28/28"
+    }
+  },
+  {
+    "wave": "wave2",
+    "track": "w2_d2_match_engine_hotpaths_rip_bp",
+    "model": "nemotron-3.5-super-vl:xhigh@CH-C",
+    "files": 3,
+    "total_kb": 41.7,
+    "rep_kb": 15.1,
+    "py_lines": 698,
+    "has_vj": false,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave2",
+    "track": "w2_d3_valuation_truth_and_bp_closure",
+    "model": "gpt-6-luna:high@CH-B",
+    "files": 4,
+    "total_kb": 55.3,
+    "rep_kb": 6.1,
+    "py_lines": 120,
+    "has_vj": true,
+    "vinfo": {
+      "status": "PASS_EVIDENCE_AUDIT_FORMULA_AND_LIVE_ABI_NOT_CLOSED",
+      "all_pass": false
+    }
+  },
+  {
+    "wave": "wave2",
+    "track": "w2_d4_native_14x54_ca_matrix_closure",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 5,
+    "total_kb": 125.2,
+    "rep_kb": 8.2,
+    "py_lines": 390,
+    "has_vj": true,
+    "vinfo": {
+      "passed": true
+    }
+  },
+  {
+    "wave": "wave3",
+    "track": "w3_a1_var_offside_penalty_stoppage",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 1,
+    "total_kb": 3.2,
+    "rep_kb": 0.0,
+    "py_lines": 85,
+    "has_vj": false,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave3",
+    "track": "w3_a2_oi_ai_counter_tactics",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 5,
+    "total_kb": 168.1,
+    "rep_kb": 10.1,
+    "py_lines": 268,
+    "has_vj": true,
+    "vinfo": {
+      "evidence_verified": true
+    }
+  },
+  {
+    "wave": "wave3",
+    "track": "w3_a3_match_duels_gk_setpieces",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 5,
+    "total_kb": 155.4,
+    "rep_kb": 10.6,
+    "py_lines": 375,
+    "has_vj": true,
+    "vinfo": {}
+  },
+  {
+    "wave": "wave3",
+    "track": "w3_a4_teamtalk_press_dynamics_promises",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 5,
+    "total_kb": 191.3,
+    "rep_kb": 11.0,
+    "py_lines": 376,
+    "has_vj": true,
+    "vinfo": {
+      "all_pass": false
+    }
+  },
+  {
+    "wave": "wave3",
+    "track": "w3_a5_momentum_prng_referee_qme_truth",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 4,
+    "total_kb": 137.4,
+    "rep_kb": 10.2,
+    "py_lines": 238,
+    "has_vj": true,
+    "vinfo": {
+      "status": "PASS",
+      "passed": 64,
+      "checks": "64/64"
+    }
+  },
+  {
+    "wave": "wave3",
+    "track": "w3_a6_finance_ffp_dynamic_rep_46day",
+    "model": "gpt-6.2-astra:high@CH-A",
+    "files": 4,
+    "total_kb": 2825.0,
+    "rep_kb": 0.0,
+    "py_lines": 430,
+    "has_vj": true,
+    "vinfo": {
+      "all_pass": true,
+      "checks": "128/128"
+    }
+  }
+]

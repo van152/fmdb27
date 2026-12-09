@@ -1,0 +1,752 @@
+[
+  {
+    "reason": 0,
+    "case_rva": "0x41867de",
+    "string_rva": "0x4c3d81d",
+    "label": "none",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 1,
+    "case_rva": "0x41867d2",
+    "string_rva": "0x51d75ed",
+    "label": "play in preferred position promise and role not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 2,
+    "case_rva": "0x4186766",
+    "string_rva": "0x51d7625",
+    "label": "play in preferred position and role promise of little value as only one position",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 3,
+    "case_rva": "0x41867c6",
+    "string_rva": "0x51d7676",
+    "label": "play in preferred position and role promise of little value as nobody is better than him there",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 4,
+    "case_rva": "0x418678a",
+    "string_rva": "0x51d76d5",
+    "label": "squad number promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 5,
+    "case_rva": "0x418684a",
+    "string_rva": "0x51d76f6",
+    "label": "captain promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 6,
+    "case_rva": "0x4186862",
+    "string_rva": "0x51d7712",
+    "label": "captain promise of little value as no interest in being captain",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 7,
+    "case_rva": "0x4186802",
+    "string_rva": "0x51d7752",
+    "label": "captain promise of little value as already captain",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 8,
+    "case_rva": "0x4186832",
+    "string_rva": "0x51d7785",
+    "label": "vice captain promise of little value as already vice captain",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 9,
+    "case_rva": "0x41867ae",
+    "string_rva": "0x51d77c2",
+    "label": "vice captain promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 10,
+    "case_rva": "0x418680e",
+    "string_rva": "0x51d77e3",
+    "label": "penalty taker promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 11,
+    "case_rva": "0x41868c2",
+    "string_rva": "0x51d7805",
+    "label": "free kick taker promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 12,
+    "case_rva": "0x4186892",
+    "string_rva": "0x51d7829",
+    "label": "free kick taker promise of little value as not interested in taking",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 13,
+    "case_rva": "0x41867ba",
+    "string_rva": "0x51d786d",
+    "label": "penalty taker promise of little value as not interested in taking",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 14,
+    "case_rva": "0x41868da",
+    "string_rva": "0x51d78af",
+    "label": "set piece taker promise of little value as best taker",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 15,
+    "case_rva": "0x41868e6",
+    "string_rva": "0x51d78e5",
+    "label": "stepping stone promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 16,
+    "case_rva": "0x418672a",
+    "string_rva": "0x51d7908",
+    "label": "stepping stone promise of little value as club too big",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 17,
+    "case_rva": "0x4186913",
+    "string_rva": "0x51d793f",
+    "label": "stepping stone promise of little value as player too loyal",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 18,
+    "case_rva": "0x4186742",
+    "string_rva": "0x51d797a",
+    "label": "big pay rise promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 19,
+    "case_rva": "0x418686e",
+    "string_rva": "0x51d799b",
+    "label": "improve training facilities promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 20,
+    "case_rva": "0x4186712",
+    "string_rva": "0x51d79cb",
+    "label": "improve coaching staff promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 21,
+    "case_rva": "0x418674e",
+    "string_rva": "0x51d79f6",
+    "label": "send on language course promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 22,
+    "case_rva": "0x4186826",
+    "string_rva": "0x51d7a22",
+    "label": "play next season promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 23,
+    "case_rva": "0x41867a2",
+    "string_rva": "0x51d7a47",
+    "label": "old enough to want first team football",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 24,
+    "case_rva": "0x41868aa",
+    "string_rva": "0x51d7a6e",
+    "label": "too important not to want first team football",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 25,
+    "case_rva": "0x418677e",
+    "string_rva": "0x51d7a9c",
+    "label": "play in preferred position and role promise of little value as better than other players",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 26,
+    "case_rva": "0x41866fa",
+    "string_rva": "0x51d7af5",
+    "label": "not interested in playing cup matches",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 27,
+    "case_rva": "0x41866d6",
+    "string_rva": "0x51d7b1b",
+    "label": "expects to be regular member of the first team",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 28,
+    "case_rva": "0x4186796",
+    "string_rva": "0x51d7b4a",
+    "label": "send on coaching course promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 29,
+    "case_rva": "0x41867ea",
+    "string_rva": "0x51d7b76",
+    "label": "send on coaching course promise of little value as not interested",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 30,
+    "case_rva": "0x41868b6",
+    "string_rva": "0x51d7bb8",
+    "label": "send on coaching course promise of little value as too young",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 31,
+    "case_rva": "0x41867f6",
+    "string_rva": "0x51d7bf5",
+    "label": "send on coaching course promise of little value as doesn't need further courses",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 32,
+    "case_rva": "0x41866be",
+    "string_rva": "0x51d7c45",
+    "label": "signing to help settle promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 33,
+    "case_rva": "0x4186736",
+    "string_rva": "0x51d7c70",
+    "label": "signing to help settle promise of little value as is local",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 34,
+    "case_rva": "0x41868ce",
+    "string_rva": "0x51d7cab",
+    "label": "signing to help settle promise of little value as wont need help",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 35,
+    "case_rva": "0x4186952",
+    "string_rva": "0x51d7cec",
+    "label": "would take some convincing to move to city",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 36,
+    "case_rva": "0x41866ee",
+    "string_rva": "0x51d7d17",
+    "label": "likely to need help settling",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 37,
+    "case_rva": "0x4186886",
+    "string_rva": "0x51d7d34",
+    "label": "better playing partner promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 38,
+    "case_rva": "0x41866e2",
+    "string_rva": "0x51d7d5f",
+    "label": "better playing partner promise of little value current partner is good friend",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 39,
+    "case_rva": "0x41866ca",
+    "string_rva": "0x51d7dad",
+    "label": "better playing partner promise of little value as not played enough matches",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 40,
+    "case_rva": "0x4186772",
+    "string_rva": "0x51d7df9",
+    "label": "better playing partner promise of little value as has good partner",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 41,
+    "case_rva": "0x418681a",
+    "string_rva": "0x51d7e3c",
+    "label": "future non-playing role promise not offered",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 42,
+    "case_rva": "0x418690a",
+    "string_rva": "0x51d7e68",
+    "label": "future non-playing role promise of little value doesn't want a non-playing role",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 43,
+    "case_rva": "0x4186682",
+    "string_rva": "0x51d7eb8",
+    "label": "future non-playing role promise of little value too young for non-playing role",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 44,
+    "case_rva": "0x4186a1b",
+    "string_rva": null,
+    "label": null,
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 45,
+    "case_rva": "0x418671e",
+    "string_rva": "0x51d7f07",
+    "label": "long term expectations promise too ambitious",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 46,
+    "case_rva": "0x418683e",
+    "string_rva": "0x51d7f34",
+    "label": "long term expectations promise unambitious",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 47,
+    "case_rva": "0x418687a",
+    "string_rva": "0x51d7f5f",
+    "label": "league expectations promise too ambitious",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 48,
+    "case_rva": "0x418695b",
+    "string_rva": "0x51d7f89",
+    "label": "league expectations promise unambitious",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 49,
+    "case_rva": "0x4186856",
+    "string_rva": "0x51d7fb1",
+    "label": "cup expectations promise too ambitious",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 50,
+    "case_rva": "0x41866b2",
+    "string_rva": "0x51d7fd8",
+    "label": "cup expectations promise unambitious",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 51,
+    "case_rva": "0x418668e",
+    "string_rva": "0x51d7ffd",
+    "label": "promised to strengthen squad in own position",
+    "wide_target": "0x25c9f2f",
+    "narrow_target": "0x25c9f2f",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 52,
+    "case_rva": "0x4186976",
+    "string_rva": "0x51d802a",
+    "label": "long term expectations promise not good enough",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 53,
+    "case_rva": "0x4186940",
+    "string_rva": "0x51d8059",
+    "label": "league expectations promise not good enough",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 54,
+    "case_rva": "0x41866a6",
+    "string_rva": "0x51d8085",
+    "label": "cup expectations promise not good enough",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 55,
+    "case_rva": "0x418689e",
+    "string_rva": "0x51d80ae",
+    "label": "strengthen goalkeepers promise not offered",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 56,
+    "case_rva": "0x41868fe",
+    "string_rva": "0x51d80d9",
+    "label": "strengthen defence promise not offered",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 57,
+    "case_rva": "0x418669a",
+    "string_rva": "0x51d8100",
+    "label": "strengthen midfield promise not offered",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 58,
+    "case_rva": "0x418692e",
+    "string_rva": "0x51d8128",
+    "label": "strengthen attack promise not offered",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 59,
+    "case_rva": "0x4186925",
+    "string_rva": "0x51d814e",
+    "label": "long term expectations promise same as current season",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 60,
+    "case_rva": "0x418665e",
+    "string_rva": "0x51d8184",
+    "label": "lower initial agreed playing time",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 61,
+    "case_rva": "0x4186964",
+    "string_rva": "0x51d81a6",
+    "label": "removed agreed playing time pathway",
+    "wide_target": "0x25c9fb7",
+    "narrow_target": "0x25c9fb7",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 62,
+    "case_rva": "0x418697f",
+    "string_rva": "0x51d81ca",
+    "label": "worse agreed playing time pathway",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 63,
+    "case_rva": "0x418691c",
+    "string_rva": "0x51d81ec",
+    "label": "unwanted agreed playing time pathway",
+    "wide_target": "0x25c9f73",
+    "narrow_target": "0x25c9f73",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 64,
+    "case_rva": "0x4186652",
+    "string_rva": "0x51d8211",
+    "label": "unrealistic trains well agreed playing time pathway target",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 65,
+    "case_rva": "0x4186937",
+    "string_rva": "0x51d824c",
+    "label": "unwanted trains well agreed playing time pathway target",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 66,
+    "case_rva": "0x418666a",
+    "string_rva": "0x51d8284",
+    "label": "unrealistic plays well agreed playing time pathway target",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 67,
+    "case_rva": "0x4186949",
+    "string_rva": "0x51d82be",
+    "label": "unwanted plays well agreed playing time pathway target",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 68,
+    "case_rva": "0x418696d",
+    "string_rva": "0x51d82f5",
+    "label": "unrealistic score goals agreed playing time pathway target",
+    "wide_target": "0x25ca073",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 69,
+    "case_rva": "0x418675a",
+    "string_rva": "0x51d8330",
+    "label": "unwanted score goals agreed playing time pathway target",
+    "wide_target": "0x25ca024",
+    "narrow_target": "0x25ca024",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 70,
+    "case_rva": "0x4186988",
+    "string_rva": "0x51d8368",
+    "label": "unrealistic assists goals agreed playing time pathway target",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 71,
+    "case_rva": "0x41868f2",
+    "string_rva": "0x51d83a5",
+    "label": "unwanted assists goals agreed playing time pathway target",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 72,
+    "case_rva": "0x4186676",
+    "string_rva": "0x51d83df",
+    "label": "unrealistic keep clean sheets agreed playing time pathway target",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 73,
+    "case_rva": "0x4186706",
+    "string_rva": "0x51d8420",
+    "label": "unwanted keep clean sheets agreed playing time pathway target",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  },
+  {
+    "reason": 74,
+    "case_rva": "0x4186652",
+    "string_rva": "0x51d8211",
+    "label": "unrealistic trains well agreed playing time pathway target",
+    "wide_target": "0x25ca326",
+    "narrow_target": "0x25ca073",
+    "breach_threshold": null,
+    "transfer_request_penalty": null
+  }
+]

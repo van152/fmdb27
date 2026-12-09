@@ -1,0 +1,206 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "synthetic": {
+      "law_id": {
+        "n": 65536,
+        "zero": 65536,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "builder": {
+        "n": 3072,
+        "zero": 3072,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "window": {
+        "n": 228,
+        "zero": 228,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "geometry": {
+        "n": 2048,
+        "zero": 2048,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "box": {
+        "n": 252,
+        "zero": 252,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "event_counter": {
+        "n": 256,
+        "zero": 256,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "phase_pair": {
+        "n": 16,
+        "zero": 16,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "scheduled_tick": {
+        "n": 3000,
+        "zero": 3000,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "stoppage_stat": {
+        "n": 88,
+        "zero": 88,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "out_of_play": {
+        "n": 187,
+        "zero": 187,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "announced_minutes": {
+        "n": 555,
+        "zero": 555,
+        "mae": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      }
+    },
+    "synthetic_total": 75238,
+    "anchors": 75,
+    "paired_native_events": 0,
+    "native_error_distribution": null,
+    "rip_profiles": [
+      {
+        "unique_in_profile": 60,
+        "listed": 60
+      },
+      {
+        "unique_in_profile": 39,
+        "listed": 39
+      }
+    ]
+  },
+  "checks": {
+    "baseline": true,
+    "requested_interpreter": true,
+    "report_nonempty": true,
+    "raw_anchor_bytes": true,
+    "phase_table": true,
+    "event_table": true,
+    "worker_table": true,
+    "stat_names": true,
+    "pitch_constants": true,
+    "fragment_regressions": true
+  },
+  "scope": {
+    "closure_by_subsystem": {
+      "VAR": false,
+      "offside": false,
+      "penalty": false,
+      "stoppage": false
+    },
+    "test_oracle": "静态指令、表项及独立合成对照；无逐事件真机 oracle",
+    "python": "3.14.10"
+  },
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size": 406938072,
+    "image_base": "0x180000000",
+    "build": 26797085
+  },
+  "anchor_checks": {
+    "0x12fb760": true,
+    "0x12fb7e0": true,
+    "0x12fba00": true,
+    "0x452c523": true,
+    "0x452c531": true,
+    "0x452c540": true,
+    "0x452c55e": true,
+    "0x452c567": true,
+    "0x452c580": true,
+    "0x452c5ef": true,
+    "0x14a9a2": true,
+    "0x14a9d3": true,
+    "0x14a9e4": true,
+    "0x47db225": true,
+    "0x47db243": true,
+    "0x47db250": true,
+    "0x47db258": true,
+    "0x47f55d0": true,
+    "0x47f55de": true,
+    "0x1b70d50": true,
+    "0x381d9b1": true,
+    "0x47d845d": true,
+    "0x47d84d3": true,
+    "0x47dac2c": true,
+    "0x47db02c": true,
+    "0x47db0d5": true,
+    "0x47db0d8": true,
+    "0x47d8914": true,
+    "0x47d8a64": true,
+    "0x47d8a89": true,
+    "0x47d8f07": true,
+    "0x47d8f0d": true,
+    "0x47d8f68": true,
+    "0x483e5fd": true,
+    "0x483e608": true,
+    "0x483e612": true,
+    "0x483e628": true,
+    "0x56bd5": true,
+    "0x56be3": true,
+    "0x5994e": true,
+    "0x381c408": true,
+    "0x126d410": true,
+    "0x1977ac": true,
+    "0x19780c": true,
+    "0x197b0c": true,
+    "0x197b4a": true,
+    "0x142896": true,
+    "0x14289b": true,
+    "0x47c5623": true,
+    "0x94f8e": true,
+    "0x94fa8": true,
+    "0x94fc5": true,
+    "0x94fe5": true,
+    "0x47c5513": true,
+    "0x47c5527": true,
+    "0x381af24": true,
+    "0x381af4e": true,
+    "0x381b409": true,
+    "0x381b40c": true,
+    "0x454b2e5": true,
+    "0x454b2fb": true,
+    "0x47d6fa3": true,
+    "0x11194a": true,
+    "0x47f5405": true,
+    "0x47c7cd3": true,
+    "0x47cb954": true,
+    "0x1a390f": true,
+    "0x1a3999": true,
+    "0x1a3a32": true,
+    "0x1a3a41": true,
+    "0x1a3a47": true,
+    "0x535f3": true,
+    "0x7ee13": true,
+    "0x42d3dd4": true,
+    "0x47c6f91": true
+  }
+}

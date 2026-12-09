@@ -1,0 +1,247 @@
+{
+ "all_pass": true,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": false,
+ "exact_engine_note": "fail-closed: FM24 full native replay still needs live context objects absent from pool dumps: per-league ladder [entry+0x438] 21 values, resolver callees (0x212FD60 vt+0x290/vt+0x438, 0x28D2AC0 al source, 0x234A420), globals 0x6435261/5283/5290 semantics, clause -1 addend (thunk 0x21AB5B0 -> 0x12CA5BB0), pre-transform 0x21C9D40 internals, 8520 branch-by-branch constant mapping (values confirmed). Player-side recovered branches are exact; full native replay is not closed.",
+ "samples": {
+  "fm24_pool1_t0_first3000": 3000,
+  "fm24_pool1_count_total": 30994,
+  "fm24_ordinary": 1689,
+  "fm24_sentinel300": 668,
+  "fm24_sentinel_neg1": 0,
+  "fm24_zero": 643,
+  "fm27_d243": 13360,
+  "fm27_ordinary": 9803,
+  "fm27_sentinel300": 1029,
+  "fm27_sentinel_neg1": 66,
+  "fm27_zero": 2462,
+  "fm24_main_callers": 106,
+  "fm27_main_callers": 114
+ },
+ "checks": [
+  {
+   "name": "artifact_static_dumps",
+   "pass": true,
+   "detail": "static/*.asm files=21",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "fm24_pdata_bounds",
+   "pass": true,
+   "detail": "main=0x21953e0..0x219761a(0x219761a); base=0x2197620..0x2197f31(0x2197f31); repquote=0x21aa640..0x21aa8d9(0x21aa8d9); f6290=0x21aa9d0..0x21aac91(0x21aac91); f6560=0x21aaca0..0x21ab0b7(0x21ab0b7); f7620=0x21abbe0..0x21ac5ec(0x21ac5ec); f81d0=0x21acb10..0x21acdf1(0x21acdf1); f8520=0x21ace00..0x21ad2d0(0x21ad2d0); f4460=0x21c53e0..0x21c60b0(0x21c60b0); fa690=0x21bc650..0x21bc81d(0x21bc81d); f80c0=0x21aca20..0x21acb05(0x21acb05); resolver=0x212fd60..0x212fe3e(0x212fe3e); pretransform=0x21c9d40..0x21ca067(0x21ca067); f88a00=0x21ad2d0..0x21ad890(0x21ad890); ac860=0x21ac860..0x21aca1a(0x21aca1a); ausgate=0x21ab120..0x21ab417(0x21ab417)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "fm27_pdata_bounds_ref",
+   "pass": true,
+   "detail": "FM27 reference bounds from .pdata (W5-18/W5-25 map)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "fm24_posmask_raw_bounds",
+   "pass": true,
+   "detail": "posmask 0x19C9D00 not in pdata (containing=None); int3 padding @0x19C9F2A; size=0x22a",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "fm24_float_stages_match",
+   "pass": true,
+   "detail": "rederived=122 reimpl=122",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "main_float_generational_diff",
+   "pass": true,
+   "detail": "FM27 main float ops=39 FM24=18; FM24 main values=[0.2, 0.25, 0.5, 0.75, 0.800000011920929, 0.8999999761581421, 0.949999988079071, 1.0499999523162842, 1.2000000476837158, 1.25, 100.0]",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "rep_table_fm24",
+   "pass": true,
+   "detail": "unique pattern hits=1 fileoff=['0x5a4ea14'] FM24@0x5A4F614==FM27@0x4E8A06C first=10 last=100000000",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "cat_table_fm24",
+   "pass": true,
+   "detail": "bytes@0x5A508C8=[10, 9, 8, 7, 7, 7, 6, 6]... lea refs from f7620/f88a00 contain target",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "lookup_descriptor_fm24",
+   "pass": true,
+   "detail": "@0x5A4C04C dword=0x76c0001",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "jump6290_reachable",
+   "pass": true,
+   "detail": "FM24=(27, 28, 28, 27, 27, 28) FM27=(27, 0, 0, 27, 27, 28) reachable(mask0x39 bits0,3,4,5) equal; dead[1,2] differ",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "jump7620_switch_decode",
+   "pass": true,
+   "detail": "FM24 pattern=['SPECIAL', ('F', b'333?'), ('F', b'\\x00\\x00\\x80?'), 'SPECIAL', 'SPECIAL', ('F', b'fff?'), ('F', b'\\x00\\x00\\x80?'), ('F', b'\\xcd\\xcc\\x8c?'), ('F', b'\\x9a\\x99\\x99?')]; FM27 pattern equal",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "additive7620_tables",
+   "pass": true,
+   "detail": "table2 decoded=[-0.1, -0.1, -0.1, -0.1, -0.2, -0.3, -0.3, -0.35] == ADD_TABLE2; direct adds -0.3/+0.1/-0.35 present",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "jump4460_pattern",
+   "pass": true,
+   "detail": "44-entry tables; distinct indices FM24=[0, 6, 12, 28, 29, 34, 36, 37, 43] FM27=[0, 6, 12, 28, 29, 34, 36, 37, 43]",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "position_caps_06c_085",
+   "pass": true,
+   "detail": "0.85 present in FM24 rep+base, absent FM27 rep+base; caps 120M/90M/60M/65M imms present",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "diag_codes_equal_sets",
+   "pass": true,
+   "detail": "distinct codes=35 sets equal; code-insns FM24=41 FM27=40; sink calls FM24=36 FM27=37 (extra FM24 code45 setting site @0x2196571)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "caller_census",
+   "pass": true,
+   "detail": "FM24 main callers=106 r8=-1-in-window=95; FM27=114/101",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "sentinel300_direct_gate_fm24",
+   "pass": true,
+   "detail": "window around mov ebx,300M@0x21959f2 contains flags&0x24 test, lookup>=0x15, vt+0x328/vt+0x198 calls, 0x28D2610; desc lea=True",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "engine_no_minus1_mov",
+   "pass": true,
+   "detail": "non-stack 0xffffffff insns in FM24 main=0 (all 3 hits are [rsp] inits)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "minus1_ctor_site_fm24",
+   "pass": true,
+   "detail": "@0x362376B: dword ptr [r12 + 0x1d0], 0xffffffff ; next: qword ptr [r12 + 0x130], 0 (func 0x3623630)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "a690_australian_fm24",
+   "pass": true,
+   "detail": "1FBC1 cmp sites=4, 0x59B gate present, main first call=0x21bc650, women-ID imm32 in code: FM24=0 FM27=154",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "f6560_fast_threshold_diff",
+   "pass": true,
+   "detail": "FM24 fast gate V>=40,000,000 (0x2625A00) vs FM27 V>=70,000,000 (0x42C1D80); 7000/6999 rep boundaries present in FM24",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "f80c0_small_al_diff",
+   "pass": true,
+   "detail": "FM24 mul=[0.10000000149011612] vs FM27 mul=[0.25]; /85 magic 0x51EB851F in both",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "posmask_fm24",
+   "pass": true,
+   "detail": "bits table entries[2..14]==POSITION_BITS (lea targets=['0x5a154a8']); cmp 0x13 sites=14",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "reimpl_anchor_values",
+   "pass": true,
+   "detail": "quote/caps0.85/effrep/sentinel/ladder/80c0 anchors",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "fm24_pool1_counts",
+   "pass": true,
+   "detail": "pool1_t0 {'n': 3000, 'neg1': 0, 'zero': 643, 'cap300m': 668, 'ordinary': 1689, 'other': 0}; CA>PA=0; pos15[1]==1 for all (first-3000 of 30994 vector)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm27_d243_counts",
+   "pass": true,
+   "detail": "snap_t_d243 {'n': 13360, 'neg1': 66, 'zero': 2462, 'cap300m': 1029, 'ordinary': 9803, 'other': 0} (W5-18 sample)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "descriptor_values",
+   "pass": true,
+   "detail": "FM24 pool desc ptrs (top2)={'0x5a4e944': {'count': 1771, 'int32s': [-8, 624, 664]}, '0x5c7e778': {'count': 1229, 'int32s': [-8, 864, 904]}}; FM27 desc@0x4E893BC=[-8, 640, 680]",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "quote_fit_fm27_sample",
+   "pass": true,
+   "detail": "FM27quote on FM27 ordinary {'n': 9803, 'r2': 0.46297628879737796, 'mae': 4666067.519228808, 'mdape': 0.7974395154393101, 'exact': 0.00010200958890135672}",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "quote_fit_fm24_pool",
+   "pass": true,
+   "detail": "FM24quote on FM24 pool {'n': 1689, 'r2': 0.687424595180689, 'mae': 1347995.8359976318, 'mdape': 5.620380326257258, 'exact': 0.0}; 0x6C-branch-affected ordinary counts={'fm24_pool1': 236, 'fm27_d243': 1320}",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "sentinel300_pos0_sameport",
+   "pass": true,
+   "detail": "FM24 300M pos0>=20: 166/668; FM27: 179/1029 (pos0>=15 FM24=166, FM27=179)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "binary_fm24_baseline",
+   "pass": true,
+   "detail": "size=491339776 sha256=e1059eee82fa7832... (.sdata code only; .arch untouched)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "binary_fm27_baseline",
+   "pass": true,
+   "detail": "size=406938072 sha256=4781439443abfb4b...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "artifact_REPORT.md",
+   "pass": true,
+   "detail": "size=29503",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "artifact_reimpl",
+   "pass": true,
+   "detail": "FLOAT_STAGES_FM24 entries=122",
+   "evidence": "[L3-静态反汇编确认]"
+  }
+ ],
+ "scope": "W5-30 FM24 valuation main 0x21953E0 + base/repquote + 8 helpers (6290/6560/7620/81D0/8520/4460/A690/80C0-equiv) static closure vs FM27 0x166E970, plus FM24 pool1_t0 (3000) vs FM27 d243 (13360) same-port distribution/sentinel comparison; .sdata only, .arch untouched",
+ "binary": {
+  "fm27": {
+   "path": "bin/game_plugin.dll",
+   "size": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "imagebase": "0x180000000"
+  },
+  "fm24": {
+   "path": "bin/fm24/fm.exe",
+   "size": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "imagebase": "0x140000000"
+  }
+ },
+ "track": "W5-30",
+ "passed": 34,
+ "checks_total": 34,
+ "fit_metrics_ref": "fit_metrics.json",
+ "static_dumps_ref": "static/"
+}

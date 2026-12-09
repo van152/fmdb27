@@ -1,0 +1,23 @@
+{
+  "build": "FM27 Steam 26797085",
+  "dll": {"path": "bin/game_plugin.dll", "size": 406938072, "image_base": "0x180000000"},
+  "evidence_policy": "Static machine-code findings below are inherited/checked against local T37 report; corpus statistics are computed by verify_w1_08.py. No live outcome labels or cross-day intervention are present.",
+  "chain": [
+    {"rva":"0x2F1F1A0","role":"daily injury update candidate","evidence":"[L3-静态反汇编确认] T37 records calls to 0x2F36F40, 0x11D7AC0, 0x305E560/0x305EE10, 0x2F379D0 and 0x2F37C10; exact end-to-end state transition unclosed"},
+    {"rva":"0x2F36F40","role":"staff/player injury-context factor","evidence":"[L3-静态反汇编确认] reads staff +0xDA CA, +0x30 physio, +0x2E people management; local score is not full injury probability"},
+    {"rva":"0x2F379D0","role":"daily-update helper","evidence":"[待Wave2/3动态Hook] semantics and outcome not closed"},
+    {"rva":"0x2F37C10","role":"daily-update helper","evidence":"[待Wave2/3动态Hook] semantics and outcome not closed"},
+    {"rva":"0x305E560","role":"packed-date/recovery helper candidate","evidence":"[待Wave2/3动态Hook] paired with 0x305EE10; full date semantics not established"},
+    {"rva":"0x305EE10","role":"packed-date/recovery helper candidate","evidence":"[待Wave2/3动态Hook] paired with 0x305E560; full date semantics not established"},
+    {"rva":"0x11D7AC0","role":"medical staff selector","evidence":"[L3-静态反汇编确认] reads club +0x60/+0x68 region; local report identifies medical staff candidates"},
+    {"rva":"0x11D8150","role":"sports-science selector","evidence":"[L3-静态反汇编确认] staff candidate ranking uses sports-science attribute; ranking is not outcome benefit"}
+  ],
+  "known_local_arithmetic": {
+    "stars": "signed raw * 0x6667 + 0xCCCE; arithmetic shift 17 with negative correction; clamp [2,20]",
+    "physio_score": "clamp(((4*physio_stars + people_management_stars) * signed(CA/2))/100, 2, 70)",
+    "local_staff_component": "100 - physio_score; not calibrated probability or ROI",
+    "recovery_context": "((100-CA_scaled)/100)*0.15 + 0.9; context-local multiplier only",
+    "duration_constants": {"4.5f":"0x04DDA254", "0.15f":"0x04C5ED60", "0.9f":"0x04DFD068", "100.0f":"0x04C58A78"}
+  },
+  "unclosed": ["new injury trigger/RNG and load context", "severity/type mapping", "recurrence", "facilities effect", "full recovery date interpretation", "staff-roster effect and financial ROI"]
+}

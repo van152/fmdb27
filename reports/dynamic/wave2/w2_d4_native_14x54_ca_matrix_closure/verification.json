@@ -1,0 +1,334 @@
+{
+  "passed": true,
+  "matrix": {
+    "n": 1540,
+    "exact": 1540,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 1540
+    }
+  },
+  "independent_players": {
+    "n": 2000,
+    "exact": 2000,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 2000
+    }
+  },
+  "paired_deltas": {
+    "n": 1512,
+    "exact": 1512,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 1512
+    }
+  },
+  "matrix_summary": {
+    "free_cells": 283,
+    "globally_free": [
+      26,
+      31,
+      32,
+      33,
+      41,
+      44,
+      45,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "keeper_only": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      19,
+      21
+    ],
+    "outfield_only": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9,
+      27,
+      30,
+      35
+    ],
+    "rounded_zero": {
+      "GK": {
+        "50": [],
+        "70": []
+      },
+      "DL": {
+        "50": [],
+        "70": []
+      },
+      "DC": {
+        "50": [],
+        "70": []
+      },
+      "DR": {
+        "50": [],
+        "70": []
+      },
+      "DM": {
+        "50": [],
+        "70": [
+          0,
+          3,
+          6,
+          8,
+          27,
+          30,
+          35,
+          39,
+          40,
+          43
+        ]
+      },
+      "ML": {
+        "50": [],
+        "70": []
+      },
+      "MC": {
+        "50": [],
+        "70": []
+      },
+      "MR": {
+        "50": [],
+        "70": []
+      },
+      "AML": {
+        "50": [],
+        "70": []
+      },
+      "AMC": {
+        "50": [],
+        "70": []
+      },
+      "AMR": {
+        "50": [],
+        "70": []
+      },
+      "ST": {
+        "50": [],
+        "70": []
+      },
+      "WBL": {
+        "50": [],
+        "70": []
+      },
+      "WBR": {
+        "50": [],
+        "70": []
+      }
+    }
+  },
+  "legacy_matrix": {
+    "n": 1540,
+    "exact": 1540,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 1540
+    }
+  },
+  "legacy_players": {
+    "n": 2000,
+    "exact": 1998,
+    "exact_rate": 0.999,
+    "mae": 0.0075,
+    "max_abs": 8,
+    "histogram": {
+      "-8": 1,
+      "-7": 1,
+      "0": 1998
+    }
+  },
+  "legacy_residual_rows": [
+    {
+      "idx": 867,
+      "mode": "DR",
+      "mask": "0x4004",
+      "total": 29,
+      "legacy_with_corrected_penalty": 92,
+      "penalty_old": 10,
+      "penalty_corrected": 34,
+      "legacy": 84,
+      "model": 92,
+      "native": 92
+    },
+    {
+      "idx": 1926,
+      "mode": "DC",
+      "mask": "0x4010",
+      "total": 18,
+      "legacy_with_corrected_penalty": 86,
+      "penalty_old": 0,
+      "penalty_corrected": 23,
+      "legacy": 79,
+      "model": 86,
+      "native": 86
+    }
+  ],
+  "native_minus_stored": {
+    "n": 2000,
+    "exact": 686,
+    "exact_rate": 0.343,
+    "mae": 1.601,
+    "max_abs": 21,
+    "histogram": {
+      "-21": 1,
+      "-19": 1,
+      "-17": 1,
+      "-14": 1,
+      "-13": 3,
+      "-12": 8,
+      "-11": 2,
+      "-10": 11,
+      "-9": 12,
+      "-8": 13,
+      "-7": 26,
+      "-6": 34,
+      "-5": 56,
+      "-4": 58,
+      "-3": 156,
+      "-2": 354,
+      "-1": 438,
+      "0": 686,
+      "1": 138,
+      "2": 1
+    }
+  },
+  "wave1_penalty": {
+    "n": 234,
+    "exact": 234,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 234
+    }
+  },
+  "legacy_wave1_penalty": {
+    "n": 234,
+    "exact": 234,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 234
+    }
+  },
+  "wave1_sweep": {
+    "n": 205,
+    "exact": 205,
+    "exact_rate": 1.0,
+    "mae": 0.0,
+    "max_abs": 0,
+    "histogram": {
+      "0": 205
+    }
+  },
+  "raw_weight_cells": 756,
+  "static_instructions": {
+    "0x175916e": [
+      "4d8d7e08",
+      "lea r15, [r14 + 8]"
+    ],
+    "0x175947b": [
+      "e8b02b0000",
+      "call 0x175c030"
+    ],
+    "0x1759482": [
+      "4c8b05c7951204",
+      "mov r8, qword ptr [rip + 0x41295c7]"
+    ],
+    "0x17594a7": [
+      "e834edffff",
+      "call 0x17581e0"
+    ],
+    "0x17583ec": [
+      "470fbe641c17",
+      "movsx r12d, byte ptr [r12 + r11 + 0x17]"
+    ],
+    "0x17582e1": [
+      "4c8d0df00b7403",
+      "lea r9, [rip + 0x3740bf0]"
+    ],
+    "0x175841e": [
+      "4538e5",
+      "cmp r13b, r12b"
+    ],
+    "0x1758433": [
+      "43807c1e1764",
+      "cmp byte ptr [r14 + r11 + 0x17], 0x64"
+    ],
+    "0x1758462": [
+      "41807e2f64",
+      "cmp byte ptr [r14 + 0x2f], 0x64"
+    ],
+    "0x175846d": [
+      "41807e3064",
+      "cmp byte ptr [r14 + 0x30], 0x64"
+    ],
+    "0x1759566": [
+      "6683ff0b",
+      "cmp di, 0xb"
+    ],
+    "0x1759940": [
+      "4189fb",
+      "mov r11d, edi"
+    ],
+    "0x175c0ec": [
+      "83fe04",
+      "cmp esi, 4"
+    ],
+    "0x175c0ef": [
+      "41b903000000",
+      "mov r9d, 3"
+    ],
+    "0x175c0f5": [
+      "440f43ce",
+      "cmovae r9d, esi"
+    ],
+    "0x1759a57": [
+      "0f4cc1",
+      "cmovl eax, ecx"
+    ],
+    "0x1759ad9": [
+      "c3",
+      "ret"
+    ]
+  },
+  "sha256": {
+    "bin/game_plugin.dll": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "captures/wave2_dynamic/native_14x54_ca_matrix.json": "340af74f3948b5c5df41feecdbfbb1d01b71d596873e7e6494d8b543fae356fa",
+    "legacy_mirror/fm27db/reports/fm27_field_dictionary.json": "73f5853e112f1f2bf21b0b47a70251889be543563dbad32f007b457fdc499e89",
+    "legacy_mirror/fm27game/tracks/t25_ca_rca_engine/out/weights_live_raw.json": "bfb5134474e144fdab912cc19a0bb1446a3324ddcb98fad14e512abd5ce1a9c2",
+    "legacy_mirror/fm27game/tracks/t25_ca_rca_engine/out/weights_extracted.json": "7c3c1686a6d03870ac971f3fc656d021d4d9a2a192eebe083e0356d623c8a704",
+    "legacy_mirror/fm27game/tracks/t29_fm27_formulas_reference_lib/out/fm27_original_formulas.py": "b7a77e04fd1bac83d6e66711a86f05d65c6c80e61eca7fcf156570c6ecf776d2",
+    "captures/wave1/players_corpus_all.json": "bf34eaaae0f976beffc81581a9316f28cc4c3badab2d26194994ade51817a568",
+    "captures/wave1/live_players_native_ca_oracle_2000.json": "197597f7470ba68c11071113c7f942e0781be97878d02faad9053c0c81ad6dd5",
+    "captures/wave1/native_oracles_wave1.json": "2896f56ba1e927cd8bfaafa41e55908603fd707feea82523ab0eeb5f747cb35a",
+    "captures/wave1/live_snapshot/players_sample.json": "9fdfdbe89738779e3d322e30c4a9f0e526cb0e6c148cabcb25efedfde29390ba",
+    "captures/wave1/live_snapshot/players_sample.bin": "cf8faa54b03b0856bd71a949b6f18a3abc2c89f1d15ce1081067cdfc79a89a32",
+    "wave2/w2_d4_native_14x54_ca_matrix_closure/fm27_exact_ca_engine.py": "1cd52f6092d508be121169cc6435a958e3add53caa938138655105da437cf951"
+  }
+}

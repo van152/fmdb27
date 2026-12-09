@@ -1,0 +1,418 @@
+{
+ "schema_id": "w5_33_fm27_fm24_serialization_schema",
+ "track": "<fm-dynamic>\\wave5\\w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema",
+ "verifier": "verify_w5_33.py (py -3.14)",
+ "all_pass": true,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": true,
+ "arch_not_touched": true,
+ "samples": [
+  {
+   "artifact": "serialization_schema_fm27_fm24.json",
+   "exists": true,
+   "size_bytes": 14703
+  },
+  {
+   "artifact": "verify_w5_33.py",
+   "exists": true,
+   "size_bytes": 6501
+  },
+  {
+   "artifact": "REPORT.md",
+   "exists": true,
+   "size_bytes": 9014
+  },
+  {
+   "binary": "fm27",
+   "label": "product string",
+   "first_offset_dec": 79942705,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm27",
+   "label": "release string",
+   "first_offset_dec": 79942725,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm27",
+   "label": "build version",
+   "first_offset_dec": 79943986,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm27",
+   "label": "MAJOR_VERSION const",
+   "first_offset_dec": 79942691,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm27",
+   "label": "save_system.cpp anchor",
+   "first_offset_dec": 81901792,
+   "count": 4,
+   "pass": true
+  },
+  {
+   "binary": "fm27",
+   "label": "ACTUAL_PLAYER count debug",
+   "first_offset_dec": 81766933,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm27",
+   "label": "GAME_ACTUAL_PLAYER RTTI",
+   "first_offset_dec": 81845032,
+   "count": 3,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "product string",
+   "first_offset_dec": 90181938,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "major_version field",
+   "first_offset_dec": 95378917,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "minor_version field",
+   "first_offset_dec": 95378931,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "fix_version field",
+   "first_offset_dec": 95378945,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "network_version field",
+   "first_offset_dec": 95378957,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "rule_group_version save field",
+   "first_offset_dec": 94735903,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "version_to_set save field",
+   "first_offset_dec": 94735976,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "comp_format_to_use save field",
+   "first_offset_dec": 94735991,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "save_system.cpp anchor",
+   "first_offset_dec": 95200285,
+   "count": 4,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "save counter string",
+   "first_offset_dec": 95201293,
+   "count": 1,
+   "pass": true
+  },
+  {
+   "binary": "fm24",
+   "label": "GAME_ACTUAL_PLAYER RTTI",
+   "first_offset_dec": 95172856,
+   "count": 3,
+   "pass": true
+  }
+ ],
+ "checks": [
+  {
+   "id": "C01",
+   "name": "artifacts_present_nonempty",
+   "pass": true,
+   "detail": [
+    {
+     "name": "serialization_schema_fm27_fm24.json",
+     "exists": true,
+     "size_bytes": 14703,
+     "non_empty": true
+    },
+    {
+     "name": "verify_w5_33.py",
+     "exists": true,
+     "size_bytes": 6501,
+     "non_empty": true
+    },
+    {
+     "name": "REPORT.md",
+     "exists": true,
+     "size_bytes": 9014,
+     "non_empty": true
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "name": "evidence_strings_reconfirmed",
+   "pass": true,
+   "detail": {
+    "product string": {
+     "binary": "fm24",
+     "pattern": "Football Manager 2024",
+     "offsets_dec": [
+      90181938
+     ],
+     "offsets_hex": [
+      "0x5601132"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "release string": {
+     "binary": "fm27",
+     "pattern": "fm27-rel-04-update1",
+     "offsets_dec": [
+      79942725
+     ],
+     "offsets_hex": [
+      "0x4c3d445"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "build version": {
+     "binary": "fm27",
+     "pattern": "27.1.1+2511875",
+     "offsets_dec": [
+      79943986
+     ],
+     "offsets_hex": [
+      "0x4c3d932"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "MAJOR_VERSION const": {
+     "binary": "fm27",
+     "pattern": "MAJOR_VERSION",
+     "offsets_dec": [
+      79942691
+     ],
+     "offsets_hex": [
+      "0x4c3d423"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "save_system.cpp anchor": {
+     "binary": "fm24",
+     "pattern": "save_system.cpp",
+     "offsets_dec": [
+      95200285,
+      95201328,
+      95201357,
+      95201455
+     ],
+     "offsets_hex": [
+      "0x5aca41d",
+      "0x5aca830",
+      "0x5aca84d",
+      "0x5aca8af"
+     ],
+     "count": 4,
+     "pass": true
+    },
+    "ACTUAL_PLAYER count debug": {
+     "binary": "fm27",
+     "pattern": "ACTUAL_PLAYER count",
+     "offsets_dec": [
+      81766933
+     ],
+     "offsets_hex": [
+      "0x4dfaa15"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "GAME_ACTUAL_PLAYER RTTI": {
+     "binary": "fm24",
+     "pattern": "GAME_ACTUAL_PLAYER",
+     "offsets_dec": [
+      95172856,
+      104002939,
+      104002996
+     ],
+     "offsets_hex": [
+      "0x5ac38f8",
+      "0x632f57b",
+      "0x632f5b4"
+     ],
+     "count": 3,
+     "pass": true
+    },
+    "major_version field": {
+     "binary": "fm24",
+     "pattern": "major_version",
+     "offsets_dec": [
+      95378917
+     ],
+     "offsets_hex": [
+      "0x5af5de5"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "minor_version field": {
+     "binary": "fm24",
+     "pattern": "minor_version",
+     "offsets_dec": [
+      95378931
+     ],
+     "offsets_hex": [
+      "0x5af5df3"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "fix_version field": {
+     "binary": "fm24",
+     "pattern": "fix_version",
+     "offsets_dec": [
+      95378945
+     ],
+     "offsets_hex": [
+      "0x5af5e01"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "network_version field": {
+     "binary": "fm24",
+     "pattern": "network_version",
+     "offsets_dec": [
+      95378957
+     ],
+     "offsets_hex": [
+      "0x5af5e0d"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "rule_group_version save field": {
+     "binary": "fm24",
+     "pattern": "rule_group_version",
+     "offsets_dec": [
+      94735903
+     ],
+     "offsets_hex": [
+      "0x5a58e1f"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "version_to_set save field": {
+     "binary": "fm24",
+     "pattern": "version_to_set",
+     "offsets_dec": [
+      94735976
+     ],
+     "offsets_hex": [
+      "0x5a58e68"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "comp_format_to_use save field": {
+     "binary": "fm24",
+     "pattern": "comp_format_to_use",
+     "offsets_dec": [
+      94735991
+     ],
+     "offsets_hex": [
+      "0x5a58e77"
+     ],
+     "count": 1,
+     "pass": true
+    },
+    "save counter string": {
+     "binary": "fm24",
+     "pattern": "number of times saved",
+     "offsets_dec": [
+      95201293
+     ],
+     "offsets_hex": [
+      "0x5aca80d"
+     ],
+     "count": 1,
+     "pass": true
+    }
+   }
+  },
+  {
+   "id": "C03",
+   "name": "arch_not_touched",
+   "pass": true,
+   "detail": {
+    "fm24_arch_read": false
+   }
+  }
+ ],
+ "scope": {
+  "targets": [
+   "bin/game_plugin.dll (FM27)",
+   "bin/fm24/fm.exe (FM24)"
+  ],
+  "forbidden": [
+   "bin/fm24/fm.exe .arch section (not read)"
+  ],
+  "entities": [
+   "ACTUAL_PLAYER",
+   "CLUB",
+   "COMPETITION",
+   "CONTRACT",
+   "TACTIC"
+  ],
+  "file_formats": [
+   ".fm",
+   ".fmf",
+   ".dbc"
+  ]
+ },
+ "binary": {
+  "fm27": {
+   "path": "<fm-dynamic>\\bin\\game_plugin.dll",
+   "size_bytes": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+  },
+  "fm24": {
+   "path": "<fm-dynamic>\\bin\\fm24\\fm.exe",
+   "size_bytes": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48"
+  }
+ },
+ "evidence_level": "L3-静态反汇编确认（未执行 L4 真机动态）"
+}

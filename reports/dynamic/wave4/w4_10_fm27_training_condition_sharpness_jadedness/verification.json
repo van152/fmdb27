@@ -1,0 +1,112 @@
+{
+  "task": "w4_10_fm27_training_condition_sharpness_jadedness",
+  "build": "FM27 Steam 26797085",
+  "all_pass": true,
+  "n_checks": 13,
+  "n_pass": 13,
+  "n_fail": 0,
+  "samples": {
+    "snapshots": 7,
+    "shift0_players_total": 92717,
+    "accumulator_byte_samples": 834453,
+    "snapshot_player_counts": {
+      "w1_t0": 12769,
+      "w2_t0": 13324,
+      "w2_t1": 13324,
+      "w2_t30": 13328,
+      "w4_t0": 13324,
+      "w4_hook10": 13324,
+      "w4_d243": 13324
+    }
+  },
+  "key_findings": [
+    "[L4] +0x1F4..+0x1FC = 9 signed i8 training accumulators; all 834453 byte samples in [-100,50], both endpoints occupied.",
+    "[L4] cat1 (+0x1F5) is goalkeeping: 0/0 players with pos0<14 active, 8221/9187 with pos0>=20 active.",
+    "[已证伪旧结论] i32@+0x1F4 is NOT market value (52587/92717 negative); real value is i32@+0x234 with 7613 sentinel values.",
+    "[L4] modal 8-day delta vector is (6,0,5,5,6,6,6,6,5) family; cat1 delta rate 2.62% vs 33.5% for other cats.",
+    "[L3] 0x16DB2A0 is the training core: jadedness multiplier 1.4-0.0016*min(j,500) for j>=251, category solver 0x170BA00, cap byte 0x32=50 and sentinel 0x9C=-100.",
+    "[L3] medical staff score at 0x2F36F40: clamp(((4*stars(physio)+stars(people))*ca_half(CA))/100,2,70).",
+    "[待进一步动态验证] coach DDM weights, facility/load multipliers, daily condition tick and full injury probability remain fail-closed."
+  ],
+  "checks": [
+    {
+      "name": "snap_inventory",
+      "pass": true,
+      "detail": "7 snapshots, shift0 players total=92717",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "accumulator_hard_bounds",
+      "pass": true,
+      "detail": "834453 byte samples across 7 snapshots, min=-100, max=50, out-of-range=0",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "cat1_goalkeeping_gate",
+      "pass": true,
+      "detail": "pos0<14 n=83530 active=0; pos0>=20 n=9187 active=8221 (89.49%)",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "decoder_roundtrip",
+      "pass": true,
+      "detail": "92717 players decoded, mismatches=0",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "accumulator_not_market_value",
+      "pass": true,
+      "detail": "i32@+0x1F4 negative=52587; i32@+0x234 sentinel(300M/-1)=7613, max=300000000",
+      "evidence": "[已证伪旧结论] + [L4-真机动态实锤]"
+    },
+    {
+      "name": "star_formula_vectors",
+      "pass": true,
+      "detail": "10 vectors: 0->2,9->2,10->2,19->4,20->4,-5->2,40->8,50->10,100->20,120->20",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "medical_staff_score",
+      "pass": true,
+      "detail": "score rows (ca,physio,people,score)=[(50, 10, 10, 2), (100, 12, 12, 5), (200, 20, 20, 20), (80, 5, 15, 4), (120, 17, 8, 8), (0, 10, 10, 2)]",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "jadedness_multiplier",
+      "pass": true,
+      "detail": "j=[250, 251, 300, 400, 500, 501, 10000] -> factor=[None, 0.9984, 0.92, 0.76, 0.6, 0.6, 0.6]",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "condition_block_ranges",
+      "pass": true,
+      "detail": "{\"w1_t0\": {\"sharp\": [3500, 10000], \"jade\": [-500, 199], \"cond\": [3100, 10000]}, \"w2_t0\": {\"sharp\": [3500, 10000], \"jade\": [-500, 577], \"cond\": [1, 10000]}, \"w2_t1\": {\"sharp\": [3500, 10000], \"jade\": [-500, 585], \"cond\": [1300, 10000]}, \"w2_t30\": {\"sharp\": [3500, 10000], \"jade\": [-500, 664], \"cond\": [1, 10000]}, \"w4_t0\": {\"sharp\": [3500, 10000], \"jade\": [-500, 577], \"cond\": [1, 10000]}, \"w4_hook10\": {\"sharp\": [3500, 10000], \"jade\": [-500, 587], \"cond\": [1400, 10000]}, \"w4_d243\": {\"sharp\": [3500, 10000], \"jade\": [-500, 527], \"cond\": [1, 10000]}}",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "weekly_delta_quantization",
+      "pass": true,
+      "detail": "8d modal deltas=[0, 0, 0, 0, 0, 0, 0, 0, 0]; changed counts=[4279, 349, 3885, 3893, 3738, 3742, 3796, 3894, 3993]",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "clamp_endpoint_stickiness",
+      "pass": true,
+      "detail": "+50 stays +50: 6355/8024 (79.2%); -100 stays -100: 72464/73020 (99.2%)",
+      "evidence": "[L4-真机动态实锤]"
+    },
+    {
+      "name": "static_rva_anchors",
+      "pass": true,
+      "detail": "{\"daily_update_call_training\": {\"rva\": \"0x2f1f3a3\", \"expected\": \"e8f8be7bfe\", \"got\": \"e8f8be7bfe\", \"ok\": true}, \"jadedness_cmp_0xfb\": {\"rva\": \"0x16db793\", \"expected\": \"3dfb000000\", \"got\": \"3dfb000000\", \"ok\": true}, \"jadedness_div_-250\": {\"rva\": \"0x16db7b7\", \"expected\": \"f30f5e3565657703\", \"got\": \"f30f5e3565657703\", \"ok\": true}, \"accum_lea_0x1f4\": {\"rva\": \"0x16db7cf\", \"expected\": \"498db7f4010000\", \"got\": \"498db7f4010000\", \"ok\": true}, \"accum_write_qword\": {\"rva\": \"0x16dc3e3\", \"expected\": \"488901\", \"got\": \"488901\", \"ok\": true}, \"medical_stars_0x6667\": {\"rva\": \"0x2f3701e\", \"expected\": \"4469ca67660000\", \"got\": \"4469ca67660000\", \"ok\": true}, \"medical_clamp_2_70\": {\"rva\": \"0x2f370bb\", \"expected\": \"4183f846\", \"got\": \"4183f846\", \"ok\": true}}",
+      "evidence": "[L3-静态反汇编确认]"
+    },
+    {
+      "name": "fail_closed_unclosed_paths",
+      "pass": true,
+      "detail": "{\"full_coach_star\": true, \"injury_probability\": true, \"daily_condition_tick\": true}",
+      "evidence": "[待进一步动态验证]"
+    }
+  ],
+  "dll_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+}

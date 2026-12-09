@@ -1,0 +1,2344 @@
+{
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "ImageBase": "0x180000000",
+    "bytes": 406938072,
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+  },
+  "player_size": "0x3C8",
+  "mask_offset": "+0x348",
+  "traits": [
+    {
+      "bit": 0,
+      "mask": "0x0000000000000001",
+      "object_byte": "+0x348",
+      "byte_bit": 0,
+      "observed": 125,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BD50",
+        "0x4F1BD60",
+        "0x4F1BD70",
+        "0x4F1BFB0",
+        "0x4F1BFD0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 1,
+      "mask": "0x0000000000000002",
+      "object_byte": "+0x348",
+      "byte_bit": 1,
+      "observed": 91,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BD50",
+        "0x4F1BD80",
+        "0x4F1BD90",
+        "0x4F1BFA0",
+        "0x4F1BFC0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 2,
+      "mask": "0x0000000000000004",
+      "object_byte": "+0x348",
+      "byte_bit": 2,
+      "observed": 104,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BD60",
+        "0x4F1BD80",
+        "0x4F1BDA0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 3,
+      "mask": "0x0000000000000008",
+      "object_byte": "+0x348",
+      "byte_bit": 3,
+      "observed": 180,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BDB0",
+        "0x4F1BDC0",
+        "0x4F1BDD0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 4,
+      "mask": "0x0000000000000010",
+      "object_byte": "+0x348",
+      "byte_bit": 4,
+      "observed": 275,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BDE0",
+        "0x4F1BDF0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 5,
+      "mask": "0x0000000000000020",
+      "object_byte": "+0x348",
+      "byte_bit": 5,
+      "observed": 421,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE00",
+        "0x4F1BF40"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 6,
+      "mask": "0x0000000000000040",
+      "object_byte": "+0x348",
+      "byte_bit": 6,
+      "observed": 161,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE10",
+        "0x4F1BE20",
+        "0x4F1BE30"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 7,
+      "mask": "0x0000000000000080",
+      "object_byte": "+0x348",
+      "byte_bit": 7,
+      "observed": 261,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE10",
+        "0x4F1BE40"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 8,
+      "mask": "0x0000000000000100",
+      "object_byte": "+0x349",
+      "byte_bit": 0,
+      "observed": 439,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE50",
+        "0x4F1BE60"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 9,
+      "mask": "0x0000000000000200",
+      "object_byte": "+0x349",
+      "byte_bit": 1,
+      "observed": 264,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE70"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 10,
+      "mask": "0x0000000000000400",
+      "object_byte": "+0x349",
+      "byte_bit": 2,
+      "observed": 232,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE70"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 11,
+      "mask": "0x0000000000000800",
+      "object_byte": "+0x349",
+      "byte_bit": 3,
+      "observed": 125,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 12,
+      "mask": "0x0000000000001000",
+      "object_byte": "+0x349",
+      "byte_bit": 4,
+      "observed": 33,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE80"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 13,
+      "mask": "0x0000000000002000",
+      "object_byte": "+0x349",
+      "byte_bit": 5,
+      "observed": 100,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE90",
+        "0x4F1BEA0",
+        "0x4F1BF50"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 14,
+      "mask": "0x0000000000004000",
+      "object_byte": "+0x349",
+      "byte_bit": 6,
+      "observed": 118,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 15,
+      "mask": "0x0000000000008000",
+      "object_byte": "+0x349",
+      "byte_bit": 7,
+      "observed": 0,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 16,
+      "mask": "0x0000000000010000",
+      "object_byte": "+0x34A",
+      "byte_bit": 0,
+      "observed": 131,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 17,
+      "mask": "0x0000000000020000",
+      "object_byte": "+0x34A",
+      "byte_bit": 1,
+      "observed": 175,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 18,
+      "mask": "0x0000000000040000",
+      "object_byte": "+0x34A",
+      "byte_bit": 2,
+      "observed": 143,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BEA0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 19,
+      "mask": "0x0000000000080000",
+      "object_byte": "+0x34A",
+      "byte_bit": 3,
+      "observed": 232,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF40",
+        "0x4F1BF50"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 20,
+      "mask": "0x0000000000100000",
+      "object_byte": "+0x34A",
+      "byte_bit": 4,
+      "observed": 365,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 21,
+      "mask": "0x0000000000200000",
+      "object_byte": "+0x34A",
+      "byte_bit": 5,
+      "observed": 82,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 22,
+      "mask": "0x0000000000400000",
+      "object_byte": "+0x34A",
+      "byte_bit": 6,
+      "observed": 283,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 23,
+      "mask": "0x0000000000800000",
+      "object_byte": "+0x34A",
+      "byte_bit": 7,
+      "observed": 90,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 24,
+      "mask": "0x0000000001000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 0,
+      "observed": 120,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE60",
+        "0x4F1BF60"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 25,
+      "mask": "0x0000000002000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 1,
+      "observed": 67,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE40"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 26,
+      "mask": "0x0000000004000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 2,
+      "observed": 70,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 27,
+      "mask": "0x0000000008000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 3,
+      "observed": 235,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF70"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 28,
+      "mask": "0x0000000010000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 4,
+      "observed": 43,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 29,
+      "mask": "0x0000000020000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 5,
+      "observed": 40,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 30,
+      "mask": "0x0000000040000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 6,
+      "observed": 53,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 31,
+      "mask": "0x0000000080000000",
+      "object_byte": "+0x34B",
+      "byte_bit": 7,
+      "observed": 76,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BDB0",
+        "0x4F1BEB0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 32,
+      "mask": "0x0000000100000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 0,
+      "observed": 254,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BEC0"
+      ],
+      "untyped_field_sites": [
+        "0x52D34"
+      ]
+    },
+    {
+      "bit": 33,
+      "mask": "0x0000000200000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 1,
+      "observed": 23,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BDC0",
+        "0x4F1BDF0",
+        "0x4F1BE00",
+        "0x4F1BEB0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 34,
+      "mask": "0x0000000400000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 2,
+      "observed": 152,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF30"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 35,
+      "mask": "0x0000000800000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 3,
+      "observed": 268,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 36,
+      "mask": "0x0000001000000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 4,
+      "observed": 48,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF20"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 37,
+      "mask": "0x0000002000000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 5,
+      "observed": 264,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF00"
+      ],
+      "untyped_field_sites": [
+        "0x52D34"
+      ]
+    },
+    {
+      "bit": 38,
+      "mask": "0x0000004000000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 6,
+      "observed": 134,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF00"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 39,
+      "mask": "0x0000008000000000",
+      "object_byte": "+0x34C",
+      "byte_bit": 7,
+      "observed": 174,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF30",
+        "0x4F1BF80",
+        "0x4F1BF90",
+        "0x4F1BFA0",
+        "0x4F1BFB0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 40,
+      "mask": "0x0000010000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 0,
+      "observed": 56,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BDD0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 41,
+      "mask": "0x0000020000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 1,
+      "observed": 119,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 42,
+      "mask": "0x0000040000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 2,
+      "observed": 109,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF60"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 43,
+      "mask": "0x0000080000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 3,
+      "observed": 310,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE20"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 44,
+      "mask": "0x0000100000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 4,
+      "observed": 187,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 45,
+      "mask": "0x0000200000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 5,
+      "observed": 28,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BEF0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 46,
+      "mask": "0x0000400000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 6,
+      "observed": 178,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 47,
+      "mask": "0x0000800000000000",
+      "object_byte": "+0x34D",
+      "byte_bit": 7,
+      "observed": 140,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE30"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 48,
+      "mask": "0x0001000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 0,
+      "observed": 4,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 49,
+      "mask": "0x0002000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 1,
+      "observed": 194,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 50,
+      "mask": "0x0004000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 2,
+      "observed": 92,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": [
+        "0x47DB5FB"
+      ]
+    },
+    {
+      "bit": 51,
+      "mask": "0x0008000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 3,
+      "observed": 573,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF10"
+      ],
+      "untyped_field_sites": [
+        "0x472E073",
+        "0x47F5B0E"
+      ]
+    },
+    {
+      "bit": 52,
+      "mask": "0x0010000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 4,
+      "observed": 34,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BD70",
+        "0x4F1BD90",
+        "0x4F1BDA0",
+        "0x4F1BE80",
+        "0x4F1BEC0",
+        "0x4F1BED0",
+        "0x4F1BEE0",
+        "0x4F1BF10",
+        "0x4F1BF70"
+      ],
+      "untyped_field_sites": [
+        "0x14A749"
+      ]
+    },
+    {
+      "bit": 53,
+      "mask": "0x0020000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 5,
+      "observed": 46,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 54,
+      "mask": "0x0040000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 6,
+      "observed": 62,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BDE0",
+        "0x4F1BE90"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 55,
+      "mask": "0x0080000000000000",
+      "object_byte": "+0x34E",
+      "byte_bit": 7,
+      "observed": 48,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": [
+        "0x14A986",
+        "0x47202AB",
+        "0x4722BD5",
+        "0x4722C1D",
+        "0x4722C65",
+        "0x4722CAD",
+        "0x4722CF4",
+        "0x472B2C0"
+      ]
+    },
+    {
+      "bit": 56,
+      "mask": "0x0100000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 0,
+      "observed": 63,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BE50",
+        "0x4F1BEF0",
+        "0x4F1BF20"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 57,
+      "mask": "0x0200000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 1,
+      "observed": 244,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF80",
+        "0x4F1BFD0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 58,
+      "mask": "0x0400000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 2,
+      "observed": 233,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BF90",
+        "0x4F1BFC0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 59,
+      "mask": "0x0800000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 3,
+      "observed": 37,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 60,
+      "mask": "0x1000000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 4,
+      "observed": 204,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BED0"
+      ],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 61,
+      "mask": "0x2000000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 5,
+      "observed": 24,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 62,
+      "mask": "0x4000000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 6,
+      "observed": 43,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [],
+      "untyped_field_sites": []
+    },
+    {
+      "bit": 63,
+      "mask": "0x8000000000000000",
+      "object_byte": "+0x34F",
+      "byte_bit": 7,
+      "observed": 0,
+      "observation_level": "[L4-真机动态实锤]",
+      "official_name": null,
+      "match_consumers": [],
+      "scenario": null,
+      "match_effect": null,
+      "semantic_level": "[待进一步动态验证]",
+      "nonmatch_gates": [
+        "0x3E2C312",
+        "0x3E2C421"
+      ],
+      "pair_cursors": [
+        "0x4F1BEE0"
+      ],
+      "untyped_field_sites": []
+    }
+  ],
+  "nonmatch_gates": {
+    "instructions": {
+      "learn": [
+        {
+          "rva": "0x3E2C270",
+          "bytes": "41 56",
+          "asm": "push r14"
+        },
+        {
+          "rva": "0x3E2C272",
+          "bytes": "56",
+          "asm": "push rsi"
+        },
+        {
+          "rva": "0x3E2C273",
+          "bytes": "57",
+          "asm": "push rdi"
+        },
+        {
+          "rva": "0x3E2C274",
+          "bytes": "53",
+          "asm": "push rbx"
+        },
+        {
+          "rva": "0x3E2C275",
+          "bytes": "48 83 ec 28",
+          "asm": "sub rsp, 0x28"
+        },
+        {
+          "rva": "0x3E2C279",
+          "bytes": "4d 85 c0",
+          "asm": "test r8, r8"
+        },
+        {
+          "rva": "0x3E2C27C",
+          "bytes": "0f 84 d1 00 00 00",
+          "asm": "je 0x3e2c353"
+        },
+        {
+          "rva": "0x3E2C282",
+          "bytes": "4c 89 c7",
+          "asm": "mov rdi, r8"
+        },
+        {
+          "rva": "0x3E2C285",
+          "bytes": "48 8d 4a 38",
+          "asm": "lea rcx, [rdx + 0x38]"
+        },
+        {
+          "rva": "0x3E2C289",
+          "bytes": "48 89 d3",
+          "asm": "mov rbx, rdx"
+        },
+        {
+          "rva": "0x3E2C28C",
+          "bytes": "e8 8f 3a d6 fc",
+          "asm": "call 0xb8fd20"
+        },
+        {
+          "rva": "0x3E2C291",
+          "bytes": "c7 44 24 20 00 00 00 00",
+          "asm": "mov dword ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x3E2C299",
+          "bytes": "4c 8d 35 40 e1 9c 01",
+          "asm": "lea r14, [rip + 0x19ce140]"
+        },
+        {
+          "rva": "0x3E2C2A0",
+          "bytes": "4c 8d 0d 29 35 9f 01",
+          "asm": "lea r9, [rip + 0x19f3529]"
+        },
+        {
+          "rva": "0x3E2C2A7",
+          "bytes": "31 f6",
+          "asm": "xor esi, esi"
+        },
+        {
+          "rva": "0x3E2C2A9",
+          "bytes": "48 89 c1",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x3E2C2AC",
+          "bytes": "31 d2",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x3E2C2AE",
+          "bytes": "4d 89 f0",
+          "asm": "mov r8, r14"
+        },
+        {
+          "rva": "0x3E2C2B1",
+          "bytes": "e8 aa 8e e0 00",
+          "asm": "call 0x4c35160"
+        },
+        {
+          "rva": "0x3E2C2B6",
+          "bytes": "48 83 c3 20",
+          "asm": "add rbx, 0x20"
+        },
+        {
+          "rva": "0x3E2C2BA",
+          "bytes": "48 89 d9",
+          "asm": "mov rcx, rbx"
+        },
+        {
+          "rva": "0x3E2C2BD",
+          "bytes": "e8 5e 3a d6 fc",
+          "asm": "call 0xb8fd20"
+        },
+        {
+          "rva": "0x3E2C2C2",
+          "bytes": "c7 44 24 20 00 00 00 00",
+          "asm": "mov dword ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x3E2C2CA",
+          "bytes": "4c 8d 0d 7f 62 a0 01",
+          "asm": "lea r9, [rip + 0x1a0627f]"
+        },
+        {
+          "rva": "0x3E2C2D1",
+          "bytes": "48 89 c1",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x3E2C2D4",
+          "bytes": "31 d2",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x3E2C2D6",
+          "bytes": "4d 89 f0",
+          "asm": "mov r8, r14"
+        },
+        {
+          "rva": "0x3E2C2D9",
+          "bytes": "e8 82 8e e0 00",
+          "asm": "call 0x4c35160"
+        },
+        {
+          "rva": "0x3E2C2DE",
+          "bytes": "48 85 c0",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x3E2C2E1",
+          "bytes": "74 72",
+          "asm": "je 0x3e2c355"
+        },
+        {
+          "rva": "0x3E2C2E3",
+          "bytes": "0f b6 4f 74",
+          "asm": "movzx ecx, byte ptr [rdi + 0x74]"
+        },
+        {
+          "rva": "0x3E2C2E7",
+          "bytes": "41 b8 01 00 00 00",
+          "asm": "mov r8d, 1"
+        },
+        {
+          "rva": "0x3E2C2ED",
+          "bytes": "41 b9 01 00 00 00",
+          "asm": "mov r9d, 1"
+        },
+        {
+          "rva": "0x3E2C2F3",
+          "bytes": "49 d3 e1",
+          "asm": "shl r9, cl"
+        },
+        {
+          "rva": "0x3E2C2F6",
+          "bytes": "31 d2",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x3E2C2F8",
+          "bytes": "80 f9 ff",
+          "asm": "cmp cl, 0xff"
+        },
+        {
+          "rva": "0x3E2C2FB",
+          "bytes": "49 0f 45 d1",
+          "asm": "cmovne rdx, r9"
+        },
+        {
+          "rva": "0x3E2C2FF",
+          "bytes": "48 8b 48 08",
+          "asm": "mov rcx, qword ptr [rax + 8]"
+        },
+        {
+          "rva": "0x3E2C303",
+          "bytes": "48 63 49 08",
+          "asm": "movsxd rcx, dword ptr [rcx + 8]"
+        },
+        {
+          "rva": "0x3E2C307",
+          "bytes": "48 8b 8c 08 a0 00 00 00",
+          "asm": "mov rcx, qword ptr [rax + rcx + 0xa0]"
+        },
+        {
+          "rva": "0x3E2C30F",
+          "bytes": "40 b6 01",
+          "asm": "mov sil, 1"
+        },
+        {
+          "rva": "0x3E2C312",
+          "bytes": "48 85 ca",
+          "asm": "test rdx, rcx"
+        },
+        {
+          "rva": "0x3E2C315",
+          "bytes": "75 3e",
+          "asm": "jne 0x3e2c355"
+        },
+        {
+          "rva": "0x3E2C317",
+          "bytes": "4c 8d 0d 32 fa 0e 01",
+          "asm": "lea r9, [rip + 0x10efa32]"
+        },
+        {
+          "rva": "0x3E2C31E",
+          "bytes": "48 f7 d1",
+          "asm": "not rcx"
+        },
+        {
+          "rva": "0x3E2C321",
+          "bytes": "49 89 d2",
+          "asm": "mov r10, rdx"
+        },
+        {
+          "rva": "0x3E2C324",
+          "bytes": "49 f7 d2",
+          "asm": "not r10"
+        },
+        {
+          "rva": "0x3E2C327",
+          "bytes": "eb 14",
+          "asm": "jmp 0x3e2c33d"
+        },
+        {
+          "rva": "0x3E2C329",
+          "bytes": "0f 1f 80 00 00 00 00",
+          "asm": "nop dword ptr [rax]"
+        },
+        {
+          "rva": "0x3E2C330",
+          "bytes": "4d 8b 41 08",
+          "asm": "mov r8, qword ptr [r9 + 8]"
+        },
+        {
+          "rva": "0x3E2C334",
+          "bytes": "49 83 c1 10",
+          "asm": "add r9, 0x10"
+        },
+        {
+          "rva": "0x3E2C338",
+          "bytes": "4d 85 c0",
+          "asm": "test r8, r8"
+        },
+        {
+          "rva": "0x3E2C33B",
+          "bytes": "74 24",
+          "asm": "je 0x3e2c361"
+        },
+        {
+          "rva": "0x3E2C33D",
+          "bytes": "49 85 c8",
+          "asm": "test r8, rcx"
+        },
+        {
+          "rva": "0x3E2C340",
+          "bytes": "75 05",
+          "asm": "jne 0x3e2c347"
+        },
+        {
+          "rva": "0x3E2C342",
+          "bytes": "4d 85 11",
+          "asm": "test qword ptr [r9], r10"
+        },
+        {
+          "rva": "0x3E2C345",
+          "bytes": "74 0e",
+          "asm": "je 0x3e2c355"
+        },
+        {
+          "rva": "0x3E2C347",
+          "bytes": "4d 85 d0",
+          "asm": "test r8, r10"
+        },
+        {
+          "rva": "0x3E2C34A",
+          "bytes": "75 e4",
+          "asm": "jne 0x3e2c330"
+        },
+        {
+          "rva": "0x3E2C34C",
+          "bytes": "49 85 09",
+          "asm": "test qword ptr [r9], rcx"
+        },
+        {
+          "rva": "0x3E2C34F",
+          "bytes": "75 df",
+          "asm": "jne 0x3e2c330"
+        },
+        {
+          "rva": "0x3E2C351",
+          "bytes": "eb 02",
+          "asm": "jmp 0x3e2c355"
+        },
+        {
+          "rva": "0x3E2C353",
+          "bytes": "31 f6",
+          "asm": "xor esi, esi"
+        },
+        {
+          "rva": "0x3E2C355",
+          "bytes": "89 f0",
+          "asm": "mov eax, esi"
+        },
+        {
+          "rva": "0x3E2C357",
+          "bytes": "48 83 c4 28",
+          "asm": "add rsp, 0x28"
+        },
+        {
+          "rva": "0x3E2C35B",
+          "bytes": "5b",
+          "asm": "pop rbx"
+        },
+        {
+          "rva": "0x3E2C35C",
+          "bytes": "5f",
+          "asm": "pop rdi"
+        },
+        {
+          "rva": "0x3E2C35D",
+          "bytes": "5e",
+          "asm": "pop rsi"
+        },
+        {
+          "rva": "0x3E2C35E",
+          "bytes": "41 5e",
+          "asm": "pop r14"
+        },
+        {
+          "rva": "0x3E2C360",
+          "bytes": "c3",
+          "asm": "ret"
+        },
+        {
+          "rva": "0x3E2C361",
+          "bytes": "48 c7 44 24 20 00 00 00 00",
+          "asm": "mov qword ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x3E2C36A",
+          "bytes": "48 89 c1",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x3E2C36D",
+          "bytes": "45 31 c0",
+          "asm": "xor r8d, r8d"
+        },
+        {
+          "rva": "0x3E2C370",
+          "bytes": "45 31 c9",
+          "asm": "xor r9d, r9d"
+        },
+        {
+          "rva": "0x3E2C373",
+          "bytes": "e8 88 4a 83 fd",
+          "asm": "call 0x1660e00"
+        },
+        {
+          "rva": "0x3E2C378",
+          "bytes": "0f b7 c0",
+          "asm": "movzx eax, ax"
+        },
+        {
+          "rva": "0x3E2C37B",
+          "bytes": "3d 18 fc 00 00",
+          "asm": "cmp eax, 0xfc18"
+        },
+        {
+          "rva": "0x3E2C380",
+          "bytes": "0f 94 c0",
+          "asm": "sete al"
+        },
+        {
+          "rva": "0x3E2C383",
+          "bytes": "40 b6 02",
+          "asm": "mov sil, 2"
+        },
+        {
+          "rva": "0x3E2C386",
+          "bytes": "40 28 c6",
+          "asm": "sub sil, al"
+        },
+        {
+          "rva": "0x3E2C389",
+          "bytes": "eb ca",
+          "asm": "jmp 0x3e2c355"
+        }
+      ],
+      "unlearn": [
+        {
+          "rva": "0x3E2C390",
+          "bytes": "41 56",
+          "asm": "push r14"
+        },
+        {
+          "rva": "0x3E2C392",
+          "bytes": "56",
+          "asm": "push rsi"
+        },
+        {
+          "rva": "0x3E2C393",
+          "bytes": "57",
+          "asm": "push rdi"
+        },
+        {
+          "rva": "0x3E2C394",
+          "bytes": "53",
+          "asm": "push rbx"
+        },
+        {
+          "rva": "0x3E2C395",
+          "bytes": "48 83 ec 28",
+          "asm": "sub rsp, 0x28"
+        },
+        {
+          "rva": "0x3E2C399",
+          "bytes": "4d 85 c0",
+          "asm": "test r8, r8"
+        },
+        {
+          "rva": "0x3E2C39C",
+          "bytes": "0f 84 94 00 00 00",
+          "asm": "je 0x3e2c436"
+        },
+        {
+          "rva": "0x3E2C3A2",
+          "bytes": "4c 89 c6",
+          "asm": "mov rsi, r8"
+        },
+        {
+          "rva": "0x3E2C3A5",
+          "bytes": "48 8d 4a 38",
+          "asm": "lea rcx, [rdx + 0x38]"
+        },
+        {
+          "rva": "0x3E2C3A9",
+          "bytes": "48 89 d3",
+          "asm": "mov rbx, rdx"
+        },
+        {
+          "rva": "0x3E2C3AC",
+          "bytes": "e8 6f 39 d6 fc",
+          "asm": "call 0xb8fd20"
+        },
+        {
+          "rva": "0x3E2C3B1",
+          "bytes": "c7 44 24 20 00 00 00 00",
+          "asm": "mov dword ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x3E2C3B9",
+          "bytes": "4c 8d 35 20 e0 9c 01",
+          "asm": "lea r14, [rip + 0x19ce020]"
+        },
+        {
+          "rva": "0x3E2C3C0",
+          "bytes": "4c 8d 0d 09 34 9f 01",
+          "asm": "lea r9, [rip + 0x19f3409]"
+        },
+        {
+          "rva": "0x3E2C3C7",
+          "bytes": "31 ff",
+          "asm": "xor edi, edi"
+        },
+        {
+          "rva": "0x3E2C3C9",
+          "bytes": "48 89 c1",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x3E2C3CC",
+          "bytes": "31 d2",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x3E2C3CE",
+          "bytes": "4d 89 f0",
+          "asm": "mov r8, r14"
+        },
+        {
+          "rva": "0x3E2C3D1",
+          "bytes": "e8 8a 8d e0 00",
+          "asm": "call 0x4c35160"
+        },
+        {
+          "rva": "0x3E2C3D6",
+          "bytes": "48 83 c3 20",
+          "asm": "add rbx, 0x20"
+        },
+        {
+          "rva": "0x3E2C3DA",
+          "bytes": "48 89 d9",
+          "asm": "mov rcx, rbx"
+        },
+        {
+          "rva": "0x3E2C3DD",
+          "bytes": "e8 3e 39 d6 fc",
+          "asm": "call 0xb8fd20"
+        },
+        {
+          "rva": "0x3E2C3E2",
+          "bytes": "c7 44 24 20 00 00 00 00",
+          "asm": "mov dword ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x3E2C3EA",
+          "bytes": "4c 8d 0d 5f 61 a0 01",
+          "asm": "lea r9, [rip + 0x1a0615f]"
+        },
+        {
+          "rva": "0x3E2C3F1",
+          "bytes": "48 89 c1",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x3E2C3F4",
+          "bytes": "31 d2",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x3E2C3F6",
+          "bytes": "4d 89 f0",
+          "asm": "mov r8, r14"
+        },
+        {
+          "rva": "0x3E2C3F9",
+          "bytes": "e8 62 8d e0 00",
+          "asm": "call 0x4c35160"
+        },
+        {
+          "rva": "0x3E2C3FE",
+          "bytes": "48 85 c0",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x3E2C401",
+          "bytes": "74 35",
+          "asm": "je 0x3e2c438"
+        },
+        {
+          "rva": "0x3E2C403",
+          "bytes": "0f b6 4e 74",
+          "asm": "movzx ecx, byte ptr [rsi + 0x74]"
+        },
+        {
+          "rva": "0x3E2C407",
+          "bytes": "ba 01 00 00 00",
+          "asm": "mov edx, 1"
+        },
+        {
+          "rva": "0x3E2C40C",
+          "bytes": "48 d3 e2",
+          "asm": "shl rdx, cl"
+        },
+        {
+          "rva": "0x3E2C40F",
+          "bytes": "45 31 c0",
+          "asm": "xor r8d, r8d"
+        },
+        {
+          "rva": "0x3E2C412",
+          "bytes": "80 f9 ff",
+          "asm": "cmp cl, 0xff"
+        },
+        {
+          "rva": "0x3E2C415",
+          "bytes": "4c 0f 45 c2",
+          "asm": "cmovne r8, rdx"
+        },
+        {
+          "rva": "0x3E2C419",
+          "bytes": "48 8b 48 08",
+          "asm": "mov rcx, qword ptr [rax + 8]"
+        },
+        {
+          "rva": "0x3E2C41D",
+          "bytes": "48 63 49 08",
+          "asm": "movsxd rcx, dword ptr [rcx + 8]"
+        },
+        {
+          "rva": "0x3E2C421",
+          "bytes": "4c 23 84 08 a0 00 00 00",
+          "asm": "and r8, qword ptr [rax + rcx + 0xa0]"
+        },
+        {
+          "rva": "0x3E2C429",
+          "bytes": "49 83 f8 01",
+          "asm": "cmp r8, 1"
+        },
+        {
+          "rva": "0x3E2C42D",
+          "bytes": "40 b7 02",
+          "asm": "mov dil, 2"
+        },
+        {
+          "rva": "0x3E2C430",
+          "bytes": "40 80 df 00",
+          "asm": "sbb dil, 0"
+        },
+        {
+          "rva": "0x3E2C434",
+          "bytes": "eb 02",
+          "asm": "jmp 0x3e2c438"
+        },
+        {
+          "rva": "0x3E2C436",
+          "bytes": "31 ff",
+          "asm": "xor edi, edi"
+        },
+        {
+          "rva": "0x3E2C438",
+          "bytes": "89 f8",
+          "asm": "mov eax, edi"
+        },
+        {
+          "rva": "0x3E2C43A",
+          "bytes": "48 83 c4 28",
+          "asm": "add rsp, 0x28"
+        },
+        {
+          "rva": "0x3E2C43E",
+          "bytes": "5b",
+          "asm": "pop rbx"
+        },
+        {
+          "rva": "0x3E2C43F",
+          "bytes": "5f",
+          "asm": "pop rdi"
+        },
+        {
+          "rva": "0x3E2C440",
+          "bytes": "5e",
+          "asm": "pop rsi"
+        },
+        {
+          "rva": "0x3E2C441",
+          "bytes": "41 5e",
+          "asm": "pop r14"
+        },
+        {
+          "rva": "0x3E2C443",
+          "bytes": "c3",
+          "asm": "ret"
+        }
+      ]
+    },
+    "rtti": {
+      "learn": {
+        "vtable": "0x4E74D48",
+        "descriptor": "0x582A230",
+        "class": ".?AVOWN_PLAYER_LEARN_PPM@@",
+        "slot_1": "0x3E2C270"
+      },
+      "unlearn": {
+        "vtable": "0x4E74E18",
+        "descriptor": "0x582A2A0",
+        "class": ".?AVOWN_PLAYER_UNLEARN_PPM@@",
+        "slot_1": "0x3E2C390"
+      }
+    },
+    "rules": [
+      {
+        "cursor_rva": "0x4F1BD50",
+        "a": "0x1",
+        "b": "0x2",
+        "next_a": "0x1",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BD60",
+        "a": "0x1",
+        "b": "0x4",
+        "next_a": "0x1",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BD70",
+        "a": "0x1",
+        "b": "0x10000000000000",
+        "next_a": "0x2",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BD80",
+        "a": "0x2",
+        "b": "0x4",
+        "next_a": "0x2",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BD90",
+        "a": "0x2",
+        "b": "0x10000000000000",
+        "next_a": "0x4",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BDA0",
+        "a": "0x4",
+        "b": "0x10000000000000",
+        "next_a": "0x8",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BDB0",
+        "a": "0x8",
+        "b": "0x80000000",
+        "next_a": "0x8",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BDC0",
+        "a": "0x8",
+        "b": "0x200000000",
+        "next_a": "0x8",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BDD0",
+        "a": "0x8",
+        "b": "0x10000000000",
+        "next_a": "0x10",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BDE0",
+        "a": "0x10",
+        "b": "0x40000000000000",
+        "next_a": "0x10",
+        "both_subsets_present": 2
+      },
+      {
+        "cursor_rva": "0x4F1BDF0",
+        "a": "0x10",
+        "b": "0x200000000",
+        "next_a": "0x20",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE00",
+        "a": "0x20",
+        "b": "0x200000000",
+        "next_a": "0x40",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE10",
+        "a": "0x40",
+        "b": "0x80",
+        "next_a": "0x40",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE20",
+        "a": "0x40",
+        "b": "0x80000000000",
+        "next_a": "0x40",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE30",
+        "a": "0x40",
+        "b": "0x800000000000",
+        "next_a": "0x80",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE40",
+        "a": "0x80",
+        "b": "0x2000000",
+        "next_a": "0x100",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE50",
+        "a": "0x100",
+        "b": "0x100000000000000",
+        "next_a": "0x100",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BE60",
+        "a": "0x100",
+        "b": "0x1000000",
+        "next_a": "0x200",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BE70",
+        "a": "0x200",
+        "b": "0x400",
+        "next_a": "0x1000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE80",
+        "a": "0x1000",
+        "b": "0x10000000000000",
+        "next_a": "0x2000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BE90",
+        "a": "0x2000",
+        "b": "0x40000000000000",
+        "next_a": "0x2000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BEA0",
+        "a": "0x2000",
+        "b": "0x40000",
+        "next_a": "0x80000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BEB0",
+        "a": "0x80000000",
+        "b": "0x200000000",
+        "next_a": "0x100000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BEC0",
+        "a": "0x100000000",
+        "b": "0x10000000000000",
+        "next_a": "0x1000000000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BED0",
+        "a": "0x1000000000000000",
+        "b": "0x10000000000000",
+        "next_a": "0x8000000000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BEE0",
+        "a": "0x8000000000000000",
+        "b": "0x10000000000000",
+        "next_a": "0x200000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BEF0",
+        "a": "0x200000000000",
+        "b": "0x100000000000000",
+        "next_a": "0x2000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BF00",
+        "a": "0x2000000000",
+        "b": "0x4000000000",
+        "next_a": "0x8000000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BF10",
+        "a": "0x8000000000000",
+        "b": "0x10000000000000",
+        "next_a": "0x1000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BF20",
+        "a": "0x1000000000",
+        "b": "0x100000000000000",
+        "next_a": "0x8000000000",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BF30",
+        "a": "0x8000000000",
+        "b": "0x400000000",
+        "next_a": "0x80000",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BF40",
+        "a": "0x80000",
+        "b": "0x20",
+        "next_a": "0x80000",
+        "both_subsets_present": 3
+      },
+      {
+        "cursor_rva": "0x4F1BF50",
+        "a": "0x80000",
+        "b": "0x2000",
+        "next_a": "0x1000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BF60",
+        "a": "0x1000000",
+        "b": "0x40000000000",
+        "next_a": "0x8000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BF70",
+        "a": "0x8000000",
+        "b": "0x10000000000000",
+        "next_a": "0x8000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BF80",
+        "a": "0x8000000000",
+        "b": "0x200000000000000",
+        "next_a": "0x8000000000",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BF90",
+        "a": "0x8000000000",
+        "b": "0x400000000000000",
+        "next_a": "0x8000000000",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BFA0",
+        "a": "0x8000000000",
+        "b": "0x2",
+        "next_a": "0x8000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BFB0",
+        "a": "0x8000000000",
+        "b": "0x1",
+        "next_a": "0x400000000000000",
+        "both_subsets_present": 1
+      },
+      {
+        "cursor_rva": "0x4F1BFC0",
+        "a": "0x400000000000000",
+        "b": "0x2",
+        "next_a": "0x200000000000000",
+        "both_subsets_present": 0
+      },
+      {
+        "cursor_rva": "0x4F1BFD0",
+        "a": "0x200000000000000",
+        "b": "0x1",
+        "next_a": "0x0",
+        "both_subsets_present": 44
+      }
+    ],
+    "level": "[L3-静态反汇编确认]"
+  },
+  "coverage": "out/coverage.json",
+  "string_evidence": "out/strings.json",
+  "candidate_index": "out/candidates.jsonl"
+}

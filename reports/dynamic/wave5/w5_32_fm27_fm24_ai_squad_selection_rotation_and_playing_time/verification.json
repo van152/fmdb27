@@ -1,0 +1,193 @@
+{
+  "all_pass": true,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "fm27_nrot_signed_byte_cases": 256,
+    "fm27_nrot_clamp_cases": 256,
+    "fm27_slot_gate_cases": 262148,
+    "prior_dynamic_nrot": {
+      "track": "W3-A2",
+      "stats": {
+        "n": 3000,
+        "min": 1,
+        "max": 20,
+        "mean": 10.471666666666666,
+        "median": 11.0,
+        "histogram": {
+          "1": 13,
+          "2": 32,
+          "3": 73,
+          "4": 92,
+          "5": 145,
+          "6": 158,
+          "7": 175,
+          "8": 260,
+          "9": 218,
+          "10": 327,
+          "11": 244,
+          "12": 337,
+          "13": 252,
+          "14": 201,
+          "15": 187,
+          "16": 116,
+          "17": 73,
+          "18": 43,
+          "19": 33,
+          "20": 21
+        }
+      }
+    }
+  },
+  "checks": {
+    "python": "3.14.10",
+    "FM27_selector": {
+      "function_rva_range": [
+        "0x399f490",
+        "0x39a4a79"
+      ],
+      "name": {
+        "rva": "0x39a4563",
+        "target_rva": "0x50d231e",
+        "text": "static SQUAD_SELECTOR::select_squad_of_players"
+      },
+      "source": {
+        "rva": "0x39a455c",
+        "target_rva": "0x50d234d",
+        "text": "C:\\TeamCity\\work\\fm27-native\\apps\\game\\libraries\\game_simulation\\generic\\match\\select_squad.cpp"
+      },
+      "call_rvas": [
+        "0xd81d29",
+        "0x149b782",
+        "0x1fd3231",
+        "0x233ee29",
+        "0x28a7dcb",
+        "0x28b850c",
+        "0x2a3ec7c",
+        "0x2a3f4d2",
+        "0x331ebe9",
+        "0x38289c7",
+        "0x39a1956",
+        "0x453e257",
+        "0x4540c78"
+      ],
+      "sentinel_rva": "0x39a0b74",
+      "sentinel": -1003333
+    },
+    "FM27_rules": {
+      "rva": "0x39a63a6",
+      "target_rva": "0x50d2485",
+      "text": "SQUAD_SELECTOR::check_squad_selection_rules(const db::PLAYER_ARRAY &, const simatchshared::POSITION_MASK *, int8_t, int8_t, db::PLAYER_ARRAY &, int64_t, const db::TEAM *, const db::COMP *, const MANAGER_INFO *, const db::ACTUAL_NON_PLAYER *, simatchshared:"
+    },
+    "FM27_playing_time": [
+      {
+        "rva": "0x1203a5",
+        "target_rva": "0x50ab22b",
+        "text": "simatchshared::TSF_AGREED_PLAYING_TIME"
+      },
+      {
+        "rva": "0x2559ba3",
+        "target_rva": "0x4f6cc12",
+        "text": "expected_playing_time"
+      }
+    ],
+    "FM24_selector": {
+      "function_rva_range": [
+        "0x4c3e950",
+        "0x4c435a8"
+      ],
+      "name": {
+        "rva": "0x4c43184",
+        "target_rva": "0x5c887e7",
+        "text": "select_squad_of_players"
+      },
+      "source": {
+        "rva": "0x4c4317d",
+        "target_rva": "0x5c887ff",
+        "text": "..\\..\\generic\\match\\select_squad.cpp"
+      },
+      "call_rvas": [
+        "0x2bd13fd",
+        "0x2cc3fe8",
+        "0x31e0e44",
+        "0x35e32bc",
+        "0x35e3bd8",
+        "0x3a034cb",
+        "0x4b10bf8",
+        "0x4b22218",
+        "0x4c0d48e",
+        "0x4c406cd",
+        "0x5134a55",
+        "0x5197c8f",
+        "0x519a6b7"
+      ],
+      "sentinel_rva": "0x4c3faa4",
+      "sentinel": -1003333
+    },
+    "FM24_squad_rotation": {
+      "rva": "0x2320cc2",
+      "target_rva": "0x5a569ce",
+      "text": "Squad Rotation"
+    },
+    "FM24_playing_time": [
+      {
+        "rva": "0x27a8adb",
+        "target_rva": "0x5a76ed6",
+        "text": "PERSON_PC_ITEM_TSF_AGREED_PLAYING_TIME"
+      },
+      {
+        "rva": "0x1e735d",
+        "target_rva": "0x55f3e7c",
+        "text": "PLAYING_TIME_HAPPINESS_WIDGET"
+      },
+      {
+        "rva": "0x1e756d",
+        "target_rva": "0x55f4178",
+        "text": "PLAYING_TIME_EXPECTATIONS_WIDGET"
+      }
+    ],
+    "artifact_sha256": {
+      "REPORT.md": "e45659c59200b443b8ea5517a63e24cf6a9b4fab18681970d127b926fadd6283",
+      "reimpl_ai_selection_rotation.py": "e08c332e256392dd98fd49c3d7087fb080f69fb1e7bd260b76cc9823e9745815",
+      "verify_w5_32.py": "59dc42cd02f9f1bc209c83cdeba7ab938f15bec79d7b33fac93ad9e35401b822",
+      "inspect_w5_32.py": "73d5cf7c03d747efe8625a74ce6f7d7c7b9415d9219919c90a2a190e0d66e2be"
+    }
+  },
+  "scope": {
+    "address_convention": "RVA without image base or ASLR in both builds",
+    "arch_payload_read": false,
+    "verified": [
+      "selector entries and direct call anchors",
+      "slot output sentinel in both builds",
+      "FM27 selected-slot score export and Nrot field IO",
+      "playing-time string anchors"
+    ],
+    "unresolved": [
+      "starting XI and bench scoring weights and ranking",
+      "Nrot scheduling consumer, competition priority, and youth promotion",
+      "playing-time tiers, windows, complaints and transfer requests",
+      "cross-generation engine constants for unresolved paths"
+    ],
+    "new_native_paired_decisions": 0
+  },
+  "binary": {
+    "FM27": {
+      "path": "bin/game_plugin.dll",
+      "size": 406938072,
+      "image_base": "0x180000000",
+      "timestamp": "0x6aff57a2",
+      "sha256_allowed_sections": "e645bc5ab54584b714d89f04a5d34e203425aa7ffaabadec0f9d9d240fc23141",
+      "excluded_section_count": 0,
+      "runtime_function_records": 138988
+    },
+    "FM24": {
+      "path": "bin/fm24/fm.exe",
+      "size": 491339776,
+      "image_base": "0x140000000",
+      "timestamp": "0x67ff9a80",
+      "sha256_allowed_sections": "7d844bec5b9eaece43efcbfaf99a6d7bd253ba962f5e04832a6733e3ad2bf1cf",
+      "excluded_section_count": 1,
+      "runtime_function_records": 151244
+    }
+  }
+}

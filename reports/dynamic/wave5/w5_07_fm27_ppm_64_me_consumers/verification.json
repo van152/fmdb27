@@ -1,0 +1,56 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "offset_candidates": [
+      "0x348"
+    ],
+    "player_records": 12815,
+    "nonzero": 3994,
+    "xor_popcount_histogram": {
+      "0": 12815
+    },
+    "marginal_absolute_error_histogram": {
+      "0": 64
+    },
+    "pair_12_13": 7,
+    "action_labeled_observations": 0,
+    "match_effect_error_distribution": null,
+    "static_candidate_rows": 29424,
+    "learn_pair_iterations": 41
+  },
+  "checks": {
+    "binary_identity": true,
+    "offset": true,
+    "raw_comparison": true,
+    "bit_counts": true,
+    "learn_slot": true,
+    "unlearn_slot": true,
+    "unlearn_cases": true,
+    "learn_cases": true,
+    "learn_rule_end": true,
+    "scan": true,
+    "catalog": true,
+    "report_nonempty": true
+  },
+  "scope": {
+    "range": [
+      "0x4700000",
+      "0x49B0000"
+    ],
+    "decoded_bytes": 2769611,
+    "outside": "displacement-prefiltered primary game code runtime ranges",
+    "match_effects_confirmed": 0,
+    "official_names_confirmed": 0,
+    "nonmatch_gate_functions_confirmed": 2,
+    "exhaustive_consumers": false
+  },
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "ImageBase": "0x180000000",
+    "bytes": 406938072,
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+  },
+  "python": "3.14.10"
+}

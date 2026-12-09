@@ -1,0 +1,406 @@
+{
+  "schema": 1,
+  "policy": {
+    "per_file_limit_bytes": 262144,
+    "batch_limit_bytes": 4194304,
+    "game_native_content": "forbidden"
+  },
+  "files": [
+    {
+      "path": "reports/dynamic/audits/wave1_to_3_audit.json",
+      "origin": "wave1_to_3_audit.json",
+      "bytes": 5374,
+      "sha256": "49d801e3d407b2d2170921d3f1d9cebe48b7636c070419a813423f67c119e935"
+    },
+    {
+      "path": "reports/dynamic/audits/wave4_audit.json",
+      "origin": "wave4_audit.json",
+      "bytes": 2336,
+      "sha256": "ebaff3a22b51e2dc044a9c4caa54f8a9147ab7d46acf837dbcd6e871d0a385c5"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_02_reimpl_5000_backtest/BACKTEST_MATRIX_LIVE.json",
+      "origin": "wave1/w1_02_reimpl_5000_backtest/BACKTEST_MATRIX_LIVE.json",
+      "bytes": 12848,
+      "sha256": "95f94c03c1aec50550462a8a883b258c3253ea1985ba9d74cf587437aff13966"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_03_valuation_0x1605d50_closure/valuation_fields_and_branches.json",
+      "origin": "wave1/w1_03_valuation_0x1605d50_closure/valuation_fields_and_branches.json",
+      "bytes": 4204,
+      "sha256": "d1de2ce9a8a78fc2bc15ee88a9f6e33fc66aa56c37a2d33cd1575faf85991a72"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_04_role_registry_fix/role_registry_decoded.json",
+      "origin": "wave1/w1_04_role_registry_fix/role_registry_decoded.json",
+      "bytes": 33594,
+      "sha256": "c39446510aaf9331a2ea55768fb3ea50cac13d016b778221c77e6dd21c87763a"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_05_contract_agent_closure/contracts_live_decoded_summary.json",
+      "origin": "wave1/w1_05_contract_agent_closure/contracts_live_decoded_summary.json",
+      "bytes": 10856,
+      "sha256": "78d177fcea60669320294afbaed6b3f272c35bf713dfac37065cc815105a8bcc"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_07_ppm_64_consumers/ppm_64_consumers_and_matrix.json",
+      "origin": "wave1/w1_07_ppm_64_consumers/ppm_64_consumers_and_matrix.json",
+      "bytes": 199342,
+      "sha256": "d4cb93c82279d80a85c97cb10f369f7de98f9033153a455bbaa419fc758f0fea"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_08_medical_roi_closure/medical_injury_chain.json",
+      "origin": "wave1/w1_08_medical_roi_closure/medical_injury_chain.json",
+      "bytes": 2483,
+      "sha256": "2e8e6f56ac720c975a11e61b47a2f1bcf0f29ea95068aac443cac251794686a0"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_09_consistency_weakfoot_closure/oracle_and_consistency_audit.json",
+      "origin": "wave1/w1_09_consistency_weakfoot_closure/oracle_and_consistency_audit.json",
+      "bytes": 4115,
+      "sha256": "cc154d3429cb5565ec703220db00a89035a3b3a05b6470b27bca0f931dc3543b"
+    },
+    {
+      "path": "reports/dynamic/wave1/w1_10_db_live_schema_unification/UNIFIED_SCHEMA_ATLAS.json",
+      "origin": "wave1/w1_10_db_live_schema_unification/UNIFIED_SCHEMA_ATLAS.json",
+      "bytes": 43279,
+      "sha256": "71f5a2aae01b61ffa29df2b09515d13c497576f787014347de77bbf371cc9b31"
+    },
+    {
+      "path": "reports/dynamic/wave2/w2_d1_multiday_diff_growth_retraining/multiday_dynamic_anatomy.json",
+      "origin": "wave2/w2_d1_multiday_diff_growth_retraining/multiday_dynamic_anatomy.json",
+      "bytes": 82569,
+      "sha256": "8f830fc0775752ea42bead75428141add3f271846b4688b2d40bc6444dd29697"
+    },
+    {
+      "path": "reports/dynamic/wave2/w2_d3_valuation_truth_and_bp_closure/valuation_object_and_abi.json",
+      "origin": "wave2/w2_d3_valuation_truth_and_bp_closure/valuation_object_and_abi.json",
+      "bytes": 4760,
+      "sha256": "8ff21fdd1a4a785a9f16f88e4bf153cd25047f1fdb50725e5421ec25c0941579"
+    },
+    {
+      "path": "reports/dynamic/wave2/w2_d4_native_14x54_ca_matrix_closure/fm27_14x54_attr_weights_verified.json",
+      "origin": "wave2/w2_d4_native_14x54_ca_matrix_closure/fm27_14x54_attr_weights_verified.json",
+      "bytes": 88194,
+      "sha256": "20ab04dc6a1d3e32ed221593eaddd3891074d07a3cb36d3b0e2d7462aacff1c3"
+    },
+    {
+      "path": "reports/dynamic/wave3/w3_a2_oi_ai_counter_tactics/oi_ai_counter_rva_chain.json",
+      "origin": "wave3/w3_a2_oi_ai_counter_tactics/oi_ai_counter_rva_chain.json",
+      "bytes": 138468,
+      "sha256": "b8c6ac23c31ea51d8c901d6e34adc07ece0421ca7112feff2bd85df709eedc28"
+    },
+    {
+      "path": "reports/dynamic/wave3/w3_a3_match_duels_gk_setpieces/match_duels_gk_rvas.json",
+      "origin": "wave3/w3_a3_match_duels_gk_setpieces/match_duels_gk_rvas.json",
+      "bytes": 116131,
+      "sha256": "5428cf5d75f7d40a70a47e875a070e0b9498061249d02b9ddd19ecaf6427f36a"
+    },
+    {
+      "path": "reports/dynamic/wave3/w3_a4_teamtalk_press_dynamics_promises/teamtalk_promises_matrix.json",
+      "origin": "wave3/w3_a4_teamtalk_press_dynamics_promises/teamtalk_promises_matrix.json",
+      "bytes": 33940,
+      "sha256": "8426066bdf2ec21729e838b0aef668f653499178d103b44c6eb1434761e180cb"
+    },
+    {
+      "path": "reports/dynamic/wave3/w3_a5_momentum_prng_referee_qme_truth/momentum_prng_qme_audit.json",
+      "origin": "wave3/w3_a5_momentum_prng_referee_qme_truth/momentum_prng_qme_audit.json",
+      "bytes": 103990,
+      "sha256": "78a02b42c295a315a90d61a0d0e451db3b32302765f3e93f8f0a07ad0246cc00"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_02_fm27_winter_transfer_ai_contracts/unmatched_players.csv",
+      "origin": "wave4/w4_02_fm27_winter_transfer_ai_contracts/unmatched_players.csv",
+      "bytes": 260,
+      "sha256": "8323cbfea5dd0130636a2613b3c975800d9596b41e1fbddcfd48a125983eb6ca"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_07_fm27_halfseason_lifecycle_growth_decline/lifecycle_wave4.json",
+      "origin": "wave4/w4_07_fm27_halfseason_lifecycle_growth_decline/lifecycle_wave4.json",
+      "bytes": 84602,
+      "sha256": "8166140c8a33ed97a401ec0d7b0feb21a48e67d7184305ca7c2f5bb05a402711"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_08_fm27_me_kinematics_tactics_roles_deep/out/kinematics_findings.json",
+      "origin": "wave4/w4_08_fm27_me_kinematics_tactics_roles_deep/out/kinematics_findings.json",
+      "bytes": 14191,
+      "sha256": "a0dc2b22442507c3a570ca029ea44c0de5d6b84b9a51cb3ee1291d7d8c5bb073"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_08_fm27_me_kinematics_tactics_roles_deep/out/role_registry_analysis.json",
+      "origin": "wave4/w4_08_fm27_me_kinematics_tactics_roles_deep/out/role_registry_analysis.json",
+      "bytes": 8794,
+      "sha256": "e3cda95046a5f7f35c729fe3510b17df495a4d0285e3709dd99325a6cc9f0ded"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_08_fm27_me_kinematics_tactics_roles_deep/out/tactics_findings.json",
+      "origin": "wave4/w4_08_fm27_me_kinematics_tactics_roles_deep/out/tactics_findings.json",
+      "bytes": 9975,
+      "sha256": "493ec0960d0dd55b7d412cc41e3cb56da5e6654dc6b995695f06e07377b84ed9"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_10_fm27_training_condition_sharpness_jadedness/accumulator_dynamics.json",
+      "origin": "wave4/w4_10_fm27_training_condition_sharpness_jadedness/accumulator_dynamics.json",
+      "bytes": 40420,
+      "sha256": "5c90a04807dbeb3dec5666a25eb29ee0f990fa8a3ca08567c010618126e12b64"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_10_fm27_training_condition_sharpness_jadedness/accumulator_funcs.json",
+      "origin": "wave4/w4_10_fm27_training_condition_sharpness_jadedness/accumulator_funcs.json",
+      "bytes": 123822,
+      "sha256": "77a4ab38ea0bd80bc250aad26ddf6a574e2de386998065506b53487790063f3b"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_10_fm27_training_condition_sharpness_jadedness/snapshot_stats.json",
+      "origin": "wave4/w4_10_fm27_training_condition_sharpness_jadedness/snapshot_stats.json",
+      "bytes": 35571,
+      "sha256": "98f28ece5ff1b46c44622b246f974ca37eeceeb000289ecd959e172695048e76"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_11_w3_a1_a6_closure_and_audit/a1_evidence_status.json",
+      "origin": "wave4/w4_11_w3_a1_a6_closure_and_audit/a1_evidence_status.json",
+      "bytes": 643,
+      "sha256": "20b1b11fa554eec8c03c217e5a9e8660b03062313b3be825db103a118b7c2013"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_12_fm24_fm27_db_live_schema_master_bridge/fm24_fm27_master_schema.json",
+      "origin": "wave4/w4_12_fm24_fm27_db_live_schema_master_bridge/fm24_fm27_master_schema.json",
+      "bytes": 5548,
+      "sha256": "6550a17d82951a6322473862f344d31ea6fccb2ae1c67d6daa03aae0af4ac589"
+    },
+    {
+      "path": "reports/dynamic/wave4/w4_14_fm_unified_sdk_and_truth_registry/truth_registry.json",
+      "origin": "wave4/w4_14_fm_unified_sdk_and_truth_registry/truth_registry.json",
+      "bytes": 4515,
+      "sha256": "4f1c54444b50d740b082c9a5d6c06ef5d6e6e872ac7b3541875589f4eeb796c4"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_03_fm27_me_shooting_xg_gk_duels/out/evidence.json",
+      "origin": "wave5/w5_03_fm27_me_shooting_xg_gk_duels/out/evidence.json",
+      "bytes": 47393,
+      "sha256": "6112c8483ba47020b748dd1021e96efbcd86ed98aa1d6d62fdcff49b61ba0775"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_03_fm27_me_shooting_xg_gk_duels/out/opaque_model_fields.json",
+      "origin": "wave5/w5_03_fm27_me_shooting_xg_gk_duels/out/opaque_model_fields.json",
+      "bytes": 16144,
+      "sha256": "fe636b995b1f4f4dac0d068f9aed8a9fdc545d3654a0c0faa7a6a99363dd0c26"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_04_fm27_competition_euro_coeff_workpermit/out/anchors.json",
+      "origin": "wave5/w5_04_fm27_competition_euro_coeff_workpermit/out/anchors.json",
+      "bytes": 34169,
+      "sha256": "4ae151ac3a73c8b2648b94826030218899f7fd77d323f27523eec1bf5994607e"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_04_fm27_competition_euro_coeff_workpermit/out/instruction_evidence.json",
+      "origin": "wave5/w5_04_fm27_competition_euro_coeff_workpermit/out/instruction_evidence.json",
+      "bytes": 13934,
+      "sha256": "b9414759ebc5d60d72a05977b9b6915e80253b77844262b9f255d05efd020682"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_07_fm27_ppm_64_me_consumers/out/coverage.json",
+      "origin": "wave5/w5_07_fm27_ppm_64_me_consumers/out/coverage.json",
+      "bytes": 54051,
+      "sha256": "f7f6d90ab9f8dc9fcf6693a148e88f0c8ae3ab4cfc209623aeed3b456cda29f4"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_07_fm27_ppm_64_me_consumers/out/gates.json",
+      "origin": "wave5/w5_07_fm27_ppm_64_me_consumers/out/gates.json",
+      "bytes": 21049,
+      "sha256": "0d01311af6cdeeb4686fb33df4b4f640346ac126cd94776d6821c84f6ec41705"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_07_fm27_ppm_64_me_consumers/ppm_64_consumer_catalog.json",
+      "origin": "wave5/w5_07_fm27_ppm_64_me_consumers/ppm_64_consumer_catalog.json",
+      "bytes": 57191,
+      "sha256": "8ddc40ec8b8fa8780898a887a8a23580ddba47d2ce63cc3de7e408b5b8c54c4b"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/endpoint_deltas.json",
+      "origin": "wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/endpoint_deltas.json",
+      "bytes": 39919,
+      "sha256": "124ed8023d39bcf51a60679189bf405ccd74a8d0d8133e104927e4989921b9b5"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/name_refs.json",
+      "origin": "wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/name_refs.json",
+      "bytes": 291,
+      "sha256": "b228a2a18669d55a174ec949b7d48489515a0d86abdde22c4a6661a0ee3cb7de"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/promise_reasons.json",
+      "origin": "wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/promise_reasons.json",
+      "bytes": 21450,
+      "sha256": "3e515ce3db284d73160174521b83a9e2a173615d5e7368760d49a2bc2882c3b4"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/rule_tables.json",
+      "origin": "wave5/w5_08_fm27_teamtalk_promises_morale_cohesion/out/rule_tables.json",
+      "bytes": 2670,
+      "sha256": "79477d813fd87ce1961a2bf21cda352b3d45adf86fd30dbadd7d1c1cfff091de"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_09_fm27_transfer_negotiation_ai_ffp/out/candidates.json",
+      "origin": "wave5/w5_09_fm27_transfer_negotiation_ai_ffp/out/candidates.json",
+      "bytes": 250233,
+      "sha256": "a2da40d937f4c67ee61056ebc3b8eeb70b42cfac6282b5bd4b6cb6839217d5b4"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_09_fm27_transfer_negotiation_ai_ffp/out/rules.json",
+      "origin": "wave5/w5_09_fm27_transfer_negotiation_ai_ffp/out/rules.json",
+      "bytes": 196861,
+      "sha256": "1c6b44beb92eaec1a142c7c3d095442803028439f662bbcffb77c4769059999f"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff/out/code_candidates.json",
+      "origin": "wave5/w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff/out/code_candidates.json",
+      "bytes": 96872,
+      "sha256": "cb677aff8d16cbed884402d270ade7852c1461a5238e2e518edeb34ed995cc79"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff/out/constant_candidates.json",
+      "origin": "wave5/w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff/out/constant_candidates.json",
+      "bytes": 57174,
+      "sha256": "eec6bd854816f3aff2e6e5c6a732751b4ff0111c59583ce2b89935b99250181e"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff/out/evidence.json",
+      "origin": "wave5/w5_10_fm24_vs_fm27_me_shooting_gk_tactics_diff/out/evidence.json",
+      "bytes": 27860,
+      "sha256": "bb138346520362ef97f3b9bf645a27a6732567c52a6427c84cc98988c7b1bc02"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_11_fm24_vs_fm27_valuation_newgen_injuries_diff/out/evidence.json",
+      "origin": "wave5/w5_11_fm24_vs_fm27_valuation_newgen_injuries_diff/out/evidence.json",
+      "bytes": 86187,
+      "sha256": "8bacc7dd4d00e87598b54c742613058694f1a794a251cce6c65b34c38052d453"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_12_fm24_fm27_db_8tables_4cc_master_bridge/fm24_fm27_8tables_bridge.json",
+      "origin": "wave5/w5_12_fm24_fm27_db_8tables_4cc_master_bridge/fm24_fm27_8tables_bridge.json",
+      "bytes": 18235,
+      "sha256": "ab71f3c60104691a0377e769835cfded14ae5e7afe528e48edd39e1bb1f7518e"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_13_fm27_fm24_rtti_vtable_me_hotpath_atlas/out/rtti_vtable_atlas_fm27_fm24.json",
+      "origin": "wave5/w5_13_fm27_fm24_rtti_vtable_me_hotpath_atlas/out/rtti_vtable_atlas_fm27_fm24.json",
+      "bytes": 66863,
+      "sha256": "ca5b2866d6e43fdf21c0896409a42dcc7c24a0960a76ae0dff68804aef0b7868"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_13_fm27_fm24_rtti_vtable_me_hotpath_atlas/rtti_vtable_atlas_fm27_fm24.json",
+      "origin": "wave5/w5_13_fm27_fm24_rtti_vtable_me_hotpath_atlas/rtti_vtable_atlas_fm27_fm24.json",
+      "bytes": 66863,
+      "sha256": "ca5b2866d6e43fdf21c0896409a42dcc7c24a0960a76ae0dff68804aef0b7868"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_14_fm27_live_snapshots_deep_anomalies_and_aging/archaeology.json",
+      "origin": "wave5/w5_14_fm27_live_snapshots_deep_anomalies_and_aging/archaeology.json",
+      "bytes": 111366,
+      "sha256": "b695095ff08d90f72f5dc40c9ee5df463e49eaecc17647c67302869b2bf48c31"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_14_fm27_live_snapshots_deep_anomalies_and_aging/out/heatmap_w2_46d.csv",
+      "origin": "wave5/w5_14_fm27_live_snapshots_deep_anomalies_and_aging/out/heatmap_w2_46d.csv",
+      "bytes": 63940,
+      "sha256": "3e4edc1b6bae0f1b885e30006e9f0889710ce5bd97c32cfc8069a9adf164d3bb"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_14_fm27_live_snapshots_deep_anomalies_and_aging/out/heatmap_w4_33d.csv",
+      "origin": "wave5/w5_14_fm27_live_snapshots_deep_anomalies_and_aging/out/heatmap_w4_33d.csv",
+      "bytes": 63735,
+      "sha256": "5eb1b8e9d8e59c893c98c3d1bf6a78a2b868c44ca51e242447db9ba809cf1b0a"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_15_fm27_clubs_staff_binary_archaeology/archaeology.json",
+      "origin": "wave5/w5_15_fm27_clubs_staff_binary_archaeology/archaeology.json",
+      "bytes": 26538,
+      "sha256": "bb5cd89508f8c81e9c35a5d3b19edbf4fce8aaf16005a946b1aabc94136fa3f6"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/club_slots.csv",
+      "origin": "wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/club_slots.csv",
+      "bytes": 2798,
+      "sha256": "f578c1f9592b3901db3e9d6b9e04a0c7b76eef7dc24e0054ef16e0a1cc95fca2"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/heatmap_w2_46d_clubs.csv",
+      "origin": "wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/heatmap_w2_46d_clubs.csv",
+      "bytes": 19753,
+      "sha256": "57f355511f13ad3dd345922b37d599feb7e31cd72cd146dc70b89707cc7e8288"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/heatmap_w4_33d_clubs.csv",
+      "origin": "wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/heatmap_w4_33d_clubs.csv",
+      "bytes": 19718,
+      "sha256": "cb0c8bbbf90c4d9456bedbf4a36b870970e3b9c967c771eeedd2ac92c106d7be"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/staff_byte_profile.csv",
+      "origin": "wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/staff_byte_profile.csv",
+      "bytes": 1684,
+      "sha256": "adae141de13cc20841df7a1b94fde49b7564e409e9ef084d5ab5d537f53c5c18"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/team_proxy_strata.csv",
+      "origin": "wave5/w5_15_fm27_clubs_staff_binary_archaeology/out/team_proxy_strata.csv",
+      "bytes": 245,
+      "sha256": "8a64ec3a931363c769f17abf5a82f23d9df23d8b8d7d94113db2c47c35d9685d"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_16_fm24_fm27_prng_constants_and_strings_diff/fm24_fm27_module_census.json",
+      "origin": "wave5/w5_16_fm24_fm27_prng_constants_and_strings_diff/fm24_fm27_module_census.json",
+      "bytes": 55024,
+      "sha256": "05728a986bc812361880725157f6dc4f2555f11e8a7ea57a6e57ced5534cfc2c"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_18_fm27_valuation_0x166e970_static_and_3snap_closure/fit_metrics.json",
+      "origin": "wave5/w5_18_fm27_valuation_0x166e970_static_and_3snap_closure/fit_metrics.json",
+      "bytes": 22236,
+      "sha256": "9062c76157ac20b42793149d48e9126a2ee382b92e55ed638e55295ae11a9f6b"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_21_fm27_fm24_db_enums_and_constants_catalog/fm27_fm24_enums_catalog.json",
+      "origin": "wave5/w5_21_fm27_fm24_db_enums_and_constants_catalog/fm27_fm24_enums_catalog.json",
+      "bytes": 199424,
+      "sha256": "9f206b10564010e4cd434babe6a022d9883db01c86efaeefc9f2b6786c1adac8"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_25_fm27_valuation_helpers_deep_closure/fit_metrics.json",
+      "origin": "wave5/w5_25_fm27_valuation_helpers_deep_closure/fit_metrics.json",
+      "bytes": 4119,
+      "sha256": "0295cfa2619d8dff3a29b043b90baa6262819e90602633e24e9aa067427087b9"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_28_fm27_fm24_loan_and_affiliate_club_ai_engine/anchors_fm24.json",
+      "origin": "wave5/w5_28_fm27_fm24_loan_and_affiliate_club_ai_engine/anchors_fm24.json",
+      "bytes": 122474,
+      "sha256": "9023a9e35fd855be6e2cbe1f9ae5a30c724a3618cbd71b0623aef2c7db5656c7"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_28_fm27_fm24_loan_and_affiliate_club_ai_engine/anchors_fm27.json",
+      "origin": "wave5/w5_28_fm27_fm24_loan_and_affiliate_club_ai_engine/anchors_fm27.json",
+      "bytes": 97043,
+      "sha256": "34c9fd605489f328fb29bbf612aad1e2d49f82d602395a6c4f75e38b49d8bbfc"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_30_fm24_valuation_engine_static_closure_vs_fm27/fit_metrics.json",
+      "origin": "wave5/w5_30_fm24_valuation_engine_static_closure_vs_fm27/fit_metrics.json",
+      "bytes": 1725,
+      "sha256": "7a8f1a6901d4539f782ccc0a5952fd5fdc48e490b1914a2bb384aede0478388e"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_31_fm27_fm24_mentoring_dynamics_personality_evolution/evidence.json",
+      "origin": "wave5/w5_31_fm27_fm24_mentoring_dynamics_personality_evolution/evidence.json",
+      "bytes": 96430,
+      "sha256": "b7002e3a2ba65b97ac4cf55d49e251ee5506406a911017d9c77c3e57de30159e"
+    },
+    {
+      "path": "reports/dynamic/wave5/w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema/serialization_schema_fm27_fm24.json",
+      "origin": "wave5/w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema/serialization_schema_fm27_fm24.json",
+      "bytes": 14681,
+      "sha256": "54f6c3a77bbcb05678e63ceeaaeacfdaa51de4ed93385853c14a67a88f82ea4a"
+    }
+  ]
+}

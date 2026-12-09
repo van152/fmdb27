@@ -1,0 +1,664 @@
+{
+  "all_pass": true,
+  "scope": "采样、差分、静态指令与局部模型；完整经济决策仍待验证",
+  "goal_complete": false,
+  "checks": {
+    "PE build size and base": true,
+    "squad multiplier": true,
+    "squad demand synthetic hits 0": true,
+    "squad demand synthetic hits 1": true,
+    "squad demand synthetic hits 2": true,
+    "squad demand synthetic hits 3": true,
+    "squad demand synthetic hits 4": true,
+    "squad demand synthetic hits 5": true,
+    "squad demand synthetic hits 6": true,
+    "squad demand synthetic hits 7": true,
+    "squad demand synthetic hits 8": true,
+    "squad demand synthetic hits 9": true,
+    "squad demand synthetic hits 10": true,
+    "squad demand synthetic hits 11": true,
+    "instruction 0xdbb7d0": true,
+    "instruction 0x1ad85b7": true,
+    "instruction 0x1ad85c9": true,
+    "instruction 0x1ad85e0": true,
+    "instruction 0xdbe281": true,
+    "instruction 0xdbe28a": true,
+    "instruction 0x24137c0": true,
+    "instruction 0x24137c4": true,
+    "instruction 0x24137c8": true,
+    "instruction 0x24137d5": true,
+    "instruction 0x2413885": true,
+    "instruction 0x241388b": true,
+    "instruction 0x241388e": true,
+    "instruction 0x2413cc2": true,
+    "instruction 0x2413cc5": true,
+    "instruction 0x2413cd1": true,
+    "instruction 0x2413cd9": true,
+    "instruction 0x2413cdf": true,
+    "instruction 0x2413ddb": true,
+    "instruction 0x1407fbb": true,
+    "instruction 0x3e2aa38": true,
+    "instruction 0x3e2aa66": true,
+    "instruction 0x3e2aa91": true,
+    "instruction 0x3e2aa9e": true,
+    "instruction 0x3e2aaa9": true,
+    "instruction 0x3e2aab4": true,
+    "instruction 0x3e2aabb": true,
+    "instruction 0x3e2aacc": true,
+    "instruction 0x3e2aad0": true,
+    "instruction 0x3e2aad3": true,
+    "instruction 0x3e2aade": true,
+    "instruction 0x3e2aae1": true,
+    "instruction 0x3e2aae7": true,
+    "instruction 0x3e2ad14": true,
+    "instruction 0x3e2ad3e": true,
+    "instruction 0x3e2907a": true,
+    "instruction 0x3e29081": true,
+    "instruction 0x3e29088": true,
+    "instruction 0x3e10e12": true,
+    "instruction 0x3e10e19": true,
+    "instruction 0x3e0e5d9": true,
+    "instruction 0x254147d": true,
+    "instruction 0x254181f": true,
+    "instruction 0x2541a29": true,
+    "instruction 0x2541a40": true,
+    "instruction 0x2541a45": true,
+    "instruction 0xed249c": true,
+    "instruction 0x254209b": true,
+    "instruction 0x25420a5": true,
+    "instruction 0x254212d": true,
+    "instruction 0x254213c": true,
+    "instruction 0x254213f": true,
+    "instruction 0x2542143": true,
+    "instruction 0x2542169": true,
+    "instruction 0x2542221": true,
+    "instruction 0x25422d6": true,
+    "instruction 0x2572204": true,
+    "RTTI PLAYER_HAS_SET_ASKING_PRICE_WHICH_REFLECTS_RELEASE_CLAUSE_RULE": true,
+    "RTTI PLAYER_HAS_PROPOSED_ASKING_PRICE_WHICH_REFLECTS_RELEASE_CLAUSE_RULE": true,
+    "RTTI PLAYER_AGENT_DEMANDS_EFFECTED_BY_PREVIOUS_ENQUEIRES_RULE": true,
+    "RTTI CLUB_ALLOW_TRANSFER_BUDGET_RULE": true,
+    "RTTI CLUB_SQUAD_NEEDS_STRENGTHENING_RULE": true,
+    "squad helper mask arguments": true,
+    "float multiplier bytes": true,
+    "manager dispatch slot": true,
+    "release kind mask": true,
+    "release rule synthetic strict boundary": true,
+    "previous enquiry outcomes all bytes": true,
+    "wage threshold branch and cap synthetic": true,
+    "snap_t0 -> snap_t_hook10 coverage": true,
+    "snap_t0 -> snap_t_hook10 classification totals": true,
+    "snap_t_hook10 -> snap_t_d243 coverage": true,
+    "snap_t_hook10 -> snap_t_d243 classification totals": true,
+    "snap_t0 -> snap_t_d243 coverage": true,
+    "snap_t0 -> snap_t_d243 classification totals": true,
+    "all independently decoded CSV cells agree": true,
+    "hook file accounting": true
+  },
+  "passed": 91,
+  "checks_total": 91,
+  "pass_rate": 1.0,
+  "snapshots": {
+    "snap_t0": {
+      "date": "2026-07-29",
+      "full_contracts": 11204,
+      "loan_ptr_nonzero": 856,
+      "loan_vtable_confirmed": 0,
+      "contract_ptr_nonzero": 11227,
+      "resolved_club": 0,
+      "team_nonzero": 11227,
+      "ask_set": 0,
+      "coach": 38,
+      "coach_contract_candidate": 23,
+      "uid_mirror_equal": 13344,
+      "nonempty_vectors": 10008,
+      "nonempty_payload_readable": 0,
+      "players": 13362,
+      "clubs": 5000,
+      "manifest_uid_values": 2
+    },
+    "snap_t_hook10": {
+      "date": "2026-08-14",
+      "full_contracts": 11233,
+      "loan_ptr_nonzero": 863,
+      "loan_vtable_confirmed": 0,
+      "contract_ptr_nonzero": 11256,
+      "resolved_club": 0,
+      "team_nonzero": 11256,
+      "ask_set": 0,
+      "coach": 37,
+      "coach_contract_candidate": 23,
+      "uid_mirror_equal": 13343,
+      "nonempty_vectors": 10047,
+      "nonempty_payload_readable": 0,
+      "players": 13361,
+      "clubs": 5000,
+      "manifest_uid_values": 2
+    },
+    "snap_t_d243": {
+      "date": "2026-08-31",
+      "full_contracts": 11238,
+      "loan_ptr_nonzero": 869,
+      "loan_vtable_confirmed": 0,
+      "contract_ptr_nonzero": 11261,
+      "resolved_club": 0,
+      "team_nonzero": 11261,
+      "ask_set": 0,
+      "coach": 36,
+      "coach_contract_candidate": 23,
+      "uid_mirror_equal": 13342,
+      "nonempty_vectors": 10080,
+      "nonempty_payload_readable": 0,
+      "players": 13360,
+      "clubs": 5000,
+      "manifest_uid_values": 2
+    }
+  },
+  "intervals": {
+    "snap_t0 -> snap_t_hook10": {
+      "matched": 13361,
+      "relocated": 0,
+      "rows": 6167,
+      "left_only": 1,
+      "right_only": 0,
+      "identity_conflicts": 0,
+      "field_differences": {
+        "value": 6138,
+        "contract": 187,
+        "wage": 183,
+        "expiry": 189,
+        "start": 187,
+        "vector": 207,
+        "team": 85,
+        "ref10": 52,
+        "ref18": 52,
+        "loan": 9
+      },
+      "classes": {
+        "other_field_change": 5943,
+        "same_team_extension_candidate": 124,
+        "permanent_transfer_candidate": 23,
+        "free_agent_signing_candidate": 29,
+        "loan_start_candidate": 8,
+        "team_or_contract_affiliation_change": 24,
+        "loan_end_candidate": 1,
+        "contract_replacement": 15
+      },
+      "extension_stats": {
+        "candidates": 124,
+        "positive_base_wage_n": 124,
+        "pct_min_median_max": [
+          -35.81765557163531,
+          37.50824931548374,
+          528.6954365079365
+        ],
+        "days_left_at_left_endpoint_min_median_max": [
+          155,
+          336.0,
+          1067
+        ],
+        "up_flat_down": [
+          90,
+          8,
+          26
+        ],
+        "old_wage_times_1_1_exact": 0,
+        "old_wage_times_1_1_mae": 6242.669354838709
+      },
+      "paired_wage_changes": 154
+    },
+    "snap_t_hook10 -> snap_t_d243": {
+      "matched": 13360,
+      "relocated": 0,
+      "rows": 6120,
+      "left_only": 1,
+      "right_only": 0,
+      "identity_conflicts": 0,
+      "field_differences": {
+        "value": 6098,
+        "team": 48,
+        "contract": 82,
+        "expiry": 80,
+        "start": 82,
+        "ref10": 22,
+        "ref18": 22,
+        "vector": 94,
+        "wage": 78,
+        "loan": 8
+      },
+      "classes": {
+        "other_field_change": 6008,
+        "permanent_transfer_candidate": 14,
+        "same_team_extension_candidate": 36,
+        "free_agent_signing_candidate": 5,
+        "team_or_contract_affiliation_change": 21,
+        "loan_start_candidate": 7,
+        "loan_end_candidate": 1,
+        "contract_replacement": 28
+      },
+      "extension_stats": {
+        "candidates": 36,
+        "positive_base_wage_n": 36,
+        "pct_min_median_max": [
+          -53.69349503858876,
+          56.36582201284376,
+          669.0857142857143
+        ],
+        "days_left_at_left_endpoint_min_median_max": [
+          170,
+          396.5,
+          1051
+        ],
+        "up_flat_down": [
+          28,
+          5,
+          3
+        ],
+        "old_wage_times_1_1_exact": 0,
+        "old_wage_times_1_1_mae": 9518.25
+      },
+      "paired_wage_changes": 73
+    },
+    "snap_t0 -> snap_t_d243": {
+      "matched": 13360,
+      "relocated": 0,
+      "rows": 6970,
+      "left_only": 2,
+      "right_only": 0,
+      "identity_conflicts": 0,
+      "field_differences": {
+        "value": 6933,
+        "team": 133,
+        "contract": 269,
+        "expiry": 269,
+        "start": 269,
+        "ref10": 74,
+        "ref18": 74,
+        "vector": 301,
+        "wage": 261,
+        "loan": 17
+      },
+      "classes": {
+        "other_field_change": 6634,
+        "permanent_transfer_candidate": 37,
+        "same_team_extension_candidate": 160,
+        "free_agent_signing_candidate": 34,
+        "loan_start_candidate": 15,
+        "team_or_contract_affiliation_change": 45,
+        "loan_end_candidate": 2,
+        "contract_replacement": 43
+      },
+      "extension_stats": {
+        "candidates": 160,
+        "positive_base_wage_n": 160,
+        "pct_min_median_max": [
+          -53.69349503858876,
+          39.916744054068,
+          669.0857142857143
+        ],
+        "days_left_at_left_endpoint_min_median_max": [
+          155,
+          336.0,
+          1067
+        ],
+        "up_flat_down": [
+          118,
+          13,
+          29
+        ],
+        "old_wage_times_1_1_exact": 0,
+        "old_wage_times_1_1_mae": 6979.675
+      },
+      "paired_wage_changes": 227
+    }
+  },
+  "csv_cells": {
+    "compared": 231084,
+    "errors": 0,
+    "agreement": 1.0
+  },
+  "hook_counts": {
+    "val_0x1605D50": 0,
+    "upd_0x1407F20": 0
+  },
+  "missing_named_milestones": [
+    "snap_t_jan",
+    "snap_t_feb",
+    "snap_t_apr"
+  ],
+  "findings": [
+    {
+      "grade": "[L4-真机动态实锤]",
+      "finding": "逐人按对象内人物标识配对，变化量及分母见 intervals。"
+    },
+    {
+      "grade": "[L3-静态反汇编确认]",
+      "finding": "要价规则筛选条款并与通过条件的最小有符号金额比较。1.1f 用于工资写入后的条款阈值。"
+    },
+    {
+      "grade": "[待进一步动态验证]",
+      "finding": "缺少逐笔成交价、报价响应、经纪人回合和招募目标决策标签。"
+    }
+  ],
+  "native_bid_prediction_error": null,
+  "confirmed_transfer_fee_samples": 0,
+  "static": {
+    "grade": "[L3-静态反汇编确认]",
+    "instructions": {
+      "0xdbb7d0": {
+        "raw": "e8 0b cd d1 00",
+        "instruction": "call 0x1ad84e0"
+      },
+      "0x1ad85b7": {
+        "raw": "e8 24 06 00 00",
+        "instruction": "call 0x1ad8be0"
+      },
+      "0x1ad85c9": {
+        "raw": "e8 82 ac 27 00",
+        "instruction": "call 0x1d53250"
+      },
+      "0x1ad85e0": {
+        "raw": "ff 50 70",
+        "instruction": "call qword ptr [rax + 0x70]"
+      },
+      "0xdbe281": {
+        "raw": "40 84 f6",
+        "instruction": "test sil, sil"
+      },
+      "0xdbe28a": {
+        "raw": "b0 01",
+        "instruction": "mov al, 1"
+      },
+      "0x24137c0": {
+        "raw": "48 63 4e 20",
+        "instruction": "movsxd rcx, dword ptr [rsi + 0x20]"
+      },
+      "0x24137c4": {
+        "raw": "48 0f af c8",
+        "instruction": "imul rcx, rax"
+      },
+      "0x24137c8": {
+        "raw": "48 81 f9 00 65 cd 1d",
+        "instruction": "cmp rcx, 0x1dcd6500"
+      },
+      "0x24137d5": {
+        "raw": "4c 0f 4c f1",
+        "instruction": "cmovl r14, rcx"
+      },
+      "0x2413885": {
+        "raw": "66 c7 42 04 ff ff",
+        "instruction": "mov word ptr [rdx + 4], 0xffff"
+      },
+      "0x241388b": {
+        "raw": "88 5a 06",
+        "instruction": "mov byte ptr [rdx + 6], bl"
+      },
+      "0x241388e": {
+        "raw": "c6 42 07 00",
+        "instruction": "mov byte ptr [rdx + 7], 0"
+      },
+      "0x2413cc2": {
+        "raw": "89 51 20",
+        "instruction": "mov dword ptr [rcx + 0x20], edx"
+      },
+      "0x2413cc5": {
+        "raw": "e8 d6 f9 ff ff",
+        "instruction": "call 0x24136a0"
+      },
+      "0x2413cd1": {
+        "raw": "f3 0f 59 05 27 97 84 02",
+        "instruction": "mulss xmm0, dword ptr [rip + 0x2849727]"
+      },
+      "0x2413cd9": {
+        "raw": "f3 0f 2c f8",
+        "instruction": "cvttss2si edi, xmm0"
+      },
+      "0x2413cdf": {
+        "raw": "0f 44 f8",
+        "instruction": "cmove edi, eax"
+      },
+      "0x2413ddb": {
+        "raw": "39 39",
+        "instruction": "cmp dword ptr [rcx], edi"
+      },
+      "0x1407fbb": {
+        "raw": "89 81 34 02 00 00",
+        "instruction": "mov dword ptr [rcx + 0x234], eax"
+      },
+      "0x3e2aa38": {
+        "raw": "8b 9f 38 02 00 00",
+        "instruction": "mov ebx, dword ptr [rdi + 0x238]"
+      },
+      "0x3e2aa66": {
+        "raw": "bd 01 00 07 88",
+        "instruction": "mov ebp, 0x88070001"
+      },
+      "0x3e2aa91": {
+        "raw": "48 c1 f8 03",
+        "instruction": "sar rax, 3"
+      },
+      "0x3e2aa9e": {
+        "raw": "41 0f b6 54 3c 06",
+        "instruction": "movzx edx, byte ptr [r12 + rdi + 6]"
+      },
+      "0x3e2aaa9": {
+        "raw": "0f a3 d5",
+        "instruction": "bt ebp, edx"
+      },
+      "0x3e2aab4": {
+        "raw": "e8 e7 9a 5f fe",
+        "instruction": "call 0x24245a0"
+      },
+      "0x3e2aabb": {
+        "raw": "75 c6",
+        "instruction": "jne 0x3e2aa83"
+      },
+      "0x3e2aacc": {
+        "raw": "7c b2",
+        "instruction": "jl 0x3e2aa80"
+      },
+      "0x3e2aad0": {
+        "raw": "8d 42 c9",
+        "instruction": "lea eax, [rdx - 0x37]"
+      },
+      "0x3e2aad3": {
+        "raw": "3c 02",
+        "instruction": "cmp al, 2"
+      },
+      "0x3e2aade": {
+        "raw": "41 3b 1e",
+        "instruction": "cmp ebx, dword ptr [r14]"
+      },
+      "0x3e2aae1": {
+        "raw": "0f 9f c0",
+        "instruction": "setg al"
+      },
+      "0x3e2aae7": {
+        "raw": "40 28 c5",
+        "instruction": "sub bpl, al"
+      },
+      "0x3e2ad14": {
+        "raw": "e8 87 98 5f fe",
+        "instruction": "call 0x24245a0"
+      },
+      "0x3e2ad3e": {
+        "raw": "41 3b 3e",
+        "instruction": "cmp edi, dword ptr [r14]"
+      },
+      "0x3e2907a": {
+        "raw": "0f b6 80 ee 01 00 00",
+        "instruction": "movzx eax, byte ptr [rax + 0x1ee]"
+      },
+      "0x3e29081": {
+        "raw": "24 1c",
+        "instruction": "and al, 0x1c"
+      },
+      "0x3e29088": {
+        "raw": "40 80 df 00",
+        "instruction": "sbb dil, 0"
+      },
+      "0x3e10e12": {
+        "raw": "83 b8 9c 00 00 00 00",
+        "instruction": "cmp dword ptr [rax + 0x9c], 0"
+      },
+      "0x3e10e19": {
+        "raw": "0f 8e cc 00 00 00",
+        "instruction": "jle 0x3e10eeb"
+      },
+      "0x3e0e5d9": {
+        "raw": "e8 72 2e 73 fe",
+        "instruction": "call 0x2541450"
+      },
+      "0x254147d": {
+        "raw": "48 8b 41 18",
+        "instruction": "mov rax, qword ptr [rcx + 0x18]"
+      },
+      "0x254181f": {
+        "raw": "e8 0c 04 00 00",
+        "instruction": "call 0x2541c30"
+      },
+      "0x2541a29": {
+        "raw": "39 c8",
+        "instruction": "cmp eax, ecx"
+      },
+      "0x2541a40": {
+        "raw": "b8 7c 00 00 00",
+        "instruction": "mov eax, 0x7c"
+      },
+      "0x2541a45": {
+        "raw": "41 0f 47 c6",
+        "instruction": "cmova eax, r14d"
+      },
+      "0xed249c": {
+        "raw": "80 7f 48 01",
+        "instruction": "cmp byte ptr [rdi + 0x48], 1"
+      },
+      "0x254209b": {
+        "raw": "8b 91 18 01 00 00",
+        "instruction": "mov edx, dword ptr [rcx + 0x118]"
+      },
+      "0x25420a5": {
+        "raw": "85 b9 60 01 00 00",
+        "instruction": "test dword ptr [rcx + 0x160], edi"
+      },
+      "0x254212d": {
+        "raw": "8b 89 e8 03 00 00",
+        "instruction": "mov ecx, dword ptr [rcx + 0x3e8]"
+      },
+      "0x254213c": {
+        "raw": "8d 0c 00",
+        "instruction": "lea ecx, [rax + rax]"
+      },
+      "0x254213f": {
+        "raw": "48 83 f8 03",
+        "instruction": "cmp rax, 3"
+      },
+      "0x2542143": {
+        "raw": "80 d1 ff",
+        "instruction": "adc cl, 0xff"
+      },
+      "0x2542169": {
+        "raw": "f3 0f 59 05 5f 73 71 02",
+        "instruction": "mulss xmm0, dword ptr [rip + 0x271735f]"
+      },
+      "0x2542221": {
+        "raw": "2a 45 e7",
+        "instruction": "sub al, byte ptr [rbp - 0x19]"
+      },
+      "0x25422d6": {
+        "raw": "e8 a5 fe 02 00",
+        "instruction": "call 0x2572180"
+      },
+      "0x2572204": {
+        "raw": "fe 00",
+        "instruction": "inc byte ptr [rax]"
+      }
+    },
+    "rtti": {
+      "PLAYER_HAS_SET_ASKING_PRICE_WHICH_REFLECTS_RELEASE_CLAUSE_RULE": {
+        "descriptor": "0x582f240",
+        "locator": "0x4e7e080",
+        "vtable": "0x4e7e068",
+        "function": "0x3e2a920"
+      },
+      "PLAYER_HAS_PROPOSED_ASKING_PRICE_WHICH_REFLECTS_RELEASE_CLAUSE_RULE": {
+        "descriptor": "0x582f2f0",
+        "locator": "0x4e7e150",
+        "vtable": "0x4e7e138",
+        "function": "0x3e2ab20"
+      },
+      "PLAYER_AGENT_DEMANDS_EFFECTED_BY_PREVIOUS_ENQUEIRES_RULE": {
+        "descriptor": "0x582ea90",
+        "locator": "0x4e7d400",
+        "vtable": "0x4e7d3e8",
+        "function": "0x3e28f70"
+      },
+      "CLUB_ALLOW_TRANSFER_BUDGET_RULE": {
+        "descriptor": "0x5829960",
+        "locator": "0x4e73bd0",
+        "vtable": "0x4e73bb8",
+        "function": "0x3e10df0"
+      },
+      "CLUB_SQUAD_NEEDS_STRENGTHENING_RULE": {
+        "descriptor": "0x5828ed0",
+        "locator": "0x4e72640",
+        "vtable": "0x4e72628",
+        "function": "0x3e0e590"
+      }
+    },
+    "squad_masks": [
+      1,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384
+    ]
+  },
+  "input_sha256": {
+    "snap_t0": {
+      "clubs_sample.bin": "e44d542f595f7e6e83bbd9141833b8022bb62259e46e5f4f1f7466da1f4b304c",
+      "clubs_sample.json": "b3492d1f09f2f435672a192d193d22433dc795c52964be7803d17058de977322",
+      "meta.json": "f3051bfeb6cef827020389845c91c089b1a3270db1406cabb8481d9686a227c5",
+      "players_sample.bin": "5729ffd14d9a449d1ef8ecf94918404b0edba64bc22da066f62e7a23c90699c0",
+      "players_sample.json": "2ad96917ba0d3f730310d5e07423e45f87704d1465cc5adb837bed97ed4786f7",
+      "pools_live.json": "a1c00e5436143e6e68e1dd0d9b8bac489a15a76f0eafbb0fabcd1a809d26d2e6",
+      "singleton_game_ui.bin": "92cab289bae3f0848beee7ea5cf95747b1ffb9ae1de2430ff2a0f3c47d9459b5",
+      "singleton_retirement_manager.bin": "3fc8578918df27cbc49072c8fbeef935d0aaf2110bc9accdc782e9f947807825",
+      "singleton_tactics_manager.bin": "429c4d7d37de61e21164d6dea8ad1a5e0f9f7546976e667773fc48630080c6cf",
+      "singleton_training_manager.bin": "23f17aaedeed3ecb370b55d1d78d336ad5d75b3dbe938819c2adcfa593a556cc"
+    },
+    "snap_t_hook10": {
+      "clubs_sample.bin": "2591978e7f5ce0307a67aaac2ed01dd1b9330349d5c40ee97868d2c377bb21b5",
+      "clubs_sample.json": "b3492d1f09f2f435672a192d193d22433dc795c52964be7803d17058de977322",
+      "meta.json": "ecff6ea544e8556fb830bdfd6a1b490e73b9e8b135c7bb10684efa696b709953",
+      "players_sample.bin": "598c15c6968243a168f2f899d7002c6ad49e64d7e31747fe3e0bd3277bfa4688",
+      "players_sample.json": "eef5c42034fb0f77cd9a75bf9b343d63dec852606ffb1411e1015e202f6becc4",
+      "pools_live.json": "8bc7c95ff6d13890891308ea1976864acc0e0fc8abc1089c0e65adf05338ad8e",
+      "singleton_game_ui.bin": "7908d1f02bf24a3ce558d7bd140ea13167445c30b1e638cc226fa53b87c3e8a6",
+      "singleton_retirement_manager.bin": "fa51c359f7cea5e449f32bd8f83e389831473e5976077b2cd03c2c860325cbe0",
+      "singleton_tactics_manager.bin": "3bb60fc4218358ab6a1a42198fb6e131a8f43d18dd103966c17b2dd1ff71b66e",
+      "singleton_training_manager.bin": "8526215754d19d9867d02bdde66adf0f48502aa44344883f623ede35dba57d03"
+    },
+    "snap_t_d243": {
+      "clubs_sample.bin": "44e39a0e58ca557b78bca9c8207a24e3a3c63d94137ff3273e084ad4519cae63",
+      "clubs_sample.json": "b3492d1f09f2f435672a192d193d22433dc795c52964be7803d17058de977322",
+      "meta.json": "8f41f3939b41ff8b7c579d0db5a356656d8ae6200b4a2dbed0b34ee55fc7d09d",
+      "players_sample.bin": "cee88acb1c2a5d801e053f630221dc7fd98f1eb7f20ae8fa1d3ad1b7d7da0825",
+      "players_sample.json": "38ac7201530d09d01c364ebf36555a592fed93b0e3396b8bbdec9ed8af5ec7d6",
+      "pools_live.json": "b74839c71ce59f9573cd84c25a6013e36f5d19b1ba8f2dd18590d64d2a4f65a5",
+      "singleton_game_ui.bin": "526c1911a69ab35d5b75506b86fc834dea1ad3aa99310d2cd5e2a1225f2a4c45",
+      "singleton_retirement_manager.bin": "2084c1684db4cbaa21b836c1c27337367da341c5a14beda0b367b454c4852c38",
+      "singleton_tactics_manager.bin": "2a011ce69e442135986a7f369ebf9b4bef0d32d0b8abd0e8da999ece51922f43",
+      "singleton_training_manager.bin": "d537bf55695da9db8277f7e1edfc41265aa3e5eb504738501f8f7194843bb5df"
+    }
+  }
+}

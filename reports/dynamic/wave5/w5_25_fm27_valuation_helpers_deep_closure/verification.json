@@ -1,0 +1,204 @@
+{
+ "all_pass": true,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": false,
+ "helpers_static_closed": true,
+ "exact_engine_note": "fail-closed for full native replay: per-league ladders @entry+0x1A8, 1648EC0 initial category, 11E28D0/1AFCAE0/1003950/199DDA0/199D730/125EF00/28076C0 semantics, Pattern-A context resolutions, ctx byte+0x16B/+0x150/+0x16A, player+0x110 pointee words, and Australian ctx object fields are live-context values absent from snapshots. Every instruction block of the 8 target functions is accounted in reimpl with these as named parameters.",
+ "samples": {
+  "players_snap_t_d243": 13360,
+  "ordinary_w4d243": 9803,
+  "sentinel300_w4d243": 1029,
+  "sentinel_neg1_w4d243": 66,
+  "zero_w4d243": 2462
+ },
+ "checks": [
+  {
+   "name": "function_bounds_8plus2",
+   "pass": true,
+   "detail": "110720=0x110720..0x110b0b; 16721F0=0x16721f0..0x1672f4e; 1685FB0=0x1685fb0..0x168628f; 1686290=0x1686290..0x168655f; 1686560=0x1686560..0x1686a4d; 1687620=0x1687620..0x16880b9; 16881D0=0x16881d0..0x1688511; 1688520=0x1688520..0x16889fa; 16A4460=0x16a4460..0x16a51a6; 16AA690=0x16aa690..0x16aa8c4",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "artifact_static_dumps",
+   "pass": true,
+   "detail": "static/*.asm files=10",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "rep_table_bytes",
+   "pass": true,
+   "detail": "@0x4E8A06C first=10 last=100000000 n=21",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "cat_table_1687620_bytes",
+   "pass": true,
+   "detail": "@0x4E8B6C4 (10, 9, 8, 7, 7, 7, 6, 6, 5, 4, 4, 4, 3, 2, 8, 7, 7, 7, 7, 7, 5, 1)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "jump_table_1686290",
+   "pass": true,
+   "detail": "@0x4E8B6AC (27, 0, 0, 27, 27, 28)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "tables_1688520_ABCD",
+   "pass": true,
+   "detail": "{'A': (1.0, 1.2000000476837158), 'B': (0.8999999761581421, 1.100000023841858), 'C': (1.100000023841858, 1.3000000715255737), 'D': (1.0499999523162842, 1.25)}",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "jump_table_16a4460_targets",
+   "pass": true,
+   "detail": "base=0x4e8be44 cases={759: '0x16a49d1', 765: '0x16a4a3c', 771: '0x16a4a68', 787: '0x16a4a35', 788: '0x16a4a43', 793: '0x16a49fb', 796: '0x16a4a14', 802: '0x16a49d1'}",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "float_stages_match_7helpers",
+   "pass": true,
+   "detail": "rederived=95 w518_inventory=95 16AA690_float_ops=0 unique_values=41",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "vtable_contract_slots",
+   "pass": true,
+   "detail": "+88->0x31e850 xor/ret; +D0->0x31e8b0 movzx eax, byte ptr [rcx + 0xc3]; +E8->0x241b150 incl [rcx+0x48]; +F8->0x31e8d0 eax, byte ptr [rcx + 0x54]; +120->0x31e920 eax, byte ptr [rcx + 0x57]",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "vtable_player_slots",
+   "pass": true,
+   "detail": "+348->0x16b2330 eax, byte ptr [rcx + 0x150]; +3D8->0x1660b40 eax, byte ptr [rcx + 0x15c] (=pos15[12])",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "subA_vt130_wrapper",
+   "pass": true,
+   "detail": "subA vt+0x130->0xfdec60 tail-to-0x245D3B0 (age-bytes-between-dates, see REPORT)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "league_id_census",
+   "pass": true,
+   "detail": "cmp [reg+0xC],imm hits: {'0x1FBC1': 152, '0x59B': 43, '0x77378F8F': 137} (16AA690 sites present)",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "reimpl_anchors",
+   "pass": true,
+   "detail": "1686290_fastpath_0.9=OK; 1686290_fastpath_0.45=OK; 1686290_below_target_unchanged=OK; normalize_date_add_gregorian_grid_bad=0/1080=OK; 1686560_sentinel2_70m_branch=OK; 1686560_days299_runs=OK; 1686560_days299_value=OK; 1686560_days587_unchanged_gt449=OK; 1686560_direct_sentinel1_unchanged=OK; 1686560_vtD0eq3_unchanged=OK; 16881d0_main_500=OK; 16881d0_clause_le_V_unchanged=OK; 1688520_r13FE_half=OK; 1688520_r13_2_r12_1.1=OK; 1688520_arg5_earlyexit=OK; 1688520_scan_earlyexit=OK; 1687620_vtF8raw2_cat9_1.1=OK; 1687620_direct0.7_sil3=OK; 1687620_b1_switch0.9=OK; 16a4460_lookup_gt24_earlyexit=OK; 16a4460_cat3_candidate41000=OK; 16a4460_cat2_candidate500_belowV=OK; 16a4460_jump_adj_cases=OK; 16aa690_defaults_minus1=OK; 16aa690_australia_happy_truncdiv2=OK; 16aa690_men_veto_flagclear=OK; 16aa690_men_flagset_pass=OK; 16aa690_nation_mismatch=OK; 16aa690_vt88eq5_veto=OK; 16721f0_global1_shortcut=OK",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "snapshots_count",
+   "pass": true,
+   "detail": "d243 n=13360 ordinary=9803 300M=1029 -1=66 zero=2462",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "w518_baseline_reproduced",
+   "pass": true,
+   "detail": "M0 R2=0.4630 MAE=4666068 MdAPE=0.7974 (W5-18 published R2=0.4630 MAE=4666068 MdAPE=0.7974)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M1_ladder_vs_static",
+   "pass": true,
+   "detail": "M1 R2=0.4800 MAE=4556331 MdAPE=0.8196 vs M0 R2=0.4630 MAE=4666068 MdAPE=0.7974",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M2_16721f0_helpers",
+   "pass": true,
+   "detail": "M2(+1686290+clause) R2=0.4939 MAE=4504494 MdAPE=0.7771",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M3_1686560",
+   "pass": true,
+   "detail": "M3(+1686560) R2=0.4939 MAE=4485198 MdAPE=0.7562",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M4_1687620",
+   "pass": true,
+   "detail": "M4(+1687620) R2=0.5129 MAE=4410028 MdAPE=0.7625",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M5_16881d0",
+   "pass": true,
+   "detail": "M5(+16881D0) R2=0.5781 MAE=4082709 MdAPE=0.7569",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M6_16a4460_r2_mae",
+   "pass": true,
+   "detail": "M6(+16A4460) R2=0.6524 MAE=3693337 MdAPE=0.8156; MdAPE regresses vs M5 (ladder-proxy overshoot, see REPORT)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "stage_M7_1688520_neutral_proxy",
+   "pass": true,
+   "detail": "M7(+1688520) R2=0.6524 MAE=3693337 MdAPE=0.8156 vs M6 R2=0.6524 MAE=3693337 MdAPE=0.8156; max|diff|=7 (only float32(V*1.0) rounding on large values; factor==1.0 under available proxies, ctx+0x16B/+0x150 unobserved)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "helper_16aa690_empirical_noop",
+   "pass": true,
+   "detail": "f_16aa690 defaults -1; Australian ctx ids unobservable in snapshot -> 0 contribution by construction",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "composed_M7_improves_vs_W518",
+   "pass": true,
+   "detail": "M7 R2=0.6524 MAE=3693337 MdAPE=0.8156 vs M0 R2=0.4630 MAE=4666068 MdAPE=0.7974: dR2=+0.1894 dMAE=-972731 dMdAPE=+0.0182",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "binary_fm27_baseline",
+   "pass": true,
+   "detail": "size=406938072 sha256=4781439443abfb4b...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "binary_fm24_baseline",
+   "pass": true,
+   "detail": "size=491339776 sha256=e1059eee82fa7832...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "artifact_REPORT.md",
+   "pass": true,
+   "detail": "size=29556",
+   "evidence": "[L3-静态反汇编确认]"
+  }
+ ],
+ "scope": "W5-25 FM27 8 valuation helpers (16721F0/1686290/1686560/1687620/16881D0/1688520/16A4460/16AA690) instruction-level closure + composed-proxy residual test on snap_t_d243 (13360 players, ordinary n=9803) vs W5-18 baseline",
+ "binary": {
+  "fm27": {
+   "path": "bin/game_plugin.dll",
+   "size": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "imagebase": "0x180000000"
+  },
+  "fm24": {
+   "path": "bin/fm24/fm.exe",
+   "size": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "imagebase": "0x140000000"
+  }
+ },
+ "australian_league_ids": {
+  "0x1FBC1_129985": "Isuzu UTE A-League (men)",
+  "0x77378F8F_2000129935": "Ninja A-League (women)",
+  "0x59B_1435": "Australia (nation)",
+  "source": "FM27 database cross-reference (sortitoutsi/fminside FM27 pages); DLL contains ids as immediates only [L3], names are external DB facts"
+ },
+ "track": "W5-25",
+ "passed": 27,
+ "checks_total": 27,
+ "fit_metrics_ref": "fit_metrics.json",
+ "static_dumps_ref": "static/"
+}

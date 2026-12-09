@@ -1,0 +1,628 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "samples": {
+    "normalization": 8208,
+    "fixed_counters": 4100,
+    "rng_states": 2048,
+    "short_appearance_cases": 5,
+    "candidate_cases": 4,
+    "consistency_reader_cases": 202,
+    "attribute_block_cases": 1,
+    "native_match_oracles": 0
+  },
+  "checks": {
+    "binary_identity": {
+      "pass": true
+    },
+    "attribute_parser": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x035E1CFD",
+          "expected": "488d15f906aa01",
+          "observed": "488d15f906aa01",
+          "instruction": "lea rdx, [rip + 0x1aa06f9]",
+          "pass": true
+        },
+        {
+          "rva": "0x035E1D20",
+          "expected": "40b53b",
+          "observed": "40b53b",
+          "instruction": "mov bpl, 0x3b",
+          "pass": true
+        },
+        {
+          "rva": "0x035E1E15",
+          "expected": "488d15f705aa01",
+          "observed": "488d15f705aa01",
+          "instruction": "lea rdx, [rip + 0x1aa05f7]",
+          "pass": true
+        },
+        {
+          "rva": "0x035E1E27",
+          "expected": "40b53e",
+          "observed": "40b53e",
+          "instruction": "mov bpl, 0x3e",
+          "pass": true
+        },
+        {
+          "rva": "0x035E1E5A",
+          "expected": "488d15c405aa01",
+          "observed": "488d15c405aa01",
+          "instruction": "lea rdx, [rip + 0x1aa05c4]",
+          "pass": true
+        },
+        {
+          "rva": "0x035E2B87",
+          "expected": "885c0808",
+          "observed": "885c0808",
+          "instruction": "mov byte ptr [rax + rcx + 8], bl",
+          "pass": true
+        }
+      ]
+    },
+    "attribute_readers": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x02550E0F",
+          "expected": "0fb6838b010000",
+          "observed": "0fb6838b010000",
+          "instruction": "movzx eax, byte ptr [rbx + 0x18b]",
+          "pass": true
+        },
+        {
+          "rva": "0x02550E22",
+          "expected": "83c64b",
+          "observed": "83c64b",
+          "instruction": "add esi, 0x4b",
+          "pass": true
+        },
+        {
+          "rva": "0x02550E48",
+          "expected": "8d4e32",
+          "observed": "8d4e32",
+          "instruction": "lea ecx, [rsi + 0x32]",
+          "pass": true
+        },
+        {
+          "rva": "0x02550E4B",
+          "expected": "3c10",
+          "observed": "3c10",
+          "instruction": "cmp al, 0x10",
+          "pass": true
+        },
+        {
+          "rva": "0x0344E850",
+          "expected": "0fb6818b010000",
+          "observed": "0fb6818b010000",
+          "instruction": "movzx eax, byte ptr [rcx + 0x18b]",
+          "pass": true
+        },
+        {
+          "rva": "0x0344E997",
+          "expected": "0fb6878e010000",
+          "observed": "0fb6878e010000",
+          "instruction": "movzx eax, byte ptr [rdi + 0x18e]",
+          "pass": true
+        },
+        {
+          "rva": "0x0295B6C7",
+          "expected": "488d15efc26302",
+          "observed": "488d15efc26302",
+          "instruction": "lea rdx, [rip + 0x263c2ef]",
+          "pass": true
+        }
+      ]
+    },
+    "rating_table_and_callers": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x03ADF11B",
+          "expected": "488d15fe1b6001",
+          "observed": "488d15fe1b6001",
+          "instruction": "lea rdx, [rip + 0x1601bfe]",
+          "pass": true
+        },
+        {
+          "rva": "0x03ADF186",
+          "expected": "488d0dc21b6001",
+          "observed": "488d0dc21b6001",
+          "instruction": "lea rcx, [rip + 0x1601bc2]",
+          "pass": true
+        },
+        {
+          "rva": "0x03ADF20B",
+          "expected": "488d0d761b6001",
+          "observed": "488d0d761b6001",
+          "instruction": "lea rcx, [rip + 0x1601b76]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F4AE",
+          "expected": "e87dfd57ff",
+          "observed": "e87dfd57ff",
+          "instruction": "call 0x3adf230",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F394",
+          "expected": "e8b7000000",
+          "observed": "e8b7000000",
+          "instruction": "call 0x455f450",
+          "pass": true
+        },
+        {
+          "rva": "0x039FB3F4",
+          "expected": "e8a79eb500",
+          "observed": "e8a79eb500",
+          "instruction": "call 0x45552a0",
+          "pass": true
+        },
+        {
+          "rva": "0x039FB3FF",
+          "expected": "e89c9eb500",
+          "observed": "e89c9eb500",
+          "instruction": "call 0x45552a0",
+          "pass": true
+        },
+        {
+          "rva": "0x04556AEF",
+          "expected": "e8ace7ffff",
+          "observed": "e8ace7ffff",
+          "instruction": "call 0x45552a0",
+          "pass": true
+        },
+        {
+          "rva": "0x04555339",
+          "expected": "e892660000",
+          "observed": "e892660000",
+          "instruction": "call 0x455b9d0",
+          "pass": true
+        },
+        {
+          "rva": "0x04C2C00B",
+          "expected": "488906",
+          "observed": "488906",
+          "instruction": "mov qword ptr [rsi], rax",
+          "pass": true
+        }
+      ]
+    },
+    "qme_baseline": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x0455BA54",
+          "expected": "41837818ff",
+          "observed": "41837818ff",
+          "instruction": "cmp dword ptr [r8 + 0x18], -1",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BAF8",
+          "expected": "3c1d",
+          "observed": "3c1d",
+          "instruction": "cmp al, 0x1d",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BAFC",
+          "expected": "c7864c01000000190000",
+          "observed": "c7864c01000000190000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1900",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BB22",
+          "expected": "c7864c0100002a170000",
+          "observed": "c7864c0100002a170000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x172a",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BB41",
+          "expected": "c7864c01000047180000",
+          "observed": "c7864c01000047180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1847",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BB62",
+          "expected": "c7864c0100005a190000",
+          "observed": "c7864c0100005a190000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x195a",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BB6E",
+          "expected": "c7864c010000f2170000",
+          "observed": "c7864c010000f2170000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x17f2",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BB80",
+          "expected": "c7864c01000092180000",
+          "observed": "c7864c01000092180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1892",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BB8C",
+          "expected": "c7864c0100009c180000",
+          "observed": "c7864c0100009c180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x189c",
+          "pass": true
+        },
+        {
+          "rva": "0x0455BBA0",
+          "expected": "c7864c01000028190000",
+          "observed": "c7864c01000028190000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1928",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F079",
+          "expected": "c7864c010000f6180000",
+          "observed": "c7864c010000f6180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x18f6",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F088",
+          "expected": "c7864c01000079180000",
+          "observed": "c7864c01000079180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1879",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F09E",
+          "expected": "c7864c010000de170000",
+          "observed": "c7864c010000de170000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x17de",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F0B4",
+          "expected": "c7864c01000088180000",
+          "observed": "c7864c01000088180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1888",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F0C3",
+          "expected": "c7864c01000042180000",
+          "observed": "c7864c01000042180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x1842",
+          "pass": true
+        },
+        {
+          "rva": "0x0455F0DD",
+          "expected": "c7864c0100007e180000",
+          "observed": "c7864c0100007e180000",
+          "instruction": "mov dword ptr [rsi + 0x14c], 0x187e",
+          "pass": true
+        }
+      ]
+    },
+    "qme_fixed_and_writeback": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x0455D7A1",
+          "expected": "69c0a8fdffff",
+          "observed": "69c0a8fdffff",
+          "instruction": "imul eax, eax, 0xfffffda8",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D7C8",
+          "expected": "4569da5e010000",
+          "observed": "4569da5e010000",
+          "instruction": "imul r11d, r10d, 0x15e",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D7D9",
+          "expected": "4469d338ffffff",
+          "observed": "4469d338ffffff",
+          "instruction": "imul r10d, ebx, 0xffffff38",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D7ED",
+          "expected": "69c012fdffff",
+          "observed": "69c012fdffff",
+          "instruction": "imul eax, eax, 0xfffffd12",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D7FE",
+          "expected": "428d5c10c4",
+          "observed": "428d5c10c4",
+          "instruction": "lea ebx, [rax + r10 - 0x3c]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D80E",
+          "expected": "4469d87cfcffff",
+          "observed": "4469d87cfcffff",
+          "instruction": "imul r11d, eax, 0xfffffc7c",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D819",
+          "expected": "458d941bf4010000",
+          "observed": "458d941bf4010000",
+          "instruction": "lea r10d, [r11 + rbx + 0x1f4]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D824",
+          "expected": "4d69f2d34d6210",
+          "observed": "4d69f2d34d6210",
+          "instruction": "imul r14, r10, 0x10624dd3",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D854",
+          "expected": "458d5c1b05",
+          "observed": "458d5c1b05",
+          "instruction": "lea r11d, [r11 + rbx + 5]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D85C",
+          "expected": "4d69db67666666",
+          "observed": "4d69db67666666",
+          "instruction": "imul r11, r11, 0x66666667",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D879",
+          "expected": "4181fbe8030000",
+          "observed": "4181fbe8030000",
+          "instruction": "cmp r11d, 0x3e8",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D8AF",
+          "expected": "89864c010000",
+          "observed": "89864c010000",
+          "instruction": "mov dword ptr [rsi + 0x14c], eax",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D8B5",
+          "expected": "458890b7000000",
+          "observed": "458890b7000000",
+          "instruction": "mov byte ptr [r8 + 0xb7], r10b",
+          "pass": true
+        },
+        {
+          "rva": "0x0455D8BC",
+          "expected": "6641899886000000",
+          "observed": "6641899886000000",
+          "instruction": "mov word ptr [r8 + 0x86], bx",
+          "pass": true
+        }
+      ]
+    },
+    "qme_candidate_comparison": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x04555341",
+          "expected": "b22a",
+          "observed": "b22a",
+          "instruction": "mov dl, 0x2a",
+          "pass": true
+        },
+        {
+          "rva": "0x0455534E",
+          "expected": "7e14",
+          "observed": "7e14",
+          "instruction": "jle 0x4555364",
+          "pass": true
+        },
+        {
+          "rva": "0x04555360",
+          "expected": "4c896e10",
+          "observed": "4c896e10",
+          "instruction": "mov qword ptr [rsi + 0x10], r13",
+          "pass": true
+        },
+        {
+          "rva": "0x04555367",
+          "expected": "b232",
+          "observed": "b232",
+          "instruction": "mov dl, 0x32",
+          "pass": true
+        },
+        {
+          "rva": "0x04555374",
+          "expected": "7e9a",
+          "observed": "7e9a",
+          "instruction": "jle 0x4555310",
+          "pass": true
+        },
+        {
+          "rva": "0x04555386",
+          "expected": "4c896e18",
+          "observed": "4c896e18",
+          "instruction": "mov qword ptr [rsi + 0x18], r13",
+          "pass": true
+        },
+        {
+          "rva": "0x045553E7",
+          "expected": "83f80f",
+          "observed": "83f80f",
+          "instruction": "cmp eax, 0xf",
+          "pass": true
+        },
+        {
+          "rva": "0x04555495",
+          "expected": "0081c0000000",
+          "observed": "0081c0000000",
+          "instruction": "add byte ptr [rcx + 0xc0], al",
+          "pass": true
+        }
+      ]
+    },
+    "qme_random": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "instructions": [
+        {
+          "rva": "0x0455EBBA",
+          "expected": "0fbe8efe000000",
+          "observed": "0fbe8efe000000",
+          "instruction": "movsx ecx, byte ptr [rsi + 0xfe]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455EBF6",
+          "expected": "440fbe96fb000000",
+          "observed": "440fbe96fb000000",
+          "instruction": "movsx r10d, byte ptr [rsi + 0xfb]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455EC2F",
+          "expected": "448b8e44010000",
+          "observed": "448b8e44010000",
+          "instruction": "mov r9d, dword ptr [rsi + 0x144]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455EC88",
+          "expected": "49bf2d7f954c2df45158",
+          "observed": "49bf2d7f954c2df45158",
+          "instruction": "movabs r15, 0x5851f42d4c957f2d",
+          "pass": true
+        },
+        {
+          "rva": "0x0455ECA4",
+          "expected": "bb19000000",
+          "observed": "bb19000000",
+          "instruction": "mov ebx, 0x19",
+          "pass": true
+        },
+        {
+          "rva": "0x0455ECDF",
+          "expected": "0f8dc7000000",
+          "observed": "0f8dc7000000",
+          "instruction": "jge 0x455edac",
+          "pass": true
+        },
+        {
+          "rva": "0x0455ED15",
+          "expected": "4969cbee020000",
+          "observed": "4969cbee020000",
+          "instruction": "imul rcx, r11, 0x2ee",
+          "pass": true
+        },
+        {
+          "rva": "0x0455ED22",
+          "expected": "8d8aa2feffff",
+          "observed": "8d8aa2feffff",
+          "instruction": "lea ecx, [rdx - 0x15e]",
+          "pass": true
+        },
+        {
+          "rva": "0x0455ED28",
+          "expected": "898e4c010000",
+          "observed": "898e4c010000",
+          "instruction": "mov dword ptr [rsi + 0x14c], ecx",
+          "pass": true
+        }
+      ]
+    },
+    "binary_literals": {
+      "pass": true,
+      "level": "[L3-静态反汇编确认]",
+      "strings": {
+        "0x50823FD": "Consistency",
+        "0x5082413": "Important Matches",
+        "0x5082425": "Important_Matches",
+        "0x50E0D20": "player_ratings_data",
+        "0x50E0D4F": "start_value",
+        "0x50E0D88": "expected_score_data",
+        "0x4F979BD": "scale_by_important_matches",
+        "0x50AAF7D": "simatchshared::TSF_MATCH_RATING_TIME_ON"
+      }
+    },
+    "qme_normalization_replay": {
+      "pass": true,
+      "method": "independent signed multiply/shift transcription",
+      "samples": 8208
+    },
+    "qme_fixed_counter_replay": {
+      "pass": true,
+      "samples": 4100,
+      "method": "independent register-flow transcription; synthetic native counters"
+    },
+    "qme_rng_replay": {
+      "pass": true,
+      "samples": 2048,
+      "method": "synthetic PCG states, both taken and skipped branches"
+    },
+    "qme_baseline_examples": {
+      "pass": true,
+      "samples": 5
+    },
+    "qme_candidate_tie_examples": {
+      "pass": true,
+      "samples": 4
+    },
+    "legacy_consistency_bonus_replay": {
+      "pass": true,
+      "samples": 202
+    },
+    "attribute_indices": {
+      "pass": true,
+      "samples": 1
+    },
+    "report_on_disk": {
+      "pass": true,
+      "size_bytes": 8037
+    }
+  },
+  "scope": {
+    "match_rating": {
+      "status": "partial",
+      "confirmed": "QME baseline writes, one fixed counter branch, normalization, and data schema",
+      "open": "Full match engine live/post-match accumulator, on-pitch event IDs and coefficient rows, eligibility and Player of the Match"
+    },
+    "consistency": {
+      "status": "partial",
+      "confirmed": "Attribute namespace, storage index, and local non-attributed consumer arithmetic",
+      "open": "In-match source-to-destination trace, RNG distribution and affected attributes"
+    },
+    "important_matches": {
+      "status": "partial",
+      "confirmed": "Attribute namespace, storage index, reader, and a separate scale_by_important_matches registration",
+      "open": "Match use, tournament/derby/knockout gates and adjusted attributes"
+    }
+  },
+  "binary": {
+    "path": "bin/game_plugin.dll",
+    "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+    "size_bytes": 406938072,
+    "image_base": "0x180000000",
+    "image_size": "0x1849a000",
+    "timestamp": "0x6aff57a2",
+    "truth_table_expected_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee"
+  },
+  "python": "3.14.10"
+}

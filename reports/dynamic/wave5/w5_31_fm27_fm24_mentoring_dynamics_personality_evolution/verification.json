@@ -1,0 +1,278 @@
+{
+  "all_pass": false,
+  "artifact_verification_pass": true,
+  "exact_engine_closed": false,
+  "binary": {
+    "24": {
+      "path": "bin\\fm24\\fm.exe",
+      "size": 491339776,
+      "image_base": "0x140000000",
+      "truth_table_sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+      "measured_full_sha256": null,
+      "measured_sections_sha256": {
+        ".sdata": "ca7df32e05961ab0c30bfba932502df196fa14c46639ce51683ea243dc837c03",
+        ".idata": "71c2fe7aa85f71aa28fc6aaae14f29bb92e0fc0d0df0dc213f3e4fc255b44e01",
+        ".xtls": "a17ca08808190047ef225a08b531851dbdf0d3055eaaa80e0f17c93bb3ab5161",
+        ".xcode": "a12bbc8749c99da526ee41cd3e531be724100f931e8ae812bdd221650dd454ec"
+      }
+    },
+    "27": {
+      "path": "bin\\game_plugin.dll",
+      "size": 406938072,
+      "image_base": "0x180000000",
+      "truth_table_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "measured_full_sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+      "measured_sections_sha256": {
+        ".xtext": "0e3d62e40666a7a8900c17f701b646703734e8949e9edb24febb1333151b128b",
+        ".text": "01190e5789242a60135c5109b50afabde9a202b2407912a9b3a1e53a7f21fad6",
+        ".xdata": "4bdc2e8c8b3e2e96c9fdb89bb5099d8ec7cce6caedcf8f0e116e8c70c8739ad1",
+        ".xcode": "3421a212626d866b26bd33867474d396640397d48e80643b922d71643fad471f"
+      }
+    }
+  },
+  "samples": {
+    "manifest": [
+      {
+        "date": "2026-d210",
+        "pid": 26388,
+        "base": "0x7ffb888d0000",
+        "selected": 13316,
+        "bin_sha256": "ad502d445aa0157aeed557f7a04aa5620e8d4bcde60acd64ba7ab2b5398f0a57"
+      },
+      {
+        "date": "2026-d218",
+        "pid": 26388,
+        "base": "0x7ffb888d0000",
+        "selected": 13316,
+        "bin_sha256": "17328287b8ecd2800e9e42b70b5264e59b0a8c2e4206844d062f22adbf05fc6d"
+      },
+      {
+        "date": "2026-d256",
+        "pid": 26388,
+        "base": "0x7ffb888d0000",
+        "selected": 13320,
+        "bin_sha256": "4d2ce584ddabe421bee6648404ec94c855a49753d8030b5788511b09f83c30fb"
+      }
+    ],
+    "offsets": {
+      "Adaptability": "0x2f8",
+      "Ambition": "0x2f9",
+      "Loyalty": "0x2fa",
+      "Pressure": "0x2fb",
+      "Professionalism": "0x2fc",
+      "Sportsmanship": "0x2fd",
+      "Temperament": "0x2fe",
+      "Controversy": "0x2ff",
+      "Determination": "0x192"
+    },
+    "intervals": {
+      "2026-d210_2026-d218": {
+        "n": 13316,
+        "delta_raw": {
+          "Adaptability": {
+            "0": 13316
+          },
+          "Ambition": {
+            "-3": 1,
+            "0": 13313,
+            "1": 2
+          },
+          "Loyalty": {
+            "-3": 1,
+            "0": 13314,
+            "1": 1
+          },
+          "Pressure": {
+            "0": 13316
+          },
+          "Professionalism": {
+            "-3": 1,
+            "0": 13296,
+            "1": 19
+          },
+          "Sportsmanship": {
+            "0": 13316
+          },
+          "Temperament": {
+            "0": 13316
+          },
+          "Controversy": {
+            "0": 13316
+          },
+          "Determination": {
+            "-5": 2,
+            "0": 13293,
+            "1": 12,
+            "2": 1,
+            "5": 8
+          }
+        },
+        "ppm_changed": 10,
+        "ppm_bits_gained": 10,
+        "ppm_bits_lost": 0
+      },
+      "2026-d210_2026-d256": {
+        "n": 13314,
+        "delta_raw": {
+          "Adaptability": {
+            "0": 13314
+          },
+          "Ambition": {
+            "-5": 5,
+            "-4": 5,
+            "-3": 4,
+            "-2": 1,
+            "-1": 3,
+            "0": 13279,
+            "1": 17
+          },
+          "Loyalty": {
+            "-5": 4,
+            "-4": 3,
+            "-3": 5,
+            "-2": 1,
+            "0": 13281,
+            "1": 20
+          },
+          "Pressure": {
+            "0": 13314
+          },
+          "Professionalism": {
+            "-5": 4,
+            "-4": 7,
+            "-3": 4,
+            "-1": 3,
+            "0": 13196,
+            "1": 100
+          },
+          "Sportsmanship": {
+            "0": 13314
+          },
+          "Temperament": {
+            "-1": 1,
+            "0": 13312,
+            "1": 1
+          },
+          "Controversy": {
+            "0": 13314
+          },
+          "Determination": {
+            "-5": 9,
+            "0": 13155,
+            "1": 64,
+            "2": 8,
+            "3": 1,
+            "4": 1,
+            "5": 74,
+            "6": 2
+          }
+        },
+        "ppm_changed": 77,
+        "ppm_bits_gained": 78,
+        "ppm_bits_lost": 1
+      },
+      "2026-d218_2026-d256": {
+        "n": 13314,
+        "delta_raw": {
+          "Adaptability": {
+            "0": 13314
+          },
+          "Ambition": {
+            "-5": 5,
+            "-4": 5,
+            "-3": 3,
+            "-2": 1,
+            "-1": 3,
+            "0": 13282,
+            "1": 15
+          },
+          "Loyalty": {
+            "-5": 4,
+            "-4": 3,
+            "-3": 4,
+            "-2": 1,
+            "0": 13283,
+            "1": 19
+          },
+          "Pressure": {
+            "0": 13314
+          },
+          "Professionalism": {
+            "-5": 4,
+            "-4": 7,
+            "-3": 3,
+            "-1": 3,
+            "0": 13216,
+            "1": 81
+          },
+          "Sportsmanship": {
+            "0": 13314
+          },
+          "Temperament": {
+            "-1": 1,
+            "0": 13312,
+            "1": 1
+          },
+          "Controversy": {
+            "0": 13314
+          },
+          "Determination": {
+            "-5": 7,
+            "0": 13176,
+            "1": 53,
+            "2": 10,
+            "5": 66,
+            "6": 2
+          }
+        },
+        "ppm_changed": 69,
+        "ppm_bits_gained": 68,
+        "ppm_bits_lost": 1
+      }
+    },
+    "mentoring_event_labeled": 0,
+    "grade_instruction_replays": 512,
+    "ordered_ppm_bit_tests": 4096
+  },
+  "checks": {
+    "python314": true,
+    "24_baseline": true,
+    "24_rtti": true,
+    "24_pairs": true,
+    "24_grade_i8_replay": true,
+    "24_weights": true,
+    "24_group_constants": true,
+    "label_dispatch": true,
+    "27_baseline": true,
+    "27_rtti": true,
+    "27_pairs": true,
+    "27_grade_i8_replay": true,
+    "27_weights": true,
+    "27_group_constants": true,
+    "same_ppm_table": true,
+    "all_bit_pairs": true,
+    "restricted_bits": true,
+    "group_boundaries": true,
+    "membership_cases": true,
+    "leader_boundaries": true,
+    "support_aggregation": true,
+    "snapshot_cohort": true,
+    "files": true
+  },
+  "scope": {
+    "reimplemented": [
+      "membership",
+      "group-conditioned scoring block",
+      "prospective leader comparison",
+      "manager support aggregation and grades",
+      "FM27 training PPM gate"
+    ],
+    "open": [
+      "influence UI thresholds and weights",
+      "mentor-triggered personality update schedule and probabilities",
+      "mentor-specific PPM donor selection, position/attribute gates and success rate",
+      "incumbent hierarchy promotion and upstream component weights"
+    ],
+    "format": "All instruction addresses are relative to the preferred PE base."
+  }
+}

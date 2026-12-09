@@ -1,0 +1,338 @@
+{
+ "all_pass": true,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": false,
+ "exact_engine_note": "fail-closed: FM27 身价 0x166E970 全分支拟合未闭合(继承W4-01); 合同条款条目载荷不在任何快照内,kind/cond/amount 全谱不可解码; FM24 pool0/pool1 t1 转储不可用",
+ "samples": {
+  "fm27_w2_matched_3snap": 13314,
+  "fm27_w4_matched_3snap": 13324,
+  "fm27_w1_players": 12769,
+  "contracts_w1": 9889,
+  "contracts_w4_t0": 11204,
+  "fm24_pool_counts": {
+   "pool0": 42708,
+   "pool1": 30994,
+   "pool2": 4259
+  }
+ },
+ "checks": [
+  {
+   "name": "matched_counts",
+   "pass": true,
+   "detail": "W2=13314 W4=13324 (perturbed excluded=8)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "age_domain_w2w4_15_32",
+   "pass": true,
+   "detail": "W2 ages 15..32 n32=296 n33+=0; W4 n33+=0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "w1_age_domain_15_59_cross_section",
+   "pass": true,
+   "detail": "W1 ages 15..59 (different save, cross-section only)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "cross_run_scalars_identical_ptrs_differ",
+   "pass": true,
+   "detail": "CA/PA,val,pos+attrs block-equal=1.0; ptr offsets +0x02 eq=0.000 +0x110 eq=0.147; offsets fully equal=746/968",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "pace_jump_ratio_32plus",
+   "pass": true,
+   "detail": "W2 pace/jump=6.444 accel/jump=5.444; W4 pace/jump=5.069 accel/jump=4.793; n32=296",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "arch_matches_recompute",
+   "pass": true,
+   "detail": "archaeology.json ratios (3dp stored) == fresh recompute within rounding",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "ca_peak_age_W2",
+   "pass": true,
+   "detail": "W2 mean CA delta argmax age=17 (17:1.946 18:1.791)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "ca_peak_age_W4",
+   "pass": true,
+   "detail": "W4 mean CA delta argmax age=17 (17:1.361 18:1.170)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "gk_physical_delay_32plus",
+   "pass": true,
+   "detail": "GK phys delta@32=-0.2532 vs OUTFIELD=-0.5559 (GK less negative)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "height_gate_le18_plus1_only",
+   "pass": true,
+   "detail": "growers=313 all +1 age<=18=True; shrink=0 jump>1=0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "heatmap_frac1_offsets",
+   "pass": true,
+   "detail": "W2-46d changed frac +0x200=1.000 +0x1C8=1.000 +0x220=1.000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "b220_w4_all_plus1_33d",
+   "pass": true,
+   "detail": "W4 33d +0x220 delta==1 for 13324/13324",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "ptr118_lazy_alloc_stable",
+   "pass": true,
+   "detail": "W2 +0x118 0->ptr leg01=11146; stable leg12=11146/11146; changed=0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "date200_modal_tracks_W2",
+   "pass": true,
+   "detail": "doy210:b200mode=209(expect209),yr=2026; doy218:b200mode=217(expect217),yr=2026; doy256:b200mode=255(expect255),yr=2026",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "date200_modal_tracks_W4",
+   "pass": true,
+   "detail": "doy210:b200mode=209(expect209),yr=2026; doy226:b200mode=220(expect225),yr=2026; doy243:b200mode=242(expect242),yr=2026",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "b1C8_mean_reverting",
+   "pass": true,
+   "detail": "+0x1C8 corr(delta01,delta12)=-0.303 (W2); ranges t0 23..27 -> t30 30..34",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "contracts_w1_9889_payload_outside",
+   "pass": true,
+   "detail": "contracts=9889 nonempty vectors=9776 payload_inside_captured_spans=0 -> kind/cond/amount NOT in any snapshot (fail-closed)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "contract_entries_hist_w1",
+   "pass": true,
+   "detail": "hist={0: 113, 1: 34, 2: 782, 3: 5424, 4: 2636, 5: 660, 6: 192, 7: 40, 8: 7, 9: 1}",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "wage_w1_stats",
+   "pass": true,
+   "detail": "max=3413698 zero=57 cap500M=0 median=2662.0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "arch_contracts_match",
+   "pass": true,
+   "detail": "archaeology.json contract section == fresh recompute",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "val_sentinels_w2t0",
+   "pass": true,
+   "detail": "pop=13324 300M n=945 age=30.99 CA=129.4; -1 n=66 age=15.79 CA=28.0; 0 n=2458 CA=70.0",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "sentinel_minus1_is_youth",
+   "pass": true,
+   "detail": "-1 group age_mean=15.79 ca_mean=28.0 (youth unvalued path)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "rep_offsets_25E_260_262_validate_corpus",
+   "pass": true,
+   "detail": "matched 12769/12769",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool1_is_player_pool",
+   "pass": true,
+   "detail": "vt_top=0x5a4e958 attrs@0x208 in[1,100] frac=1.0000 CA@0x200 range 14..184",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool1_t1_corrupt_or_other_session",
+   "pass": true,
+   "detail": "t1 ptr overlap=0 t0-dominant-vtable bytes in t1 bin=0 -> t0->t1 diff not computable (fail-closed)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool0_not_player_layout",
+   "pass": true,
+   "detail": "vt_top=0x5a4c308 attrs frac=0.3484 (no player layout at FM24 offsets) count_total=42708",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool0_t1_corrupt_or_other_session",
+   "pass": true,
+   "detail": "t1 ptr overlap=0 t0-dominant-vtable bytes in t1 bin=0 -> t0->t1 diff not computable (fail-closed)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool2_not_player_layout",
+   "pass": true,
+   "detail": "vt_top=0x56d3b18 attrs frac=0.1305 (no player layout at FM24 offsets) count_total=4259",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool2_t1_subset_valid",
+   "pass": true,
+   "detail": "t1 ptr overlap=10/40 dumped; t0 vt in t1 bin=130",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool2_t1_7of10_identical",
+   "pass": true,
+   "detail": "matched=10 fully_equal=7",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "bootstrap_pace_jump_W2",
+   "pass": true,
+   "detail": "pace/jump=6.444 (arch 6.444) boot95CI=[4.39,10.95] n=296",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "bootstrap_pace_jump_W4",
+   "pass": true,
+   "detail": "pace/jump=5.069 (arch 5.069) boot95CI=[3.36,9.71] n=296",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "gk_onset_delayed_w2",
+   "pass": true,
+   "detail": "W2 GK sustained-neg onset age=26 vs outfield=22 (delay>=4yr); n_gk=1320",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "no_u16_countdown_46d",
+   "pass": true,
+   "detail": "max frac delta==-46:0.0007 delta==+46:0.0110 over 484 u16 cols (no day-countdown field)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "morale_candidate_26C_range_1_20",
+   "pass": true,
+   "detail": "W2 t0 +0x26C 1..20; W4 t0 1..20",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "b21A_104_to_135_deterministic_w4",
+   "pass": true,
+   "detail": "W4 +0x21A=104 n=1787 ->135 frac=0.9950 (33d=+31 step)",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "ppm_mask_at_348_exact",
+   "pass": true,
+   "detail": "u64@+0x348 == corpus ppm_mask for 1200/1200",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "sentinel_m1_stable_w4",
+   "pass": true,
+   "detail": "W4 -1 group 66 -> still -1 66 after 33d",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "sentinel_300M_w4_churn",
+   "pass": true,
+   "detail": "W4 300M t0=945 new entrants from normal=108",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "wage_top_outlier_uid735216",
+   "pass": true,
+   "detail": "max-resid player uid=735216 wage=3413698 resid=4.264 log",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool0_objsize_616",
+   "pass": true,
+   "detail": "frac records with dominant vtable at +616 = 0.8590",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool2_objsize_80",
+   "pass": true,
+   "detail": "frac records with dominant vtable at +80 = 0.9987",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool1_both_vtables_player_layout",
+   "pass": true,
+   "detail": "0x5a4e958:n=1771,attrs=1.000; 0x5c7e798:n=1229,attrs=1.000",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "fm24_pool2_id_triple",
+   "pass": true,
+   "detail": "u32@+8 all-unique=3000 range 0..4258; @+12=@+8+1 and @+16=@+12 for all",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_archaeology.json",
+   "pass": true,
+   "detail": "size=119555",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/heatmap_w2_46d.csv",
+   "pass": true,
+   "detail": "size=64908",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "artifact_out/heatmap_w4_33d.csv",
+   "pass": true,
+   "detail": "size=64703",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "heatmap_968_rows",
+   "pass": true,
+   "detail": "rows=968",
+   "evidence": "[L4-真机动态实锤]"
+  },
+  {
+   "name": "binary_fm27_baseline",
+   "pass": true,
+   "detail": "size=406938072 sha256=4781439443abfb4b...",
+   "evidence": "[L3-静态反汇编确认]"
+  },
+  {
+   "name": "binary_fm24_baseline",
+   "pass": true,
+   "detail": "size=491339776 sha256=e1059eee82fa7832...",
+   "evidence": "[L3-静态反汇编确认]"
+  }
+ ],
+ "scope": "W5-14 FM27+FM24 全量真机快照考古: 衰老曲线/968B热图/合同条款头与哨兵/FM24池鉴定; 已知偏移以TRUTH_TABLE为准; 联赛声望因club链接未落盘以rep_world代理(fail-closed标注)",
+ "binary": {
+  "fm27": {
+   "path": "bin/game_plugin.dll",
+   "size": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "imagebase": "0x180000000"
+  },
+  "fm24": {
+   "path": "bin/fm24/fm.exe",
+   "size": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "imagebase": "0x140000000"
+  }
+ },
+ "track": "W5-14",
+ "passed": 50,
+ "checks_total": 50
+}

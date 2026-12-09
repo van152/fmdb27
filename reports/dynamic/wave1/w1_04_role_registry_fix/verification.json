@@ -1,0 +1,76 @@
+{
+  "task": "W1-04",
+  "evidence_grade": {
+    "capture": "[L4-动态实机闭环]",
+    "binary": "[L3-静态反汇编确认]"
+  },
+  "all_claims_pass": false,
+  "checks": [
+    {
+      "name": "raw_capture_length",
+      "status": "PASS",
+      "detail": "raw=1672 json=1672 bytes"
+    },
+    {
+      "name": "integral_bounds",
+      "status": "PASS",
+      "detail": "span=0x688, stride=0x58"
+    },
+    {
+      "name": "19_record_count",
+      "status": "PASS",
+      "detail": "decoded=19 bounds=19"
+    },
+    {
+      "name": "raw_json_qword_agreement",
+      "status": "PASS",
+      "detail": "all 11 u64 slots match captured JSON"
+    },
+    {
+      "name": "lookup_key_sorted",
+      "status": "PASS",
+      "detail": "first-qword monotonic=True"
+    },
+    {
+      "name": "19_is_not_539",
+      "status": "PASS",
+      "detail": "this exact live bound snapshot is 19 x 0x58 = 1672 bytes; 539 is not observed here"
+    },
+    {
+      "name": "formula_reimplementation",
+      "status": "UNRESOLVED",
+      "detail": "No verified native suitability consumer, role weight vector, normalization, or matching oracle is available in supplied captures."
+    },
+    {
+      "name": "static_lookup_stride",
+      "status": "PASS",
+      "detail": "RVA 0xF38470: end-begin, SHR 3, multiply by 0x2e8ba2e8ba2e8ba3 (divide by 11), then IMUL index,0x58 at 0xF3850F"
+    },
+    {
+      "name": "static_lookup_compare",
+      "status": "PASS",
+      "detail": "RVA 0xF38513 compares qword [base + index*0x58] against query key"
+    }
+  ],
+  "metrics": {
+    "capture_bytes": 1672,
+    "entry_stride": 88,
+    "decoded_records": 19,
+    "span_records": 19,
+    "previous_539_claim_in_current_capture": false,
+    "suitability_samples": 0,
+    "mae": null,
+    "max_error": null,
+    "hit_rate": null
+  },
+  "formula": {
+    "implemented": false,
+    "score": null,
+    "reason": "No verified native suitability consumer, role weight vector, normalization, or matching oracle is available in supplied captures."
+  },
+  "limitations": [
+    "未访问远程 fm.exe；不能由当前 singleton 导出 539 条完整权重表。",
+    "19条记录字段的业务语义除首qword被二分查找比较外均未证实；u32/f32呈现是原始重解释，不代表浮点字段。",
+    "没有适应度真值样本，故公式/系数/归一化/95阈值及回测指标均不宣称。"
+  ]
+}

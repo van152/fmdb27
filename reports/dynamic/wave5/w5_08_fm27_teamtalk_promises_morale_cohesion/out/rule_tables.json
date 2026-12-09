@@ -1,0 +1,135 @@
+{
+  "0x4e71298": {
+    "name": "CLUB_CAN_CLUB_MEET_COMPETITION_PROMISE_THIS_SEASON",
+    "col": "0x4e712b0",
+    "offset": 0,
+    "slots": [
+      "0x15f3200",
+      "0x3e0bae0"
+    ]
+  },
+  "0x4e729a8": {
+    "name": "CLUB_WOULD_BE_EXPECTED_TO_FULFIL_PROMISE_TO_BUY_PLAYER_IN_CURRENT_TRANSFER_WINDOW_RULE",
+    "col": "0x4e729c0",
+    "offset": 0,
+    "slots": [
+      "0x15f39e0",
+      "0x3e0eef0"
+    ]
+  },
+  "0x4e79268": {
+    "name": "PLAYER_MANAGER_KEPT_PLAY_PROMISE_DROPPED_SOON_AFTER",
+    "col": "0x4e79280",
+    "offset": 0,
+    "slots": [
+      "0x15f5e10",
+      "0x3e1ebb0"
+    ]
+  },
+  "0x4e79368": {
+    "name": "PLAYER_MANAGER_KEPT_PROMISE_SUB_APPEARANCES",
+    "col": "0x4e79380",
+    "offset": 0,
+    "slots": [
+      "0x15f5e70",
+      "0x3e1f500"
+    ]
+  },
+  "0x4e793e8": {
+    "name": "PLAYER_MANAGER_KEPT_PROMISE_CUP_APPEARANCES",
+    "col": "0x4e79400",
+    "offset": 0,
+    "slots": [
+      "0x15f5ea0",
+      "0x3e1f5f0"
+    ]
+  },
+  "0x4e79868": {
+    "name": "PLAYER_PROMISE_TO_BE_SOLD_SIGNED_REPLACEMENT",
+    "col": "0x4e79880",
+    "offset": 0,
+    "slots": [
+      "0x15f6050",
+      "0x3e20280"
+    ]
+  },
+  "0x4e798e8": {
+    "name": "PLAYER_PROMISE_TO_BE_SOLD_PRICED_OUT_MOVE",
+    "col": "0x4e79900",
+    "offset": 0,
+    "slots": [
+      "0x15f6080",
+      "0x3e20020"
+    ]
+  },
+  "0x4e7e3f8": {
+    "name": "PLAYER_FAILED_AGREED_PLAYING_TIME_PROMISE_MATCHES_PLAYING_TIME_RULE",
+    "col": "0x4e7e410",
+    "offset": 0,
+    "slots": [
+      "0x15f7b50",
+      "0x3e2b2b0"
+    ]
+  },
+  "0x4e7e788": {
+    "name": "PLAYER_HAS_ACTIVE_PLAYING_TIME_PROMISE",
+    "col": "0x4e7e7a0",
+    "offset": 0,
+    "slots": [
+      "0x15f7ca0",
+      "0x3e2bd80"
+    ]
+  },
+  "0x4e82bf8": {
+    "name": "TM_PLAYER_IS_UNHAPPY_ABOUT_BROKEN_PROMISE",
+    "col": "0x4e82c10",
+    "offset": 0,
+    "slots": [
+      "0x15f9460",
+      "0x3e40e70"
+    ]
+  },
+  "0x5094f48": {
+    "name": "TEAM_BLEND_MANAGER",
+    "col": "0x5094f80",
+    "offset": 0,
+    "slots": [
+      "0x37740f0"
+    ]
+  },
+  "0x5094f58": {
+    "name": "TEAM_BLEND_MANAGER",
+    "col": "0x5095020",
+    "offset": 8,
+    "slots": [
+      "0x3774130",
+      "0x3772130",
+      "0x7aef00",
+      "0x7aef10"
+    ]
+  },
+  "0x525eff8": {
+    "name": "TEAM_TALK_AS_TACTIC_CHANGE@simatch",
+    "col": "0x525f020",
+    "offset": 0,
+    "slots": [
+      "0x44095f0",
+      "0x4409320",
+      "0x44093b0",
+      "0x4409220",
+      "0x44093c0"
+    ]
+  },
+  "0x529c3e8": {
+    "name": "TOUCHLINE_TEAM_TALK_AS_TACTIC_CHANGE@simatch",
+    "col": "0x529c410",
+    "offset": 0,
+    "slots": [
+      "0x446cbe0",
+      "0x446c9d0",
+      "0x446ca50",
+      "0x446c8f0",
+      "0x446ca60"
+    ]
+  }
+}

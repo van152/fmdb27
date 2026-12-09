@@ -1,0 +1,623 @@
+{
+ "all_pass": false,
+ "artifact_verification_pass": true,
+ "exact_engine_closed": false,
+ "checks_total": 61,
+ "checks_passed": 57,
+ "pass_rate": 0.9344,
+ "by_group": {
+  "A": {
+   "passed": 6,
+   "total": 6
+  },
+  "B": {
+   "passed": 12,
+   "total": 12
+  },
+  "C": {
+   "passed": 7,
+   "total": 7
+  },
+  "D": {
+   "passed": 4,
+   "total": 4
+  },
+  "E": {
+   "passed": 21,
+   "total": 21
+  },
+  "F": {
+   "passed": 7,
+   "total": 7
+  },
+  "G": {
+   "passed": 0,
+   "total": 4
+  }
+ },
+ "samples": {
+  "fm27_size": 406938072,
+  "fm24_size": 491339776,
+  "fm27_symbols_found": 21,
+  "fm27_symbols_total": 21,
+  "fm24_strings_found": 7,
+  "fm24_strings_total": 7,
+  "air_density_reimpl_20C": 1.204085,
+  "pitch_18yd_m": 16.459
+ },
+ "checks": [
+  {
+   "group": "A",
+   "name": "fm27_size",
+   "expected": 406938072,
+   "actual": 406938072,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "fm27_sha256",
+   "expected": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "actual": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "fm27_imagebase",
+   "expected": "0x180000000",
+   "actual": "0x180000000",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "fm24_size",
+   "expected": 491339776,
+   "actual": 491339776,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "fm24_sha256",
+   "expected": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "actual": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "A",
+   "name": "fm24_imagebase",
+   "expected": "0x140000000",
+   "actual": "0x140000000",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_const_0x4f937d0",
+   "expected": 273.15,
+   "actual": 273.1499939,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_const_0x4f937d4",
+   "expected": 8.31446,
+   "actual": 8.3144598,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_const_0x4f937d8",
+   "expected": 0.0289644,
+   "actual": 0.0289644,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_const_0x4c5ed64",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_density_rip_refs_all_constants",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": "0x047d375a: movss    dword ptr [rsi + 0x129a4], xmm1\n0x047d3762: movss    xmm0, dword ptr [rsi + 0x129ac]\n0x047d376a: addss    xmm1, dword ptr [rip + 0x7c005e]\n0x047d3772: mulss    xmm1, dword ptr [rip + 0x7c005a]\n0x047d377a: mulss    xmm0, dword ptr [rip + 0x7c0056]\n0x047d3782: divss    xmm0, xmm1\n0x047d3786: ucomiss  xmm0, dword ptr [rip + 0x48b5d7]\n0x047d378d: .byte    0x0f\n0x047d378e: xchg    "
+  },
+  {
+   "group": "B",
+   "name": "air_density_has_addss_273p15",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_density_has_mulss_R",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_density_has_mulss_M",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_density_has_divss",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "air_density_has_rho_floor_ucomiss",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "reimpl_rho_20C_101325",
+   "expected": 1.2041,
+   "actual": 1.2041,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "B",
+   "name": "reimpl_rho_clamp_floor",
+   "expected": 0.95,
+   "actual": 0.95,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_yards_per_metre",
+   "expected": 1.093,
+   "actual": 1.093,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_penalty_area_depth_18yd_m",
+   "expected": 16.459,
+   "actual": 16.459,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_ten_yards_m",
+   "expected": 9.15,
+   "actual": 9.15,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_twenty_two_yards_m",
+   "expected": 20.13,
+   "actual": 20.129999,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_minus_18yd",
+   "expected": -16.459,
+   "actual": -16.459,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_goal_height_2m44",
+   "expected": -2.44,
+   "actual": -2.44,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "C",
+   "name": "pitch_twentyfive",
+   "expected": 25.0,
+   "actual": 25.0,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "fm24_air_const_0x1a354380",
+   "expected": 273.15,
+   "actual": 273.1499939,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "fm24_air_const_0x1a354394",
+   "expected": 0.0289644,
+   "actual": 0.0289644,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "fm24_air_const_0x1a35439e",
+   "expected": 8.31446,
+   "actual": 8.3144598,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "D",
+   "name": "cross_version_air_constants_identical",
+   "expected": true,
+   "actual": true,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_WEATHER@db",
+   "expected": 92347648,
+   "actual": 92347652,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5811d04"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_PITCH_CONDITION_MANAGER",
+   "expected": 92627568,
+   "actual": 92627572,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5856274"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_WEATHER_MANAGER@db",
+   "expected": 92568976,
+   "actual": 92568980,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5847d94"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_GAME_STADIUM_MANAGER",
+   "expected": 92545616,
+   "actual": 92545620,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5842254"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_STADIUM_MANAGER@sicomps",
+   "expected": 92546544,
+   "actual": 92546548,
+   "pass_": true,
+   "note": "section=.xdata, found=0x58425f4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_GAME_STADIUM",
+   "expected": 92384112,
+   "actual": 92384059,
+   "pass_": true,
+   "note": "section=.xdata, found=0x581ab3b"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_EXTERN_STADIUM@db",
+   "expected": 92384160,
+   "actual": 92384164,
+   "pass_": true,
+   "note": "section=.xdata, found=0x581aba4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_ATTENDANCE_RECORD",
+   "expected": 92532432,
+   "actual": 92532436,
+   "pass_": true,
+   "note": "section=.xdata, found=0x583eed4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_AVERAGE_ATTENDANCE_RECORD",
+   "expected": 92533040,
+   "actual": 92533044,
+   "pass_": true,
+   "note": "section=.xdata, found=0x583f134"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_HIGHEST_GATE_RECEIPTS_RECORD",
+   "expected": 92533088,
+   "actual": 92533092,
+   "pass_": true,
+   "note": "section=.xdata, found=0x583f164"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_CASH_TICKET_PRICE_FORMATTER@sicomps",
+   "expected": 92428400,
+   "actual": 92428404,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5825874"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_ATTENDANCE_PRIZE_MONEY_HELPER@sicomps",
+   "expected": 92689632,
+   "actual": 92689636,
+   "pass_": true,
+   "note": "section=.xdata, found=0x58654e4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_MANAGER_ASK_EXPAND_STADIUM_RULE",
+   "expected": 92445168,
+   "actual": 92445172,
+   "pass_": true,
+   "note": "section=.xdata, found=0x58299f4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_MANAGER_ASK_NEW_STADIUM_RULE",
+   "expected": 92445232,
+   "actual": 92445236,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5829a34"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_MANAGER_ASK_BUY_STADIUM_RULE",
+   "expected": 92445296,
+   "actual": 92445300,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5829a74"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_CLUB_TICKET_PRICES_CHANGE_NEWS",
+   "expected": 92488464,
+   "actual": 92488468,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5834314"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_STADIUM_DECAY_NEWS",
+   "expected": 92510272,
+   "actual": 92510276,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5839844"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_PITCH_RELAID_NEWS",
+   "expected": 92502944,
+   "actual": 92502948,
+   "pass_": true,
+   "note": "section=.xdata, found=0x5837ba4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_SEASON_TICKET_SALES_NEWS",
+   "expected": 92509392,
+   "actual": 92509396,
+   "pass_": true,
+   "note": "section=.xdata, found=0x58394d4"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_CLUB_FINANCE@db",
+   "expected": 92423632,
+   "actual": 92379019,
+   "pass_": true,
+   "note": "section=.xdata, found=0x581978b"
+  },
+  {
+   "group": "E",
+   "name": "fm27_symbol_CLUB_STATURE_CONFIDENCE",
+   "expected": 92394528,
+   "actual": 92394532,
+   "pass_": true,
+   "note": "section=.xdata, found=0x581d424"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string_STADIUM_H",
+   "expected": 33528453,
+   "actual": 33528453,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string_capacityH",
+   "expected": 33554949,
+   "actual": 33554949,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string_tickets H",
+   "expected": 63332516,
+   "actual": 63332516,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string_Pitch Di",
+   "expected": 44860916,
+   "actual": 44860916,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string_fer_wind",
+   "expected": 51964508,
+   "actual": 51964508,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string_Stadium H",
+   "expected": 36863484,
+   "actual": 36863484,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "F",
+   "name": "fm24_string__STADIUMH",
+   "expected": 36727970,
+   "actual": 36727970,
+   "pass_": true,
+   "note": "section=.sdata"
+  },
+  {
+   "group": "G",
+   "name": "attendance_calc_function_located",
+   "expected": true,
+   "actual": "NOT_LOCATED",
+   "pass_": false,
+   "note": "no attendance calculation function RVA confirmed; pending dynamic"
+  },
+  {
+   "group": "G",
+   "name": "season_ticket_renewal_formula_located",
+   "expected": true,
+   "actual": "NOT_LOCATED",
+   "pass_": false,
+   "note": "pending dynamic"
+  },
+  {
+   "group": "G",
+   "name": "stadium_expansion_threshold_located",
+   "expected": true,
+   "actual": "NOT_LOCATED",
+   "pass_": false,
+   "note": "MANAGER_ASK_*_STADIUM_RULE RTTI present; rule body pending"
+  },
+  {
+   "group": "G",
+   "name": "pitch_wear_climate_table_located",
+   "expected": true,
+   "actual": "NOT_LOCATED",
+   "pass_": false,
+   "note": "PITCH_CONDITION_MANAGER/WEATHER_MANAGER present; table pending"
+  }
+ ],
+ "scope": {
+  "binaries": [
+   "<fm-dynamic>\\wave5\\w5_29_fm27_fm24_stadium_attendance_tickets_and_weather_tables\\..\\..\\bin\\game_plugin.dll",
+   "<fm-dynamic>\\wave5\\w5_29_fm27_fm24_stadium_attendance_tickets_and_weather_tables\\..\\..\\bin\\fm24\\fm.exe"
+  ],
+  "covered": [
+   "FM27 ideal-gas air-density function 0x47D376A [L3]",
+   "FM27 pitch geometry constant block 0x4DDA234 [L3]",
+   "FM24 air-density constant area 0x1A354380 [L3]",
+   "FM27 stadium/attendance/weather RTTI symbol presence [L3]",
+   "FM24 stadium/ticket string presence [L3]",
+   "cross-version physical constant identity [L3]"
+  ],
+  "not_covered_fail_closed": [
+   "single-match attendance calculation function (prestige, ticket elasticity, weather penalty, TV, capacity cap)",
+   "season-ticket renewal rate formula",
+   "board stadium expansion/new-stadium attendance redline, stadium-age threshold, finance/loan ratio, build cycle",
+   "pitch wear vs climate/temperature/altitude sampling table and pitch-grade -> passing/stamina/injury entry"
+  ],
+  "evidence_grades": {
+   "L3_static": [
+    "all RVAs, constants, instruction sequences, symbol/string presence, cross-version constants"
+   ],
+   "L4_dynamic": [],
+   "falsified": [],
+   "pending_dynamic": [
+    "attendance function",
+    "season ticket renewal",
+    "expansion redline",
+    "pitch wear/climate table"
+   ]
+  }
+ },
+ "binary": {
+  "fm27": {
+   "path": "<fm-dynamic>\\wave5\\w5_29_fm27_fm24_stadium_attendance_tickets_and_weather_tables\\..\\..\\bin\\game_plugin.dll",
+   "size": 406938072,
+   "sha256": "4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee",
+   "imagebase": "0x180000000",
+   "sections": [
+    ".xtext",
+    ".text",
+    ".xdata",
+    ".sdata",
+    ".rsrc",
+    ".data2",
+    ".sxdata",
+    ".tls$",
+    ".text1",
+    ".bss",
+    ".shared",
+    ".xcode",
+    ".idata"
+   ]
+  },
+  "fm24": {
+   "path": "<fm-dynamic>\\wave5\\w5_29_fm27_fm24_stadium_attendance_tickets_and_weather_tables\\..\\..\\bin\\fm24\\fm.exe",
+   "size": 491339776,
+   "sha256": "e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48",
+   "imagebase": "0x140000000",
+   "sections": [
+    ".sdata",
+    ".idata",
+    ".xtls",
+    ".udata",
+    ".debug$P",
+    ".rdata",
+    ".xpdata",
+    ".tls",
+    ".tls$",
+    ".sbss",
+    ".debug",
+    ".arch",
+    ".trace",
+    ".bss",
+    ".xtext",
+    ".sxdata",
+    ".impdata",
+    ".ecode",
+    ".link",
+    ".shared",
+    ".xcode"
+   ]
+  }
+ }
+}
