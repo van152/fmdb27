@@ -81,7 +81,7 @@ FM27 `game_plugin.dll` 与 FM24 `fm.exe` 的运行时逆向账本，五波共 67
 ## 4. 其余三条工作线（2026-12 合并）
 
 `fm24-db`、`fm27-db`、`fm27game` 的 markdown 与 Python 已按内容哈希去重后并入
-`reports/<源>/` 与 `scripts/<源>/`，合计 10,820 个文件。
+`reports/<源>/` 与 `scripts/<源>/`，合计 6,642 个文件。
 收录边界与 §3 完全一致：**只有 .md 与 .py**，原始数据表、二进制、游戏原生文案一律不带；
 `fmrte`（第三方编辑器集成）与 `scratch/ext/`（上游项目文档）不在范围内。
 
