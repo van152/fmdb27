@@ -17,9 +17,9 @@ from collections import defaultdict
 # ---------------------------------------------------------------------------
 # 路径配置
 # ---------------------------------------------------------------------------
-OUT_DIR = r"<fm-dynamic>\wave5\w5_16_fm24_fm27_prng_constants_and_strings_diff"
-FM24_EXE = r"<fm-dynamic>\bin\fm24\fm.exe"
-FM27_DLL = r"<fm-dynamic>\bin\game_plugin.dll"
+OUT_DIR = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave5" + "/" + "w5_16_fm24_fm27_prng_constants_and_strings_diff"
+FM24_EXE = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "fm24" + "/" + "fm.exe"
+FM27_DLL = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
 
 # ---------------------------------------------------------------------------
 # PE 解析

@@ -3,10 +3,11 @@
 from __future__ import annotations
 
 import pathlib
+import os
 
-PROMPTS_DIR = pathlib.Path(r"<fm-dynamic>\prompts\wave5")
+PROMPTS_DIR = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "prompts" + "/" + "wave5")
 PROMPTS_DIR.mkdir(parents=True, exist_ok=True)
-OUT_ROOT = pathlib.Path(r"<fm-dynamic>\wave5")
+OUT_ROOT = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave5")
 
 COMMON_RULES = r"""
 ## 通用工程规范与硬性交付要求

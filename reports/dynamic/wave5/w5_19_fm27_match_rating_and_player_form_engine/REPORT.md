@@ -8,7 +8,7 @@
 
 ## 二进制口径与调用链
 
-[L3-静态反汇编确认] 按 [TRUTH_TABLE.md](../../docs/TRUTH_TABLE.md) 的 FM27 构建核对 `bin/game_plugin.dll`。文件大小为 `406,938,072`，SHA-256 为 `4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee`，ImageBase `0x180000000`，`SizeOfImage=0x1849A000`，`Timestamp=0x6AFF57A2`。以下地址均为 RVA。`verify_w5_19.py` 从异常目录函数入口解码指令并逐项核对字节。样本数及原始字节见 `verification.json`。
+[L3-静态反汇编确认] 按 [TRUTH_TABLE.md](../../../../docs/dynamic/TRUTH_TABLE.md) 的 FM27 构建核对 `bin/game_plugin.dll`。文件大小为 `406,938,072`，SHA-256 为 `4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee`，ImageBase `0x180000000`，`SizeOfImage=0x1849A000`，`Timestamp=0x6AFF57A2`。以下地址均为 RVA。`verify_w5_19.py` 从异常目录函数入口解码指令并逐项核对字节。样本数及原始字节见 `verification.json`。
 
 [L3-静态反汇编确认] Wave 3 的 QME 链在同一二进制复核为 `0x39F5F20` 内的 `0x39FB3F4`、`0x39FB3FF` 分别以模式 `0` 调用 `0x45552A0`。另一路 `0x4556AEF` 传模式 `1`。`0x45552A0` 在 `0x4555339` 为每个候选调用 `0x455B9D0`。评分路径经 `0x455F330 → 0x455F450 → 0x3ADF230` 进入查表，`0x3ADF110` 注册 `player_ratings_data`、`role_data`、`role_lookup_data`、`start_value`、`positive_multiplier`、`negative_multiplier`、`expected_score_data` 等键。`0x3ADF230` 对步长 `0x20` 的记录按首字节有符号顺序二分查找，成功后复制相应记录的内部向量，未命中走后备向量路径。旧 T27 所列 `MATCH_PLAYER_RATINGS_MANAGER` 虚表首槽 `0x4C2BFF0` 有析构和条件释放特征，依据包括 `0x4C2C00B` 重写虚表及 `0x4C2C01A` 调用释放函数。
 

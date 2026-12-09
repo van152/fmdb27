@@ -20,7 +20,7 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"<fm-dynamic>")
+ROOT = Path(os.environ.get("FM_DYNAMIC_ROOT", "."))
 CAP = ROOT / "captures" / "wave1"
 SNAP = CAP / "live_snapshot"
 DLL = ROOT / "bin" / "game_plugin.dll"

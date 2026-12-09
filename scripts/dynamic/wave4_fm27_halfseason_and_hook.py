@@ -30,16 +30,17 @@ import traceback
 import psutil
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fm_dynamic_captures")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures")
 
 from t38_kernel import Kernel  # noqa: E402
 import t25_live_broker as broker  # noqa: E402
+import os
 
-OUT_DIR = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave4_fm27")
+OUT_DIR = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave4_fm27")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 DONE_FILE = OUT_DIR / "WAVE4_FM27_DONE.json"
-SAVE_PATH = r"<work-root>\fm_dynamic_captures\test_unemployed.fm"
+SAVE_PATH = os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "test_unemployed.fm"
 
 k32 = ctypes.windll.kernel32
 k32.VirtualAllocEx.argtypes = [wt.HANDLE, ctypes.c_void_p, ctypes.c_size_t, wt.DWORD, wt.DWORD]
@@ -289,8 +290,8 @@ def ensure_fm_loaded() -> int:
                 pass
     time.sleep(2)
     proc = subprocess.Popen(
-        [r"<game-root>\fm27\fm.exe", f"--load_game={SAVE_PATH}"],
-        cwd=r"<game-root>\fm27",
+        [os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27" + "/" + "fm.exe", f"--load_game={SAVE_PATH}"],
+        cwd=os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27",
     )
     pid = proc.pid
     t0 = time.time()
@@ -331,7 +332,7 @@ def advance_to_target(pid: int, gp_base: int, target_yr: int, target_day: int, m
         try:
             out = subprocess.check_output(
                 [
-                    sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py",
+                    sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py",
                     "--pid", str(pid), "advance", "--days", str(step), "--timeout", "95",
                 ],
                 text=True, stderr=subprocess.STDOUT, timeout=110,

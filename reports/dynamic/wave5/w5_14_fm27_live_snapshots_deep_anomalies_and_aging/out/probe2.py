@@ -3,7 +3,8 @@ import json, struct
 from pathlib import Path
 import numpy as np
 from collections import Counter
-ROOT = Path(r"<fm-dynamic>"); L,W = 1216,0x3C8
+import os
+ROOT = Path(os.environ.get("FM_DYNAMIC_ROOT", ".")); L,W = 1216,0x3C8
 def load(cap,name):
     d=ROOT/"captures"/cap/name
     lst=json.loads((d/"players_sample.json").read_text()); raw=(d/"players_sample.bin").read_bytes()

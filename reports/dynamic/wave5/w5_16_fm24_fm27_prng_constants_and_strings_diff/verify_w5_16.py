@@ -11,10 +11,10 @@ import struct
 import sys
 import hashlib
 
-OUT_DIR = r"<fm-dynamic>\wave5\w5_16_fm24_fm27_prng_constants_and_strings_diff"
+OUT_DIR = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave5" + "/" + "w5_16_fm24_fm27_prng_constants_and_strings_diff"
 CENSUS_PATH = os.path.join(OUT_DIR, "fm24_fm27_module_census.json")
-FM24_EXE = r"<fm-dynamic>\bin\fm24\fm.exe"
-FM27_DLL = r"<fm-dynamic>\bin\game_plugin.dll"
+FM24_EXE = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "fm24" + "/" + "fm.exe"
+FM27_DLL = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
 
 EXPECTED_FLOAT_CONSTANTS = [
     "16.459", "7.32", "2.44", "105.0", "68.0",

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Generate the 10 zero-overlap Wave 1 prompts for FM27 dynamic closure & data overhaul."""
 from pathlib import Path
+import os
 
-PROMPT_DIR = Path(r"<fm-dynamic>\prompts\wave1")
+PROMPT_DIR = Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "prompts" + "/" + "wave1")
 PROMPT_DIR.mkdir(parents=True, exist_ok=True)
 
 COMMON_HEADER = r"""# 任务总则（FM27 动态逆向闭环与旧数据重构 · Wave 1）

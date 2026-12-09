@@ -1,7 +1,7 @@
 import pefile, struct, json
 from capstone import *
 from capstone.x86 import *
-DLL=r"<fm-dynamic>\bin\game_plugin.dll"; IB=0x180000000
+DLL=os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"; IB=0x180000000
 pe=pefile.PE(DLL,fast_load=True)
 secs=[]
 for s in pe.sections:
@@ -37,5 +37,6 @@ for name,va,vs,pr,rs in secs:
                     break
 print('hits',len(hits))
 from collections import Counter
+import os
 print(Counter((h['kind'],h['target']) for h in hits))
 for h in hits[:60]: print(h)

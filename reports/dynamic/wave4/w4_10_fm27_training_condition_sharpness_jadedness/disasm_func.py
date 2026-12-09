@@ -3,7 +3,7 @@
 import pefile, sys, struct
 from capstone import *
 from capstone.x86 import *
-DLL=r"<fm-dynamic>\bin\game_plugin.dll"
+DLL=os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
 pe=pefile.PE(DLL,fast_load=True); IB=pe.OPTIONAL_HEADER.ImageBase
 secs=[]
 for s in pe.sections:
@@ -17,6 +17,7 @@ for e in pe.DIRECTORY_ENTRY_EXCEPTION:
     if en>b and en-b<0x20000: funcs.append((b,en))
 funcs.sort()
 import bisect
+import os
 fs=[x[0] for x in funcs]
 def bounds(rva):
     i=bisect.bisect_right(fs,rva)-1

@@ -11,8 +11,9 @@ from pathlib import Path
 import numpy as np
 
 import reimpl_contract_negotiation_v2 as R
+import os
 
-OUT = Path(r"<fm-dynamic>\wave1\w1_05_contract_agent_closure")
+OUT = Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave1" + "/" + "w1_05_contract_agent_closure")
 SUMMARY = json.load(open(OUT / "contracts_live_decoded_summary.json", encoding="utf-8"))
 CHECKS = []
 

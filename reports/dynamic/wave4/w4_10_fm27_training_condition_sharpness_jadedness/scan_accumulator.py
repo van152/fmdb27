@@ -6,9 +6,9 @@ import pefile, struct, json
 from capstone import *
 from capstone.x86 import *
 
-DLL = r"<fm-dynamic>\bin\game_plugin.dll"
-OUT = r"<work-root>\pmp2b\fm_dynamic\wave4\w4_10_fm27_training_condition_sharpness_jadedness"
-OUT = r"<fm-dynamic>\wave4\w4_10_fm27_training_condition_sharpness_jadedness"
+DLL = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
+OUT = os.environ.get("FM_WORK_ROOT", ".") + "/" + "pmp2b" + "/" + "fm_dynamic" + "/" + "wave4" + "/" + "w4_10_fm27_training_condition_sharpness_jadedness"
+OUT = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave4" + "/" + "w4_10_fm27_training_condition_sharpness_jadedness"
 
 pe = pefile.PE(DLL, fast_load=True)
 IB = pe.OPTIONAL_HEADER.ImageBase
@@ -30,6 +30,7 @@ if hasattr(pe, 'DIRECTORY_ENTRY_EXCEPTION'):
         except Exception: pass
 funcs.sort()
 import bisect
+import os
 fstarts = [f[0] for f in funcs]
 def func_of(rva):
     i = bisect.bisect_right(fstarts, rva) - 1

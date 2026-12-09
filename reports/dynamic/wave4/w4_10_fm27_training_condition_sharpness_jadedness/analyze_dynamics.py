@@ -3,7 +3,8 @@
 import json, os
 from collections import Counter, defaultdict
 import numpy as np
-ROOT=r"<fm-dynamic>"; OUT=ROOT+r"\wave4\w4_10_fm27_training_condition_sharpness_jadedness"
+import os
+ROOT=os.environ.get("FM_DYNAMIC_ROOT", "."); OUT=ROOT+r"\wave4\w4_10_fm27_training_condition_sharpness_jadedness"
 SNAPS={
  "w2_t0":ROOT+r"\captures\wave2_dynamic\clean_snap_t0",
  "w2_t1":ROOT+r"\captures\wave2_dynamic\clean_snap_t1",

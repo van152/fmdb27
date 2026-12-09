@@ -5,7 +5,8 @@ Writes snapshot_stats.json into this output dir."""
 import json, struct, os
 from collections import Counter, defaultdict
 import numpy as np
-ROOT=r"<fm-dynamic>"
+import os
+ROOT=os.environ.get("FM_DYNAMIC_ROOT", ".")
 OUT=ROOT+r"\wave4\w4_10_fm27_training_condition_sharpness_jadedness"
 SNAPS={
  "w1_t0":ROOT+r"\captures\wave1\live_snapshot",

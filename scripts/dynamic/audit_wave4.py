@@ -4,9 +4,10 @@ from __future__ import annotations
 
 import json
 import pathlib
+import os
 
-ROOT = pathlib.Path(r"<fm-dynamic>\wave4")
-OUT = pathlib.Path(r"<fm-dynamic>\wave4_audit.json")
+ROOT = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave4")
+OUT = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave4_audit.json")
 
 
 def main():

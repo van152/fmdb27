@@ -9,8 +9,9 @@ import traceback
 
 import frida
 import psutil
+import os
 
-OUT = pathlib.Path(r"<work-root>\fm_dynamic_captures\probe_test.json")
+OUT = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "probe_test.json")
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
 
@@ -27,10 +28,10 @@ def main():
             launched = False
         else:
             t0 = time.time()
-            args = [r"<game-root>\fm27\fm.exe"]
+            args = [os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27" + "/" + "fm.exe"]
             if len(sys.argv) > 1:
                 args.extend(sys.argv[1:])
-            proc_sub = subprocess.Popen(args, cwd=r"<game-root>\fm27")
+            proc_sub = subprocess.Popen(args, cwd=os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27")
             pid = proc_sub.pid
             launched = True
 

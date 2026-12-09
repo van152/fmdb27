@@ -2,7 +2,8 @@ import pefile, struct, bisect, collections, re, json
 import numpy as np
 import capstone as cs
 from pathlib import Path
-ROOT=Path(r'<fm-dynamic>'); OUT=Path(__file__).resolve().parent
+import os
+ROOT=Path(os.environ.get("FM_DYNAMIC_ROOT", ".")); OUT=Path(__file__).resolve().parent
 md=cs.Cs(cs.CS_ARCH_X86, cs.CS_MODE_64)
 
 def load(path):

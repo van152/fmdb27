@@ -16,12 +16,12 @@ import sys
 import pefile
 from capstone import Cs, CS_ARCH_X86, CS_MODE_64
 
-DLL_PATH = r"<fm-dynamic>\bin\game_plugin.dll"
-HOTPATHS_JSON = r"<fm-dynamic>\wave2\w2_d2_match_engine_hotpaths_rip_bp\out\match_engine_hotpaths_decoded.json"
-RIP_DATA_PATH = r"<fm-dynamic>\captures\wave2_dynamic\rip_active_vs_idle_diff.json"
-GENTLE_RIP_PATH = r"<fm-dynamic>\captures\wave2_dynamic\rip_gentle_active.json"
-BP_DATA_PATH = r"<fm-dynamic>\captures\wave2_dynamic\live_breakpoints_passb.json"
-OUT_DIR = r"<fm-dynamic>\wave2\w2_d2_match_engine_hotpaths_rip_bp\out"
+DLL_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
+HOTPATHS_JSON = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave2" + "/" + "w2_d2_match_engine_hotpaths_rip_bp" + "/" + "out" + "/" + "match_engine_hotpaths_decoded.json"
+RIP_DATA_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "captures" + "/" + "wave2_dynamic" + "/" + "rip_active_vs_idle_diff.json"
+GENTLE_RIP_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "captures" + "/" + "wave2_dynamic" + "/" + "rip_gentle_active.json"
+BP_DATA_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "captures" + "/" + "wave2_dynamic" + "/" + "live_breakpoints_passb.json"
+OUT_DIR = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave2" + "/" + "w2_d2_match_engine_hotpaths_rip_bp" + "/" + "out"
 IMAGEBASE = 0x180000000
 
 

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Generate Wave 3 (6x gpt-6.2-astra:high@CH-A) prompts closing all remaining FM27 black boxes."""
 from pathlib import Path
+import os
 
-PDIR = Path(r"<fm-dynamic>\prompts\wave3")
+PDIR = Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "prompts" + "/" + "wave3")
 PDIR.mkdir(parents=True, exist_ok=True)
 
 HEADER = r"""# 任务总则（FM27 剩余硬核黑箱全闭环 · Wave 3 · `gpt-6.2-astra:high@CH-A`）

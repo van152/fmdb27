@@ -21,14 +21,15 @@ import traceback
 from collections import Counter
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fm_dynamic_captures")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures")
 
 from t38_kernel import Kernel  # noqa: E402
 import t25_live_broker as broker  # noqa: E402
 from wave1_dynamic_collector import NativeOracle, raw_write, safe_read, valid_ptr  # noqa: E402
+import os
 
-OUT_DIR = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave2_dynamic")
+OUT_DIR = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave2_dynamic")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 DONE_MARKER = OUT_DIR / "SUITE_DONE.json"
 
@@ -188,7 +189,7 @@ def run_e2_e3_perturb_and_advance(k: Kernel, gp_base: int, gp_size: int) -> dict
         adv_out = subprocess.check_output(
             [
                 sys.executable,
-                r"<work-root>\fm27game\scripts\t38_desktop.py",
+                os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py",
                 "--pid", str(k.pid),
                 "advance", "--days", "7", "--timeout", "35",
             ],
@@ -370,7 +371,7 @@ def run_e4_breakpoint_trace(k: Kernel, gp_base: int, gp_size: int) -> dict:
         time.sleep(1.5)
         try:
             subprocess.run(
-                [sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py", "--pid", str(k.pid), "advance", "--days", "1", "--timeout", "12"],
+                [sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py", "--pid", str(k.pid), "advance", "--days", "1", "--timeout", "12"],
                 capture_output=True, text=True, timeout=16,
             )
         except Exception:

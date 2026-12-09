@@ -4,8 +4,9 @@ import json, struct
 from pathlib import Path
 import numpy as np
 from collections import Counter
+import os
 
-ROOT = Path(r"<fm-dynamic>")
+ROOT = Path(os.environ.get("FM_DYNAMIC_ROOT", "."))
 L, W = 1216, 0x3C8
 
 def load(cap, name):

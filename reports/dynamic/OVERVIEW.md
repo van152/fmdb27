@@ -5,7 +5,7 @@ Football Manager 27（Steam build `26797085`）与 FM24（Steam AppID `2252570`�
 
 **真机内存采集 → 静态反汇编定位 → 可运行重实现 → 自测验证落盘 → 汇入统一真值 SDK**
 
-四波（Wave 1–4）共 **34 条独立轨道**，产出 **382.1 KB 中文技术报告 + 76 个 Python 文件 / 11,937 行代码**，
+五波（Wave 1–5）共 **67 条独立轨道**，产出 **739.4 KB 中文技术报告 + 192 个 Python 文件 / 36,026 行代码**，
 每条结论都带证据分级（`L4-真机动态实锤` / `L3-静态反汇编确认` / `已证伪旧结论` / `待进一步动态验证`）。
 
 本仓库不是游戏模拟器，也不 redistributing 游戏资源；它是“哪些字段、哪些函数、哪些公式已被证实”的账本，
@@ -21,8 +21,8 @@ Football Manager 27（Steam build `26797085`）与 FM24（Steam AppID `2252570`�
 | FM24 逻辑 | `fm.exe` 491,339,776 B，ImageBase `0x140000000` | **~80%** | 真机跳板机打通，跨代对比进行中 |
 | FM24 ↔ FM27 跨代对比 | — | **80–90%** | 比赛引擎换代已定案；DB 静态表 4CC 桥接未补完 |
 
-逐子系统完成度、已证实/已证伪结论见 [`docs/TRUTH_TABLE.md`](docs/TRUTH_TABLE.md)，
-未完成事项见 [`docs/ROADMAP.md`](docs/ROADMAP.md)。
+逐子系统完成度、已证实/已证伪结论见 [`docs/TRUTH_TABLE.md`](../../docs/dynamic/TRUTH_TABLE.md)，
+未完成事项见 [`docs/ROADMAP.md`](../../docs/dynamic/ROADMAP.md)。
 
 **交付缺口（2 处，未经修饰）**
 
@@ -36,13 +36,13 @@ Football Manager 27（Steam build `26797085`）与 FM24（Steam AppID `2252570`�
 | 路径 | 内容 | 体积 | 是否入 git |
 |---|---|---:|---|
 | `bin/` | `game_plugin.dll`（FM27）、`fm24/fm.exe`（FM24） | 856.7 MB | 否（需自备） |
-| `captures/` | 四波真机快照：球员/俱乐部/合同/职员 JSON + 对象池 `.bin` | 225.7 MB | 否 |
+| `captures/` | 五波真机快照：球员/俱乐部/合同/职员 JSON + 对象池 `.bin` | 225.7 MB | 否 |
 | `legacy_mirror/` | 前代项目镜像：`fm27game` T01–T37（143 轨）、`fm27db`、`fm24db` | 132.2 MB | 否 |
 | `logs/` | 各轨无头代理运行日志（`.jsonl`） | 77.6 MB | 否 |
 | `sessions/` | 代理会话原文，按 `wave/track` 归档 | 8.8 MB | 否 |
-| `prompts/` | 四波任务提示词（由 `scripts/gen_wave*.py` 生成） | 0.2 MB | 是 |
+| `prompts/` | 五波任务提示词（由 `scripts/gen_wave*.py` 生成） | 0.2 MB | 是 |
 | `scripts/` | 采集器、提示词生成器、审计器、清单工具 | 0.2 MB | 是 |
-| `wave1/` … `wave4/` | **34 条轨道的交付物**：报告、代码、验证结果 | 23.0 MB（入库约 9 MB） | 是 |
+| `wave1/` … `wave5/` | **34 条轨道的交付物**：报告、代码、验证结果 | 23.0 MB（入库约 9 MB） | 是 |
 | `docs/` | 导航、架构、规范、真值表、排期、体检报告 | — | 是 |
 | `SUMMARY_WAVE1_TO_3.md` | Wave 1–3（20 轨）总账 | 11 KB | 是 |
 | `SUMMARY_WAVE4_FM27_FM24.md` | Wave 4（14 轨）总账 | 14.7 KB | 是 |
@@ -77,11 +77,11 @@ py -3.14 wave2/w2_d4_native_14x54_ca_matrix_closure/verify_w2_d4.py
 ## 4. 建议阅读顺序
 
 1. 本文件（仓库边界与状态）。
-2. [`docs/TRUTH_TABLE.md`](docs/TRUTH_TABLE.md) — 已定案的地址、偏移、公式、证伪表。**只信这张表**。
-3. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — 五步流水线、证据分级、各目录由谁写入。
+2. [`docs/TRUTH_TABLE.md`](../../docs/dynamic/TRUTH_TABLE.md) — 已定案的地址、偏移、公式、证伪表。**只信这张表**。
+3. [`docs/ARCHITECTURE.md`](../../docs/dynamic/ARCHITECTURE.md) — 五步流水线、证据分级、各目录由谁写入。
 4. `SUMMARY_WAVE4_FM27_FM24.md` → `SUMMARY_WAVE1_TO_3.md` — 两波战役的完整叙事。
 5. 需要细节时进 `waveN/<track>/REPORT.md`；报告内的偏移必须以 `docs/TRUTH_TABLE.md` 为准。
-6. [`docs/ROADMAP.md`](docs/ROADMAP.md) — 下一步做什么。
+6. [`docs/ROADMAP.md`](../../docs/dynamic/ROADMAP.md) — 下一步做什么。
 
 ---
 
@@ -89,15 +89,15 @@ py -3.14 wave2/w2_d4_native_14x54_ca_matrix_closure/verify_w2_d4.py
 
 | 文档 | 用途 |
 |---|---|
-| [`docs/TRUTH_TABLE.md`](docs/TRUTH_TABLE.md) | 二进制基线、FM27/FM24 字段与函数地址、公式、跨代映射、已证伪结论 |
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | 采集→反汇编→重实现→验证→SDK 的流水线与数据流 |
-| [`docs/CONVENTIONS.md`](docs/CONVENTIONS.md) | 轨道命名、报告结构、验收口径、模型派工与并发纪律 |
-| [`docs/CAPTURE_PLAYBOOK.md`](docs/CAPTURE_PLAYBOOK.md) | 真机采集操作手册与已知坑（含快照命名漂移） |
-| [`docs/TRACK_INDEX.md`](docs/TRACK_INDEX.md) | 34 轨索引（**自动生成**，勿手改） |
-| [`docs/MODEL_SCORECARD.md`](docs/MODEL_SCORECARD.md) | 6 个可用模型的实测能力与派工建议 |
-| [`docs/GLOSSARY.md`](docs/GLOSSARY.md) | CA/PA/RCA/OI/QME/JPA/JPP 等术语 |
-| [`docs/ROADMAP.md`](docs/ROADMAP.md) | 剩余缺口与 Wave 5 收官计划 |
-| [`docs/HEALTH_REPORT.md`](docs/HEALTH_REPORT.md) | 2026-12-09 仓库体检结果与本次维护动作 |
+| [`docs/TRUTH_TABLE.md`](../../docs/dynamic/TRUTH_TABLE.md) | 二进制基线、FM27/FM24 字段与函数地址、公式、跨代映射、已证伪结论 |
+| [`docs/ARCHITECTURE.md`](../../docs/dynamic/ARCHITECTURE.md) | 采集→反汇编→重实现→验证→SDK 的流水线与数据流 |
+| [`docs/CONVENTIONS.md`](../../docs/dynamic/CONVENTIONS.md) | 轨道命名、报告结构、验收口径、模型派工与并发纪律 |
+| [`docs/CAPTURE_PLAYBOOK.md`](../../docs/dynamic/CAPTURE_PLAYBOOK.md) | 真机采集操作手册与已知坑（含快照命名漂移） |
+| [`docs/TRACK_INDEX.md`](../../docs/dynamic/TRACK_INDEX.md) | 67 轨索引（**自动生成**，勿手改） |
+| [`docs/MODEL_SCORECARD.md`](../../docs/dynamic/MODEL_SCORECARD.md) | 6 个可用模型的实测能力与派工建议 |
+| [`docs/GLOSSARY.md`](../../docs/dynamic/GLOSSARY.md) | CA/PA/RCA/OI/QME/JPA/JPP 等术语 |
+| [`docs/ROADMAP.md`](../../docs/dynamic/ROADMAP.md) | 剩余缺口与 Wave 5 收官计划 |
+| [`docs/HEALTH_REPORT.md`](../../docs/dynamic/HEALTH_REPORT.md) | 2026-12-09 仓库体检结果与本次维护动作 |
 
 ---
 

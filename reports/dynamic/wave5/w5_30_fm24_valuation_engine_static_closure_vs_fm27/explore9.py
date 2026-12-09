@@ -2,7 +2,7 @@ import pefile, struct, bisect, collections, re, json
 import numpy as np
 from pathlib import Path
 
-ROOT=Path(r'<fm-dynamic>')
+ROOT=Path(os.environ.get("FM_DYNAMIC_ROOT", "."))
 
 def load(path):
     pe=pefile.PE(path, fast_load=True)
@@ -134,6 +134,7 @@ for r in meta['records']:
         dword_at_328=U(0x328,'I'), dword_at_330=U(0x330,'I'),
     ))
 import collections as C
+import os
 print('n recs',len(recs))
 vals=np.array([r['val'] for r in recs])
 print('value: min',vals.min(),'max',vals.max(),'median',np.median(vals))

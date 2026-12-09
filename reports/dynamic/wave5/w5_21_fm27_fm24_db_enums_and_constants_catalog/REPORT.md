@@ -2,7 +2,7 @@
 
 [L3-静态反汇编确认] 两版业务区段的字符串、资源路径、原始字节和经反汇编确认的数值见 JSON。
 
-[L4-真机动态实锤] W1-05 真机证据确认合同条款每项 8 字节，字段为 `u32 amount@+0`、`u16 cond@+4`、`u8 kind@+6`、`u8 tag@+7`。本次从磁盘复核 FM27 的 kind 和 tag 指令。 [真值表](../../docs/TRUTH_TABLE.md) [W1-05](../../wave1/w1_05_contract_agent_closure/REPORT.md)
+[L4-真机动态实锤] W1-05 真机证据确认合同条款每项 8 字节，字段为 `u32 amount@+0`、`u16 cond@+4`、`u8 kind@+6`、`u8 tag@+7`。本次从磁盘复核 FM27 的 kind 和 tag 指令。 [真值表](../../../../docs/dynamic/TRUTH_TABLE.md) [W1-05](../../wave1/w1_05_contract_agent_closure/REPORT.md)
 
 [L3-静态反汇编确认] 下表按归一化名称统计扫描命中的字面量和资源后缀。完整业务枚举仍待复核，JSON 将其增删数量记为 `null`。
 

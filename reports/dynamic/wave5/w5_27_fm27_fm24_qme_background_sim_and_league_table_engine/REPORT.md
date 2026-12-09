@@ -5,7 +5,7 @@
 
 ## 二进制与主循环
 
-[L3-静态反汇编确认] 地址均为 RVA。验证器直接读取 `bin/fm24/fm.exe` 与 `bin/game_plugin.dll`，核对完整 SHA-256，从 PE 异常目录的函数入口解码调用、比较、常量与写回指令。两份 SHA-256 分别为 `e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48` 和 `4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee`。采样分界与 PRNG 路径以真值表和前序审计交叉核对。[TRUTH_TABLE.md](../../docs/TRUTH_TABLE.md) · [W3-A5](../../wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md) · [W4-05](../../wave4/w4_05_fm24_match_engine_oi_momentum_vs_fm27/REPORT.md)
+[L3-静态反汇编确认] 地址均为 RVA。验证器直接读取 `bin/fm24/fm.exe` 与 `bin/game_plugin.dll`，核对完整 SHA-256，从 PE 异常目录的函数入口解码调用、比较、常量与写回指令。两份 SHA-256 分别为 `e1059eee82fa7832188831521a3fa633ec3260dd98d03da48b16661147e3ab48` 和 `4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee`。采样分界与 PRNG 路径以真值表和前序审计交叉核对。[TRUTH_TABLE.md](../../../../docs/dynamic/TRUTH_TABLE.md) · [W3-A5](../../wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md) · [W4-05](../../wave4/w4_05_fm24_match_engine_oi_momentum_vs_fm27/REPORT.md)
 
 | 阶段 | FM24 | FM27 | 证据 |
 |---|---|---|---|
@@ -33,12 +33,12 @@
 
 - [L3-静态反汇编确认] `λ<12` 用乘积法反复累乘均匀抽样，直到到达 `exp(-λ)` 阈值。`λ≥12` 进入候选与拒绝路径。Normal 的 624 字 seed 展开乘数为 `0x6C078965`，两代生成器均含 twist 掩码 `0x9908B0DF` 和 temper 掩码 `0x9D2C5680 / 0xEFC60000`。
 - [L4-真机动态实锤] 历史 FM24 日期推进采样的两个 RIP `0x52F7655` 和 `0x52F765D` 均落在 Normal 初始化函数的有效指令边界。采样没有赛事、模式、seed 或赛果标签，观测范围限于这两个站点。[W4-05 真机对照](../../wave4/w4_05_fm24_match_engine_oi_momentum_vs_fm27/REPORT.md)
-- [L3-静态反汇编确认] FM27 逐球员统计选择器经 `0x455F450 → 0x3ADF230` 查表。相关原始有符号属性先映射到 `clamp(trunc((raw+2)/5),1,20)`，再参与位置、CA 和属性窗口选择。既有解码目录有 22 项统计类型，可用来复核统计表覆盖范围。[W3-A5 选行与数据审计](../../wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md) · [T28 目录](../../legacy_mirror/fm27game/tracks/t28_qme_quick_match_engine_decomp/out/qme_engine_catalog.json)
+- [L3-静态反汇编确认] FM27 逐球员统计选择器经 `0x455F450 → 0x3ADF230` 查表。相关原始有符号属性先映射到 `clamp(trunc((raw+2)/5),1,20)`，再参与位置、CA 和属性窗口选择。既有解码目录有 22 项统计类型，可用来复核统计表覆盖范围。[W3-A5 选行与数据审计](../../wave3/w3_a5_momentum_prng_referee_qme_truth/REPORT.md) · T28 目录*(未随本仓库分发)*
 - [待进一步动态验证] 仍缺比赛比分增量至 Poisson 对象的调用链。射手、助攻者和点球主罚者的选择概率，以及 Finishing、位置和进攻心态的具体权重，尚无事件类型、候选列表与写回字段的闭合映射。种子来源和逐 seed 相等性也缺原生对照。
 
 ## 判罚、伤病、评分与联赛积分
 
-- [L3-静态反汇编确认] 两代均存在 `INJURY_INFO@siquickmatch` RTTI 和 `QUICK_MATCH_INJURY_COUNT` 诊断文本。FM27 旧解码目录将 `fouls_made` 与 Dirtiness、Aggression 关联。[T28 统计目录说明](../../legacy_mirror/fm27game/tracks/t28_qme_quick_match_engine_decomp/out/REPORT.md)
+- [L3-静态反汇编确认] 两代均存在 `INJURY_INFO@siquickmatch` RTTI 和 `QUICK_MATCH_INJURY_COUNT` 诊断文本。FM27 旧解码目录将 `fouls_made` 与 Dirtiness、Aggression 关联。T28 统计目录说明*(未随本仓库分发)*
 - [待进一步动态验证] 转黄牌、第二黄牌与直红分支、裁判参数、伤病抽样和严重程度均需要生产者与比赛事件的写回证据。赛事提交之后的积分、胜平负、净胜球和同分排序也尚未接到这条快速比赛调用链。
 - [L3-静态反汇编确认] FM27 `0x455BAFC` 在短时长或哨兵分支向上下文 `+0x14C` 写入 `6400`。模式参数非零且 `+0x108` 位 0 清零时，从 `0x455D79A` 起有固定系数分支。按记录原始无符号字节 `xNN` 表示，该块贡献为 `−600×xD4 + 350×x92 − 200×(x91−x92) − 750×x93 − 60×[xAA=1] − 900×xAB`。该块将 `S` 写成 `+0xB7 = clamp(trunc((S+500)/1000),1,10)` 和 `+0x86 = clamp(trunc((S+5)/10),1,1000)`。分子以有符号 32 位回绕，除法向零截断。`S=6400` 时两个字段为 `6` 和 `640`。[W5-19 评分反汇编](../w5_19_fm27_match_rating_and_player_form_engine/REPORT.md)
 - [待进一步动态验证] 两代完整评分事件到原始记录字段的映射，以及最终界面评分和取整规则，仍缺逐球员原生值。原生比赛常见评分区间也没有在本轮取样。

@@ -30,7 +30,7 @@ from reimpl_training_medical_engine import (  # noqa: E402
     RVA_CATEGORY_SOLVER, RVA_DAILY_UPDATE, RVA_MEDICAL_STAFF, RVA_TRAINING_CORE,
 )
 
-ROOT = Path(r"<fm-dynamic>")
+ROOT = Path(os.environ.get("FM_DYNAMIC_ROOT", "."))
 OUT = Path(__file__).resolve().parent
 DLL = ROOT / "bin" / "game_plugin.dll"
 SNAPS = {

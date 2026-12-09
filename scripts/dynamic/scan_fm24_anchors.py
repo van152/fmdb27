@@ -6,9 +6,10 @@ import json
 import pathlib
 import struct
 import pefile
+import os
 
-FM24_EXE = pathlib.Path(r"<fm-dynamic>\bin\fm24\fm.exe")
-FM27_DLL = pathlib.Path(r"<fm-dynamic>\bin\game_plugin.dll")
+FM24_EXE = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "fm24" + "/" + "fm.exe")
+FM27_DLL = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll")
 
 def main():
     pe = pefile.PE(str(FM24_EXE), fast_load=True)
@@ -98,7 +99,7 @@ def main():
     print("  FM27 0x017590D0 chunk hits in FM24:", ca2_matches[:10])
 
     # Check if FM24 is unpacked (code entropy / readable RTTI)
-    out_p = pathlib.Path(r"<fm-dynamic>\scripts\fm24_static_scan.json")
+    out_p = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "scripts" + "/" + "fm24_static_scan.json")
     out_p.write_text(json.dumps({"image_base": hex(img_base), "pcg_hits": c, "rtti": found, "ca_c030_matches": ca_matches[:10], "ca_90d0_matches": ca2_matches[:10]}, indent=2), encoding="utf-8")
 
 if __name__ == "__main__":

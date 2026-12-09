@@ -2,7 +2,7 @@
 
 A pure-Python interoperability toolkit for Football Manager 27 database formats: DAT readers and writers, FMF/XML league tooling, field dictionaries, rule-group metadata, and league-warehouse queries.
 
-This repository contains original tooling, sanitized interoperability metadata, and small measurement tables derived from the author's own captures. It contains no game assets, executable code, proprietary databases, localization text, container dumps, or decompiler output. See [DISCLAIMER.md](DISCLAIMER.md).
+This repository contains original tooling and sanitized interoperability metadata only. It contains no game assets, executable code, proprietary databases, localization text, container dumps, raw reverse-engineering exports, or decompiler output. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Features
 
@@ -112,10 +112,10 @@ Model capability scoring and dispatch rules are in
 the access channel or host behind each run is replaced by a `CH-*` alias and that mapping is not
 released with the repository.
 
-Raw memory snapshots, game binaries, disassembly listings, agent logs, session transcripts and bulk
-per-day player exports are excluded; regenerate them against your own installation with the collectors
-in `scripts/dynamic/`. The only committed data tables are the small measured exports registered in
-[`reports/dynamic/RAW_DATA_MANIFEST.json`](reports/dynamic/RAW_DATA_MANIFEST.json).
+Raw memory snapshots, game binaries, disassembly listings, agent logs, session transcripts and every
+kind of measured export table — byte heatmaps, per-object memory profiles, snapshot diffs, offset grids —
+are excluded; regenerate them against your own installation with the collectors in `scripts/dynamic/`.
+Each track ships its prose report, its re-implemented code, and the `verification.json` its own script wrote.
 
 ## Validation
 
@@ -127,11 +127,11 @@ python tools/game_engine/lib/jsb_codec.py --help
 ```
 
 The cleanliness audit fails on private paths, access-channel and orchestration terms, credentials,
-prohibited game/binary extensions, non-UTF-8 text, files over 25 MiB, a payload of 128 MiB or more, and
-any `.json`/`.csv`/`.tsv` table under `reports/dynamic/` that is not registered in
-`RAW_DATA_MANIFEST.json` with a matching size and SHA-256 (256 KiB per file, 4 MiB for the batch).
-Model names are publishable; the channel or host used to reach a model is not. Research reports retain
-explicit unknowns and historical evidence limits.
+prohibited game/binary extensions, non-UTF-8 text, files over 25 MiB, a payload of 512 MiB or more, and
+any `.csv`/`.tsv` table or non-`verification.json` data blob under `reports/dynamic/`. Model names are
+publishable; the channel or host used to reach a model is not. Scripts take their inputs from
+`FM_DYNAMIC_ROOT`, `FM27_GAME_DIR` and `FM_WORK_ROOT` rather than a personal worktree path. Research
+reports retain explicit unknowns and historical evidence limits.
 
 ## Runtime safety
 

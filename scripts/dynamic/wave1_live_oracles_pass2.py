@@ -11,13 +11,14 @@ import sys
 import time
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fm_dynamic_captures")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures")
 
 from t38_kernel import Kernel  # noqa: E402
 from wave1_dynamic_collector import NativeOracle, safe_read, valid_ptr  # noqa: E402
+import os
 
-OUT_DIR = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave1")
+OUT_DIR = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave1")
 SNAP_DIR = OUT_DIR / "live_snapshot"
 
 

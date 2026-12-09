@@ -16,12 +16,12 @@ import pefile
 from pefile import PE
 from capstone import Cs, CS_ARCH_X86, CS_MODE_64
 
-DLL_PATH = r"<fm-dynamic>\bin\game_plugin.dll"
-RIP_DATA_PATH = r"<fm-dynamic>\captures\wave2_dynamic\rip_active_vs_idle_diff.json"
-GENTLE_RIP_PATH = r"<fm-dynamic>\captures\wave2_dynamic\rip_gentle_active.json"
-BP_DATA_PATH = r"<fm-dynamic>\captures\wave2_dynamic\live_breakpoints_passb.json"
-RTTI_PATH = r"<fm-dynamic>\legacy_mirror\fm27game\runtime\live_t25\rtti_all.txt"
-OUT_DIR = r"<fm-dynamic>\wave2\w2_d2_match_engine_hotpaths_rip_bp\out"
+DLL_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
+RIP_DATA_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "captures" + "/" + "wave2_dynamic" + "/" + "rip_active_vs_idle_diff.json"
+GENTLE_RIP_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "captures" + "/" + "wave2_dynamic" + "/" + "rip_gentle_active.json"
+BP_DATA_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "captures" + "/" + "wave2_dynamic" + "/" + "live_breakpoints_passb.json"
+RTTI_PATH = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "legacy_mirror" + "/" + "fm27game" + "/" + "runtime" + "/" + "live_t25" + "/" + "rtti_all.txt"
+OUT_DIR = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave2" + "/" + "w2_d2_match_engine_hotpaths_rip_bp" + "/" + "out"
 IMAGEBASE = 0x180000000
 
 # Known RTTI class -> vtable RVA map (from legacy T25/T35 work)

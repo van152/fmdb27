@@ -2,7 +2,7 @@ import pefile, struct, bisect, collections, re, json
 import numpy as np
 import capstone as cs
 from pathlib import Path
-ROOT=Path(r'<fm-dynamic>'); OUT=Path(__file__).resolve().parent
+ROOT=Path(os.environ.get("FM_DYNAMIC_ROOT", ".")); OUT=Path(__file__).resolve().parent
 md=cs.Cs(cs.CS_ARCH_X86, cs.CS_MODE_64)
 
 def load(path):
@@ -117,6 +117,7 @@ import sys
 sys.path.insert(0,str(ROOT/'wave5'/'w5_18_fm27_valuation_0x166e970_static_and_3snap_closure'))
 sys.path.insert(0,str(ROOT/'wave5'/'w5_25_fm27_valuation_helpers_deep_closure'))
 import reimpl_valuation_0x166e970 as R27
+import os
 # FM24 quote: same but 0x6C multiplier 0.85 - implement via monkey copy: replicate position_adjust with 0.85
 def pos_adj_fm24(B,mask):
     import numpy as _np

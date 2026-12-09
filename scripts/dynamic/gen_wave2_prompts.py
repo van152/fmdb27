@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Generate Wave 2 Real Live Dynamic Debugging Analysis Prompts."""
 from pathlib import Path
+import os
 
-PDIR = Path(r"<fm-dynamic>\prompts\wave2")
+PDIR = Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "prompts" + "/" + "wave2")
 PDIR.mkdir(parents=True, exist_ok=True)
 
 HEADER = r"""# 任务总则（FM27 真机动态调试闭环 · Wave 2）

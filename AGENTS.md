@@ -64,14 +64,16 @@ FM27 `game_plugin.dll` 与 FM24 `fm.exe` 的运行时逆向账本，五波共 67
 |---|---|
 | 游戏二进制、`.dat`/`.fmf`/`.dbc` 容器、内存快照 `.bin`、`.i64`、反汇编全文、代理日志与会话原文 | **一律不入库**，按 `scripts/dynamic/` 采集器自行复现 |
 | 本地化文案、DLL 内字符串表、真实实体名清单 | **一律不入库**（属游戏原生内容，与体积无关） |
-| 派生测量表（偏移、stride、计数、拟合常量、差分热图） | **可入库**：单文件 ≤ 256 KiB，整批 ≤ 4 MiB，且必须登记到 `reports/dynamic/RAW_DATA_MANIFEST.json`（`path` / `bytes` / `sha256`） |
+| 逆向原始数据表（偏移、stride、计数、拟合常量、逐字节热图、快照差分） | **一律不入库**：留在私有工作区，公开树只放报告、代码与 `verification.json` |
 | `verification.json` | 属四件套交付物，随轨道入库，不需登记 |
 
-`scripts/audit_oss_cleanliness.py` 会对未登记的表、体积越界的表、以及 sha256/字节数漂移直接失败。
-新增或改动原始表后，先重新生成清单再跑审计。
+`scripts/audit_oss_cleanliness.py` 会直接拒绝 `reports/dynamic/` 下出现的 `.csv`/`.tsv` 与非
+`verification.json` 的数据块。脚本读取真机数据一律走 `FM_DYNAMIC_ROOT` / `FM27_GAME_DIR` /
+`FM_WORK_ROOT` 环境变量，不得写死个人工作区路径。
 
 ### 对外表述边界
 
 模型标识（如 `gpt-6.2-astra:high`）可以出现在报告与评分表里；**渠道、宿主与调度工具名不得出现**，
-统一写成 `CH-A`…`CH-H` 别名，映射表只留在私有工作区。个人绝对路径一律写成 `<work-root>` /
-`<fm-dynamic>` / `<game-root>` 占位符。
+统一写成 `CH-A`…`CH-H` 别名，映射表只留在私有工作区。代码里的个人绝对路径一律转成
+`FM_DYNAMIC_ROOT` / `FM27_GAME_DIR` / `FM_WORK_ROOT` 环境变量读取，仅说明性文字保留
+`<work-root>` 这类占位写法。

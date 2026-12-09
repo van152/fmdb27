@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import json
 import pathlib
+import os
 
 
 def main() -> None:
-    root = pathlib.Path(r"<fm-dynamic>\wave5")
+    root = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave5")
     rows = []
     for d in sorted(p for p in root.iterdir() if p.is_dir()):
         rep = d / "REPORT.md"

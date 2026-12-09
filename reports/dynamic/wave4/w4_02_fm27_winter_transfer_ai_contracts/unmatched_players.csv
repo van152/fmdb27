@@ -1,5 +1,0 @@
-from,to,uid,reason,ptr_before,ptr_after
-snap_t0,snap_t_hook10,23333783,left_only,0xaa73c368d0,
-snap_t_hook10,snap_t_d243,39007683,left_only,0xaa73c38550,
-snap_t0,snap_t_d243,23333783,left_only,0xaa73c368d0,
-snap_t0,snap_t_d243,39007683,left_only,0xaa73c38550,

@@ -23,7 +23,7 @@ from capstone import Cs, CS_ARCH_X86, CS_MODE_64
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
-BASE_DIR = r"<fm-dynamic>"
+BASE_DIR = os.environ.get("FM_DYNAMIC_ROOT", ".")
 FM27_DLL = os.path.join(BASE_DIR, "bin", "game_plugin.dll")
 FM24_EXE = os.path.join(BASE_DIR, "bin", "fm24", "fm.exe")
 ATLAS_PATH = os.path.join(BASE_DIR, "wave5", "w5_13_fm27_fm24_rtti_vtable_me_hotpath_atlas", "out", "rtti_vtable_atlas_fm27_fm24.json")

@@ -18,6 +18,8 @@ dependencies = [
 
 [project.optional-dependencies]
 emulation = ["unicorn", "capstone", "pefile", "iced-x86"]
+dynamic = ["capstone", "pefile", "numpy", "psutil", "pandas", "scipy", "scikit-learn"]
+  # reports/dynamic scripts: disassembly, PE parsing and the snapshot statistics.
 
 [tool.setuptools]
 py-modules = []

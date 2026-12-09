@@ -4,7 +4,7 @@
 
 ## 二进制与证据口径
 
-[L3-静态反汇编确认] 输入为 `bin/fm24/fm.exe` 和 `bin/game_plugin.dll`，文件大小与 [权威真值表](../../docs/TRUTH_TABLE.md) 的 A 段一致。本报告两版地址均写 PE RVA。验证器读取 PE 头和命名区间，FM24 代码来自 `.sdata`，FM27 代码来自 `.xtext`。`verification.json` 保留实际读取范围及 SHA-256。`.arch` 未读取，未重新计算全文件哈希。
+[L3-静态反汇编确认] 输入为 `bin/fm24/fm.exe` 和 `bin/game_plugin.dll`，文件大小与 [权威真值表](../../../../docs/dynamic/TRUTH_TABLE.md) 的 A 段一致。本报告两版地址均写 PE RVA。验证器读取 PE 头和命名区间，FM24 代码来自 `.sdata`，FM27 代码来自 `.xtext`。`verification.json` 保留实际读取范围及 SHA-256。`.arch` 未读取，未重新计算全文件哈希。
 
 [L3-静态反汇编确认] RTTI 从类型描述符、Complete Object Locator 追到 vtable 和指定槽。代码站点从 PE 异常目录所列函数入口顺序解码。重实现执行已定位的局部分支，输出由离线样本对照。以下三态返回码按内部值列出。
 

@@ -17,14 +17,15 @@ import time
 import traceback
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fmrte\fmrte2.0")
-sys.path.insert(0, r"<work-root>\fmrte\fmrte2.0\research")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fmrte" + "/" + "fmrte2.0")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fmrte" + "/" + "fmrte2.0" + "/" + "research")
 
 from t38_kernel import Kernel, k32  # noqa: E402
 import t25_live_broker as broker  # noqa: E402
+import os
 
-OUT_DIR = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave1")
+OUT_DIR = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave1")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 MEM_COMMIT_RESERVE = 0x3000

@@ -3,10 +3,7 @@
 Contributions are welcome: interoperability metadata, offline tests, parser fixes, and clearer documentation are especially useful.
 
 - Do not submit proprietary game files, extracted databases, localization text, executable code, IDA projects, or decompiler output.
-- Small derived measurement tables are welcome. Keep each file at or below 256 KiB, register it in
-  `reports/dynamic/RAW_DATA_MANIFEST.json` with `path`, `bytes` and `sha256`, and keep the whole batch
-  under 4 MiB. Tables must carry your own measurements — offsets, strides, counts, fitted constants —
-  not localization strings, real entity names, or byte dumps of shipped files.
+- Do not submit raw reverse-engineering exports: byte heatmaps, per-object memory profiles, snapshot diffs, offset grids or per-player tables. Ship the report, the re-implementation and the `verification.json` your own script wrote; put the numbers that matter inline in the report and leave the bulk data in your worktree.
 - Model identifiers may appear in research reports. Access channels, hosts and harnesses must be
   written as `CH-*` aliases; the mapping is kept private.
 - Do not include personal paths, credentials, private identifiers, or internal logs.

@@ -31,14 +31,15 @@ import traceback
 import psutil
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fm_dynamic_captures")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures")
 
 from t38_kernel import Kernel  # noqa: E402
 from wave1_dynamic_collector import NativeOracle  # noqa: E402
 import t25_live_broker as broker  # noqa: E402
+import os
 
-OUT_ROOT = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave5_live")
+OUT_ROOT = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave5_live")
 OUT_FM24 = OUT_ROOT / "fm24"
 OUT_FM27 = OUT_ROOT / "fm27"
 OUT_FM24.mkdir(parents=True, exist_ok=True)
@@ -47,8 +48,8 @@ DONE_FILE = OUT_ROOT / "WAVE5_LIVE_DONE.json"
 
 STEAM_EXE = r"C:\Program Files (x86)\Steam\steam.exe"
 FM24_SAVES_DIR = pathlib.Path(r"Y:\oak_\Documents\Sports Interactive\Football Manager 2024\games")
-FM24_ASCII_SAVE = pathlib.Path(r"<work-root>\fm_dynamic_captures\fm24_unemployed.fm")
-FM27_SAVE = r"<work-root>\fm_dynamic_captures\test_unemployed.fm"
+FM24_ASCII_SAVE = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "fm24_unemployed.fm")
+FM27_SAVE = os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "test_unemployed.fm"
 
 FM24_CA_CALC_RVA = 0x019CA010
 FM24_WEIGHT_TABLE_RVA = 0x06427F68
@@ -356,8 +357,8 @@ def read_fm27_date(k: Kernel, gp_base: int) -> tuple[int, int, int, str]:
 def launch_fm27() -> int:
     kill_all_fm()
     proc = subprocess.Popen(
-        [r"<game-root>\fm27\fm.exe", f"--load_game={FM27_SAVE}"],
-        cwd=r"<game-root>\fm27",
+        [os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27" + "/" + "fm.exe", f"--load_game={FM27_SAVE}"],
+        cwd=os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27",
     )
     pid = proc.pid
     t0 = time.time()
@@ -446,7 +447,7 @@ def run_stage2_fm27() -> dict:
     try:
         out = subprocess.check_output(
             [
-                sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py",
+                sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py",
                 "--pid", str(pid), "advance", "--days", "14", "--timeout", "130",
             ],
             text=True, stderr=subprocess.STDOUT, timeout=145,

@@ -8,10 +8,11 @@ Outputs a compact JSON manifest to the track root.
 """
 import json, os, re, struct, sys
 from collections import defaultdict
+import os
 
-BIN_FM27 = r"<fm-dynamic>\bin\game_plugin.dll"
-BIN_FM24 = r"<fm-dynamic>\bin\fm24\fm.exe"
-OUT = r"<fm-dynamic>\wave5\w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema\recon_manifest.json"
+BIN_FM27 = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
+BIN_FM24 = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "fm24" + "/" + "fm.exe"
+OUT = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave5" + "/" + "w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema" + "/" + "recon_manifest.json"
 
 CHUNK = 1 << 22  # 4 MiB read chunks
 OVERLAP = 64     # overlap so patterns crossing chunk boundary are caught

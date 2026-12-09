@@ -7,12 +7,13 @@ import pathlib
 import re
 import subprocess
 import sys
+import os
 
 
 def main() -> int:
     track = sys.argv[1]
     wave = sys.argv[2] if len(sys.argv) > 2 else "wave5"
-    root = pathlib.Path(r"<fm-dynamic>")
+    root = pathlib.Path(os.environ.get("FM_DYNAMIC_ROOT", "."))
     sess_dir = root / "sessions" / wave / track
     work_dir = root / wave / track
     files = sorted(sess_dir.glob("*.jsonl"), key=lambda p: p.stat().st_mtime)

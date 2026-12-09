@@ -6,7 +6,7 @@
 
 ## 1. 二进制与复核范围
 
-[L3-静态反汇编确认] 输入为 `bin/game_plugin.dll`，PE32+、ImageBase `0x180000000`、406,938,072 字节、SHA-256 `4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee`。文中地址均为 RVA，直接读取 PE 文件映射；函数范围来自异常表，类名来自 MSVC RTTI。布局和既有地址以真值表为准。 [TRUTH_TABLE.md](../../docs/TRUTH_TABLE.md)
+[L3-静态反汇编确认] 输入为 `bin/game_plugin.dll`，PE32+、ImageBase `0x180000000`、406,938,072 字节、SHA-256 `4781439443abfb4b8197de03f1bed5b76063c862d014cfe01c5f54d83c9875ee`。文中地址均为 RVA，直接读取 PE 文件映射；函数范围来自异常表，类名来自 MSVC RTTI。布局和既有地址以真值表为准。 [TRUTH_TABLE.md](../../../../docs/dynamic/TRUTH_TABLE.md)
 
 [L3-静态反汇编确认] `reimpl_media_manager_ai.py` 接收已解析的局部输入，包含估价消费者、声望预设与增量片段、面试规模判定。`analyze_w5_20.py` 从 DLL 提取原始证据，`verify_w5_20.py` 重读 DLL、独立算术参照与归档快照。运行命令为 `py -3.14 -B wave5/w5_20_fm27_media_press_social_and_manager_reputation/verify_w5_20.py`。 [复现代码](reimpl_media_manager_ai.py) · [验证脚本](verify_w5_20.py) · [验证结果](verification.json)
 
@@ -52,7 +52,7 @@
 
 [L3-静态反汇编确认] `0x21CBDD0` 安全展开范围到 `0x21CCE37`（不包含）。类别 `00/01/03/04/07/0B/0E` 及其跳表数据与真值表一致。W4-09 已确认的双计聚合 `0.6/0.4`、缺省 500、上限 1000、分母计数门控 `<101` 各受具体分支约束。`0x1D2CE55` 引用 `board_confidence` 字段名。 [W4-09](../../wave4/w4_09_fm27_manager_ai_board_intl_awards/REPORT.md)
 
-[L3-静态反汇编确认] 面试小规模与大规模陈述分别比较 `target≥0.75×history` 和 `1.25×history≥target`，缺失基础值为 1500。已复核具名虚表 `0x4E746F8/0x4E74788` 的 `+8` 槽及等号边界。其内部 `+0xA8` 的来源是经向量首项取得的对象，符合真值表的球队层读取路径。 `0xF2BA87` 所在函数登记以 `playing_style_manager_appointment_objectives` 命名的候选名单迁移补丁。 [TRUTH_TABLE.md](../../docs/TRUTH_TABLE.md) · [W4-09](../../wave4/w4_09_fm27_manager_ai_board_intl_awards/REPORT.md)
+[L3-静态反汇编确认] 面试小规模与大规模陈述分别比较 `target≥0.75×history` 和 `1.25×history≥target`，缺失基础值为 1500。已复核具名虚表 `0x4E746F8/0x4E74788` 的 `+8` 槽及等号边界。其内部 `+0xA8` 的来源是经向量首项取得的对象，符合真值表的球队层读取路径。 `0xF2BA87` 所在函数登记以 `playing_style_manager_appointment_objectives` 命名的候选名单迁移补丁。 [TRUTH_TABLE.md](../../../../docs/dynamic/TRUTH_TABLE.md) · [W4-09](../../wave4/w4_09_fm27_manager_ai_board_intl_awards/REPORT.md)
 
 [L3-静态反汇编确认] `0xA6C3CF/0xA6C3EB` 分别引用 `disable_human_managers_sackings` 和 `disable_ai_managers_sackings`，通过 `0x9E8C40` 登记。`0xE98667` 的 `last_no_sacking` 同样是独立设置键登记。`JOB_SECURITY_FILTER_RULE` 虚表 `0x51EE528` 的 `+8` 槽为 `0x41D5DB0`。这些是有具名证据的下课相关入口及设置。
 
@@ -60,7 +60,7 @@
 
 ## 5. 动态样本与验证范围
 
-[L4-真机动态实锤] 重放 Wave 2 真机归档 `clean_snap_t0`、`clean_snap_t1`、`clean_snap_t30`，日期为 2026-d210、d218、d256。筛选 `vt_rva=0x50EAAF8`、`shift=352`，再用内嵌职员 `+0x280` 的原始虚表值核对身份。有效记录按同一 PID、模块基址、对象地址和 UID 配对，读取职员 `+0xD4/+0xD6/+0xD8/+0xDA/+0xDC`。d210→d218 配对 37 人，本土／当前／世界声望及 CA 各有 1 人变化。d210→d256 配对 35 人，前述四项各有 6 人变化。两个窗口均未观测到 PA 变化。这些计数记录在 `samples.archived_hybrid_staff`，覆盖混合球员／职员对象的快照端点。 [归档路径](../../captures/wave2_dynamic)
+[L4-真机动态实锤] 重放 Wave 2 真机归档 `clean_snap_t0`、`clean_snap_t1`、`clean_snap_t30`，日期为 2026-d210、d218、d256。筛选 `vt_rva=0x50EAAF8`、`shift=352`，再用内嵌职员 `+0x280` 的原始虚表值核对身份。有效记录按同一 PID、模块基址、对象地址和 UID 配对，读取职员 `+0xD4/+0xD6/+0xD8/+0xDA/+0xDC`。d210→d218 配对 37 人，本土／当前／世界声望及 CA 各有 1 人变化。d210→d256 配对 35 人，前述四项各有 6 人变化。两个窗口均未观测到 PA 变化。这些计数记录在 `samples.archived_hybrid_staff`，覆盖混合球员／职员对象的快照端点。 归档路径*(未随本仓库分发)*
 
 [L3-静态反汇编确认] 验证器核对 PE 身份、异常表记录、直接调用、具名 RIP 引用、RTTI 槽、常量、跳表和关键算术指令。局部复现用 600 组共用输入核验两条估价分支，共得 1,200 个条件或移位检查结果。其余用例覆盖第三条估价分支、60,006 组声望预设输入、声望增量切点、回调保护和面试规模边界。估价和声望预设的浮点参照使用 NumPy `float32`。
 

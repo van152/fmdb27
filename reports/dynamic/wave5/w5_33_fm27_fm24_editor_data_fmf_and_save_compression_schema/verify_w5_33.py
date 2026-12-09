@@ -9,10 +9,11 @@ W5-33 verifier (py -3.14).
   all_pass, artifact_verification_pass, exact_engine_closed, samples, checks, scope, binary.
 """
 import json, os, sys, struct, re
+import os
 
-TRACK = r"<fm-dynamic>\wave5\w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema"
-BIN_FM27 = r"<fm-dynamic>\bin\game_plugin.dll"
-BIN_FM24 = r"<fm-dynamic>\bin\fm24\fm.exe"
+TRACK = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "wave5" + "/" + "w5_33_fm27_fm24_editor_data_fmf_and_save_compression_schema"
+BIN_FM27 = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "game_plugin.dll"
+BIN_FM24 = os.environ.get("FM_DYNAMIC_ROOT", ".") + "/" + "bin" + "/" + "fm24" + "/" + "fm.exe"
 VERIFY_OUT = os.path.join(TRACK, "verification.json")
 
 # verification.json is produced by this verifier itself, so it is not a

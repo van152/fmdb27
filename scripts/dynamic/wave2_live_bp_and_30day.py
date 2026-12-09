@@ -16,14 +16,15 @@ import traceback
 from collections import Counter
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fm_dynamic_captures")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures")
 
 from t38_kernel import Kernel  # noqa: E402
 import t25_live_broker as broker  # noqa: E402
 from wave1_dynamic_collector import safe_read, valid_ptr  # noqa: E402
+import os
 
-OUT_DIR = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave2_dynamic")
+OUT_DIR = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave2_dynamic")
 DONE_FILE = OUT_DIR / "PASSB_30DAY_BP_DONE.json"
 
 
@@ -47,7 +48,7 @@ def main():
     # 1. Advance 20 more days (to ~T+30 from T0=d210)
     try:
         adv_out = subprocess.check_output(
-            [sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py", "--pid", str(pid), "advance", "--days", "20", "--timeout", "45"],
+            [sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py", "--pid", str(pid), "advance", "--days", "20", "--timeout", "45"],
             text=True, stderr=subprocess.STDOUT, timeout=65,
         )
         report["adv20_tail"] = adv_out[-600:]
@@ -174,7 +175,7 @@ def main():
             time.sleep(1.5)
             try:
                 subprocess.run(
-                    [sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py", "--pid", str(pid), "advance", "--days", "2", "--timeout", "16"],
+                    [sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py", "--pid", str(pid), "advance", "--days", "2", "--timeout", "16"],
                     capture_output=True, text=True, timeout=20,
                 )
             except Exception:

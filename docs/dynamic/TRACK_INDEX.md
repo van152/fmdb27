@@ -3,7 +3,7 @@
 > 本文件由 `scripts/repo_manifest.py` 生成，请勿手工编辑。
 > 生成时间：2026-12-10T00:10:56+08:00
 
-- 轨道总数：**67**（Wave 1–4）
+- 轨道总数：**67**（Wave 1–5）
 - 报告总量：**742.3 KB**
 - 代码规模：**173 个 .py / 31,325 行**
 - 交付不完整：**2 轨**（w2_d2_match_engine_hotpaths_rip_bp, w3_a1_var_offside_penalty_stoppage）

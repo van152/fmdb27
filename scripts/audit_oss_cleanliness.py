@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""Fail closed on private data, proprietary assets, and unregistered raw exports.
+"""Fail closed on private data, proprietary assets, and raw reverse-engineering exports.
 
-Policy (2026-12 revision)
-------------------------
-* Game-native assets stay out entirely: the forbidden extension list is unchanged, and
-  localization text, real entity names and raw byte/string dumps are denied by name in
-  the import manifest even when they would fit the size limit.
-* Small *derived* export tables are allowed: every ``.csv``/``.tsv``/``.json`` payload
-  under ``reports/dynamic/`` (except ``verification.json``) must be registered in
-  ``reports/dynamic/RAW_DATA_MANIFEST.json`` with its size and SHA-256, be no larger than
-  ``RAW_PER_FILE_LIMIT`` bytes, and the whole batch must stay under ``RAW_BATCH_LIMIT``.
+Policy (2026-12 revision, second pass)
+--------------------------------------
+* Nothing extracted from the game ships. The prohibited extension list covers containers,
+  databases, IDA projects and binaries; localization text, DLL string tables and real entity
+  name lists are refused by content, not by extension.
+* Raw reverse-engineering data tables do not ship either. Research deliverables are prose
+  reports, re-implementation code and the ``verification.json`` a script writes about itself;
+  measured dumps (byte heatmaps, per-object profiles, snapshot diffs, offset tables) stay in
+  the private worktree and are reproducible with the collectors in ``scripts/``.
 * Model identifiers are publishable; access channels, hosts and harnesses are not, so the
   internal marker list blocks vendor/relay names only.
+* Personal worktree paths, credentials and email addresses are private by construction; the
+  published tree uses ``FM_DYNAMIC_ROOT``-style environment variables instead.
 """
 from __future__ import annotations
 
 import argparse
-import hashlib
-import json
 import os
 from pathlib import Path
 import re
@@ -55,56 +55,27 @@ SECRET_RE = re.compile(r"\bsk-[A-Za-z0-9_\-]{16,}")
 EMAIL_RE = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
 DRIVE_RE = re.compile(r"(?i)\b[A-Z]:[\\/](?:Users|tmp2b|game|Program Files|dev)[\\/]")
 
-RAW_ROOT = "reports/dynamic"
-RAW_MANIFEST = RAW_ROOT + "/RAW_DATA_MANIFEST.json"
-RAW_EXEMPT_NAMES = {"verification.json"}
-RAW_SUFFIXES = {".json", ".csv", ".tsv"}
-RAW_PER_FILE_LIMIT = 256 * 1024
-RAW_BATCH_LIMIT = 4 * 1024 * 1024
 FILE_LIMIT = 25 * 1024 * 1024
-REPO_LIMIT = 128 * 1024 * 1024
+REPO_LIMIT = 512 * 1024 * 1024
+NO_RAW_ROOT = "reports/dynamic"
+NO_RAW_SUFFIXES = {".csv", ".tsv", ".parquet", ".xlsx", ".npy", ".npz", ".pkl"}
+NO_RAW_JSON_EXEMPT = {"verification.json"}
 
 
-def check_raw_manifest(root: Path, issues: list[str]) -> None:
-    if not (root / RAW_ROOT).is_dir():
+def check_no_raw_exports(root: Path, issues: list[str]) -> None:
+    target = root / NO_RAW_ROOT
+    if not target.is_dir():
         return
-    mpath = root / RAW_MANIFEST
-    if not mpath.is_file():
-        issues.append(f"missing raw-data manifest: {RAW_MANIFEST}")
-        return
-    try:
-        data = json.loads(mpath.read_text(encoding="utf-8"))
-    except (ValueError, OSError) as exc:
-        issues.append(f"raw-data manifest unreadable: {exc}")
-        return
-    entries = {e.get("path"): e for e in data.get("files", [])}
-    total = 0
-    for rel, entry in sorted(entries.items()):
-        p = root / rel
-        if not p.is_file():
-            issues.append(f"manifest entry missing on disk: {rel}")
-            continue
-        size = p.stat().st_size
-        total += size
-        if size > RAW_PER_FILE_LIMIT:
-            issues.append(f"raw table exceeds {RAW_PER_FILE_LIMIT} B: {rel} ({size} B)")
-        if size != entry.get("bytes"):
-            issues.append(f"raw table size drift: {rel} ({size} B vs manifest {entry.get('bytes')})")
-        elif hashlib.sha256(p.read_bytes()).hexdigest() != entry.get("sha256"):
-            issues.append(f"raw table sha256 drift: {rel}")
-    if total > RAW_BATCH_LIMIT:
-        issues.append(f"raw table batch is {total} B; limit is {RAW_BATCH_LIMIT} B")
-    for base, dirs, files in os.walk(root / RAW_ROOT):
+    for base, dirs, files in os.walk(target):
         dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
         for name in sorted(files):
             p = Path(base) / name
-            if p.suffix.lower() not in RAW_SUFFIXES or name in RAW_EXEMPT_NAMES:
-                continue
             rel = p.relative_to(root).as_posix()
-            if rel == RAW_MANIFEST:
-                continue
-            if rel not in entries:
-                issues.append(f"unregistered raw table (add to {RAW_MANIFEST} or delete): {rel}")
+            ext = p.suffix.lower()
+            if ext in NO_RAW_SUFFIXES:
+                issues.append(f"raw export table under {NO_RAW_ROOT}: {rel}")
+            elif ext == ".json" and name not in NO_RAW_JSON_EXEMPT:
+                issues.append(f"data blob under {NO_RAW_ROOT} (only verification.json ships): {rel}")
 
 
 def scan(root: Path) -> dict:
@@ -150,7 +121,7 @@ def scan(root: Path) -> dict:
                 issues.append(f"local absolute path in {rel}: {match.group(0)!r}")
     if total >= REPO_LIMIT:
         issues.append(f"repository payload is {total} bytes; expected less than {REPO_LIMIT} bytes")
-    check_raw_manifest(root, issues)
+    check_no_raw_exports(root, issues)
     return {"root": str(root), "files": count, "bytes": total, "issues": issues, "ok": not issues}
 
 

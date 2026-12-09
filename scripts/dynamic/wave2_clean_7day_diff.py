@@ -23,16 +23,17 @@ from collections import Counter
 import psutil
 
 sys.stdout.reconfigure(encoding="utf-8")
-sys.path.insert(0, r"<work-root>\fm27game\scripts")
-sys.path.insert(0, r"<work-root>\fm_dynamic_captures")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts")
+sys.path.insert(0, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures")
 
 from t38_kernel import Kernel  # noqa: E402
 import t25_live_broker as broker  # noqa: E402
+import os
 
-OUT_DIR = pathlib.Path(r"<work-root>\fm_dynamic_captures\wave2_dynamic")
+OUT_DIR = pathlib.Path(os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "wave2_dynamic")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 DONE_FILE = OUT_DIR / "CLEAN_7DAY_DONE.json"
-SAVE_PATH = r"<work-root>\fm_dynamic_captures\test_unemployed.fm"
+SAVE_PATH = os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm_dynamic_captures" + "/" + "test_unemployed.fm"
 
 
 def ensure_fm_loaded() -> int:
@@ -45,8 +46,8 @@ def ensure_fm_loaded() -> int:
                 pass
     time.sleep(2)
     proc = subprocess.Popen(
-        [r"<game-root>\fm27\fm.exe", f"--load_game={SAVE_PATH}"],
-        cwd=r"<game-root>\fm27",
+        [os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27" + "/" + "fm.exe", f"--load_game={SAVE_PATH}"],
+        cwd=os.environ.get("FM27_GAME_DIR", ".") + "/" + "fm27",
     )
     pid = proc.pid
     t0 = time.time()
@@ -172,7 +173,7 @@ def main():
         try:
             adv_out = subprocess.check_output(
                 [
-                    sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py",
+                    sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py",
                     "--pid", str(pid), "advance", "--days", "7", "--timeout", "45",
                 ],
                 text=True, stderr=subprocess.STDOUT, timeout=65,
@@ -279,7 +280,7 @@ def main():
         t_r.start()
         try:
             subprocess.run(
-                [sys.executable, r"<work-root>\fm27game\scripts\t38_desktop.py", "--pid", str(pid), "advance", "--days", "3", "--timeout", "18"],
+                [sys.executable, os.environ.get("FM_WORK_ROOT", ".") + "/" + "fm27game" + "/" + "scripts" + "/" + "t38_desktop.py", "--pid", str(pid), "advance", "--days", "3", "--timeout", "18"],
                 capture_output=True, text=True, timeout=22,
             )
         except Exception:
