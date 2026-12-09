@@ -10,7 +10,7 @@ HEADER = r"""# 任务总则（FM27 真机动态调试闭环 · Wave 2）
 
 ## 本地工作区与本波新鲜真机动态数据包（全部已在本地 SSD，禁止自行 SSH 操作远程 fm.exe）
 - **主工作区**：`<fm-dynamic>\`
-- **本波真机动态调试产物**（`<fm-dynamic>\captures\wave2_dynamic\`，2026-12-09 实机直采，FM27 Steam build `26797085`，实机运行纯净无崩档 `test_unemployed.fm`，跨越 `2026-d210 → d218 (8天) → d238+ (约30天)`）：
+- **本波真机动态调试产物**（`<fm-dynamic>/captures/wave2_dynamic\`，2026-12-09 实机直采，FM27 Steam build `26797085`，实机运行纯净无崩档 `test_unemployed.fm`，跨越 `2026-d210 → d218 (8天) → d238+ (约30天)`）：
   - `native_14x54_ca_matrix.json`（Win32 x64 跳板直调原生 `0x017590D0` **1,540 次**：14 有效位置 × 54 属性 × base=50/70 精确偏导真值）
   - `clean_7day_players_diff.json`（13,316 名实机球员 8 天逐字节/逐字段差分：12,372 人发生真实变化，含 Top-120 变化偏移直方图、300+ CA/属性/身价变化、137 例位置重训/衰减、45 例身高+1cm增长、200+ 声望变化）
   - `clean_30day_players_diff.json`（同批 13,316 名球员约 30 天长程动态差分）
@@ -19,8 +19,8 @@ HEADER = r"""# 任务总则（FM27 真机动态调试闭环 · Wave 2）
   - `rip_gentle_active.json`（50ms 温和采样推进期间热路径）
   - `live_breakpoints_passb.json`（实机 `INT3` 软件断点捕获的 `0x1605D50` / `0x2F1F1A0` / `0x2550CE0` / `0x348B00` / `0x1450290` / `0x1762EE0` / `0xF38470` 实时寄存器、调用者 RVA 与对象头）
   - `clean_snap_t0/`、`clean_snap_t1/`、`clean_snap_t30/`（完整原始二进制快照 `players_sample.bin` + `players_sample.json` + `clubs_sample.bin`）
-- **本地二进制与工具**：`<fm-dynamic>\bin\game_plugin.dll`（406 MB，ImageBase `0x180000000`）；本地 `python` 预装 `capstone`, `pefile`, `numpy`, `scipy`, `pandas`。
-- **Wave 1 已有成果参考**：`<fm-dynamic>\wave1\` 与 `<fm-dynamic>\legacy_mirror\fm27game\`。
+- **本地二进制与工具**：`<fm-dynamic>/bin/game_plugin.dll`（406 MB，ImageBase `0x180000000`）；本地 `python` 预装 `capstone`, `pefile`, `numpy`, `scipy`, `pandas`。
+- **Wave 1 已有成果参考**：`<fm-dynamic>/wave1\` 与 `<fm-dynamic>/legacy_mirror/fm27game\`。
 
 ## 铁律
 1. **严格只写专属输出目录**（见下方），不改动其他目录。
@@ -33,7 +33,7 @@ TASKS = {
     "w2_d1_multiday_diff_growth_retraining": (
         "W2-D1：8 日 & 30 日全库动态差分 + 位置重训/身高发育/真实变动偏移地图闭环",
         r"""## 专属输出目录
-`<fm-dynamic>\wave2\w2_d1_multiday_diff_growth_retraining\`
+`<fm-dynamic>/wave2/w2_d1_multiday_diff_growth_retraining\`
 
 ## 核心任务（用真实 8 天 & 30 天动态内存差分彻底撕开旧 T33/T36/T37 瓶颈！）
 1. **逐偏移解码 `ACTUAL_PLAYER` 真实每日/每周动态变化地图（Top-50 变化偏移）**：
@@ -49,7 +49,7 @@ TASKS = {
     "w2_d2_match_engine_hotpaths_rip_bp": (
         "W2-D2：比赛引擎实时热路径（22 条 `0x4700000–0x4980000` 实机 RIP）+ 实机断点逆向",
         r"""## 专属输出目录
-`<fm-dynamic>\wave2\w2_d2_match_engine_hotpaths_rip_bp\`
+`<fm-dynamic>/wave2/w2_d2_match_engine_hotpaths_rip_bp\`
 
 ## 核心任务（基于实机抓到的 22 条赛中热路径 RIP 与断点数据，拆穿比赛引擎黑箱！）
 1. **全量定位与反汇编实机捕获的 22+ 条比赛引擎热路径函数**：
@@ -65,7 +65,7 @@ TASKS = {
     "w2_d3_valuation_truth_and_bp_closure": (
         "W2-D3：破解旧 `+0x1F4` 误判案 + `0x1605D50` 身价真实内存落点与断点寄存器闭环",
         r"""## 专属输出目录
-`<fm-dynamic>\wave2\w2_d3_valuation_truth_and_bp_closure\`
+`<fm-dynamic>/wave2/w2_d3_valuation_truth_and_bp_closure\`
 
 ## 核心任务（重大动态发现深挖：彻底查清 FM27 真实身价存在哪、怎么算！）
 1. **彻底查明 `+0x1F4` 真相并找到真实市场身价（Transfer Value）的内存存储位置**：
@@ -80,7 +80,7 @@ TASKS = {
     "w2_d4_native_14x54_ca_matrix_closure": (
         "W2-D4：1,540 次原生直调 `0x017590D0` 14×54 全位置权重矩阵精确反演与零误差闭合",
         r"""## 专属输出目录
-`<fm-dynamic>\wave2\w2_d4_native_14x54_ca_matrix_closure\`
+`<fm-dynamic>/wave2/w2_d4_native_14x54_ca_matrix_closure\`
 
 ## 核心任务（用 1,540 次实机原生引擎真值，打造 FM27 100% 精确的 CA/RCA 位置属性权重权威库）
 1. **全量解析 `native_14x54_ca_matrix.json`（14 位置 × 54 属性 × base=50/70 共 1,540 次原生引擎真值）**：

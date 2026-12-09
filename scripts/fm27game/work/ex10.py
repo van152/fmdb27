@@ -1,0 +1,9 @@
+import sys,re; sys.path.insert(0,r'<fm27game>/lib')
+import live_mem as lm
+p=lm.Proc.by_name('fm.exe')
+regs=p.regions(min_size=0x1000,types=(lm.MEM_PRIVATE,lm.MEM_MAPPED))
+hs=p.scan_ascii('Haaland',regions=regs,limit=20)
+print([hex(h) for h in hs])
+for h in hs:
+    print('=====',hex(h))
+    print(p.read(h-0x40,0x100))

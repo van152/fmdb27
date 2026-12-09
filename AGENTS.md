@@ -77,3 +77,15 @@ FM27 `game_plugin.dll` 与 FM24 `fm.exe` 的运行时逆向账本，五波共 67
 统一写成 `CH-A`…`CH-H` 别名，映射表只留在私有工作区。代码里的个人绝对路径一律转成
 `FM_DYNAMIC_ROOT` / `FM27_GAME_DIR` / `FM_WORK_ROOT` 环境变量读取，仅说明性文字保留
 `<work-root>` 这类占位写法。
+
+## 4. 其余三条工作线（2026-12 合并）
+
+`fm24-db`、`fm27-db`、`fm27game` 的 markdown 与 Python 已按内容哈希去重后并入
+`reports/<源>/` 与 `scripts/<源>/`，合计 10,820 个文件。
+收录边界与 §3 完全一致：**只有 .md 与 .py**，原始数据表、二进制、游戏原生文案一律不带；
+`fmrte`（第三方编辑器集成）与 `scratch/ext/`（上游项目文档）不在范围内。
+
+`*/scratch/` 与 `*/out/` 是工作现场，包含被推翻的尝试，只为可追溯性保留；结论只看
+`*/reports/` 与 `docs/`。新增导入前先跑 `scripts/audit_oss_cleanliness.py`，它会拦住
+盘符路径、渠道名与数据表。
+

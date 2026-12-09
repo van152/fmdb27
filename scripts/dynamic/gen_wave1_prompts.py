@@ -11,21 +11,21 @@ COMMON_HEADER = r"""# 任务总则（FM27 动态逆向闭环与旧数据重构 �
 ## 本地工作区地图（全部在本地 SSD，禁止自行 SSH 操作远程 fm.exe）
 - **主工作区**：`<fm-dynamic>\`
 - **本波新鲜实机动态数据包**（2026-12-09 实机直采，FM27 Steam build `26797085`，存档 `FM27-DIAG-CLEAN-NO-FMF-0409.fm`，日期 `2026-d099`，全库 12,815 名实机球员 + 5,000 俱乐部 + 3,000 职员 + 435 对象池 + 原生 x64 Oracle 直调真值）：
-  - `<fm-dynamic>\captures\wave1\wave1_capture_summary.json`
-  - `<fm-dynamic>\captures\wave1\players_corpus_all.json`（12,815 名实机球员核心字段）
-  - `<fm-dynamic>\captures\wave1\clubs_corpus_5000.json`（5,000 家实机俱乐部）
-  - `<fm-dynamic>\captures\wave1\staff_live_3000.json`（3,000 名实机职员）
-  - `<fm-dynamic>\captures\wave1\role_registry_live.json` + `role_registry_raw.bin`
-  - `<fm-dynamic>\captures\wave1\managers_and_pools_meta.json` + `contracts_pool_live.json` / `agents_pool_live.json` / `injuries_pool_live.json`
-  - `<fm-dynamic>\captures\wave1\native_oracles_wave1.json`（原生 `0x0175C030` 234 组 + `0x017590D0` 205 组扫频真值）
-  - `<fm-dynamic>\captures\wave1\live_players_native_ca_oracle_2000.json`（2,000 名实机球员直调 `0x017590D0` & `0x0175CC50` 结果）
-  - `<fm-dynamic>\captures\wave1\live_snapshot\`（原始二进制 `players_sample.bin` 17.5MB 含每名球员的完整对象体与合同体、`players_sample.json` 含精确 `bin_offset`/`shift`/`contract_bin_offset`/`contract_bin_size`、`clubs_sample.bin` 7.6MB、`pools_live.json`、`singleton_*.bin`）
+  - `<fm-dynamic>/captures/wave1/wave1_capture_summary.json`
+  - `<fm-dynamic>/captures/wave1/players_corpus_all.json`（12,815 名实机球员核心字段）
+  - `<fm-dynamic>/captures/wave1/clubs_corpus_5000.json`（5,000 家实机俱乐部）
+  - `<fm-dynamic>/captures/wave1/staff_live_3000.json`（3,000 名实机职员）
+  - `<fm-dynamic>/captures/wave1/role_registry_live.json` + `role_registry_raw.bin`
+  - `<fm-dynamic>/captures/wave1/managers_and_pools_meta.json` + `contracts_pool_live.json` / `agents_pool_live.json` / `injuries_pool_live.json`
+  - `<fm-dynamic>/captures/wave1/native_oracles_wave1.json`（原生 `0x0175C030` 234 组 + `0x017590D0` 205 组扫频真值）
+  - `<fm-dynamic>/captures/wave1/live_players_native_ca_oracle_2000.json`（2,000 名实机球员直调 `0x017590D0` & `0x0175CC50` 结果）
+  - `<fm-dynamic>/captures/wave1/live_snapshot\`（原始二进制 `players_sample.bin` 17.5MB 含每名球员的完整对象体与合同体、`players_sample.json` 含精确 `bin_offset`/`shift`/`contract_bin_offset`/`contract_bin_size`、`clubs_sample.bin` 7.6MB、`pools_live.json`、`singleton_*.bin`）
 - **本地二进制与反汇编工具**：
-  - `<fm-dynamic>\bin\game_plugin.dll`（`406,938,072 B`，ImageBase `0x180000000`，与实机完全一致）
+  - `<fm-dynamic>/bin/game_plugin.dll`（`406,938,072 B`，ImageBase `0x180000000`，与实机完全一致）
   - 本地 `python`（Python 3.14）已预装 `capstone`, `pefile`, `numpy`, `scipy`, `pandas`！可直接用 `pefile` + `capstone` 高速定点反汇编/常量读取/xref，切勿对 406MB 做低效纯 Python 逐字节循环（用 `bytes.find` / `re` / `mmap` / `.pdata` 定位）。
 - **旧项目只读镜像**：
-  - `<fm-dynamic>\legacy_mirror\fm27game\`（含全部旧 `reports/`、`tracks/*/out/`、`scripts/`、`rtti_all.txt`）
-  - `<fm-dynamic>\legacy_mirror\fm27db\`（含 `AGENTS.md`、`fm27_field_dictionary.json`、`ext1_people_l3_schema.json`、`ext3_master_l3_schema_v2.json`、`fm27_vs_fm24_atlas.json`）
+  - `<fm-dynamic>/legacy_mirror/fm27game\`（含全部旧 `reports/`、`tracks/*/out/`、`scripts/`、`rtti_all.txt`）
+  - `<fm-dynamic>/legacy_mirror/fm27db\`（含 `AGENTS.md`、`fm27_field_dictionary.json`、`ext1_people_l3_schema.json`、`ext3_master_l3_schema_v2.json`、`fm27_vs_fm24_atlas.json`）
 
 ## 铁律（违反任意一条视为失败）
 1. **严格只写自己专属输出目录**（下方指定），绝不修改 `captures/`、`bin/`、`legacy_mirror/` 或其他子代理目录。
@@ -39,10 +39,10 @@ TASKS = {
     "w1_01_canonical_audit_cleanup": (
         "W1-01：全量旧资产清洗 & 唯一权威真值台账重建",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_01_canonical_audit_cleanup\`
+`<fm-dynamic>/wave1/w1_01_canonical_audit_cleanup\`
 
 ## 任务目标（解决“旧的数据整理质量不够好”的头号任务）
-彻底盘点并清洗 `<fm-dynamic>\legacy_mirror\fm27game\` 中的 **全部历史轨道（T01–T37 共 100+ 轨，特别把从未纳入总审计的 14 轨 T37 完整并入）** 以及 `fm27game/reports/` 里的旧总报告与审计 JSON，建立唯一、干净、机读、无口径冲突的新权威总账。
+彻底盘点并清洗 `<fm-dynamic>/legacy_mirror/fm27game\` 中的 **全部历史轨道（T01–T37 共 100+ 轨，特别把从未纳入总审计的 14 轨 T37 完整并入）** 以及 `fm27game/reports/` 里的旧总报告与审计 JSON，建立唯一、干净、机读、无口径冲突的新权威总账。
 
 ## 必须完成的分析与交付
 1. **全轨道机器扫描与真相归档**：
@@ -58,7 +58,7 @@ TASKS = {
     "w1_02_reimpl_5000_backtest": (
         "W1-02：33 个 reimpl 模块 + 原生 CA/RCA Oracle 12,815 实机大回测与纠偏",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_02_reimpl_5000_backtest\`
+`<fm-dynamic>/wave1/w1_02_reimpl_5000_backtest\`
 
 ## 任务目标（彻底攻克旧 `t37_large_sample_backtest_all_reimpl` 2/6 FAIL）
 利用本波新鲜实机数据包（`12,815` 名完整实机球员 + `5,000` 俱乐部 + `3,000` 职员 + **2,000 名实机球员直调 `0x017590D0` & `0x0175CC50` 原生 Oracle 结果** + **234 组 `0x0175C030` + 205 组 `0x017590D0` 合成扫频原生真值**）：
@@ -74,7 +74,7 @@ TASKS = {
     "w1_03_valuation_0x1605d50_closure": (
         "W1-03：球员身价引擎 `0x1605D50` 深度反汇编 + 12,815 实机闭环",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_03_valuation_0x1605d50_closure\`
+`<fm-dynamic>/wave1/w1_03_valuation_0x1605d50_closure\`
 
 ## 任务目标（攻克旧 `t34_valuation` + `t37_valuation_closure` 4/7 FAIL，原 MAE 474 万英镑 / R² 0.20）
 结合本地 `game_plugin.dll`（Capstone 深度静态 CFG + callee 追踪）与本波新鲜 **12,815 名实机球员（含 `players_sample.bin` 完整 `0x560` 字节对象 + 关联合同二进制 `contract_bin_offset/size` + 5,000 家俱乐部 `clubs_sample.bin`）**：
@@ -92,7 +92,7 @@ TASKS = {
     "w1_04_role_registry_fix": (
         "W1-04：战术角色注册表 (`0x587ED58..60`) 与角色适应度公式彻底修复",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_04_role_registry_fix\`
+`<fm-dynamic>/wave1/w1_04_role_registry_fix\`
 
 ## 任务目标（彻底攻克旧 `t37_role_registry_fix` 0/8 FAIL）
 你手上有本波新鲜实机抓取的 `role_registry_live.json` + `role_registry_raw.bin`（19 条完整 `0x58`-byte 原始记录 + 内部全部有效指针的 64 字节解引用 + 邻近全局变量 `0x587ED00..0x587EE00`）以及 `singleton_tactics_manager.bin` + 本地 `game_plugin.dll`！
@@ -108,7 +108,7 @@ TASKS = {
     "w1_05_contract_agent_closure": (
         "W1-05：合同对象体解码、条款向量 & 经纪人谈判逻辑动态核验",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_05_contract_agent_closure\`
+`<fm-dynamic>/wave1/w1_05_contract_agent_closure\`
 
 ## 任务目标（攻克旧 `t26_contract_agent_negotiation` + `t37_contract_negotiation_fix` 2/4 FAIL）
 旧 T26/T37 卡在“拿不到实机合同样本 + 基址错位 + Linux 环境无法回测”。本波新鲜抓包已经把 **上万份真实实机合同二进制直接抓进了 `live_snapshot\players_sample.bin`（每条在 `players_sample.json` 中带 `contract_ptr`, `contract_bin_offset`, `contract_bin_size`）**，并且抓到了新鲜模块基址下的 `contracts_pool_live.json` / `agents_pool_live.json` 和 `managers_and_pools_meta.json`！
@@ -125,7 +125,7 @@ TASKS = {
     "w1_06_star_rating_scouting_closure": (
         "W1-06：星级评定（CA/PA 星级）与球探 JPA/JPP 误差公式深挖",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_06_star_rating_scouting_closure\`
+`<fm-dynamic>/wave1/w1_06_star_rating_scouting_closure\`
 
 ## 任务目标（攻克旧 `t37_star_rating_formula` 4/5 FAIL）
 旧 T31 只找到了 Unity UI 的 `FMStarRatingSettings`（除 2 显示半星布局），而真正的 **CA/PA → 星级换算、队内相对基准/俱乐部声望基准、青年潜力白星/灰星不确定区间、球探 JPA/JPP + 球探知识度误差函数** 全部留在原生 `game_plugin.dll` 中尚未闭合。
@@ -141,7 +141,7 @@ TASKS = {
     "w1_07_ppm_64_consumers": (
         "W1-07：全 64 项 PPM 实机共现审计、40 条规则表解码与 ME 消费点精筛",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_07_ppm_64_consumers\`
+`<fm-dynamic>/wave1/w1_07_ppm_64_consumers\`
 
 ## 任务目标（攻克旧 `t37_ppm_mutex_consumers` 6/7 FAIL）
 旧 T36/T37 发现了 `1,160` 个 `[reg+0x348]` 指令但没能区分哪些是真正的 `ACTUAL_PLAYER+0x348`（64-bit PPM 位掩码）消费点、哪些只是无关类的 vtable/字段偏移；也没能解码 `0x04F1BD50` 的 40 条 `(mask_a, mask_b)` 表与各 PPM 编号的精确映射。
@@ -157,7 +157,7 @@ TASKS = {
     "w1_08_medical_roi_closure": (
         "W1-08：医疗/运动科学 ROI、全库职员效率实测与伤病日更新链闭合",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_08_medical_roi_closure\`
+`<fm-dynamic>/wave1/w1_08_medical_roi_closure\`
 
 ## 任务目标（攻克旧 `t37_medical_roi_closure` 4/6 FAIL）
 旧 T37 已经拿到了 `0x2F1F1A0` → `0x2F36F40` / `0x11D7AC0` / `0x11D8150` 的部分算术，但完全缺少实机职员/球员/伤病数据验证，也未追穿 `0x2F379D0`、`0x2F37C10`、`0x305E560`、`0x305EE10` 和伤病触发/复发/恢复完整链。
@@ -174,7 +174,7 @@ TASKS = {
     "w1_09_consistency_weakfoot_closure": (
         "W1-09：原生 Oracle 100% 校验弱脚/多位置 CA 模型 + Consistency/大赛发挥链深挖",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_09_consistency_weakfoot_closure\`
+`<fm-dynamic>/wave1/w1_09_consistency_weakfoot_closure\`
 
 ## 任务目标（攻克旧 `t37_weakfoot_retraining_growth` 5/7 FAIL + `t37_consistency_important_matches`）
 1. **用本波真实原生引擎 Oracle 100% 核验弱脚 & 多位置 CA 成本模型**：
@@ -189,7 +189,7 @@ TASKS = {
     "w1_10_db_live_schema_unification": (
         "W1-10：`fm27-db` 静态词典 ↔ `fm27game` 实机内存偏移统一映射台账（含 FM24 差异桥）",
         r"""## 专属输出目录
-`<fm-dynamic>\wave1\w1_10_db_live_schema_unification\`
+`<fm-dynamic>/wave1/w1_10_db_live_schema_unification\`
 
 ## 任务目标（打通旧 `fm27-db`、`fm27game` 与未来 Wave 4 `FM24` 的数据底座）
 旧项目最大痛点之一是：`fm27-db` 的 12,930 个 wire 字段 / 4CC 码与 `fm27game` 运行期内存偏移完全脱节，且 `fm27-db` 里的 `EXT1-EXT3`、`W6`、`fm27game_import` 各自为政、互不对齐。

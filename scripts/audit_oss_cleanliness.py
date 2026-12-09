@@ -57,25 +57,26 @@ DRIVE_RE = re.compile(r"(?i)\b[A-Z]:[\\/](?:Users|tmp2b|game|Program Files|dev)[
 
 FILE_LIMIT = 25 * 1024 * 1024
 REPO_LIMIT = 512 * 1024 * 1024
-NO_RAW_ROOT = "reports/dynamic"
+NO_RAW_ROOTS = ("reports/dynamic", "reports/fm24-db", "reports/fm27-db", "reports/fm27game")
 NO_RAW_SUFFIXES = {".csv", ".tsv", ".parquet", ".xlsx", ".npy", ".npz", ".pkl"}
 NO_RAW_JSON_EXEMPT = {"verification.json"}
 
 
 def check_no_raw_exports(root: Path, issues: list[str]) -> None:
-    target = root / NO_RAW_ROOT
-    if not target.is_dir():
-        return
-    for base, dirs, files in os.walk(target):
-        dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
-        for name in sorted(files):
-            p = Path(base) / name
-            rel = p.relative_to(root).as_posix()
-            ext = p.suffix.lower()
-            if ext in NO_RAW_SUFFIXES:
-                issues.append(f"raw export table under {NO_RAW_ROOT}: {rel}")
-            elif ext == ".json" and name not in NO_RAW_JSON_EXEMPT:
-                issues.append(f"data blob under {NO_RAW_ROOT} (only verification.json ships): {rel}")
+    for sub in NO_RAW_ROOTS:
+        target = root / sub
+        if not target.is_dir():
+            continue
+        for base, dirs, files in os.walk(target):
+            dirs[:] = sorted(d for d in dirs if d not in SKIP_DIRS)
+            for name in sorted(files):
+                p = Path(base) / name
+                rel = p.relative_to(root).as_posix()
+                ext = p.suffix.lower()
+                if ext in NO_RAW_SUFFIXES:
+                    issues.append(f"raw export table under {sub}: {rel}")
+                elif ext == ".json" and name not in NO_RAW_JSON_EXEMPT:
+                    issues.append(f"data blob under {sub} (only verification.json ships): {rel}")
 
 
 def scan(root: Path) -> dict:

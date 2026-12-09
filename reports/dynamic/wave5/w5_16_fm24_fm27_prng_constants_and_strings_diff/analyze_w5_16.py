@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 r"""
 W5-16: FM24 vs FM27 全二进制模块、命名空间与浮点常量池全景普查
-输出目录: <fm-dynamic>\wave5\w5_16_fm24_fm27_prng_constants_and_strings_diff
+输出目录: <fm-dynamic>/wave5/w5_16_fm24_fm27_prng_constants_and_strings_diff
 严禁触碰 .arch 等保护区段。
 优化：一次读取每个目标区段到内存，避免超大文件的分块正则开销。
 """

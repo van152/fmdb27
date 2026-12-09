@@ -117,6 +117,27 @@ kind of measured export table — byte heatmaps, per-object memory profiles, sna
 are excluded; regenerate them against your own installation with the collectors in `scripts/dynamic/`.
 Each track ships its prose report, its re-implemented code, and the `verification.json` its own script wrote.
 
+## Consolidated workstreams
+
+Three further private worktrees are folded in as prose and code only — no data tables, no
+binaries, no vendored third-party material:
+
+| Source | Reports | Code | Volume | Content |
+|---|---|---|---|---|
+| `fm24-db` | `reports/fm24-db/` | `scripts/fm24-db/` | 1,815 + 6,604 files, 91.2 MiB | FM24 reference implementation: b38–b45 IDA sessions, t01–t160 task scripts, evidence and QA logs |
+| `fm27-db` | `reports/fm27-db/` | `scripts/fm27-db/` | 235 + 758 files, 8.9 MiB | unpublished FM27 database passes, including the W12 dynamic work and the game-import side tooling |
+| `fm27game` | `reports/fm27game/` | `scripts/fm27game/` | 414 + 994 files, 8.8 MiB | T01–T37 native game-logic tracks, runtime probes and the CA/RCA research line |
+
+`fmrte` is deliberately absent: it integrates a third-party commercial editor and is not our work.
+Vendored upstream documentation under `scratch/ext/` was dropped for the same reason, along with
+two files that describe the private agent harness and three scratch scripts that do not parse.
+The importer deduplicates by content hash, so nothing already published was copied again.
+
+Imported paths use `<work-root>`-style placeholders, `<steam-lib>` or the environment variables
+described above, and access-channel names were rewritten as `CH-*` exactly as in
+`reports/dynamic/`. Treat `*/scratch/` subtrees as working archaeology: they record dead ends and
+superseded attempts, and only the files under `*/reports/` carry the accepted conclusions.
+
 ## Validation
 
 ```bash
